@@ -4885,9 +4885,9 @@
     "id": "142",
     "cat": "Afters",
     "type": "amaro",
-    "producer": "Artmesia Farms",
+    "producer": "Artemisia Farm & Vineyard",
     "name": "Nocino",
-    "detail": "USA · 30% · Walnut Liqueur",
+    "detail": "Bentonville, VA · 30% · Walnut Liqueur",
     "abv": 30,
     "price": 10,
     "allocated": false,
@@ -4902,18 +4902,18 @@
       "Earthy",
       "Slightly sweet"
     ],
-    "tableside": "Nocino is made from green walnuts — harvested before the shell hardens, steeped in spirit with spices. It's a traditional Italian liqueur with a distinctly earthy, nutty character unlike anything else in the category. Unusual, interesting, and worth explaining to curious guests.",
+    "tableside": "A Virginia nocino from a small farm and winery in the Shenandoah foothills, made by steeping walnuts with spices. Earthy, nutty and slightly sweet, and unlike anything else on the list.",
     "pairings": [
       "Vanilla ice cream",
       "Chocolate desserts",
       "Aged cheeses",
       "Coffee"
     ],
-    "story": "Nocino is a traditional Italian walnut liqueur with roots in the Emilia-Romagna region, historically made by steeping unripe green walnuts harvested on the feast of St. John (June 24th) in grain spirit with spices. Artmesia Farms produces their version in the United States using the same traditional method , green walnuts steeped before their shells harden, when the tannins and volatile compounds are at their most concentrated. The result is earthy, slightly tannic, and genuinely distinctive , a liqueur with no close equivalent on any standard bar list.",
+    "story": "Artemisia Farm & Vineyard is a small farm and micro-winery in Bentonville, Virginia, started in 2019 by Kelly Allen and Andrew Napier. They make aromatic wines, vermouth and bitters from plants native to or grown in their part of the Northern Piedmont. Their nocino, sold as Nocino Americano, uses black walnut, the native American walnut, in place of the European walnut of the Italian original.",
     "trivia": [
-      "The traditional Italian recipe for nocino specifies that the green walnuts must be harvested on the feast of St. John the Baptist, June 24th — the solstice timing when the walnut is believed to be at its peak ripeness before the shell hardens.",
-      "Green walnuts are harvested before the outer hull and inner shell have fully developed — at this stage the entire fruit is soft enough to cut through, and the volatile aromatic compounds are at maximum concentration.",
-      "Nocino production was historically a women's tradition in Emilia-Romagna — households would make their own each summer, and recipes were passed down through generations rather than commercially produced."
+      "Traditional Italian nocino is made from unripe green walnuts, picked around the feast of San Giovanni on June 24.",
+      "Black walnut is native to the eastern United States and has a stronger, more earthy flavour than the European walnut.",
+      "Artemisia is the plant genus that includes wormwood, the botanical that gives vermouth its name."
     ],
     "file": "bar"
   },
@@ -4921,9 +4921,9 @@
     "id": "143",
     "cat": "Afters",
     "type": "amaro",
-    "producer": "Amaro y Aroro",
-    "name": "",
-    "detail": "USA · 30% · Amaro",
+    "producer": "Copper Fox Distillery",
+    "name": "Amaro y Arroyo",
+    "detail": "Virginia · Amaro",
     "abv": 30,
     "price": 12,
     "allocated": false,
@@ -4932,26 +4932,27 @@
       "🌶️"
     ],
     "notes": [
-      "Herbal",
-      "Citrus",
-      "Light spice",
-      "Bitter",
-      "Clean finish"
+      "Orange zest",
+      "Honey",
+      "Cinnamon",
+      "Rosemary",
+      "Clove"
     ],
-    "tableside": "Amaro y Aroro is an American-made amaro with a Latin-influenced botanical profile — a different flavor direction from the Italian classics on the list. Herbal, citrus-forward, with a clean bitter finish. Worth suggesting to guests who want to explore the category beyond the Italian tradition.",
+    "tableside": "Virginia's own amaro, from Copper Fox Distillery in Sperryville. Honey and orange up front, then rosemary, sage and clove. Bittersweet rather than sharply bitter.",
     "pairings": [
       "Citrus desserts",
       "Light fruit",
       "Mild cheeses",
       "Coffee"
     ],
-    "story": "Amaro y Aroro represents the growing American amaro movement , producers applying the Italian digestivo tradition to locally sourced botanicals and regional flavor profiles. The name references Latin American herbal traditions, and the botanical blend reflects a cross-cultural approach to the category that distinguishes it from the Italian classics it draws inspiration from. American amaro production has expanded significantly in the past decade as craft distillers have recognized the category's potential for creative expression.",
+    "story": "Amaro y Arroyo is made by Copper Fox Distillery, which has distilleries in Sperryville and Williamsburg, Virginia. It was created by Jon Arroyo, a bartender who worked with the distillery for years. Around 25 botanicals are steeped in Copper Fox's unaged bourbon mash spirit, made from Virginia grain, then rested in barrels and sweetened with local honey, agave and cane sugar.",
     "trivia": [
-      "The American amaro movement began gaining serious momentum around 2010, with craft distillers across the country exploring how regional botanicals could be applied to the Italian digestivo tradition.",
-      "Unlike many spirits categories where American production is seen as derivative of European originals, American amaro has developed genuine creative credibility — producers are using native botanicals like Douglas fir, sagebrush, and local citrus to create expressions with no European equivalent.",
-      "The digestivo tradition — drinking a bitter, herbal liqueur after a meal to aid digestion — has ancient roots across Mediterranean cultures, predating the formal amaro category by centuries."
+      "The name is a play on its creator's surname, Jon Arroyo.",
+      "The base spirit is made from Virginia grown corn, wheat and barley malted at the distillery.",
+      "Copper Fox suggests serving it the same way we do, over ice with a lemon twist."
     ],
-    "file": "bar"
+    "file": "bar",
+    "_verify": "Confirm ABV from the bottle. The menu prints the name as Amaro y Aroro."
   },
   {
     "id": "144",
@@ -5462,39 +5463,38 @@
     "file": "bar"
   },
   {
-    "id": "158",
+    "id": "242",
     "cat": "Afters",
     "type": "dessert_wine",
-    "producer": "Di Majo Norante",
-    "name": "Apianae Moscato",
-    "detail": "Molise, Italy · Sweet · Dessert Wine",
-    "abv": 11,
+    "producer": "Monsieur Touton",
+    "name": "Sauternes",
+    "detail": "Bordeaux, France · Sweet · Dessert Wine · Sémillon",
+    "abv": 13,
     "price": 14,
     "allocated": false,
     "icons": [
       "🍯",
-      "🌸",
-      "🍎"
+      "🍎",
+      "🌸"
     ],
     "notes": [
-      "Peach",
       "Apricot",
-      "Orange blossom",
       "Honey",
-      "Light sweetness"
+      "Candied citrus",
+      "Pear"
     ],
-    "tableside": "Apianae is a Moscato from Molise — one of Italy's least-known regions — made from an ancient variety called Moscato Reale. Intensely floral and peachy, sweet but never cloying. For guests who want something light and beautiful to end the meal, this is the pour.",
+    "tableside": "Our everyday Sauternes, all Sémillon, with honey and apricot and enough acidity to stay fresh. A lighter step into sweet Bordeaux than the Doisy-Védrines.",
     "pairings": [
-      "Fresh fruit desserts",
-      "Light pastries",
-      "Berry Heart",
-      "Sorbet Trio"
+      "Kaiserschmarrn",
+      "Cheese Board",
+      "Blue cheese",
+      "Fruit desserts"
     ],
-    "story": "Di Majo Norante is one of the most celebrated estates in Molise, a small and often overlooked region in southern central Italy wedged between Abruzzo, Campania, and the Adriatic. The Apianae Moscato is made from Moscato Reale, an ancient grape variety whose name derives from the Latin word for bees , 'apiana' , a reference to the grape's intensely floral aroma that was said to attract bees. The wine is made in a passito style, where grapes are partially dried to concentrate sugars and aromas before pressing, producing a dessert wine of remarkable fragrance and elegance at a gentle sweetness level.",
+    "story": "Monsieur Touton Selection is a New York importer of French wine, and this is a Sauternes bottled under its own label. It is made entirely from Sémillon, the grape that gives Sauternes its weight and honeyed texture.",
     "trivia": [
-      "The name 'Apianae' comes from the Latin word for bee — ancient Roman writers including Pliny and Virgil referenced the Moscato grape by this name, documenting its cultivation in the region over two thousand years ago.",
-      "Molise is Italy's second smallest region and one of its least wine-famous — Di Majo Norante's success with indigenous varieties like Moscato Reale has been instrumental in bringing international attention to what was long considered a wine backwater.",
-      "Passito-style winemaking — partially drying grapes before pressing — concentrates sugars and aromatic compounds naturally, producing sweetness and intensity without adding sugar. The process is labor-intensive and weather-dependent, which limits production quantities."
+      "Sauternes covers five communes south of Bordeaux: Sauternes, Barsac, Bommes, Fargues and Preignac.",
+      "Its sweetness comes from Botrytis cinerea, noble rot, which shrivels the grapes and concentrates sugar and acid.",
+      "Sémillon is the main grape of Sauternes, usually blended with Sauvignon Blanc, though this bottling is all Sémillon."
     ],
     "file": "bar"
   },
@@ -5502,7 +5502,7 @@
     "id": "159",
     "cat": "Afters",
     "type": "dessert_wine",
-    "producer": "Doisey-Védrines",
+    "producer": "Doisy-Védrines",
     "name": "Sauternes",
     "detail": "Gironde, France · Sweet · Dessert Wine · 2ème Grand Cru Classé",
     "abv": 13,
@@ -5520,13 +5520,12 @@
       "Beeswax",
       "Rich sweetness"
     ],
-    "tableside": "Sauternes is the great sweet wine of Bordeaux — Doisey-Védrines is a Second Growth estate, the real thing. Botrytis-affected grapes, concentrated honey and apricot, extraordinary complexity. For a guest who has never had a proper Sauternes, this is a life-changing pour. Pair it with the cheese board.",
+    "tableside": "Doisy-Védrines is a classified Second Growth from Barsac, the real thing. Botrytis concentrates the grapes into honey and apricot with a lot of complexity. For a guest who has never had a proper Sauternes, start here. Pair it with the cheese board.",
     "pairings": [
       "Cheese Board",
-      "Foie gras",
       "Blue cheese",
-      "Peach desserts",
-      "Black Forest Strudel"
+      "Pumpkin Basque Cheesecake",
+      "Foie gras"
     ],
     "story": "Château Doisy-Védrines is a Second Growth Sauternes estate in the Barsac appellation of Bordeaux , one of only a handful of properties classified in the historic 1855 classification of Sauternes. Sauternes is produced from Sémillon, Sauvignon Blanc, and Muscadelle grapes affected by Botrytis cinerea , 'noble rot' , a beneficial fungal infection that dehydrates the grapes and concentrates sugars, acids, and aromatic compounds to extraordinary levels. The result is one of the world's most complex and age-worthy sweet wines. A glass of Sauternes with the cheese board is one of the great classic pairings in all of gastronomy.",
     "trivia": [
@@ -5960,126 +5959,11 @@
     "file": "cocktails"
   },
   {
-    "id": "223",
+    "id": "235",
     "cat": "House Cocktails",
     "type": "Cocktail",
     "producer": "",
-    "name": "Punch.Smash",
-    "detail": "",
-    "abv": 0,
-    "price": 18,
-    "allocated": false,
-    "na": false,
-    "star": false,
-    "glass": "",
-    "ingredients": [
-      "Buffalo Trace bourbon",
-      "Apple",
-      "Mint",
-      "Lemon"
-    ],
-    "icons": [
-      "🍓",
-      "🍋",
-      "🥃"
-    ],
-    "notes": [
-      "Apple",
-      "Mint",
-      "Lemon",
-      "Bourbon"
-    ],
-    "tableside": "Buffalo Trace smashed with apple, fresh mint and lemon. Bright and fruity with the bourbon underneath, an autumn take on a whiskey smash.",
-    "story": "A smash is spirit, citrus, sugar and a fresh herb muddled together, a close relative of the julep. Apple stands in for the summer fruit a smash usually carries, and Buffalo Trace is the same bourbon in the chipotle butter on the escargot.",
-    "trivia": [
-      "Jerry Thomas printed a whiskey smash in his 1862 bartender's guide, the first American cocktail book.",
-      "Buffalo Trace Distillery in Frankfort, Kentucky kept operating through Prohibition under a license to make whiskey for medicinal use.",
-      "Mint should be pressed, not shredded. Pressing releases the aromatic oils, while tearing the leaves releases bitter chlorophyll."
-    ],
-    "pairings": [],
-    "file": "cocktails"
-  },
-  {
-    "id": "224",
-    "cat": "House Cocktails",
-    "type": "Cocktail",
-    "producer": "",
-    "name": "The North Fashioned",
-    "detail": "",
-    "abv": 0,
-    "price": 13,
-    "allocated": false,
-    "na": false,
-    "star": false,
-    "glass": "",
-    "ingredients": [
-      "Black pepper infused Crown Royal",
-      "Maple",
-      "Orange bitters"
-    ],
-    "icons": [
-      "🥃",
-      "🌶️"
-    ],
-    "notes": [
-      "Maple",
-      "Black pepper",
-      "Orange peel",
-      "Rye spice"
-    ],
-    "tableside": "An Old Fashioned built on black pepper infused Crown Royal, sweetened with maple and finished with orange bitters. Spirit-forward, with peppery warmth where the sugar would usually be.",
-    "story": "The North in the name is Canada: Canadian whisky in place of bourbon and maple syrup in place of the sugar cube. Black pepper gives a gentle heat that suits the maple.",
-    "trivia": [
-      "Crown Royal was created in 1939 for the royal visit of King George VI and Queen Elizabeth to Canada.",
-      "It takes roughly forty litres of maple sap to boil down one litre of syrup.",
-      "In Canada, whisky is often called rye regardless of how much rye is actually in the mash."
-    ],
-    "pairings": [],
-    "file": "cocktails"
-  },
-  {
-    "id": "225",
-    "cat": "House Cocktails",
-    "type": "Cocktail",
-    "producer": "",
-    "name": "Honey Deuce",
-    "detail": "",
-    "abv": 0,
-    "price": 13,
-    "allocated": false,
-    "na": false,
-    "star": false,
-    "glass": "",
-    "ingredients": [
-      "Vodka",
-      "Lemonade",
-      "Honeydew melon"
-    ],
-    "icons": [
-      "🍓",
-      "🍋"
-    ],
-    "notes": [
-      "Honeydew",
-      "Lemon",
-      "Light sweetness"
-    ],
-    "tableside": "Vodka and lemonade with honeydew melon. Light, cold and easy, and modelled on the drink of the US Open tennis tournament.",
-    "story": "The Honey Deuce has been the signature cocktail of the US Open since the mid 2000s, made there with vodka, lemonade, raspberry liqueur and frozen honeydew balls scooped to look like tennis balls. Ours keeps the vodka, lemonade and honeydew.",
-    "trivia": [
-      "Deuce is the tennis term for a tie at forty all, and the honeydew balls stand in for tennis balls.",
-      "Honeydew and cantaloupe are the same species, Cucumis melo, bred into different types.",
-      "Lemonade cocktails are one of the oldest American serves, descended from the punches and sours of the eighteenth century."
-    ],
-    "pairings": [],
-    "file": "cocktails"
-  },
-  {
-    "id": "226",
-    "cat": "House Cocktails",
-    "type": "Cocktail",
-    "producer": "",
-    "name": "Liquorice Liquor",
+    "name": "Cherry on Top",
     "detail": "",
     "abv": 0,
     "price": 14,
@@ -6088,105 +5972,147 @@
     "star": false,
     "glass": "",
     "ingredients": [
-      "Arak",
-      "Black lime",
-      "Red wine reduction",
-      "Club soda"
+      "Gin",
+      "Cherry",
+      "Thyme",
+      "Lemon"
     ],
     "icons": [
+      "🍒",
+      "🌿",
       "🍋"
     ],
     "notes": [
-      "Anise",
-      "Black lime",
-      "Red wine",
-      "Savoury"
+      "Cherry",
+      "Thyme",
+      "Lemon",
+      "Juniper"
     ],
-    "tableside": "Arak, the anise spirit of the Levant, with black lime, a red wine reduction and soda. Liquorice up front, tart and savoury from the black lime, long and dry with the soda.",
-    "story": "Arak is distilled from grapes and flavoured with aniseed, and is drunk across Lebanon, Syria, Jordan and Israel, usually cut with water and ice at the table. Black lime adds the sour, slightly smoky note that runs through Persian and Gulf cooking.",
+    "tableside": "Gin shaken with cherry, fresh thyme and lemon. Tart before it is sweet, with the thyme giving it a savory edge.",
+    "story": "Built on a gin sour: spirit, citrus and a sweet element. Cherry carries the sweetness, and thyme pulls it back toward the herbal side of the gin.",
     "trivia": [
-      "Arak turns milky white when water is added. The anise oils dissolve in alcohol but not in water, so they come out of solution as tiny droplets.",
-      "Black lime, also called loomi, is a lime boiled in salt water and dried in the sun until it turns dark and hollow.",
-      "The menu spells it liquor, but the drink is built like a long highball rather than a sweet liqueur."
+      "Thyme contains thymol, the same aromatic compound that gives it a faintly medicinal, peppery note and pairs it naturally with gin botanicals.",
+      "A sour is the oldest family of mixed drinks still ordered: spirit, citrus and sugar in roughly that order of importance.",
+      "Most tart cherries grown in the United States come from Michigan."
     ],
     "pairings": [],
     "file": "cocktails"
   },
   {
-    "id": "227",
+    "id": "236",
     "cat": "House Cocktails",
     "type": "Cocktail",
     "producer": "",
-    "name": "Terra'Tini",
+    "name": "That Old Buffalo",
     "detail": "",
     "abv": 0,
-    "price": 16,
+    "price": 15,
     "allocated": false,
     "na": false,
     "star": false,
     "glass": "",
     "ingredients": [
-      "Gray Whale gin",
-      "Vermouth",
-      "Tarragon",
-      "Cocktail onion"
+      "Buffalo Trace bourbon",
+      "Cardamom",
+      "Maple",
+      "Angostura bitters"
     ],
     "icons": [
-      "🥃"
+      "🍯",
+      "🌶️",
+      "🪵"
     ],
     "notes": [
-      "Juniper",
-      "Tarragon",
-      "Dry vermouth",
-      "Savoury onion"
+      "Maple",
+      "Cardamom",
+      "Caramel",
+      "Vanilla"
     ],
-    "tableside": "A gin martini with Gray Whale gin, good vermouth and tarragon, garnished with a cocktail onion, which technically makes it a Gibson. Dry, herbal and savoury.",
-    "story": "Gray Whale is a California gin whose botanicals are sourced along the route of the gray whale's migration down the Pacific coast. Tarragon adds a light anise note, and the onion brings it round to savoury.",
+    "tableside": "Our take on an Old Fashioned, built on Buffalo Trace and sweetened with maple instead of sugar, with cardamom and Angostura.",
+    "story": "An Old Fashioned keeps the same three parts it always has, spirit, sugar and bitters. Here the sugar is maple and cardamom joins the bitters. Buffalo Trace is the bourbon on the label and the name.",
     "trivia": [
-      "A martini garnished with a cocktail onion rather than an olive or a twist is called a Gibson.",
-      "Gray Whale gin's botanicals include fir, mint, lime, almond and kombu sea kelp. Mention the almond to a nut allergic guest and let them decide.",
-      "Tarragon carries estragole, the same aromatic compound behind the liquorice note in anise and fennel."
+      "Buffalo Trace Distillery in Frankfort, Kentucky is a National Historic Landmark.",
+      "Maple syrup takes around forty gallons of sap to make one gallon of syrup.",
+      "Angostura bitters were first made in 1824 in the town of Angostura, Venezuela, now called Ciudad Bolívar."
     ],
     "pairings": [],
     "file": "cocktails"
   },
   {
-    "id": "228",
+    "id": "237",
     "cat": "House Cocktails",
     "type": "Cocktail",
     "producer": "",
-    "name": "Big Popper",
+    "name": "Back to Hades",
     "detail": "",
     "abv": 0,
-    "price": 18,
+    "price": 14,
     "allocated": false,
     "na": false,
     "star": false,
     "glass": "",
     "ingredients": [
-      "Cognac",
-      "Curaçao",
-      "Vanilla",
-      "Lemon",
-      "Cream cheese foam"
+      "Vodka",
+      "Pomegranate",
+      "Lime",
+      "Ginger beer"
     ],
     "icons": [
+      "🍒",
       "🍋",
-      "🍯"
+      "🌶️"
     ],
     "notes": [
-      "Cognac",
-      "Orange",
-      "Vanilla",
-      "Lemon",
-      "Cheesecake"
+      "Pomegranate",
+      "Lime",
+      "Ginger",
+      "Tart"
     ],
-    "tableside": "A Sidecar riff: cognac, curaçao and lemon with vanilla, under a cream cheese foam. Rich and tart, close to cheesecake in a glass. Contains dairy.",
-    "story": "The base is the Sidecar, cognac with orange liqueur and lemon, a 1920s classic. Vanilla and a cream cheese foam turn it toward dessert without losing the sour backbone.",
+    "tableside": "Vodka, pomegranate and lime, lengthened with ginger beer. Built like a mule, tart and a little spicy from the ginger.",
+    "story": "Structurally a Moscow Mule: vodka, lime and ginger beer, with pomegranate added. The name comes from the Persephone myth.",
     "trivia": [
-      "The Sidecar dates to around the end of the First World War, with both Paris and London claiming it.",
-      "Curaçao is named for the Caribbean island where the bitter laraha orange used to flavour it grows.",
-      "Cognac must be distilled twice in copper pot stills and aged at least two years in French oak."
+      "In Greek myth Persephone ate pomegranate seeds in the underworld, which bound her to return to Hades for part of every year.",
+      "The Moscow Mule was created in the early 1940s to sell vodka and ginger beer to American drinkers.",
+      "Ginger beer is brewed or fermented from ginger and is spicier than ginger ale, which is a ginger flavoured soda."
+    ],
+    "pairings": [],
+    "file": "cocktails"
+  },
+  {
+    "id": "238",
+    "cat": "House Cocktails",
+    "type": "Cocktail",
+    "producer": "",
+    "name": "All the Fall Things",
+    "detail": "",
+    "abv": 0,
+    "price": 13,
+    "allocated": false,
+    "na": false,
+    "star": false,
+    "glass": "",
+    "ingredients": [
+      "Gin",
+      "Rum",
+      "Apple cider",
+      "Mulling spices"
+    ],
+    "icons": [
+      "🍎",
+      "🌶️"
+    ],
+    "notes": [
+      "Apple",
+      "Cinnamon",
+      "Clove",
+      "Orange peel"
+    ],
+    "tableside": "Gin and rum with apple cider and mulling spices. It tastes like mulled cider with a little more structure from the gin.",
+    "story": "A seasonal build around mulled cider. The rum brings warmth and the gin adds a dry botanical edge so it does not read as sweet.",
+    "trivia": [
+      "Mulling spices usually include cinnamon, clove, allspice and orange peel.",
+      "In the United States, apple cider usually means unfiltered fresh apple juice. In most of Europe the word means the fermented, alcoholic drink.",
+      "Mulled wine and cider go back to medieval Europe, when warming and spicing drink was a way to stretch it through winter."
     ],
     "pairings": [],
     "file": "cocktails"
@@ -6225,47 +6151,6 @@
     "file": "cocktails"
   },
   {
-    "id": "175",
-    "cat": "Alcohol Free",
-    "type": "Mocktail",
-    "producer": "",
-    "name": "Pineapple Mojo",
-    "detail": "Collins glass",
-    "abv": 0,
-    "price": 10,
-    "allocated": false,
-    "na": true,
-    "star": false,
-    "glass": "Collins glass",
-    "ingredients": [
-      "Pineapple juice",
-      "Mint",
-      "Fresh lime juice",
-      "Clove syrup",
-      "Club soda"
-    ],
-    "icons": [
-      "🍓",
-      "🍋",
-      "🌸"
-    ],
-    "notes": [
-      "Tropical",
-      "Herbal",
-      "Warm spice",
-      "Bright"
-    ],
-    "tableside": "Pineapple juice and mint shaken with lime and house-made clove syrup, then topped with club soda and served in a Collins glass. Tropical and bright with a warm spice finish from the clove. One of the more interesting mocktails on the menu.",
-    "story": "The clove syrup is what separates this from a standard pineapple mint cooler. Clove adds a depth and warmth that makes the drink feel more considered - it reads tropical on the top and quietly spiced underneath. The mint goes in the shaker rather than just as garnish, so the herbal note is built into the drink.",
-    "trivia": [
-      "Clove is one of the most aromatic spices in the world - its primary compound, eugenol, is also used in dentistry as a natural analgesic. A small amount in a syrup adds warmth without bitterness.",
-      "Pineapple juice carries the tropical brightness and natural sweetness of the fruit in a consistent, ready-to-shake form - the clove syrup provides the counterweight that keeps the drink from reading as simple fruit punch.",
-      "The mojito template - muddled herb, citrus, sweetener, soda - is one of the oldest mocktail-friendly structures in bartending because it relies on fresh ingredients rather than spirit to carry the flavor."
-    ],
-    "pairings": [],
-    "file": "cocktails"
-  },
-  {
     "id": "176",
     "cat": "Alcohol Free",
     "type": "Mocktail",
@@ -6299,6 +6184,119 @@
       "DHOS stands for Drink Healthy, Outstanding Spirits. The Bittersweet expression uses gentian root, bitter orange peel, and other botanicals to replicate aperitivo character without alcohol.",
       "Yuzu is a citrus fruit used widely in Japanese and Korean cooking. The juice has more aromatic complexity than lemon or lime - closer to a cross between grapefruit, mandarin, and lemon - which makes it particularly effective in drinks where citrus needs to do heavy lifting.",
       "Capsaicin, the compound responsible for jalapeño heat, binds to pain receptors rather than taste receptors - which is why heat from a cocktail is felt as a physical sensation rather than a flavor in the traditional sense."
+    ],
+    "pairings": [],
+    "file": "cocktails"
+  },
+  {
+    "id": "177",
+    "cat": "Alcohol Free",
+    "type": "Mocktail",
+    "producer": "",
+    "name": "Green Giant",
+    "detail": "Coupe",
+    "abv": 0,
+    "price": 10,
+    "allocated": false,
+    "na": true,
+    "star": false,
+    "glass": "Coupe",
+    "ingredients": [
+      "Elderflower syrup",
+      "Fresh sage leaves",
+      "Club soda"
+    ],
+    "icons": [
+      "🌸"
+    ],
+    "notes": [
+      "Floral",
+      "Herbal",
+      "Light",
+      "Elegant"
+    ],
+    "tableside": "The alcohol-free version of the Sage cocktail. Elderflower syrup shaken with fresh sage leaves and topped with club soda, served in a coupe. Floral and herbal. more sophisticated than most mocktail options.",
+    "story": "The Green Giant mirrors the Sage cocktail without the gin. The sage leaves still go into the shaker so the herbal oils infuse into the drink.",
+    "trivia": [
+      "Elderflower syrup is made from the flowers of Sambucus nigra, the same plant used to make St-Germain liqueur. The flowers bloom for a short window in late spring and have a delicate, almost honeyed floral aroma.",
+      "Non-alcoholic cocktails that use fresh herbs and botanicals rather than juice alone have become a defining category in contemporary bar programs."
+    ],
+    "pairings": [],
+    "file": "cocktails"
+  },
+  {
+    "id": "178",
+    "cat": "Alcohol Free",
+    "type": "Mocktail",
+    "producer": "",
+    "name": "Iceberg",
+    "detail": "Coupe",
+    "abv": 0,
+    "price": 10,
+    "allocated": false,
+    "na": true,
+    "star": false,
+    "glass": "Coupe",
+    "ingredients": [
+      "Muddled grapes",
+      "Elderflower syrup",
+      "Crushed ice",
+      "Club soda"
+    ],
+    "icons": [
+      "🍓",
+      "🌸"
+    ],
+    "notes": [
+      "Grape",
+      "Elderflower",
+      "Light",
+      "Refreshing"
+    ],
+    "tableside": "The alcohol-free version of the Titanic. Muddled grapes and elderflower syrup poured over crushed ice in a coupe and topped with club soda. Lighter and more refreshing than the original, with the same grape and elderflower flavors without the vodka and sorbet.",
+    "story": "The Iceberg follows the same flavor logic as the Titanic, grape, elderflower, bubbles, without the vodka and prosecco sorbet. The crushed ice gives it a different texture and presentation than a standard mocktail.",
+    "trivia": [
+      "Muddling grapes releases both juice and the volatile aromatic compounds in the grape skin, producing a fresher, more complex flavor than using grape juice from a bottle.",
+      "Crushed ice melts faster than cubed ice, which means the drink dilutes more quickly. For a mocktail this is a feature, since the water integration happens naturally as you drink."
+    ],
+    "pairings": [],
+    "file": "cocktails"
+  },
+  {
+    "id": "239",
+    "cat": "Alcohol Free",
+    "type": "Mocktail",
+    "producer": "",
+    "name": "Zack O'Lantern",
+    "detail": "",
+    "abv": 0,
+    "price": 10,
+    "allocated": false,
+    "na": true,
+    "star": false,
+    "glass": "",
+    "ingredients": [
+      "Pumpkin",
+      "Honey",
+      "Lime",
+      "Club soda"
+    ],
+    "icons": [
+      "🍯",
+      "🍋"
+    ],
+    "notes": [
+      "Pumpkin",
+      "Honey",
+      "Lime",
+      "Light spice"
+    ],
+    "tableside": "Pumpkin, honey and lime topped with club soda. No alcohol, and lighter than it sounds because of the soda.",
+    "story": "A seasonal alcohol free drink. The lime and soda keep the pumpkin and honey from turning heavy.",
+    "trivia": [
+      "Jack-o'-lanterns were carved from turnips in Ireland before pumpkins became the standard in America.",
+      "Pumpkins are botanically a fruit, a type of berry called a pepo.",
+      "Honey never really spoils because its low moisture and acidity stop bacteria growing."
     ],
     "pairings": [],
     "file": "cocktails"
@@ -6525,6 +6523,44 @@
       "The Godfather cocktail - scotch and amaretto in equal parts - was named after the 1972 Coppola film and became one of the most popular two-ingredient cocktails of the 1970s. Daddy's Home takes that base and adds cream and warm spice.",
       "Amaretto is an Italian almond-flavored liqueur typically made from almonds, apricot pits, or both. The name means 'a little bitter' in Italian.",
       "Brandied cherries are preserved in brandy or Cognac - richer and more complex than standard maraschino cherries, adding a quiet luxury to any cocktail they appear in."
+    ],
+    "pairings": [],
+    "file": "cocktails"
+  },
+  {
+    "id": "240",
+    "cat": "Dessert Cocktails",
+    "type": "Cocktail",
+    "producer": "",
+    "name": "Twisted Circus",
+    "detail": "",
+    "abv": 0,
+    "price": 15,
+    "allocated": false,
+    "na": false,
+    "star": false,
+    "glass": "",
+    "ingredients": [
+      "Bulleit bourbon",
+      "Chocolate Baileys",
+      "Peanut orgeat"
+    ],
+    "icons": [
+      "🍫",
+      "🍯"
+    ],
+    "notes": [
+      "Chocolate",
+      "Peanut",
+      "Cream",
+      "Vanilla"
+    ],
+    "tableside": "Bulleit bourbon with chocolate Baileys and a peanut orgeat. Tastes like a peanut butter cup. It contains peanut, so ask about allergies before recommending it.",
+    "story": "A dessert cocktail. Orgeat is normally an almond syrup; this one is made with peanut, which is where the peanut butter cup flavour comes from.",
+    "trivia": [
+      "Orgeat takes its name from the French orge, barley, which was the original base before almonds replaced it.",
+      "Baileys was launched in Ireland in 1974 and was the first Irish cream liqueur.",
+      "Bulleit bourbon is high rye for a bourbon, which gives it a spicier profile."
     ],
     "pairings": [],
     "file": "cocktails"
@@ -6843,42 +6879,6 @@
     "file": "beer"
   },
   {
-    "id": "230",
-    "cat": "Beer & Cider",
-    "type": "wheat",
-    "producer": "Tucher",
-    "name": "Dunkelweizen",
-    "detail": "Nuremberg, Germany · 5.2% · Dunkelweizen · 500mL",
-    "abv": 5.2,
-    "price": 10,
-    "allocated": false,
-    "icons": [
-      "🌾",
-      "🌑"
-    ],
-    "notes": [
-      "Banana",
-      "Clove",
-      "Caramel",
-      "Toasted bread",
-      "Bubblegum"
-    ],
-    "tableside": "A dark wheat beer from Nuremberg. The same banana and clove yeast as a regular hefeweizen, with caramel and toast from darker malt. Unfiltered and full but not heavy. Good with the schnitzel.",
-    "pairings": [
-      "Wienerschnitzel",
-      "Roast pork",
-      "Sausage",
-      "Spätzle"
-    ],
-    "story": "Tucher traces its wheat beer back to 1672 in Nuremberg. The Tucher family, one of the city's old patrician families, took the brewery over in 1855, and although ownership has changed since, the name has stayed. The modern brewhouse sits right on the city line between Nuremberg and Fürth.",
-    "trivia": [
-      "Tucher's brewhouse straddles the border of Nuremberg and Fürth and is nicknamed the two city brewhouse.",
-      "The banana and clove in a weizen come from the yeast, which produces isoamyl acetate and 4-vinyl guaiacol.",
-      "Dunkel simply means dark. The colour comes from roasted malt, not from a different yeast."
-    ],
-    "file": "beer"
-  },
-  {
     "id": "231",
     "cat": "Beer & Cider",
     "type": "ipa",
@@ -7015,6 +7015,147 @@
       "The name means the Vermont one, a nod to Hill Farmstead's home state.",
       "Spelt is an ancient relative of wheat, and Belgian farmhouse brewers used whatever grain the farm grew.",
       "Saison means season in French. These beers were brewed in the cooler months for farmhands to drink through the summer."
+    ],
+    "file": "beer"
+  },
+  {
+    "id": "198",
+    "cat": "Beer & Cider",
+    "type": "wheat",
+    "producer": "Weihenstephaner",
+    "name": "Hefeweizen",
+    "detail": "Freising, Germany · 5.4% · Hefeweizen · 500mL",
+    "abv": 5.4,
+    "price": 12,
+    "allocated": false,
+    "icons": [
+      "🌾"
+    ],
+    "notes": [
+      "Banana",
+      "Clove",
+      "Soft wheat",
+      "Light citrus",
+      "Bubblegum"
+    ],
+    "tableside": "From the oldest brewery in the world, brewing on the same hill since 1040. The banana and clove notes come from the yeast rather than anything added, which surprises most guests when you tell them. The natural partner to the schnitzel.",
+    "pairings": [
+      "Sausages",
+      "Roast pork",
+      "Soft pretzels",
+      "Apple desserts"
+    ],
+    "story": "Benedictine monks founded a monastery on the Weihenstephan hill at Freising in 725. In 1040 Abbot Arnold obtained a licence from the city to brew and sell beer, which is the date the brewery counts as its founding and which makes it the oldest continuously operating brewery in the world. Between 1085 and 1463 the monastery burned down four times and was hit by plague, famine and earthquake, and the monks rebuilt every time. The brewery is now state owned and sits alongside the Technical University of Munich's brewing faculty, where much of modern brewing science was formalised.",
+    "trivia": [
+      "The banana and clove character comes from compounds the wheat beer yeast produces during fermentation, isoamyl acetate and 4-vinyl guaiacol.",
+      "Hefe means yeast, and the beer is unfiltered, which is why it pours cloudy.",
+      "The Weihenstephan brewing faculty has trained brewers from around the world for well over a century."
+    ],
+    "file": "beer"
+  },
+  {
+    "id": "241",
+    "cat": "Beer & Cider",
+    "type": "stout",
+    "producer": "Bell's Brewery",
+    "name": "Expedition Stout",
+    "detail": "Kalamazoo, MI · 10.5% · Russian Imperial Stout",
+    "abv": 10.5,
+    "price": 9,
+    "allocated": false,
+    "icons": [
+      "🌑"
+    ],
+    "notes": [
+      "Dark chocolate",
+      "Dark fruit",
+      "Roasted malt",
+      "Molasses"
+    ],
+    "tableside": "A Russian imperial stout from Bell's in Michigan, one of the first brewed in America. Big and dark, with chocolate and dark fruit, and at 10.5% it drinks more like an after dinner pour than a beer with the meal.",
+    "pairings": [
+      "Chocolate desserts",
+      "Fried chocolate bread pudding",
+      "Blue cheese",
+      "Braised short ribs"
+    ],
+    "story": "Larry Bell started Bell's as a homebrew supply shop in Kalamazoo and sold his first commercial beer in 1985, brewed in a 15 gallon soup pot. Expedition Stout was first brewed in 1989 and is one of the earliest American examples of the Russian imperial stout style.",
+    "trivia": [
+      "Bell's opened in 1985 as the Kalamazoo Brewing Company, the first brewery in Kalamazoo since Prohibition.",
+      "Russian imperial stout traces back to strong stouts exported from London to the Russian court in the eighteenth century.",
+      "Bell's designs Expedition to age, and the bitterness softens and the flavours knit together over several years in the bottle."
+    ],
+    "file": "beer"
+  },
+  {
+    "id": "138",
+    "cat": "Beer & Cider",
+    "type": "ipa",
+    "producer": "Solace Brewing",
+    "name": "Suns Out Hops Out",
+    "detail": "Dulles, VA · 4.7% · Session IPA",
+    "abv": 4.7,
+    "price": 8,
+    "allocated": false,
+    "icons": [
+      "🍺"
+    ],
+    "notes": [
+      "Citrus",
+      "Tropical fruit",
+      "Grapefruit",
+      "Light body",
+      "Crisp"
+    ],
+    "tableside": "Solace's flagship session IPA, from just down the road in Dulles. Citra and Mosaic hops give it citrus and tropical fruit at only 4.7%, so it drinks easily through a meal.",
+    "pairings": [
+      "Burgers",
+      "Fish tacos",
+      "Light salads",
+      "Fried foods",
+      "Citrus dishes"
+    ],
+    "story": "Solace Brewing Company is based in Dulles, Virginia, about twenty miles from Trummer's. Suns Out Hops Out is its flagship, a session IPA hopped with Citra and Mosaic for citrus and tropical fruit at a low enough strength to drink through dinner.",
+    "trivia": [
+      "Citra hops were released in 2007 and are now among the most widely planted aroma hops in the United States.",
+      "Mosaic is a daughter of Simcoe, and is known for blending citrus, tropical fruit and pine in one hop.",
+      "Session IPAs keep IPA hop character at a lower alcohol level, usually under five percent."
+    ],
+    "file": "beer"
+  },
+  {
+    "id": "139",
+    "cat": "Beer & Cider",
+    "type": "lager",
+    "producer": "Honor Brewing",
+    "name": "Classic Lite",
+    "detail": "Sterling, VA · 4.3% · American Light Lager",
+    "abv": 4.3,
+    "price": 8,
+    "allocated": false,
+    "icons": [
+      "🫧"
+    ],
+    "notes": [
+      "Light grain",
+      "Clean",
+      "Subtle hops",
+      "Crisp",
+      "Refreshing"
+    ],
+    "tableside": "A light lager from Honor Brewing in Sterling, a veteran owned brewery close by. Clean and crisp, for the guest who wants something easy.",
+    "pairings": [
+      "Burgers",
+      "Grilled chicken",
+      "Light salads",
+      "Mild cheeses",
+      "Bar snacks"
+    ],
+    "story": "Honor Brewing was founded in 2014 by Allen Cage, a 24 year Army veteran, with a mission tied to honoring service members, veterans and first responders. It runs a brewery and restaurant in Sterling. Classic Lite is its light American lager.",
+    "trivia": [
+      "Honor Brewing donates a portion of its sales to veteran and first responder charities.",
+      "Founder Allen Cage spent 24 years in the Army, including time as a Cobra helicopter pilot.",
+      "American light lager is brewed with a lower malt bill and often with rice or corn, which keeps it light in body and calories."
     ],
     "file": "beer"
   },

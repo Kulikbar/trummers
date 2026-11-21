@@ -13876,45 +13876,45 @@
     "bottle_price": 64
   },
   {
-    "id": "BTG-006",
+    "id": "BTG-020",
     "cat": "Sauvignon Blanc",
     "type": "White",
-    "producer": "Paris-Simoneau",
-    "name": "Sauvignon Blanc, Val de Loire, FR",
-    "region": "Loire Valley, France",
-    "vintage": "2025",
-    "abv": 12.5,
+    "producer": "Weingut Strauss",
+    "name": "Sauvignon Blanc, Ried Gamlitzberg, Südsteiermark",
+    "region": "Südsteiermark, Austria",
+    "vintage": "",
+    "abv": 13.0,
     "price": 15,
-    "cert": "",
+    "cert": "CS",
     "btg": true,
     "icons": [
-      "☁️",
+      "⚖️",
       "🍋",
-      "🧂",
-      "🌿"
+      "🌿",
+      "🧂"
     ],
     "notes": [
-      "Grapefruit",
       "Gooseberry",
-      "Fresh herbs",
-      "Chalk",
-      "Crisp finish"
+      "Grapefruit",
+      "White peach",
+      "Lemongrass"
     ],
-    "tableside": "Loire Sauvignon Blanc at its most honest — all grapefruit and fresh herbs over chalk minerality. Clean and direct, it's the style that made Sancerre famous, at a more accessible price.",
+    "tableside": "Our Sauvignon Blanc by the glass, from a single vineyard in southern Styria. Gooseberry and grapefruit with a salty, mineral finish. Riper than a Loire Sauvignon but still crisp.",
     "pairings": [
       "Goat cheese",
-      "Oysters",
       "Green salads",
-      "Light fish"
+      "Trout",
+      "Scallops"
     ],
-    "story": "Paris-Simoneau is a Loire Valley producer working in the classic Sauvignon Blanc tradition of the region — focused on freshness, minerality, and varietal purity rather than oak or weight. The Val de Loire designation covers wines from across the broad Loire appellation.",
+    "story": "Weingut Strauss is a family winery in Gamlitz, in Austria's Südsteiermark. Gamlitzberg is one of its single vineyards, and the Sauvignon Blanc from it is the estate's signature wine. The estate is certified Sustainable Austria.",
     "trivia": [
-      "Loire Valley Sauvignon Blanc is considered the benchmark for the variety in France — the chalky soils of Sancerre and Pouilly-Fumé give the wines a mineral, flinty quality that Sauvignon from warmer regions rarely achieves.",
-      "The Loire is France's longest river, stretching over 600 miles from the Massif Central to the Atlantic — the wines along its length vary dramatically from the mineral whites of the upper Loire to the sweeter expressions near the coast.",
-      "Sauvignon Blanc's characteristic aromas — grapefruit, gooseberry, cut grass, fresh herbs — come from a group of compounds called thiols, which are released during fermentation and give the variety its instantly recognizable profile."
+      "Ried on an Austrian label means a named single vineyard.",
+      "Sauvignon Blanc is the leading grape of southern Styria, where steep hillside vineyards sit close to the Slovenian border.",
+      "Südsteiermark became a DAC with the 2018 vintage, tying the region's name to its typical style."
     ],
     "file": "whites",
-    "bottle_price": 60
+    "bottle_price": 60,
+    "_verify": "Confirm vintage and ABV from the bottle."
   },
   {
     "id": "BTG-007",

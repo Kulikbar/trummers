@@ -5,14 +5,15 @@
     "cat": "Appetizers",
     "name": "Baby Kale Salad",
     "price": 14,
-    "description": "Plumcot, goat cheese, pepita, pumpkin seed oil",
-    "tableside": "Tender baby kale rather than the tough curly kind, with plumcot for sweetness and pepitas for crunch.",
+    "description": "Roasted honeynut squash, pear, pepita, feta, apple cider vin.",
+    "tableside": "Tender baby kale with roasted honeynut squash and pear for sweetness, feta for salt and pepitas for crunch.",
     "ingredients": [
       "Baby kale",
-      "Plumcot",
-      "Goat cheese",
+      "Roasted honeynut squash",
+      "Pear",
       "Pepitas",
-      "Pumpkin seed oil"
+      "Feta",
+      "Apple cider vinaigrette"
     ],
     "allergens": {
       "shellfish": {
@@ -21,7 +22,7 @@
       },
       "dairy": {
         "status": "modifiable",
-        "note": "Kitchen can leave off the goat cheese."
+        "note": "Kitchen can leave off the feta."
       },
       "nuts": {
         "status": "safe",
@@ -49,42 +50,33 @@
       },
       "vegan": {
         "status": "modifiable",
-        "note": "Without the goat cheese."
+        "note": "Without the feta."
       }
     },
     "key_terms": [
       {
-        "term": "Plumcot",
-        "definition": "A cross between a plum and an apricot, roughly half of each. Sweeter and softer than a plum, with apricot aromatics."
+        "term": "Honeynut Squash",
+        "definition": "A small butternut type squash bred at Cornell University and released in the 2010s. About half the size of a butternut, with sweeter, deeper orange flesh."
       },
       {
         "term": "Pepita",
         "definition": "A hulled pumpkin seed. Toasted for crunch. A seed, not a tree nut, though seed-avoidant guests should still be told."
-      },
-      {
-        "term": "Pumpkin Seed Oil",
-        "definition": "Dark green, thick, and strongly nutty. A Styrian specialty in Austria, where it is a regional staple rather than a garnish."
       }
     ],
-    "sourcing": [
-      {
-        "name": "Styrian Pumpkin Seed Oil",
-        "description": "Pressed from the dark green hull-less seeds of the Styrian oil pumpkin, a variety grown almost exclusively in the Styria region of Austria. Cold pressed and unfiltered, which preserves the intense nutty flavour and the deep green colour that earned it the nickname green gold. It is a protected regional product and a genuine Austrian specialty."
-      }
-    ],
-    "chef_notes": "Pepitas and pumpkin seed oil are both seeds. They do not trigger tree nut protocols, but say so plainly rather than just answering no to a nut question.",
+    "sourcing": [],
+    "chef_notes": "Pepitas are seeds. They do not trigger tree nut protocols, but say so plainly rather than just answering no to a nut question. Feta is the only dairy and comes off easily.",
     "wine_pairings_btg": [
       {
         "id": "BTG-005",
         "name": "Steininger Grüner Veltliner, Ried Loisium, Kamptal",
-        "note": "Grüner's white pepper and green edge runs with the kale, and the acidity handles the goat cheese.",
+        "note": "Grüner's white pepper and green edge runs with the kale, and the acidity handles the feta.",
         "price": 16,
         "file": "whites"
       },
       {
-        "id": "BTG-006",
-        "name": "Paris-Simoneau Sauvignon Blanc, Val de Loire",
-        "note": "Loire Sauvignon keeps the plumcot sweetness in check and echoes the green herbal side of the salad.",
+        "id": "BTG-020",
+        "name": "Strauss Sauvignon Blanc, Ried Gamlitzberg, Südsteiermark",
+        "note": "Styrian Sauvignon's green edge runs with the kale, and its acidity cuts the roasted squash and feta.",
         "price": 15,
         "file": "whites"
       }
@@ -93,7 +85,7 @@
       {
         "id": "547",
         "name": "Tement Morillon 'Muschelkalk,' Styria 2019",
-        "note": "Styrian Chardonnay from the same region as the pumpkin seed oil, with the weight to carry it.",
+        "note": "Styrian Chardonnay with enough weight for roasted squash and the acidity to keep pear and feta fresh.",
         "price": 59,
         "file": "whites"
       }
@@ -777,6 +769,99 @@
     "file": "dinner"
   },
   {
+    "id": "d52",
+    "menu": "dinner",
+    "cat": "Appetizers",
+    "name": "Spinach Salad",
+    "price": 14,
+    "description": "Rhubarb, pomegranate, candied pecan, goat cheese, honey mustard vin.",
+    "tableside": "Spinach with rhubarb and pomegranate for tartness, candied pecans and goat cheese, in a honey mustard vinaigrette.",
+    "ingredients": [
+      "Spinach",
+      "Rhubarb",
+      "Pomegranate",
+      "Candied pecans",
+      "Goat cheese",
+      "Honey mustard vinaigrette"
+    ],
+    "allergens": {
+      "shellfish": {
+        "status": "safe",
+        "note": "No shellfish."
+      },
+      "dairy": {
+        "status": "modifiable",
+        "note": "Goat cheese can be left off."
+      },
+      "nuts": {
+        "status": "modifiable",
+        "note": "Candied pecans can be left off."
+      },
+      "peanuts": {
+        "status": "safe",
+        "note": "No peanuts."
+      },
+      "gluten": {
+        "status": "safe",
+        "note": "No gluten expected. Confirm the candied pecans."
+      },
+      "eggs": {
+        "status": "safe",
+        "note": "No eggs expected. Confirm the vinaigrette."
+      },
+      "soy": {
+        "status": "safe",
+        "note": "No soy expected."
+      },
+      "vegetarian": {
+        "status": "yes",
+        "note": "No meat or fish."
+      },
+      "vegan": {
+        "status": "no",
+        "note": "Honey in the vinaigrette, even without the cheese."
+      }
+    },
+    "key_terms": [
+      {
+        "term": "Rhubarb",
+        "definition": "A vegetable whose stalks are cooked like a fruit. Very tart, which is why it is almost always sweetened. The leaves are toxic and never used."
+      },
+      {
+        "term": "Candied Pecan",
+        "definition": "Pecans cooked in sugar until glazed, so they stay crisp in a dressed salad."
+      }
+    ],
+    "sourcing": [],
+    "chef_notes": "Both allergens are removable garnishes. Honey in the dressing makes it not vegan even with the cheese and pecans off.",
+    "wine_pairings_btg": [
+      {
+        "id": "BTG-020",
+        "name": "Strauss Sauvignon Blanc, Ried Gamlitzberg, Südsteiermark",
+        "note": "Sauvignon Blanc and goat cheese is the textbook match, and the acidity keeps up with the rhubarb.",
+        "price": 15,
+        "file": "whites"
+      },
+      {
+        "id": "BTG-016",
+        "name": "Mittelbach Rosé of Zweigelt, Kremstal",
+        "note": "Red fruit in the rosé meets the pomegranate, and it is dry enough for the honey mustard.",
+        "price": 14,
+        "file": "sparkling"
+      }
+    ],
+    "wine_pairings_bottle": [
+      {
+        "id": "715",
+        "name": "Tement Gelber Muskateller 'Sand & Schiefer,' Styria 2020",
+        "note": "Aromatic and dry, with the lift to handle tart fruit and a sweet dressing together.",
+        "price": 59,
+        "file": "whites"
+      }
+    ],
+    "file": "dinner"
+  },
+  {
     "id": "d48",
     "menu": "dinner",
     "cat": "Appetizers",
@@ -861,6 +946,106 @@
       }
     ],
     "wine_pairings_whisky": [],
+    "file": "dinner"
+  },
+  {
+    "id": "d53",
+    "menu": "dinner",
+    "cat": "Appetizers",
+    "name": "N25 Kaluga Reserve Caviar",
+    "price": 25,
+    "description": "Crispy brandade, dill crema, chive",
+    "tableside": "Kaluga caviar from N25 over crispy brandade, a fried salt cod and potato cake, with dill crema and chive.",
+    "ingredients": [
+      "N25 Kaluga caviar",
+      "Crispy brandade",
+      "Dill crema",
+      "Chive"
+    ],
+    "allergens": {
+      "shellfish": {
+        "status": "check",
+        "note": "No shellfish in the dish. The brandade is fried in the shared fryer, so confirm for a severe allergy."
+      },
+      "dairy": {
+        "status": "contains",
+        "note": "Dill crema, and brandade is usually made with milk or cream."
+      },
+      "nuts": {
+        "status": "safe",
+        "note": "No tree nuts."
+      },
+      "peanuts": {
+        "status": "safe",
+        "note": "No peanuts."
+      },
+      "gluten": {
+        "status": "contains",
+        "note": "The brandade is breaded and fried."
+      },
+      "eggs": {
+        "status": "check",
+        "note": "Breading usually uses egg. Confirm."
+      },
+      "soy": {
+        "status": "safe",
+        "note": "No soy expected."
+      },
+      "vegetarian": {
+        "status": "no",
+        "note": "Caviar and salt cod."
+      },
+      "vegan": {
+        "status": "no",
+        "note": "Caviar, fish and dairy."
+      }
+    },
+    "key_terms": [
+      {
+        "term": "Kaluga",
+        "definition": "A very large sturgeon from the Amur River basin, sometimes called river beluga because it is the closest relative of the true beluga. Its eggs are large and buttery rather than briny."
+      },
+      {
+        "term": "Brandade",
+        "definition": "A Provençal and Languedoc dish of salt cod worked into potato and olive oil or milk. Here it is shaped and fried until crisp."
+      },
+      {
+        "term": "Crema",
+        "definition": "A cultured cream, thinner and less sour than sour cream."
+      }
+    ],
+    "sourcing": [
+      {
+        "name": "N25 Caviar",
+        "description": "A caviar house known for ageing its caviar before release, which it says deepens the flavour. It rejects most of what it harvests, keeping only tins with intact, even pearls. Kaluga is one of its signature varieties."
+      }
+    ],
+    "chef_notes": "Caviar and salt cod mean two fish on one plate, so it is out for any fish allergy. The brandade carries the gluten and cannot be swapped.",
+    "wine_pairings_btg": [
+      {
+        "id": "BTG-002",
+        "name": "Laurent-Perrier Cuvée Brut, Champagne",
+        "note": "Champagne's acidity and bubbles cut through the caviar's fat and the fried brandade.",
+        "price": 49,
+        "file": "sparkling"
+      },
+      {
+        "id": "BTG-001",
+        "name": "Szigeti Blanc de Blancs, Burgenland",
+        "note": "All Chardonnay sparkling, clean enough not to cover the caviar.",
+        "price": 16,
+        "file": "sparkling"
+      }
+    ],
+    "wine_pairings_bottle": [
+      {
+        "id": "211",
+        "name": "Veuve A. Devaux Grand Reserve, Champagne NV",
+        "note": "Toasty Champagne with the weight for fried brandade and the acidity for caviar.",
+        "price": 94,
+        "file": "sparkling"
+      }
+    ],
     "file": "dinner"
   },
   {
@@ -1757,8 +1942,8 @@
     "chef_notes": "Pumpkin seeds are seeds, not tree nuts, but say so plainly rather than just answering no to a nut question.",
     "wine_pairings_btg": [
       {
-        "id": "BTG-006",
-        "name": "Paris-Simoneau Sauvignon Blanc, Val de Loire",
+        "id": "BTG-020",
+        "name": "Strauss Sauvignon Blanc, Ried Gamlitzberg, Südsteiermark",
         "note": "Sauvignon's acidity and green herb edge line up with the parsley and vinegar in the chimichurri.",
         "price": 15,
         "file": "whites"
@@ -1864,8 +2049,8 @@
         "file": "whites"
       },
       {
-        "id": "BTG-006",
-        "name": "Paris-Simoneau Sauvignon Blanc, Val de Loire",
+        "id": "BTG-020",
+        "name": "Strauss Sauvignon Blanc, Ried Gamlitzberg, Südsteiermark",
         "note": "Sauvignon's acidity matches the rhubarb and its green edge runs with the spinach.",
         "price": 15,
         "file": "whites"
@@ -1987,8 +2172,8 @@
     "id": "d42",
     "menu": "dinner",
     "cat": "Sea",
-    "name": "Smoke in Chimneys Seared Rainbow Trout",
-    "price": 46,
+    "name": "River Ence Seared Rainbow Trout",
+    "price": 29,
     "description": "Lollipop kale sprouts, pine nuts, capers, lemon",
     "tableside": "Seared skin on so it crisps, finished with lemon, capers and pine nuts over lollipop kale.",
     "ingredients": [
@@ -2038,8 +2223,8 @@
     },
     "key_terms": [
       {
-        "term": "Smoke in Chimney",
-        "definition": "A revitalised 1930s trout hatchery and regenerative farm in New Castle, Virginia, on the James River, owned and run by Ty and Shannon Walker. Known across the Mid-Atlantic for raising trout that eat like wild stream-caught fish."
+        "term": "River Ence",
+        "definition": "How the printed menu writes Riverence, the Idaho trout farm the fish comes from. The company name means reverence for the river."
       },
       {
         "term": "Rainbow Trout",
@@ -2052,8 +2237,8 @@
     ],
     "sourcing": [
       {
-        "name": "Smoke in Chimney",
-        "description": "A revitalised 1930s trout hatchery and regenerative farm in New Castle, Virginia, on the James River, owned and operated by Ty and Shannon Walker. The farm is known across the Mid-Atlantic for raising rainbow trout that eat like wild stream-caught fish, and it is the most local protein on the menu."
+        "name": "Riverence",
+        "description": "An Idaho trout producer whose name means reverence for the river, which is why the menu prints it as River Ence. Fish are raised in spring water in Idaho's Magic Valley, the region that grows most of America's farmed trout, from eggs bred at the company's own facility in Washington. In 2022 it became the first US trout farm certified by the Aquaculture Stewardship Council."
       },
       {
         "name": "Rainbow Trout",
@@ -2070,8 +2255,8 @@
         "file": "whites"
       },
       {
-        "id": "BTG-006",
-        "name": "Paris-Simoneau Sauvignon Blanc, Val de Loire",
+        "id": "BTG-020",
+        "name": "Strauss Sauvignon Blanc, Ried Gamlitzberg, Südsteiermark",
         "note": "Sauvignon Blanc's acidity handles the capers and keeps a rich fish clean.",
         "price": 15,
         "file": "whites"
@@ -2081,7 +2266,7 @@
       {
         "id": "063",
         "name": "Paradise Springs Petit Manseng, Clifton 2023",
-        "note": "A Virginia white with a Virginia fish, and Petit Manseng's acidity is built for capers and lemon.",
+        "note": "Petit Manseng's acidity is built for capers and lemon, and the wine is made here in Clifton.",
         "price": 55,
         "file": "whites"
       }
@@ -2094,14 +2279,14 @@
     "cat": "Land",
     "name": "8oz Snake River Farms Wagyu Flat Iron Steak",
     "price": 54,
-    "description": "Mixed bean almondine, purple haze goat cheese, rosemary garlic butter",
+    "description": "Green bean almondine, purple haze goat cheese, rosemary garlic butter",
     "tableside": "American wagyu from Snake River Farms, a shoulder cut that eats far more tender than it sounds, under rosemary garlic butter.",
     "ingredients": [
       "Snake River Farms Wagyu flat iron",
-      "Mixed beans",
+      "Green beans",
       "Almondine sauce",
       "Purple Haze goat cheese",
-      "Black garlic butter"
+      "Rosemary garlic butter"
     ],
     "allergens": {
       "shellfish": {
@@ -2303,6 +2488,100 @@
     "file": "dinner"
   },
   {
+    "id": "d54",
+    "menu": "dinner",
+    "cat": "Land",
+    "name": "Braised Short Ribs",
+    "price": 35,
+    "description": "Garlic mashed potato, chicken-andouille gumbo",
+    "tableside": "Short ribs braised until they pull apart, over garlic mashed potatoes, with a chicken and andouille gumbo spooned around them.",
+    "ingredients": [
+      "Beef short ribs",
+      "Garlic mashed potato",
+      "Chicken andouille gumbo"
+    ],
+    "allergens": {
+      "shellfish": {
+        "status": "contains",
+        "note": "Shellfish is in the gumbo. Cannot be modified."
+      },
+      "dairy": {
+        "status": "contains",
+        "note": "Butter and cream in the mashed potato."
+      },
+      "nuts": {
+        "status": "safe",
+        "note": "No tree nuts."
+      },
+      "peanuts": {
+        "status": "safe",
+        "note": "No peanuts."
+      },
+      "gluten": {
+        "status": "contains",
+        "note": "The gumbo is thickened with a flour roux."
+      },
+      "eggs": {
+        "status": "safe",
+        "note": "No eggs."
+      },
+      "soy": {
+        "status": "check",
+        "note": "Confirm the braising liquid."
+      },
+      "vegetarian": {
+        "status": "no",
+        "note": "Beef, chicken and sausage."
+      },
+      "vegan": {
+        "status": "no",
+        "note": "Beef, chicken, sausage and dairy."
+      }
+    },
+    "key_terms": [
+      {
+        "term": "Short Rib",
+        "definition": "A cut from the rib section with a lot of connective tissue. Slow braising melts that tissue into gelatin, which is why it falls apart."
+      },
+      {
+        "term": "Gumbo",
+        "definition": "A Louisiana stew built on a dark roux, usually with the trinity of onion, celery and green pepper."
+      },
+      {
+        "term": "Andouille",
+        "definition": "A smoked, heavily seasoned pork sausage. The Louisiana version is coarser and spicier than the French original."
+      }
+    ],
+    "sourcing": [],
+    "chef_notes": "Shellfish is in the gumbo even though the name only says chicken and andouille. Say so for any shellfish allergy. Gluten and dairy are both structural.",
+    "wine_pairings_btg": [
+      {
+        "id": "BTG-019",
+        "name": "Two Mountain Cabernet Sauvignon, Yakima Valley",
+        "note": "Cabernet tannin against braised beef, and the dark fruit stands up to the andouille.",
+        "price": 16,
+        "file": "reds"
+      },
+      {
+        "id": "BTG-018",
+        "name": "Cantina dei Vini Tipici dell'Aretino Super Tuscan, Toscana IGT",
+        "note": "Sangiovese acidity cuts the richness of the braise and the mashed potato.",
+        "price": 15,
+        "file": "reds"
+      }
+    ],
+    "wine_pairings_bottle": [
+      {
+        "id": "7017",
+        "name": "Hillinger 'Hillside' Syrah/Zweigelt/Merlot, Leithaberg DAC 2021",
+        "note": "Syrah's pepper meets the spice in the andouille, with enough body for braised beef.",
+        "price": 62,
+        "file": "reds"
+      }
+    ],
+    "file": "dinner"
+  },
+  {
     "id": "d51",
     "menu": "dinner",
     "cat": "Pasta & Rice",
@@ -2396,33 +2675,32 @@
     "file": "dinner"
   },
   {
-    "id": "d30",
+    "id": "d55",
     "menu": "dinner",
     "cat": "Pasta & Rice",
-    "name": "Tomato Water Risotto",
+    "name": "Wild Mushroom Risotto",
     "price": 28,
-    "description": "Tomato confit, garlic chip, tomato salad",
-    "tableside": "Built on tomato water rather than stock, so it comes out pale and clear with the tomato flavor still there.",
+    "description": "Truffle pâté, goat cheese, sage",
+    "tableside": "Risotto with wild mushrooms, finished with truffle pâté, goat cheese and crisp sage.",
     "ingredients": [
       "Carnaroli rice",
-      "Tomato water",
-      "Butter",
-      "Parmesan",
-      "Confit tomatoes",
-      "Heirloom tomato salad"
+      "Wild mushrooms",
+      "Truffle pâté",
+      "Goat cheese",
+      "Sage"
     ],
     "allergens": {
       "shellfish": {
         "status": "safe",
-        "note": "no shellfish."
+        "note": "No shellfish."
       },
       "dairy": {
-        "status": "contains",
-        "note": "Finished with butter and parmesan."
+        "status": "modifiable",
+        "note": "Goat cheese can come off. Confirm whether the risotto is finished with butter or parmesan."
       },
       "nuts": {
         "status": "safe",
-        "note": "no tree nuts."
+        "note": "No tree nuts."
       },
       "peanuts": {
         "status": "safe",
@@ -2430,7 +2708,7 @@
       },
       "gluten": {
         "status": "safe",
-        "note": "no gluten."
+        "note": "No gluten expected."
       },
       "eggs": {
         "status": "safe",
@@ -2438,61 +2716,52 @@
       },
       "soy": {
         "status": "safe",
-        "note": "No soy."
+        "note": "No soy expected."
       },
       "vegetarian": {
-        "status": "yes",
-        "note": "Suitable as written."
+        "status": "check",
+        "note": "Confirm the truffle pâté is mushroom based and the stock is vegetable."
       },
       "vegan": {
         "status": "check",
-        "note": "Can be made vegan. Confirm with the kitchen."
+        "note": "Depends on the pâté, the stock and the finish. Confirm with the kitchen."
       }
     },
     "key_terms": [
       {
-        "term": "Carnaroli Rice",
-        "definition": "A high-starch Italian white rice often called the king of rices. The long plump grains hold an al dente core while releasing enough starch for a creamy result, and it is more forgiving of overcooking than Arborio."
+        "term": "Risotto",
+        "definition": "Rice cooked by adding hot stock a little at a time and stirring, which releases starch and makes it creamy without cream."
       },
       {
-        "term": "Tomato Water",
-        "definition": "The crystal-clear, pale amber liquid drawn from raw crushed tomatoes. It carries the aromatic essence, acidity and natural sweetness of the fruit without any of the heavy red pulp, which is why the finished dish is pale rather than red."
-      },
-      {
-        "term": "Tomato Confit",
-        "definition": "Tomatoes fully submerged in olive oil with garlic and aromatics, then baked slowly at low temperature. From the French confire, to preserve. The slow poach draws out water and concentrates the sugars while the flesh takes on the oil."
+        "term": "Truffle Pâté",
+        "definition": "A spread of chopped truffle, usually with mushroom, used to carry truffle flavour through a dish."
       }
     ],
-    "sourcing": [
-      {
-        "name": "Carnaroli Rice",
-        "description": "A high-starch Italian white rice often called the king of rices. The long plump grains hold a firm al dente core while releasing enough starch for a creamy result, and they resist overcooking better than Arborio, which is why it is preferred for risotto at service pace."
-      }
-    ],
-    "chef_notes": "it is finished with butter and parmesan, so it is not dairy free. Parmesan rennet is the open question for a strict vegetarian.",
+    "sourcing": [],
+    "chef_notes": "Ask about the pâté and the stock before calling this vegetarian. Goat cheese is the removable dairy.",
     "wine_pairings_btg": [
       {
-        "id": "BTG-013",
-        "name": "Michael-Eppan Pinot Grigio, Alto Adige",
-        "note": "Pinot Grigio is clean and light, which suits a risotto built on clear tomato water rather than a heavy sauce.",
+        "id": "BTG-007",
+        "name": "Maison de la Villette Pinot Noir, Loire Valley",
+        "note": "Light Pinot with an earthy side that matches mushroom and truffle.",
         "price": 15,
-        "file": "whites"
+        "file": "reds"
       },
       {
-        "id": "BTG-016",
-        "name": "Mittelbach Rosé of Zweigelt, Kremstal",
-        "note": "Zweigelt rosé picks up the tomato acidity and adds fruit without weight.",
-        "price": 14,
-        "file": "sparkling"
+        "id": "BTG-004",
+        "name": "The Vice Chardonnay, Napa Valley",
+        "note": "Chardonnay's weight matches a creamy risotto and the goat cheese.",
+        "price": 18,
+        "file": "whites"
       }
     ],
     "wine_pairings_bottle": [
       {
-        "id": "749",
-        "name": "Terre del Barolo Arneis, Langhe 2022",
-        "note": "Piedmontese white with the texture for risotto and enough acidity for raw tomato salad.",
-        "price": 46,
-        "file": "whites"
+        "id": "995",
+        "name": "Eden Rift 'Valliant' Pinot Noir, Central Coast 2020",
+        "note": "More concentrated Pinot with the earth to sit under truffle.",
+        "price": 73,
+        "file": "reds"
       }
     ],
     "file": "dinner"
@@ -2630,6 +2899,215 @@
     "file": "dinner"
   },
   {
+    "id": "d56",
+    "menu": "dinner",
+    "cat": "To Accompany",
+    "name": "Caviar Fries",
+    "price": 22,
+    "description": "N25 Kaluga caviar, crème fraîche, chive",
+    "tableside": "Fries topped with crème fraîche and N25 Kaluga caviar. Salt, fat and crunch.",
+    "ingredients": [
+      "French fries",
+      "N25 Kaluga caviar",
+      "Crème fraîche",
+      "Chive"
+    ],
+    "allergens": {
+      "shellfish": {
+        "status": "check",
+        "note": "No shellfish in the dish. Fries go through the shared fryer, so confirm for a severe allergy."
+      },
+      "dairy": {
+        "status": "modifiable",
+        "note": "Crème fraîche can be left off."
+      },
+      "nuts": {
+        "status": "safe",
+        "note": "No tree nuts."
+      },
+      "peanuts": {
+        "status": "safe",
+        "note": "No peanuts."
+      },
+      "gluten": {
+        "status": "contains",
+        "note": "Shared fryer. Not safe for a celiac guest."
+      },
+      "eggs": {
+        "status": "safe",
+        "note": "No eggs."
+      },
+      "soy": {
+        "status": "safe",
+        "note": "No soy expected."
+      },
+      "vegetarian": {
+        "status": "no",
+        "note": "Caviar."
+      },
+      "vegan": {
+        "status": "no",
+        "note": "Caviar."
+      }
+    },
+    "key_terms": [
+      {
+        "term": "Crème Fraîche",
+        "definition": "A cultured cream, richer and less sour than sour cream."
+      }
+    ],
+    "sourcing": [],
+    "chef_notes": "The fries are fried in the shared fryer, which is why the menu lists gluten on a potato dish.",
+    "file": "dinner"
+  },
+  {
+    "id": "d57",
+    "menu": "dinner",
+    "cat": "To Accompany",
+    "name": "Braised Collard Greens",
+    "price": 12,
+    "description": "Lardon, pickled red onion",
+    "tableside": "Collards braised low and slow with lardons, finished with pickled red onion for a sharp edge.",
+    "ingredients": [
+      "Collard greens",
+      "Lardons",
+      "Pickled red onion"
+    ],
+    "allergens": {
+      "shellfish": {
+        "status": "safe",
+        "note": "No shellfish."
+      },
+      "dairy": {
+        "status": "safe",
+        "note": "No dairy expected."
+      },
+      "nuts": {
+        "status": "safe",
+        "note": "No tree nuts."
+      },
+      "peanuts": {
+        "status": "safe",
+        "note": "No peanuts."
+      },
+      "gluten": {
+        "status": "safe",
+        "note": "No gluten expected. Confirm the braising liquid."
+      },
+      "eggs": {
+        "status": "safe",
+        "note": "No eggs."
+      },
+      "soy": {
+        "status": "safe",
+        "note": "No soy expected."
+      },
+      "vegetarian": {
+        "status": "no",
+        "note": "Pork lardons."
+      },
+      "vegan": {
+        "status": "no",
+        "note": "Pork lardons."
+      }
+    },
+    "key_terms": [
+      {
+        "term": "Lardon",
+        "definition": "A small strip or cube of pork belly or bacon, rendered so it is crisp outside and soft inside."
+      },
+      {
+        "term": "Collard Greens",
+        "definition": "A sturdy leafy green in the cabbage family and a staple of Southern cooking, usually braised until tender."
+      }
+    ],
+    "sourcing": [],
+    "chef_notes": "Pork is in the braise, so it is not vegetarian and cannot be made so.",
+    "file": "dinner"
+  },
+  {
+    "id": "ds13",
+    "menu": "dessert",
+    "cat": "Dessert",
+    "name": "Kaiserschmarrn",
+    "price": 28,
+    "description": "Spiced pear, chantilly, powdered sugar",
+    "tableside": "Austria's torn pancake: a fluffy batter cooked in the pan, torn into pieces and caramelised, with spiced pear, chantilly and powdered sugar. Serves two to three and takes about twenty minutes, so it is worth ordering early.",
+    "ingredients": [
+      "Pancake batter",
+      "Spiced pear",
+      "Chantilly cream",
+      "Powdered sugar"
+    ],
+    "allergens": {
+      "shellfish": {
+        "status": "safe",
+        "note": "No shellfish."
+      },
+      "dairy": {
+        "status": "contains",
+        "note": "Milk in the batter, butter in the pan and chantilly on top."
+      },
+      "nuts": {
+        "status": "safe",
+        "note": "No tree nuts expected."
+      },
+      "peanuts": {
+        "status": "safe",
+        "note": "No peanuts."
+      },
+      "gluten": {
+        "status": "contains",
+        "note": "Wheat flour batter. Cannot be modified."
+      },
+      "eggs": {
+        "status": "contains",
+        "note": "Egg is structural in the batter."
+      },
+      "soy": {
+        "status": "safe",
+        "note": "No soy expected."
+      },
+      "vegetarian": {
+        "status": "yes",
+        "note": "No meat or gelatin."
+      },
+      "vegan": {
+        "status": "no",
+        "note": "Egg and dairy."
+      }
+    },
+    "key_terms": [
+      {
+        "term": "Kaiserschmarrn",
+        "definition": "Literally the emperor's mess. A thick, fluffy pancake torn into pieces in the pan and caramelised with sugar. A classic of Austrian and Bavarian cooking, usually linked by legend to Emperor Franz Joseph."
+      },
+      {
+        "term": "Chantilly",
+        "definition": "Cream whipped with sugar and usually vanilla, named after the Château de Chantilly in France."
+      }
+    ],
+    "sourcing": [],
+    "chef_notes": "Serves two to three and needs about twenty minutes. Suggest it when the table orders mains so it lands on time. Egg, dairy and gluten are all in the batter.",
+    "afters_pairings": [
+      {
+        "name": "Monsieur Touton Sauternes",
+        "why": "Sauternes' honey and pear notes run with the spiced pear, and its acidity cuts the caramelised batter.",
+        "price": 14,
+        "afters_id": "242",
+        "afters_page": "afters.html"
+      },
+      {
+        "name": "Graham's 10 Year Tawny Port",
+        "why": "Tawny's caramel and nut notes match the caramelised edges of the pancake.",
+        "price": 12,
+        "afters_id": "160",
+        "afters_page": "afters.html"
+      }
+    ],
+    "file": "dessert"
+  },
+  {
     "id": "ds10",
     "menu": "dessert",
     "cat": "Dessert",
@@ -2699,7 +3177,7 @@
     "chef_notes": "The sauce contains Hennessy cognac, so the dish carries some alcohol. Tell a parent before it goes to a child.",
     "afters_pairings": [
       {
-        "name": "Doisey-Védrines Sauternes",
+        "name": "Doisy-Védrines Sauternes",
         "why": "Sauternes' apricot and honey ride with the pumpkin, and its acidity matches the sour sea buckthorn.",
         "price": 17,
         "afters_id": "159",
@@ -2721,7 +3199,7 @@
     "cat": "Dessert",
     "name": "Honey Creme Brulee",
     "price": 14,
-    "description": "Brown butter pecan biscotti, apple butter, Gold Berry Hill honey",
+    "description": "Brown butter pecan biscotti, apple butter, Goldberry Hill honey",
     "tableside": "Honey custard under a crackled burnt sugar top, made with honey from Goldberry Hill in Clifton, with apple butter and a brown butter pecan biscotti.",
     "ingredients": [
       "Honey crème brûlée",
@@ -2790,10 +3268,10 @@
     "chef_notes": "Hold the biscotti for a nut or gluten allergy, then confirm the custard itself. The honey is the most local ingredient on the menu, worth naming at the table.",
     "afters_pairings": [
       {
-        "name": "Di Majo Norante Apianae Moscato",
-        "why": "Moscato's honey and orange blossom echo the honey custard without being heavier than the dessert.",
+        "name": "Monsieur Touton Sauternes",
+        "why": "Sauternes' honey and apricot echo the honey custard, with enough acidity to keep it from cloying.",
         "price": 14,
-        "afters_id": "158",
+        "afters_id": "242",
         "afters_page": "afters.html"
       },
       {
@@ -2893,94 +3371,16 @@
     "file": "dessert"
   },
   {
-    "id": "ds9",
-    "menu": "dessert",
-    "cat": "Dessert",
-    "name": "Banana Walnut Cake",
-    "price": 16,
-    "description": "Vanilla ice cream, cream cheese frosting, lime caramel",
-    "tableside": "Walnuts baked through the cake, cream cheese frosting over it, and vanilla ice cream melting into the lime caramel.",
-    "ingredients": [
-      "Banana walnut cake",
-      "Vanilla ice cream",
-      "Cream cheese frosting",
-      "Lime caramel"
-    ],
-    "allergens": {
-      "shellfish": {
-        "status": "safe",
-        "note": "No shellfish."
-      },
-      "dairy": {
-        "status": "contains",
-        "note": "Cream cheese frosting and ice cream. It cannot be made without."
-      },
-      "nuts": {
-        "status": "contains",
-        "note": "Walnuts are baked into the cake. Cannot be made nut free."
-      },
-      "peanuts": {
-        "status": "safe",
-        "note": "No peanuts."
-      },
-      "gluten": {
-        "status": "contains",
-        "note": "It cannot be made without."
-      },
-      "eggs": {
-        "status": "check",
-        "note": "Standard in a cake batter of this type. Confirm."
-      },
-      "soy": {
-        "status": "safe",
-        "note": "No soy expected."
-      },
-      "vegetarian": {
-        "status": "yes",
-        "note": "No meat or gelatin expected."
-      },
-      "vegan": {
-        "status": "no",
-        "note": "Contains dairy, egg and wheat."
-      }
-    },
-    "key_terms": [
-      {
-        "term": "Lime Caramel",
-        "definition": "Caramel finished with lime juice rather than cream. The acid cuts the sugar directly and stops a very sweet dessert from flattening out on the palate."
-      }
-    ],
-    "sourcing": [],
-    "chef_notes": "Walnuts are baked into the cake, so it cannot be made nut free. The ice cream is now plain vanilla, so unlike the earlier version there is no alcohol in the dish.",
-    "afters_pairings": [
-      {
-        "name": "Graham's 10 Year Tawny Port",
-        "why": "Tawny's caramel and nut character mirrors the walnut and lime caramel without adding more sugar.",
-        "price": 12,
-        "afters_id": "160",
-        "afters_page": "afters.html"
-      },
-      {
-        "name": "Nonino Amaro",
-        "why": "Grappa-based amaro with the bitterness to cut cream cheese frosting.",
-        "price": 20,
-        "afters_id": "141",
-        "afters_page": "afters.html"
-      }
-    ],
-    "file": "dessert"
-  },
-  {
     "id": "ds7",
     "menu": "dessert",
     "cat": "Dessert",
     "name": "Ice Cream Trio",
     "price": 11,
-    "description": "Spiced apple, horchata, chocolate-passion fruit",
-    "tableside": "Three scoops: spiced apple, horchata, and a chocolate passion fruit that is bitter, rich and tart at once.",
+    "description": "Spiced apple, butter beer, chocolate-passion fruit",
+    "tableside": "Three scoops: spiced apple, butter beer, and a chocolate passion fruit that is bitter, rich and tart at once.",
     "ingredients": [
       "Spiced apple ice cream",
-      "Horchata ice cream",
+      "Butter beer ice cream",
       "Chocolate passion fruit ice cream"
     ],
     "allergens": {
@@ -3002,7 +3402,7 @@
       },
       "gluten": {
         "status": "check",
-        "note": "Confirm the spiced apple has no crumble or cookie mixed in."
+        "note": "Confirm the spiced apple has no crumble mixed in, and whether the butter beer flavour uses real beer."
       },
       "eggs": {
         "status": "check",
@@ -3023,8 +3423,8 @@
     },
     "key_terms": [
       {
-        "term": "Horchata",
-        "definition": "A Latin American drink of soaked rice, cinnamon, and sugar. Traditionally nut free in the Mexican version, though the Spanish original uses tiger nuts."
+        "term": "Butter Beer",
+        "definition": "Butterscotch and cream flavour named for the drink in the Harry Potter books. Confirm with the kitchen whether the ice cream contains any actual beer."
       },
       {
         "term": "Passion Fruit",
@@ -3035,8 +3435,8 @@
     "chef_notes": "Individual scoops can usually be swapped, which makes this a good suggestion for a difficult allergy table. Confirm which substitutions are available that night.",
     "afters_pairings": [
       {
-        "name": "Artemisia Farms Nocino",
-        "why": "Walnut liqueur's spice and bitterness sits with the spiced apple and the cinnamon in the horchata.",
+        "name": "Artemisia Farm Nocino",
+        "why": "Walnut liqueur's spice and bitterness sits with the spiced apple and the butterscotch.",
         "price": 10,
         "afters_id": "142",
         "afters_page": "afters.html"
@@ -3057,12 +3457,12 @@
     "cat": "Dessert",
     "name": "Sorbet Trio",
     "price": 11,
-    "description": "Mandarin-cherry, pom-cran-fig, kiwi-guava",
-    "tableside": "Three fruit sorbets, mandarin cherry, pomegranate cranberry fig and kiwi guava, cold and clean after a long meal.",
+    "description": "Mandarin-cherry, pear-fig, black currant-pomegranate",
+    "tableside": "Three fruit sorbets, mandarin cherry, pear fig and black currant pomegranate, cold and clean after a long meal.",
     "ingredients": [
       "Mandarin cherry sorbet",
-      "Pomegranate cranberry fig sorbet",
-      "Kiwi guava sorbet"
+      "Pear fig sorbet",
+      "Black currant pomegranate sorbet"
     ],
     "allergens": {
       "shellfish": {
