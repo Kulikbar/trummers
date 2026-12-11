@@ -181,14 +181,14 @@
       "Brioche",
       "Soft spice"
     ],
-    "tableside": "A Pinot Noir-dominant blanc de noirs — red grapes pressed gently to keep the juice clear, which gives it a delicate blush and a red cherry and rose character you don't find in Chardonnay-based Champagne. Elegant, perfumed, and a genuine bridge between white and red wine drinkers at the same tabightly unexpected.",
+    "tableside": "A Pinot Noir-dominant blanc de noirs — red grapes pressed gently to keep the juice clear, which gives it a red cherry and rose character you don't find in Chardonnay-based Champagne. Elegant, perfumed, and a bridge between white and red wine drinkers at the same table.",
     "pairings": [
       "Salmon",
       "Duck breast",
       "Strawberry desserts",
       "Charcuterie"
     ],
-    "story": "Blanc de noirs — 'white wine from black grapes' — is one of Champagne's most interesting styles. The juice of Pinot Noir and Pinot Meunier is naturally colorless; the color in red wine comes from extended skin contact. By pressing quickly and gently, you get a white wine with all of the aromatic complexity of a red grape variety. The result is something rounder and more fragrant than a Chardonnay-based Champagne, with a faint salmon blush and a fruit-forward character.",
+    "story": "Blanc de noirs — 'white wine from black grapes' — is one of Champagne's most interesting styles. The juice of Pinot Noir and Pinot Meunier is naturally colorless; the color in red wine comes from extended skin contact. By pressing quickly and gently, you get a white wine with all of the aromatic complexity of a red grape variety. The result is something rounder and more fragrant than a Chardonnay-based Champagne, with a fruit-forward character.",
     "trivia": [
       "Blanc de noirs is one of the rarer styles in Champagne — most houses blend Chardonnay and Pinot Noir together rather than making them separately.",
       "The 'Rendez-Vous' series from Billecart is designed to highlight individual grape variety expression rather than house blending philosophy.",
@@ -347,7 +347,7 @@
       "Aged Parmesan",
       "Beluga caviar"
     ],
-    "story": "Dom Pérignon is the prestige cuvée of Moët &amp; Chandon, produced only in declared vintages — years the chef de cave considers exceptional enough to warrant the label. The monk Dom Pérignon himself didn't invent Champagne (that's a myth), but he did advance the craft of blending significantly in the late 17th century at the Abbey of Hautvillers. The 2015 vintage was the hottest growing season Champagne had seen in years, producing wines of uncommon richness and immediacy. A bottle like this is its own event.",
+    "story": "Dom Pérignon is the prestige cuvée of Moët & Chandon, produced only in declared vintages — years the chef de cave considers exceptional enough to warrant the label. The monk Dom Pérignon himself didn't invent Champagne (that's a myth), but he did advance the craft of blending significantly in the late 17th century at the Abbey of Hautvillers. The 2015 vintage was the hottest growing season Champagne had seen in years, producing wines of uncommon richness and immediacy. A bottle like this is its own event.",
     "trivia": [
       "Dom Pérignon is only made in declared vintages — roughly 6–8 out of every 10 years. In years where it isn't declared, the fruit goes into Moët's non-vintage blend.",
       "The wine is typically released about 8 years after harvest — by the time it's on your list, it's already had nearly a decade of development.",
@@ -520,7 +520,7 @@
     "id": "E1",
     "cat": "Champagne",
     "type": "sparkling",
-    "producer": "Moët &amp; Chandon",
+    "producer": "Moët & Chandon",
     "name": "Brut Impérial, NV",
     "region": "Champagne, France",
     "vintage": "NV",
@@ -546,7 +546,7 @@
       "Light fish",
       "Soft cheeses"
     ],
-    "story": "Moët &amp; Chandon owns more vineyard land in Champagne than any other house — over 1,000 hectares — and produces roughly 30 million bottles of Brut Impérial every year. That scale makes true single-vineyard expression impossible, but it also means extraordinary resources for sourcing. The house style is deliberately accessible: Pinot Noir-dominant for body, balanced dosage for approachability, and consistent year to year regardless of harvest conditions. It's not the most complex Champagne on the list, but it's the one most guests already know and love.",
+    "story": "Moët & Chandon owns more vineyard land in Champagne than any other house — over 1,000 hectares — and produces roughly 30 million bottles of Brut Impérial every year. That scale makes true single-vineyard expression impossible, but it also means extraordinary resources for sourcing. The house style is deliberately accessible: Pinot Noir-dominant for body, balanced dosage for approachability, and consistent year to year regardless of harvest conditions. It's not the most complex Champagne on the list, but it's the one most guests already know and love.",
     "trivia": [
       "Moët & Chandon was founded in 1743, making it one of the oldest Champagne houses still in operation. It has supplied Champagne to some of history's most notable figures, including Napoleon Bonaparte.",
       "The house is now part of LVMH (Louis Vuitton Moët Hennessy), the world's largest luxury goods conglomerate, which also owns Krug, Veuve Clicquot, and Dom Pérignon.",
@@ -637,7 +637,7 @@
     "id": "206",
     "cat": "Champagne",
     "type": "sparkling",
-    "producer": "Vilmart &amp; Cie",
+    "producer": "Vilmart & Cie",
     "name": "Brut 1er Cru 'Grand Cellier,' NV",
     "region": "Champagne, France",
     "vintage": "NV",
@@ -664,7 +664,7 @@
       "Mushroom risotto",
       "Aged Gruyère"
     ],
-    "story": "Vilmart &amp; Cie has been farming Premier Cru vineyards in Rilly-la-Montagne on the Montagne de Reims since 1890. What sets them apart is their commitment to oak: while virtually every major house and most growers use stainless steel for fermentation, Vilmart uses large old oak foudres for the first fermentation. The result is Champagne with a richness and texture that tastes almost like still Burgundy with bubbles — in the best possible way.",
+    "story": "Vilmart & Cie has been farming Premier Cru vineyards in Rilly-la-Montagne on the Montagne de Reims since 1890. What sets them apart is their commitment to oak: while virtually every major house and most growers use stainless steel for fermentation, Vilmart uses large old oak foudres for the first fermentation. The result is Champagne with a richness and texture that tastes almost like still Burgundy with bubbles — in the best possible way.",
     "trivia": [
       "Vilmart uses large foudres — barrels of 600–2000 liters — rather than the small 225-liter barriques used in Burgundy. The large format means very little direct oak flavor, but the slow oxygen exchange through the wood does something important: it rounds out the acidity, builds a creamy, almost bread-like texture, and adds the toasty warmth you taste in the glass. Think of it as the difference between a wine that was made in a tank versus one that was gently breathed into shape over months.",
       "The Grand Cellier is Vilmart's flagship non-vintage, aged on the lees for a minimum of 3 years before release — double the legal minimum.",
@@ -1198,7 +1198,7 @@
       "Light starters",
       "Virginia country ham"
     ],
-    "story": "Rappahannock Cellars sits in Huntly, about 65 miles west of Washington D.C., in the Blue Ridge foothills. They make their Prestige using the same traditional Champagne method: hand-harvested Chardonnay, whole-cluster pressed, secondary fermentation in bottle, aged on the lees before disgorgement. That process takes years and costs significantly more than tank-method sparkling. They do it because the wine earns it — and the result is a Virginia sparkling with genuine complexity and a toasty, lees-driven depth that most domestic bubbly never approaches. Worth championing to guests who assume Virginia wine means red Bordeaux blends. of. The Prestige is their flagship — Chardonnay grown on the estate, secondary fermentation in bottle, disgorgement by hand. It's not trying to be Champagne; it's trying to be Virginia, and it succeeds.",
+    "story": "Rappahannock Cellars sits in Huntly, about 65 miles west of Washington D.C., in the Blue Ridge foothills. They make their Prestige using the same traditional Champagne method: hand-harvested Chardonnay, whole-cluster pressed, secondary fermentation in bottle, aged on the lees before disgorgement. That process takes years and costs significantly more than tank-method sparkling. They do it because the wine earns it — and the result is a Virginia sparkling with genuine complexity and a toasty, lees-driven depth that most domestic bubbly never approaches. Worth championing to guests who assume Virginia wine means red Bordeaux blends.",
     "trivia": [
       "Virginia has been called 'the next great East Coast wine region' so many times it's become a cliché — but the sparkling category in particular has developed faster than anyone expected, driven by Chardonnay and Viognier grown at elevation in the Blue Ridge foothills.",
       "Thomas Jefferson spent decades trying to grow European wine grapes at Monticello and largely failed — modern Virginia winemakers have solved the disease and humidity problems he faced through better rootstocks, canopy management, and site selection.",
@@ -1869,7 +1869,7 @@
     "cat": "Grüner Veltliner",
     "type": "white",
     "producer": "Hiedler",
-    "name": "Ried Kefaerberg 1ÖTW DAC",
+    "name": "Ried Käferberg 1ÖTW DAC",
     "region": "Kamptal, Austria",
     "vintage": "2021",
     "abv": "13%",
@@ -1887,18 +1887,18 @@
       "Saline finish",
       "Textured mineral"
     ],
-    "tableside": "A second premier cru Grüner from Hiedler — the Kefaerberg is a warmer, rounder site than the Kittmannsberg. Where the Kittmannsberg is lean and precise, this has more body and generosity. For guests who want Hiedler's quality but prefer something a little broader.",
+    "tableside": "A second premier cru Grüner from Hiedler — the Käferberg is a warmer, rounder site than the Kittmannsberg. Where the Kittmannsberg is lean and precise, this has more body and generosity. For guests who want Hiedler's quality but prefer something a little broader.",
     "pairings": [
       "Roast chicken",
       "Pork belly",
       "Creamy vegetable dishes",
       "Semi-firm cheeses"
     ],
-    "story": "Hiedler farms two classified Erste Lage sites — the Kittmannsberg and the Kefaerberg — and they produce noticeably different wines despite being only a few kilometers apart. The Kefaerberg faces more toward the south and sits on deeper soils, which produces a Grüner with more weight and ripeness than the Kittmannsberg's precision. Comparing the two is an excellent way to show guests how dramatically aspect and soil type shape wine within the same small appellation.",
+    "story": "Hiedler farms two classified Erste Lage sites — the Kittmannsberg and the Käferberg — and they produce noticeably different wines despite being only a few kilometers apart. The Käferberg faces more toward the south and sits on deeper soils, which produces a Grüner with more weight and ripeness than the Kittmannsberg's precision. Comparing the two is an excellent way to show guests how dramatically aspect and soil type shape wine within the same small appellation.",
     "trivia": [
       "Two premier cru sites from the same producer is unusual in Kamptal — most estates focus their top efforts on a single flagship vineyard.",
-      "The name Kefaerberg's exact etymology is uncertain — like many old Austrian vineyard names, its roots predate modern record-keeping, though it appears in documents going back several centuries.",
-      "Hiedler produces both the Kittmannsberg and Kefaerberg as premier cru expressions — tasting them side by side shows how dramatically different two classified sites from the same producer can be."
+      "The name Käferberg's exact etymology is uncertain — like many old Austrian vineyard names, its roots predate modern record-keeping, though it appears in documents going back several centuries.",
+      "Hiedler produces both the Kittmannsberg and Käferberg as premier cru expressions — tasting them side by side shows how dramatically different two classified sites from the same producer can be."
     ],
     "file": "whites"
   },
@@ -4924,7 +4924,7 @@
     "id": "729",
     "cat": "Other Whites",
     "type": "white",
-    "producer": "Capolino",
+    "producer": "Capolino Perlingieri",
     "name": "Falanghina 'Preto,' Campania",
     "region": "Campania, Italy",
     "vintage": "2022",
@@ -4955,13 +4955,14 @@
       "The name Falanghina may derive from the Latin word phalanga, meaning 'pole' — a reference to the stakes used to train the vines in the ancient Roman system.",
       "Campania has an extraordinary diversity of indigenous grape varieties — over 100 different native varieties have been identified in the region, more than almost any other comparably sized wine area in Italy."
     ],
-    "file": "whites"
+    "file": "whites",
+    "_verify": "Cuvée is spelled 'Preto' here but is believed to be 'Preta'. Check the label."
   },
   {
     "id": "724",
     "cat": "Other Whites",
     "type": "white",
-    "producer": "Capolino",
+    "producer": "Capolino Perlingieri",
     "name": "Greco 'Vento,' Campania",
     "region": "Campania, Italy",
     "vintage": "2021",
@@ -5038,7 +5039,7 @@
     "cat": "Other Whites",
     "type": "white",
     "producer": "Tenuta Regaleali",
-    "name": "Chardonnay/Cataratto/Inzolia/Grecanico, Sicily",
+    "name": "Chardonnay/Catarratto/Inzolia/Grecanico, Sicily",
     "region": "Sicily, Italy",
     "vintage": "2020",
     "abv": "13%",
@@ -5057,16 +5058,16 @@
       "Floral",
       "Round clean finish"
     ],
-    "tableside": "A Sicilian white blend — Chardonnay with three indigenous varieties, Cataratto, Inzolia, and Grecanico. The indigenous grapes bring aromatics and a Sicilian character that lifts the whole blend beyond what Chardonnay would do alone. Generous, approachable, and interesting.",
+    "tableside": "A Sicilian white blend — Chardonnay with three indigenous varieties, Catarratto, Inzolia, and Grecanico. The indigenous grapes bring aromatics and a Sicilian character that lifts the whole blend beyond what Chardonnay would do alone. Generous, approachable, and interesting.",
     "pairings": [
       "Grilled fish",
       "Pasta with seafood",
       "Mild cheeses",
       "Aperitif"
     ],
-    "story": "This blend is Regaleali's argument that Sicily's indigenous varieties can enhance even the world's most planted grape. Cataratto brings texture; Inzolia brings aromatics; Grecanico brings freshness; Chardonnay provides structure. The result has a distinctly Sicilian personality despite the Chardonnay base — sun-drenched, aromatic, and generous.",
+    "story": "This blend is Regaleali's argument that Sicily's indigenous varieties can enhance even the world's most planted grape. Catarratto brings texture; Inzolia brings aromatics; Grecanico brings freshness; Chardonnay provides structure. The result has a distinctly Sicilian personality despite the Chardonnay base — sun-drenched, aromatic, and generous.",
     "trivia": [
-      "Cataratto is Sicily's most planted white variety by far — it accounts for roughly 20% of all the island's vineyards. Despite its ubiquity it is rarely seen on labels outside of blends.",
+      "Catarratto is Sicily's most planted white variety by far — it accounts for roughly 20% of all the island's vineyards. Despite its ubiquity it is rarely seen on labels outside of blends.",
       "Inzolia — sometimes called Ansonica on the Tuscan coast — produces wines with a characteristic nutty, herbal quality that adds complexity to blends.",
       "Much of Sicily's wine has historically been sold for blending rather than bottled under a Sicilian label. Veneto, not Sicily, is Italy's largest producer."
     ],
@@ -10982,7 +10983,7 @@
   {
     "id": "5007",
     "cat": "Italian Reds",
-    "producer": "Tenuta Rocca di Fabri",
+    "producer": "Tenuta Rocca di Fabbri",
     "name": "Sagrantino, Montefalco",
     "region": "Umbria, Italy",
     "vintage": "2020",
@@ -11012,7 +11013,7 @@
       "Wild boar",
       "Hard aged cheeses"
     ],
-    "story": "Sagrantino is grown almost exclusively in the hills around Montefalco in Umbria, where it has been cultivated since at least the 17th century. The grape has the highest polyphenol content of any red variety in the world — meaning massive tannins that require years of aging to soften. Rocca di Fabri is one of the appellation's respected producers, making Sagrantino in the traditional way with extended maceration and oak aging.",
+    "story": "Sagrantino is grown almost exclusively in the hills around Montefalco in Umbria, where it has been cultivated since at least the 17th century. The grape has the highest polyphenol content of any red variety in the world — meaning massive tannins that require years of aging to soften. Rocca di Fabbri is one of the appellation's respected producers, making Sagrantino in the traditional way with extended maceration and oak aging.",
     "trivia": [
       "Sagrantino has the highest tannin levels of any commercially produced red variety in the world — significantly higher than Barolo's Nebbiolo or Bordeaux's Cabernet Sauvignon. Young Sagrantino can be almost undrinkable; with age it becomes magnificent.",
       "Montefalco Sagrantino DOCG requires a minimum of 37 months aging before release — 12 months in oak, the rest in bottle. This is one of Italy's longest mandatory aging requirements.",
@@ -11944,7 +11945,7 @@
   {
     "id": "3031",
     "cat": "French Reds",
-    "producer": "Elisabeth Chabellan",
+    "producer": "Elisabeth Chambellan",
     "name": "Châteauneuf-du-Pape",
     "region": "Rhône Valley, France",
     "vintage": "2022",
@@ -11967,20 +11968,21 @@
       "Tobacco",
       "Long complex finish"
     ],
-    "tableside": "Elisabeth Chabellan is a small, highly regarded CNDP producer — one of the appellation's best-value estates. The 2022 was a warm, concentrated vintage. Full-bodied, spicy, and unmistakably Southern Rhône. At $89 it's one of the better-priced Châteauneufs on the market.",
+    "tableside": "Elisabeth Chambellan is a small, highly regarded CNDP producer — one of the appellation's best-value estates. The 2022 was a warm, concentrated vintage. Full-bodied, spicy, and unmistakably Southern Rhône. At $89 it's one of the better-priced Châteauneufs on the market.",
     "pairings": [
       "Lamb",
       "Game meats",
       "Beef",
       "Strong aged cheeses"
     ],
-    "story": "Elisabeth Chabellan produces small quantities of Châteauneuf-du-Pape from estate vineyards that include some old-vine Grenache. The estate is known for traditional winemaking — minimal intervention, large oak aging, and a focus on letting the appellation's character speak. The 2022 vintage was warm and produced wines of excellent concentration.",
+    "story": "Elisabeth Chambellan produces small quantities of Châteauneuf-du-Pape from estate vineyards that include some old-vine Grenache. The estate is known for traditional winemaking — minimal intervention, large oak aging, and a focus on letting the appellation's character speak. The 2022 vintage was warm and produced wines of excellent concentration.",
     "trivia": [
-      "Small, family-run CNDP estates like Chabellan often represent better value than the famous names (Château Rayas, Château Beaucastel) because they lack the marketing budgets and international distribution that drives prices up.",
+      "Small, family-run CNDP estates like Chambellan often represent better value than the famous names (Château Rayas, Château Beaucastel) because they lack the marketing budgets and international distribution that drives prices up.",
       "At $89, this is one of the most affordable Châteauneuf-du-Pape bottles available from a serious producer — reflecting the estate's size and limited international visibility rather than any compromise in quality.",
-      "The 2022 vintage in Châteauneuf-du-Pape was one of the warmest on record. Early harvest dates preserved freshness in some estates; those who waited too long made overripe wines. Chabellan's timing was good."
+      "The 2022 vintage in Châteauneuf-du-Pape was one of the warmest on record. Early harvest dates preserved freshness in some estates; those who waited too long made overripe wines. Chambellan's timing was good."
     ],
-    "file": "reds"
+    "file": "reds",
+    "_verify": "Producer changed from 'Chabellan' to 'Chambellan'. Check the label."
   },
   {
     "id": "LF-DOMINUS",
@@ -12156,7 +12158,7 @@
     "id": "LF-KEN-WRIGHT",
     "cat": "Large Format",
     "producer": "Ken Wright Cellars",
-    "name": "Abbot Claim Vineyard, Willamette Valley — 5 Liter",
+    "name": "Abbott Claim Vineyard, Willamette Valley — 5 Liter",
     "region": "Willamette Valley, Oregon",
     "vintage": "2018",
     "abv": "13.5%",
@@ -12179,18 +12181,18 @@
       "Silky tannins",
       "Long elegant finish"
     ],
-    "tableside": "A 5-liter Jeroboam of Ken Wright's Abbot Claim Pinot Noir — the largest format bottle on the list and a genuinely spectacular table piece. Ken Wright is one of Oregon's most meticulous Pinot Noir producers, known for making single-vineyard wines that demonstrate place over winemaker. In this format, it's the ultimate celebration bottle for a large table.",
+    "tableside": "A 5-liter Jeroboam of Ken Wright's Abbott Claim Pinot Noir — the largest format bottle on the list and a genuinely spectacular table piece. Ken Wright is one of Oregon's most meticulous Pinot Noir producers, known for making single-vineyard wines that demonstrate place over winemaker. In this format, it's the ultimate celebration bottle for a large table.",
     "pairings": [
       "Duck confit",
       "Salmon",
       "Roast chicken",
       "Mushroom preparations"
     ],
-    "story": "Ken Wright Cellars is among Oregon's most celebrated Pinot Noir producers — Ken Wright was one of the pioneers who demonstrated that individual vineyard sites in the Willamette Valley produce distinctly different wines, and his single-vineyard lineup remains one of the most compelling in Oregon. Abbot Claim is a specific vineyard in Yamhill-Carlton whose combination of marine sedimentary soils and ideal exposition produces Pinot of exceptional elegance. In a 5-liter format, it's one of the most impressive celebration bottles in the Pacific Northwest.",
+    "story": "Ken Wright Cellars is among Oregon's most celebrated Pinot Noir producers — Ken Wright was one of the pioneers who demonstrated that individual vineyard sites in the Willamette Valley produce distinctly different wines, and his single-vineyard lineup remains one of the most compelling in Oregon. Abbott Claim is a specific vineyard in Yamhill-Carlton whose combination of marine sedimentary soils and ideal exposition produces Pinot of exceptional elegance. In a 5-liter format, it's one of the most impressive celebration bottles in the Pacific Northwest.",
     "trivia": [
       "A 5-liter bottle (also called a Jeroboam in the still wine world, though the term is used differently for Champagne) ages even more slowly than a magnum or double magnum — the ratio of wine to oxygen is at its lowest, producing the most gradual and complex development possible.",
       "Ken Wright makes single-vineyard Pinot from over a dozen different Oregon sites — a research-focused approach that has produced some of the most detailed terroir mapping in American wine.",
-      "The 2018 Oregon vintage was warm and produced wines of excellent concentration. The Abbot Claim is showing beautiful development — the primary cherry fruit has softened and the site's characteristic mineral depth is emerging."
+      "The 2018 Oregon vintage was warm and produced wines of excellent concentration. The Abbott Claim is showing beautiful development — the primary cherry fruit has softened and the site's characteristic mineral depth is emerging."
     ],
     "file": "reds"
   },
@@ -13998,7 +14000,7 @@
     "id": "BTG-013",
     "cat": "Other Whites",
     "type": "White",
-    "producer": "Michael-Eppan",
+    "producer": "St. Michael-Eppan",
     "name": "Pinot Grigio, Alto Adige",
     "region": "Alto Adige, Italy",
     "vintage": "2024",
@@ -14026,7 +14028,7 @@
       "Grilled fish",
       "Fresh cheeses"
     ],
-    "story": "Michael-Eppan comes from the cooperative at Appiano in Alto Adige, the German-speaking Alpine region of northern Italy. The vineyards sit at altitude, where cold nights preserve acidity that lowland Pinot Grigio never develops. The region produces some of Italy's most precise white wines.",
+    "story": "St. Michael-Eppan comes from the cooperative at Appiano in Alto Adige, the German-speaking Alpine region of northern Italy. The vineyards sit at altitude, where cold nights preserve acidity that lowland Pinot Grigio never develops. The region produces some of Italy's most precise white wines.",
     "trivia": [
       "Alto Adige is officially bilingual, and most producers use both an Italian and a German name. The region was part of Austria until 1919.",
       "Pinot Grigio is a mutation of Pinot Noir, which is why the grape skins are pinkish grey rather than green.",

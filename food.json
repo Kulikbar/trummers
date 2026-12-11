@@ -464,7 +464,7 @@
       },
       {
         "id": "BTG-013",
-        "name": "Michael-Eppan Pinot Grigio, Alto Adige",
+        "name": "St. Michael-Eppan Pinot Grigio, Alto Adige",
         "note": "Pinot Grigio is neutral enough not to fight the buffalo heat and cold enough to reset.",
         "price": 15,
         "file": "whites"
@@ -1447,7 +1447,7 @@
     "wine_pairings_btg": [
       {
         "id": "BTG-013",
-        "name": "Michael-Eppan Pinot Grigio, Alto Adige",
+        "name": "St. Michael-Eppan Pinot Grigio, Alto Adige",
         "note": "Pinot Grigio stays out of the way of a peanut curry and the chill resets against the coconut fat.",
         "price": 15,
         "file": "whites"
@@ -2144,7 +2144,7 @@
     "wine_pairings_btg": [
       {
         "id": "BTG-013",
-        "name": "Michael-Eppan Pinot Grigio, Alto Adige",
+        "name": "St. Michael-Eppan Pinot Grigio, Alto Adige",
         "note": "Pinot Grigio is clean and cold against a tomato broth without competing with the shellfish.",
         "price": 15,
         "file": "whites"
