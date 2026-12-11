@@ -416,7 +416,7 @@ Shortcut cards on a hub should be deep links that pre-apply a filter or jump to 
 
 Found in the December 2026 review. Remove each line when it is fixed.
 
-- **Wine facts still to check against the bottle.** The December fact check (https://claude.ai/artifact/GGHQ95MC45pugVEy5pKjRE) has been applied to `wines.json`. Where it could not be settled without the bottle or label, the entry carries a `_verify` flag saying what to check: wines H2, 7003, 3039, 427, BTG-011, BTG-002, BTG-009, 7013, 7017, 729, 327 and 3031. See `validate.html`.
+- **Wine facts still to check against the bottle.** The December fact check (https://claude.ai/artifact/GGHQ95MC45pugVEy5pKjRE) has been applied to `wines.json`. Where it could not be settled without the bottle or label, the entry carried a `_verify` flag. All have since been answered from the cellar except BTG-018, whose vintage and blend are still open. See `validate.html`.
 - **Stated ages.** The fact check removed stated ages ("now six years old") from the entries it listed. Other entries still state one.
 - **Hard-coded totals.** `index.html`, `wines.html` and `bar.html` print bottle, selection and dish counts typed into the HTML. They no longer match the data. Compute them from the JSON.
 - **Allergen statuses waiting on the kitchen.** Every `safe` or `yes` whose note said "expected" or "confirm" is now `check`. Each one needs a kitchen answer before it can go back to `safe`. Shrimp and Grits (d12, pine nuts in the chili crisp) and Whole Roasted Fish (d17, species) also carry `_verify` flags.
@@ -446,6 +446,8 @@ Found in the December 2026 review. Remove each line when it is fixed.
 ## Changelog
 
 **December 2026**
+- Tasting menu rolled over to The Holidays From All Around. Allergens on every course wait on the kitchen.
+- Bottle checks applied to `wines.json`: fact-check flags answered, two 86'd wines removed, by the glass vintages and ABVs filled in.
 - Whisky list matched to the printed menu: Stagg 26A, Cellar Aged 2025, Glenlivet 12, eight whiskies removed, thirteen added as short cards flagged `_verify` until checked against the bottle.
 - Bar content pass on `bar.json`: facts corrected across whisky, after dinner drinks, cocktails and beer, em dashes and banned words removed, stale references to retired cocktails dropped. Copper Fox Amaro y Arroyo removed (out of stock).
 - Food content pass on `food.json`: unconfirmed allergen statuses moved from `safe` to `check`, pairing notes and ingredient lists corrected, sourcing facts checked for Old Bay, Rohan duck, Riverence and lollipop kale.
