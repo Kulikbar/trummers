@@ -18,7 +18,7 @@
     "allergens": {
       "shellfish": {
         "status": "safe",
-        "note": "no shellfish."
+        "note": "No shellfish."
       },
       "dairy": {
         "status": "modifiable",
@@ -26,7 +26,7 @@
       },
       "nuts": {
         "status": "safe",
-        "note": "no tree nuts. Pepitas are pumpkin seeds, so tell seed-avoidant guests directly."
+        "note": "No tree nuts. Pepitas are pumpkin seeds, so tell seed-avoidant guests directly."
       },
       "peanuts": {
         "status": "safe",
@@ -34,7 +34,7 @@
       },
       "gluten": {
         "status": "safe",
-        "note": "no gluten."
+        "note": "No gluten."
       },
       "eggs": {
         "status": "safe",
@@ -117,7 +117,7 @@
       },
       "nuts": {
         "status": "safe",
-        "note": "no tree nuts."
+        "note": "No tree nuts."
       },
       "peanuts": {
         "status": "safe",
@@ -390,7 +390,9 @@
       "Yogurt",
       "Blue cheese",
       "Cheddar",
-      "Old Bay prawn chips"
+      "Old Bay prawn chips",
+      "Panko",
+      "Chives"
     ],
     "allergens": {
       "shellfish": {
@@ -403,7 +405,7 @@
       },
       "nuts": {
         "status": "safe",
-        "note": "no tree nuts."
+        "note": "No tree nuts."
       },
       "peanuts": {
         "status": "safe",
@@ -437,7 +439,7 @@
       },
       {
         "term": "Old Bay",
-        "definition": "A Chesapeake seasoning blend heavy on celery salt, paprika and black pepper, created in Baltimore in the 1940s. Regional shorthand for Maryland crab country and used on almost everything here."
+        "definition": "A Chesapeake seasoning blend heavy on celery salt, paprika and black pepper, created in Baltimore by Gustav Brunn, who started his spice company there in 1939. Regional shorthand for Maryland crab country and used on almost everything here."
       },
       {
         "term": "Panko",
@@ -447,14 +449,14 @@
     "sourcing": [
       {
         "name": "Old Bay",
-        "description": "A Mid-Atlantic spice blend invented in Baltimore in 1939 by Gustav Brunn, a German-Jewish refugee, combining 18 herbs and spices. Sold in its distinctive yellow tin, it is the defining seasoning of Chesapeake crab country."
+        "description": "A Mid-Atlantic spice blend created in Baltimore by Gustav Brunn, a German-Jewish refugee who started his spice company there in 1939, combining 18 herbs and spices. Sold in its distinctive yellow tin, it is the defining seasoning of Chesapeake crab country."
       },
       {
         "name": "Prawn Chips",
         "description": "Also known as prawn crackers, krupuk udang in Indonesia or bánh phồng tôm in Vietnam. A puffed snack popular across Southeast and East Asia, made from real shrimp and tapioca starch, deeply savoury with a distinct ocean-sweet flavour. They contain genuine shellfish protein."
       }
     ],
-    "chef_notes": "neither the dairy nor the gluten can be removed. The shellfish is in the chips rather than the dip, but the dip itself still cannot be made dairy or gluten free.",
+    "chef_notes": "Neither the dairy nor the gluten can be removed. The shellfish is in the chips rather than the dip, but the dip itself still cannot be made dairy or gluten free.",
     "wine_pairings_btg": [
       {
         "id": "BTG-011",
@@ -492,6 +494,7 @@
     "tableside": "Baked in puff pastry until it runs, with cherry jam and candied pecans over the top.",
     "ingredients": [
       "Brie",
+      "Puff pastry",
       "Cherry jam",
       "Candied pecans"
     ],
@@ -544,7 +547,7 @@
       }
     ],
     "sourcing": [],
-    "chef_notes": "Pecans come off easily. The bread is the harder problem for a celiac guest, so ask the kitchen about the vehicle before promising anything.",
+    "chef_notes": "Pecans come off easily. The puff pastry is the harder problem: it cannot come off, so this is out for a celiac guest.",
     "wine_pairings_btg": [
       {
         "id": "BTG-011",
@@ -839,7 +842,7 @@
       {
         "id": "BTG-020",
         "name": "Strauss Sauvignon Blanc, Ried Gamlitzberg, Südsteiermark",
-        "note": "Sauvignon Blanc and goat cheese is the textbook match, and the acidity keeps up with the rhubarb.",
+        "note": "Sauvignon Blanc's acidity cuts the goat cheese and keeps up with the rhubarb.",
         "price": 15,
         "file": "whites"
       },
@@ -1381,19 +1384,20 @@
     "description": "Carrot, ginger, red pepper, peanut & coconut curry, peanut, smoked cashews",
     "tableside": "A whole fish off the rotisserie, dressed in a peanut and coconut curry with smoked cashews scattered over.",
     "ingredients": [
-      "Whole branzino",
+      "Whole fish",
       "Roasted carrot ginger and red pepper slaw",
-      "Green coconut curry",
+      "Peanut and coconut green curry",
+      "Peanuts",
       "Smoked cashews"
     ],
     "allergens": {
       "shellfish": {
         "status": "safe",
-        "note": "no shellfish in the curry."
+        "note": "No shellfish in the curry."
       },
       "dairy": {
         "status": "safe",
-        "note": "no dairy. Coconut milk, not cream."
+        "note": "No dairy. Coconut milk, not cream."
       },
       "nuts": {
         "status": "contains",
@@ -1405,7 +1409,7 @@
       },
       "gluten": {
         "status": "safe",
-        "note": "no gluten."
+        "note": "No gluten."
       },
       "eggs": {
         "status": "safe",
@@ -1465,12 +1469,13 @@
       {
         "id": "725",
         "name": "Mosbach Gewürztraminer, Alsace NV",
-        "note": "Aromatic and slightly off dry, which is the classic move against ginger and chili heat in a coconut base.",
+        "note": "Aromatic and slightly off dry, so the touch of sweetness cools the ginger and chili heat in a coconut base.",
         "price": 42,
         "file": "whites"
       }
     ],
-    "file": "dinner"
+    "file": "dinner",
+    "_verify": "The printed menu titles this Branzino but the description says sea bream. Confirm the species, then name it in the ingredients."
   },
   {
     "id": "d18",
@@ -1479,7 +1484,7 @@
     "name": "Rohan Duck Breast",
     "price": 0,
     "description": "Aleppo chili crisp, duck fat potatoes",
-    "tableside": "Rohan duck is leaner and milder than Pekin, seared and finished with aleppo crisp over duck fat potatoes.",
+    "tableside": "Rohan duck is leaner than Pekin with a mild flavour, seared and finished with aleppo crisp over duck fat potatoes.",
     "ingredients": [
       "Rohan duck breast",
       "Aleppo chili crisp",
@@ -1488,11 +1493,11 @@
     "allergens": {
       "shellfish": {
         "status": "safe",
-        "note": "no shellfish."
+        "note": "No shellfish."
       },
       "dairy": {
         "status": "safe",
-        "note": "no dairy."
+        "note": "No dairy."
       },
       "nuts": {
         "status": "contains",
@@ -1526,7 +1531,7 @@
     "key_terms": [
       {
         "term": "Rohan Duck",
-        "definition": "A crossbreed developed in New York, leaner than Pekin and milder than Moulard. Takes well to rendering."
+        "definition": "A D'Artagnan crossbreed raised in New York State, leaner than Pekin. Takes well to rendering."
       },
       {
         "term": "Duck Fat Potatoes",
@@ -1540,10 +1545,10 @@
     "sourcing": [
       {
         "name": "D'Artagnan",
-        "description": "A New York based purveyor founded in 1985 that supplies restaurants with game, duck and charcuterie. Rohan duck is their proprietary crossbreed, developed from heritage lines including Heritage Mallard and Pekin. It carries deep rose coloured flesh and a milder flavour than most wild waterfowl, and is bred deliberately leaner than a traditional Pekin, so it renders with less unrendered fat under the skin."
+        "description": "A purveyor that supplies restaurants with game, duck and charcuterie. Rohan duck is their proprietary crossbreed, raised in New York State and developed from lines including Heritage Mallard and Pekin. It has rose coloured flesh and a mild flavour, and is leaner than a Pekin."
       }
     ],
-    "chef_notes": "The chili crisp contains pine nuts and is also where the gluten sits. Removing it addresses both. no dairy, so the duck fat potatoes are not buttered.",
+    "chef_notes": "The chili crisp contains pine nuts and is also where the gluten sits. Removing it addresses both. No dairy, so the duck fat potatoes are not buttered.",
     "wine_pairings_btg": [
       {
         "id": "BTG-007",
@@ -1587,11 +1592,11 @@
     "allergens": {
       "shellfish": {
         "status": "safe",
-        "note": "no shellfish."
+        "note": "No shellfish."
       },
       "dairy": {
         "status": "safe",
-        "note": "no dairy. The pesto is made without cheese."
+        "note": "No dairy. The pesto is made without cheese."
       },
       "nuts": {
         "status": "modifiable",
@@ -1603,7 +1608,7 @@
       },
       "gluten": {
         "status": "safe",
-        "note": "no gluten."
+        "note": "No gluten."
       },
       "eggs": {
         "status": "safe",
@@ -1633,11 +1638,11 @@
       },
       {
         "term": "Pesto",
-        "definition": "Basil, garlic, nuts, cheese, and oil, blended. Arugula here adds a peppery edge basil alone would not have."
+        "definition": "Basil, garlic, nuts, cheese, and oil, blended. This one is made without cheese. Arugula here adds a peppery edge basil alone would not have."
       }
     ],
     "sourcing": [],
-    "chef_notes": "About 25 oz with 8 bones. the pesto contains no cheese, so this is dairy free as plated. Pine nuts are the only allergen and the pesto can be held.",
+    "chef_notes": "About 25 oz with 8 bones. The pesto contains no cheese, so this is dairy free as plated. Pine nuts are the only allergen and the pesto can be held.",
     "wine_pairings_btg": [
       {
         "id": "BTG-015",
@@ -1689,15 +1694,15 @@
     "allergens": {
       "shellfish": {
         "status": "safe",
-        "note": "no shellfish. No anchovy in the salsa verde."
+        "note": "No shellfish. No anchovy in the salsa verde."
       },
       "dairy": {
         "status": "safe",
-        "note": "no dairy."
+        "note": "No dairy."
       },
       "nuts": {
         "status": "safe",
-        "note": "no tree nuts."
+        "note": "No tree nuts."
       },
       "peanuts": {
         "status": "safe",
@@ -1705,7 +1710,7 @@
       },
       "gluten": {
         "status": "safe",
-        "note": "no gluten."
+        "note": "No gluten."
       },
       "eggs": {
         "status": "safe",
@@ -1731,7 +1736,7 @@
       },
       {
         "term": "Salsa Verde",
-        "definition": "A green herb sauce. The Italian version is parsley, capers, anchovy, and vinegar; the Mexican version is tomatillo based. Confirm which one this is, since the anchovy matters for allergies."
+        "definition": "A green herb sauce. The Italian version is parsley, capers, anchovy, and vinegar; the Mexican version is tomatillo based. The kitchen lists no anchovy in this one."
       }
     ],
     "sourcing": [],
@@ -2090,11 +2095,11 @@
       },
       "dairy": {
         "status": "safe",
-        "note": "no dairy. Tomato based broth."
+        "note": "No dairy. Tomato based broth."
       },
       "nuts": {
         "status": "safe",
-        "note": "no tree nuts."
+        "note": "No tree nuts."
       },
       "peanuts": {
         "status": "safe",
@@ -2141,7 +2146,7 @@
         "description": "Blue mussels native to Prince Edward Island, Canada, sustainably rope grown in the cold Atlantic waters off the coast. Known for a sweet, rich flavour and jet-black shells, and cleaner than wild harvested mussels because rope cultivation keeps them off the seabed."
       }
     ],
-    "chef_notes": "the broth is tomato based with no dairy, so the only modification needed is holding the bread. Seasonal fish changes, so confirm what it is each evening.",
+    "chef_notes": "The broth is tomato based with no dairy, so the only modification needed is holding the bread. Seasonal fish changes, so confirm what it is each evening.",
     "wine_pairings_btg": [
       {
         "id": "BTG-013",
@@ -2187,7 +2192,7 @@
     "allergens": {
       "shellfish": {
         "status": "safe",
-        "note": "no shellfish."
+        "note": "No shellfish."
       },
       "dairy": {
         "status": "modifiable",
@@ -2203,7 +2208,7 @@
       },
       "gluten": {
         "status": "safe",
-        "note": "no gluten."
+        "note": "No gluten."
       },
       "eggs": {
         "status": "safe",
@@ -2233,7 +2238,7 @@
       },
       {
         "term": "Lollipop Kale",
-        "definition": "Trademarked as Lollipops and broadly known as Kalettes or kale sprouts. A cross between Red Russian kale and Brussels sprouts, growing as small open rosettes with frilly silver-green leaves and crimson-purple veins."
+        "definition": "Sold in the US as Lollipops and elsewhere as Kalettes, both brand names for kale sprouts. A cross between kale and Brussels sprouts bred by Tozer Seeds in England, growing as small open rosettes with frilly green and purple leaves."
       }
     ],
     "sourcing": [
@@ -2292,7 +2297,7 @@
     "allergens": {
       "shellfish": {
         "status": "safe",
-        "note": "no shellfish."
+        "note": "No shellfish."
       },
       "dairy": {
         "status": "check",
@@ -2352,7 +2357,7 @@
       },
       {
         "name": "Purple Haze",
-        "description": "An award-winning fresh goat cheese from Cypress Grove in Humboldt County, California, blended with culinary lavender buds and hand-harvested fennel pollen. Named as a nod to the 1967 Jimi Hendrix song. The same cheese appears on the tasting menu amuse."
+        "description": "An award-winning fresh goat cheese from Cypress Grove in Humboldt County, California, blended with culinary lavender buds and hand-harvested fennel pollen. Named as a nod to the 1967 Jimi Hendrix song."
       }
     ],
     "chef_notes": "Kitchen cooks this medium rare as standard. Confirm with the guest if they want otherwise. Almondine means almonds and the sauce is built on them, so the name itself is the allergy warning.",
@@ -2481,7 +2486,7 @@
       {
         "id": "875",
         "name": "Bründlmayer Ried Berg Vogelsang 1ÖTW, Kamptal 2023",
-        "note": "Single vineyard Grüner with the concentration to make the classic pairing worth trading up for.",
+        "note": "Single vineyard Grüner with more concentration than the glass pour, so it stands up to the pork while the acidity cuts the fried crust.",
         "price": 96,
         "file": "whites"
       }
@@ -2657,7 +2662,7 @@
       },
       {
         "id": "BTG-009",
-        "name": "Ontañon Tempranillo/Garnacha Crianza, Rioja",
+        "name": "Ontañon Tempranillo/Garnacha, Crianza, Rioja",
         "note": "Crianza's soft tannin and spice suit braised pork and caramelized onion.",
         "price": 16,
         "file": "reds"
@@ -3595,7 +3600,7 @@
     "afters_pairings": [
       {
         "name": "Doisy-Védrines Sauternes",
-        "why": "Botrytis sweetness against salty blue or aged cheese is the classic move.",
+        "why": "Botrytis sweetness balances the salt in a blue or aged cheese.",
         "price": 17,
         "afters_id": "159",
         "afters_page": "afters.html"
