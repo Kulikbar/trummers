@@ -4918,43 +4918,6 @@
     "file": "bar"
   },
   {
-    "id": "143",
-    "cat": "Afters",
-    "type": "amaro",
-    "producer": "Copper Fox Distillery",
-    "name": "Amaro y Arroyo",
-    "detail": "Virginia · Amaro",
-    "abv": 30,
-    "price": 12,
-    "allocated": false,
-    "icons": [
-      "🌿",
-      "🌶️"
-    ],
-    "notes": [
-      "Orange zest",
-      "Honey",
-      "Cinnamon",
-      "Rosemary",
-      "Clove"
-    ],
-    "tableside": "Virginia's own amaro, from Copper Fox Distillery in Sperryville. Honey and orange up front, then rosemary, sage and clove. Bittersweet rather than sharply bitter.",
-    "pairings": [
-      "Citrus desserts",
-      "Light fruit",
-      "Mild cheeses",
-      "Coffee"
-    ],
-    "story": "Amaro y Arroyo is made by Copper Fox Distillery, which has distilleries in Sperryville and Williamsburg, Virginia. It was created by Jon Arroyo, a bartender who worked with the distillery for years. Around 25 botanicals are steeped in Copper Fox's unaged bourbon mash spirit, made from Virginia grain, then rested in barrels and sweetened with local honey, agave and cane sugar.",
-    "trivia": [
-      "The name is a play on its creator's surname, Jon Arroyo.",
-      "The base spirit is made from Virginia grown corn, wheat and barley malted at the distillery.",
-      "Copper Fox suggests serving it the same way we do, over ice with a lemon twist."
-    ],
-    "file": "bar",
-    "_verify": "Confirm ABV from the bottle. The menu prints the name as Amaro y Aroro."
-  },
-  {
     "id": "144",
     "cat": "Afters",
     "type": "amaro",
