@@ -7500,5 +7500,381 @@
       "The bottle is topped with a caribou figurine, which is how most guests remember it."
     ],
     "file": "spirits"
+  },
+  {
+    "id": "243",
+    "cat": "Bourbon",
+    "type": "bourbon",
+    "producer": "Angel's Envy",
+    "name": "",
+    "detail": "Kentucky · 43.3% · Ruby Port Finish",
+    "abv": 43.3,
+    "price": 17,
+    "allocated": false,
+    "icons": [
+      "🛢️",
+      "🍯",
+      "🍎"
+    ],
+    "notes": [
+      "Red fruit",
+      "Vanilla",
+      "Toasted oak"
+    ],
+    "tableside": "Kentucky bourbon finished in ruby port casks, which adds red fruit on top of the vanilla and oak. Softer and lower proof than the two VA Select single barrels, so it is the easy way into the style.",
+    "pairings": [],
+    "story": "Angel's Envy is made in Louisville and was created by Lincoln Henderson. Every bourbon in the range is finished in port casks after its time in new charred oak.",
+    "trivia": [],
+    "file": "spirits",
+    "mash_bill": "72% corn, 18% rye, 10% malted barley",
+    "why": "The standard Angel's Envy: Kentucky bourbon finished in ruby port casks and bottled at 86.6 proof. The VA Select single barrels on this list are the same idea at cask strength.",
+    "_verify": "New record from the December 2026 printed menu. Confirm tasting notes, mash bill and details from the bottle."
+  },
+  {
+    "id": "244",
+    "cat": "Single Barrel & Barrel Proof",
+    "type": "bourbon",
+    "producer": "Clyde May's",
+    "name": "7 Year",
+    "detail": "Alabama · 53.1% · Single Barrel · VA Select",
+    "abv": 53.1,
+    "price": 18,
+    "allocated": true,
+    "icons": [
+      "🍯",
+      "🪵",
+      "🔥"
+    ],
+    "notes": [
+      "Caramel",
+      "Oak",
+      "Baking spice"
+    ],
+    "tableside": "The third Clyde May's single barrel, a year older than the 6 Year and two older than the 5 Year, all at $18. Pour them side by side for a guest who wants to taste what a year in the barrel does.",
+    "pairings": [],
+    "story": "Clyde May's is named for an Alabama moonshiner and is Alabama's official state spirit. This is a Virginia ABC select single barrel.",
+    "trivia": [],
+    "file": "spirits",
+    "mash_bill": "Undisclosed, sourced and aged by Clyde May's",
+    "why": "The oldest of the three Clyde May's VA Select single barrels on the list, one year beyond the 6 Year at the same price.",
+    "_verify": "New record from the December 2026 printed menu. Confirm tasting notes, mash bill and details from the bottle."
+  },
+  {
+    "id": "245",
+    "cat": "Single Barrel & Barrel Proof",
+    "type": "bourbon",
+    "producer": "Frey Ranch",
+    "name": "",
+    "detail": "Nevada · 63.21% · Single Barrel · Barrel Proof · VA Select",
+    "abv": 63.21,
+    "price": 30,
+    "allocated": true,
+    "icons": [
+      "🔥",
+      "🍯",
+      "🌶️"
+    ],
+    "notes": [
+      "Caramel",
+      "Baking spice",
+      "Oak"
+    ],
+    "tableside": "Bourbon from a farm distillery in Nevada, bottled from one barrel at full proof. This is a Virginia ABC select cask. At 63.21% it wants a few drops of water.",
+    "pairings": [],
+    "story": "Frey Ranch is a farm distillery in Fallon, Nevada that grows its own grain.",
+    "trivia": [],
+    "file": "spirits",
+    "mash_bill": "Four grain: corn, wheat, rye and malted barley (percentages to confirm)",
+    "why": "A single barrel at full barrel proof from a Nevada farm distillery, and a Virginia ABC select cask.",
+    "_verify": "New record from the December 2026 printed menu. Confirm tasting notes, mash bill and details from the bottle."
+  },
+  {
+    "id": "246",
+    "cat": "Bourbon",
+    "type": "bourbon",
+    "producer": "Michter's",
+    "name": "Bomberger's Declaration 2026",
+    "detail": "Kentucky · 54% · Legacy Series",
+    "abv": 54.0,
+    "price": 35,
+    "allocated": true,
+    "icons": [
+      "🪵",
+      "🍯",
+      "🍫"
+    ],
+    "notes": [
+      "Dark caramel",
+      "Oak",
+      "Dried fruit"
+    ],
+    "tableside": "Michter's annual Legacy Series bourbon, bottled at 108 proof. Richer and more oak driven than the Small Batch.",
+    "pairings": [],
+    "story": "Bomberger's Declaration is part of the Michter's Legacy Series, released once a year alongside Shenk's Homestead. The name comes from the Pennsylvania distillery in Michter's history, which was known as Bomberger's.",
+    "trivia": [],
+    "file": "spirits",
+    "mash_bill": "Undisclosed",
+    "why": "One of the two annual Legacy Series releases from Michter's, bottled at 108 proof.",
+    "_verify": "New record from the December 2026 printed menu. Confirm tasting notes, mash bill and details from the bottle."
+  },
+  {
+    "id": "247",
+    "cat": "Bourbon",
+    "type": "bourbon",
+    "producer": "Michter's",
+    "name": "Shenk's Homestead 2026",
+    "detail": "Kentucky · 45.6% · Legacy Series",
+    "abv": 45.6,
+    "price": 40,
+    "allocated": true,
+    "icons": [
+      "🍯",
+      "🌶️",
+      "🪵"
+    ],
+    "notes": [
+      "Caramel",
+      "Rye spice",
+      "Toasted oak"
+    ],
+    "tableside": "Michter's other annual Legacy Series release, a Kentucky sour mash whiskey at 91.2 proof. Gentler in proof than the Bomberger's.",
+    "pairings": [],
+    "story": "Shenk's Homestead is part of the Michter's Legacy Series, released once a year alongside Bomberger's Declaration. It is named for John Shenk, who founded the Pennsylvania distillery Michter's traces its history to.",
+    "trivia": [],
+    "file": "spirits",
+    "mash_bill": "Undisclosed",
+    "why": "The second of the two annual Legacy Series releases from Michter's, a Kentucky sour mash whiskey at 91.2 proof.",
+    "_verify": "New record from the December 2026 printed menu. Confirm tasting notes, mash bill and details from the bottle."
+  },
+  {
+    "id": "248",
+    "cat": "Bourbon",
+    "type": "bourbon",
+    "producer": "Penelope",
+    "name": "Madagascar",
+    "detail": "49.5% · Cognac Finish",
+    "abv": 49.5,
+    "price": 25,
+    "allocated": true,
+    "icons": [
+      "🛢️",
+      "🍯"
+    ],
+    "notes": [
+      "Vanilla",
+      "Dried fruit",
+      "Oak"
+    ],
+    "tableside": "Penelope's Madagascar bottling, listed with a Cognac finish at 49.5%. A sweeter, rounder pour next to the Rio.",
+    "pairings": [],
+    "story": "Penelope sources and finishes bourbon. Rio, also on this list, is its honey and Amburana finish.",
+    "trivia": [],
+    "file": "spirits",
+    "mash_bill": "Undisclosed sourced blend",
+    "why": "A finished bourbon from Penelope, listed on the menu with a Cognac finish at 49.5%.",
+    "_verify": "New record from the December 2026 printed menu. Confirm the finish (the menu says Cognac), tasting notes and details from the bottle."
+  },
+  {
+    "id": "249",
+    "cat": "Single Barrel & Barrel Proof",
+    "type": "bourbon",
+    "producer": "Weller",
+    "name": "Single Barrel",
+    "detail": "Kentucky · 48.5% · Single Barrel",
+    "abv": 48.5,
+    "price": 30,
+    "allocated": true,
+    "icons": [
+      "🍯",
+      "🪵",
+      "🍎"
+    ],
+    "notes": [
+      "Caramel",
+      "Cherry",
+      "Vanilla"
+    ],
+    "tableside": "Weller from a single barrel at 97 proof. It sits between Special Reserve and Antique 107 in strength, and each barrel is a little different.",
+    "pairings": [],
+    "story": "Weller Single Barrel is made at Buffalo Trace from the distillery's wheated mash bill, the same recipe used across the Weller line.",
+    "trivia": [],
+    "file": "spirits",
+    "mash_bill": "~76% corn, ~20% wheat, ~4% malted barley (BT wheated mash bill, undisclosed)",
+    "why": "The single barrel Weller, bottled at 97 proof. Same wheated mash bill as the rest of the line, from one cask.",
+    "_verify": "New record from the December 2026 printed menu. Confirm tasting notes, mash bill and details from the bottle."
+  },
+  {
+    "id": "250",
+    "cat": "Bourbon",
+    "type": "bourbon",
+    "producer": "Weller",
+    "name": "12 Year",
+    "detail": "Kentucky · 45% · 12 Year",
+    "abv": 45.0,
+    "price": 35,
+    "allocated": true,
+    "icons": [
+      "🍯",
+      "🪵",
+      "🍫"
+    ],
+    "notes": [
+      "Caramel",
+      "Oak",
+      "Vanilla"
+    ],
+    "tableside": "Twelve years old and 90 proof, the oldest Weller on the list. Softer in proof than Antique 107 or Full Proof, with more oak from the extra time.",
+    "pairings": [],
+    "story": "Weller 12 Year is made at Buffalo Trace from the distillery's wheated mash bill and aged twelve years.",
+    "trivia": [],
+    "file": "spirits",
+    "mash_bill": "~76% corn, ~20% wheat, ~4% malted barley (BT wheated mash bill, undisclosed)",
+    "why": "The age stated Weller: twelve years old at 90 proof, from the same wheated mash bill as the rest of the line.",
+    "_verify": "New record from the December 2026 printed menu. Confirm tasting notes, mash bill and details from the bottle."
+  },
+  {
+    "id": "251",
+    "cat": "Bourbon",
+    "type": "bourbon",
+    "producer": "Woodford Reserve",
+    "name": "22nd Master's Collection",
+    "detail": "Kentucky · 50.2% · Super Seasoned Oak",
+    "abv": 50.2,
+    "price": 52,
+    "allocated": true,
+    "icons": [
+      "🪵",
+      "🍯",
+      "🌶️"
+    ],
+    "notes": [
+      "Toasted oak",
+      "Caramel",
+      "Baking spice"
+    ],
+    "tableside": "The 22nd Master's Collection, called Super Seasoned Oak, at 50.2%.",
+    "pairings": [],
+    "story": "Woodford Reserve's Master's Collection is an annual limited release, and the 19th, 20th and 21st are also on this list.",
+    "trivia": [],
+    "file": "spirits",
+    "mash_bill": "72% corn, 18% rye, 10% malted barley",
+    "why": "The newest Master's Collection release on the list, labelled Super Seasoned Oak and bottled at 50.2%.",
+    "_verify": "New record from the December 2026 printed menu. Confirm tasting notes, mash bill and details from the bottle."
+  },
+  {
+    "id": "252",
+    "cat": "Rye",
+    "type": "rye",
+    "producer": "George Dickel x Leopold Bros",
+    "name": "Collaboration Blend",
+    "detail": "50% · Collaboration Blend",
+    "abv": 50.0,
+    "price": 29,
+    "allocated": false,
+    "icons": [
+      "🌶️",
+      "🌸",
+      "🍯"
+    ],
+    "notes": [
+      "Rye spice",
+      "Floral",
+      "Caramel"
+    ],
+    "tableside": "A collaboration between George Dickel in Tennessee and Leopold Bros in Denver, blending the two distilleries' ryes at 100 proof.",
+    "pairings": [],
+    "story": "The blend combines George Dickel's column still rye with Leopold Bros Three Chamber rye, made on a still design that had fallen out of use in American whiskey.",
+    "trivia": [],
+    "file": "spirits",
+    "mash_bill": "Blend of George Dickel rye and Leopold Bros Three Chamber rye",
+    "why": "A blend of two very different ryes: column still rye from George Dickel and Three Chamber rye from Leopold Bros in Denver, bottled at 100 proof.",
+    "_verify": "New record from the December 2026 printed menu. Confirm tasting notes, mash bill and details from the bottle."
+  },
+  {
+    "id": "253",
+    "cat": "Rye",
+    "type": "rye",
+    "producer": "Knob Creek",
+    "name": "Single Barrel",
+    "detail": "Kentucky · 57.5% · Single Barrel · VA Select",
+    "abv": 57.5,
+    "price": 20,
+    "allocated": true,
+    "icons": [
+      "🌶️",
+      "🔥",
+      "🪵"
+    ],
+    "notes": [
+      "Rye spice",
+      "Oak",
+      "Caramel"
+    ],
+    "tableside": "Knob Creek's rye from a single barrel at 115 proof. This is a Virginia ABC select cask, so the state chose this exact barrel. Strong value at $20.",
+    "pairings": [],
+    "story": "Knob Creek is part of the Jim Beam Small Batch Collection. The 9 Year and 12 Year bourbons are also on this list.",
+    "trivia": [],
+    "file": "spirits",
+    "mash_bill": "Undisclosed. Jim Beam rye mash bill",
+    "why": "Knob Creek rye from a single barrel at 115 proof, and a Virginia ABC select cask.",
+    "_verify": "New record from the December 2026 printed menu. Confirm tasting notes, mash bill and details from the bottle."
+  },
+  {
+    "id": "254",
+    "cat": "Rye",
+    "type": "rye",
+    "producer": "WhistlePig",
+    "name": "PiggyBack 6 Year",
+    "detail": "Vermont · 53.3% · 6 Year · Single Barrel · Barrel Proof · VA Select",
+    "abv": 53.3,
+    "price": 20,
+    "allocated": true,
+    "icons": [
+      "🌶️",
+      "🔥",
+      "🍯"
+    ],
+    "notes": [
+      "Rye spice",
+      "Citrus peel",
+      "Vanilla"
+    ],
+    "tableside": "The youngest WhistlePig on the list: six years old, 100 percent rye, single barrel at barrel proof. A Virginia ABC select cask at $20, against $75 and $100 for the 15 and 18 Year.",
+    "pairings": [],
+    "story": "PiggyBack is WhistlePig's six year old 100 percent rye. The 15 Year and 18 Year are also on this list.",
+    "trivia": [],
+    "file": "spirits",
+    "mash_bill": "100% rye",
+    "why": "WhistlePig's six year rye from a single barrel at barrel proof, and a Virginia ABC select cask. The entry point to a range that runs to the 15 and 18 Year on this list.",
+    "_verify": "New record from the December 2026 printed menu. Confirm tasting notes, mash bill and details from the bottle."
+  },
+  {
+    "id": "255",
+    "cat": "Other",
+    "type": "other",
+    "producer": "George Dickel",
+    "name": "9 Year",
+    "detail": "Tennessee · 42.3% · Single Barrel",
+    "abv": 42.3,
+    "price": 15,
+    "allocated": true,
+    "icons": [
+      "🍯",
+      "🪵",
+      "🍎"
+    ],
+    "notes": [
+      "Caramel",
+      "Oak",
+      "Apple"
+    ],
+    "tableside": "Nine year single barrel Tennessee whisky from George Dickel at 42.3%. The gentlest of the Dickels here, below the 12, 15 and 17 Year.",
+    "pairings": [],
+    "story": "George Dickel makes Tennessee whisky at Cascade Hollow, filtering the new spirit through sugar maple charcoal before it goes into the barrel.",
+    "trivia": [],
+    "file": "spirits",
+    "mash_bill": "84% corn, 8% rye, 8% malted barley",
+    "why": "A nine year single barrel from George Dickel, the youngest of the four age stated Dickels on the list.",
+    "_verify": "New record from the December 2026 printed menu. Confirm tasting notes, mash bill and details from the bottle."
   }
 ]
