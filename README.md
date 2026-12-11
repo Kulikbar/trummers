@@ -1,0 +1,459 @@
+# Trummer's Staff Reference Guide
+
+A mobile-first staff reference for Trummer's on Main (Clifton, VA). Static HTML, CSS and JavaScript on GitHub Pages at `https://kulikbar.github.io/trummers/`. No frameworks and no build step. Every file sits in the repo root, and GitHub Pages serves from the root of `main`.
+
+Servers use it on their phones during service. A wrong fact or a wrong allergen status reaches a guest, so accuracy outranks polish.
+
+Last checked against the repo on 11 December 2026 (commit `ae62a48`). Structure, fields, URL params and the file list were read from the code. Kitchen notes, content rules and design decisions were carried over from the earlier project notes.
+
+---
+
+## Rule Zero: don't hand-maintain derivable facts
+
+Counts, ID ranges and list membership are not recorded here. They go stale within weeks of a menu change and then mislead whoever trusts them.
+
+To see what is in the data, open `validate.html` on the live site. It reports live counts and checks every cross-file reference.
+
+This file covers structure, conventions and decisions: things that don't change when a menu does. If this file and the code disagree, the code is right and this file needs fixing.
+
+---
+
+## Files
+
+| Group | Files |
+| --- | --- |
+| Hubs | `index.html`, `wines.html`, `bar.html`, `food.html` |
+| Wine sections | `sparkling.html`, `whites.html`, `reds.html` |
+| Bar sections | `whisky.html`, `cocktails.html`, `beer.html`, `afters.html` |
+| Kitchen sections | `dinner.html`, `dessert.html` |
+| Tasting menu | `tasting.html` |
+| Allergy briefing | `allergies.html` (reads `food.json` and `tasting.json`, linked from `food.html`) |
+| Shared code | `shared.js` (loaded by the nine section pages) |
+| Data check | `validate.html` (manager-facing, not linked from the hubs) |
+| Data | `wines.json`, `bar.json`, `food.json`, `tasting.json` |
+
+### Not in the repo
+
+- **Service notes.** Earlier notes describe `service_notes.html` and `service_notes.json` (86s, specials, VIPs, notes). Neither file is in the repo. Treat the feature as unbuilt until the files are committed.
+- **`spirits.html`** (back bar: gin, rum, tequila, mezcal, vodka, liqueurs). Shelved pending bartender inventory.
+- **`brunch.html`.** Shelved pending the brunch menu.
+
+### How pages work
+
+- Every page fetches its JSON on load and renders from it. A content change is a JSON edit only.
+- Each JSON file is a flat array of records, except `tasting.json`, which is one object with a `courses` array.
+- A record's `file` field decides which page renders it. A record with an unknown `file` value renders nowhere.
+- Card deep links use `?open=ID` on sparkling, whites, reds, cocktails, beer, dinner, dessert and tasting. Whisky and afters use a `#card-ID` hash.
+
+---
+
+## validate.html: run after every data change
+
+A read-only page that loads the data files and checks them against each other. Open `https://kulikbar.github.io/trummers/validate.html` after any data change. It only works from the live URL, because browsers block a local file from reading other local files.
+
+Current checks:
+
+- Pairing links resolve
+- Tasting menu pairings resolve
+- Pre-baked prices match source
+- Coravin pours filed as glass pours
+- BTG bottle prices consistent
+- Coravin flags and prices paired
+- Every record has a page
+- Open verification flags
+- No dangling feature fields
+- Flight pours link to real wines
+- Beer records routed to beer
+- No duplicate IDs
+- Allergen values recognised
+- Pairing count within cap
+- Required fields present
+
+**Adding a check:** push an object onto the `CHECKS` array with `{ name, why, severity, run }`. `run(D)` receives the parsed files and returns `{where, what, fix}` objects. An empty array means pass. Write a real `why`: whoever reads a failure needs to know why the rule exists before acting on it.
+
+**`_verify` fields.** A record can carry a `_verify` string: a question for the sommelier or kitchen that nobody has answered yet. Nothing on the site displays it. The "Open verification flags" check lists them so they don't sit in the data forever. Delete the field once the question is answered.
+
+---
+
+## Wine
+
+### Pages
+
+- `wines.html`: hub with search across all three sections. Results link to `?open=ID` on the right section page.
+- `sparkling.html`, `whites.html`, `reds.html`: section pages with category pills, icon filters and price filters.
+
+### wines.json fields
+
+```json
+{
+  "id": "875",
+  "cat": "Grüner Veltliner",
+  "type": "white",
+  "producer": "Bründlmayer",
+  "name": "Ried Berg Vogelsang 1ÖTW DAC",
+  "region": "Kamptal, Austria",
+  "vintage": "2023",
+  "abv": 13.0,
+  "price": 96,
+  "cert": "CS",
+  "btg": false,
+  "coravin": true,
+  "coravin_price": 26,
+  "icons": ["⚖️", "🍋", "🧂", "🌿"],
+  "notes": ["White pepper", "Green apple", "Wet stone"],
+  "tableside": "...",
+  "pairings": ["Wiener Schnitzel", "White asparagus"],
+  "story": "...",
+  "trivia": ["...", "...", "..."],
+  "file": "whites"
+}
+```
+
+- `file` must be `sparkling`, `whites` or `reds`.
+- Optional fields: `btg`, `bottle_price`, `coravin`, `coravin_price`, `lf` (large format), `_verify`.
+- `type` is unreliable. Many records lack it and the rest mix capitalised and lower-case values. Don't build on it until it is cleaned up.
+
+### By the glass
+
+- BTG-prefix records have `price` as the glass price and `bottle_price` as glass price times four.
+- Exception: `BTG-002` is a split, sold by the glass only, so it has no `bottle_price`. `validate.html` encodes this as `BTG_NO_BOTTLE`.
+- Section pages show both glass and bottle prices for any wine with `btg: true` and a `bottle_price`.
+
+### Coravin
+
+- Coravin records have `"coravin": true` and a `coravin_price`.
+- The Coravin filter exists on `whites.html` and `reds.html`, and `?coravin=true` switches it on.
+- Coravin prices display in purple (`#b894e0`).
+- **A Coravin pour is a glass, not a bottle.** In `food.json` it goes in `wine_pairings_btg` with `"coravin": true`, never in `wine_pairings_bottle`.
+
+### Cert tags
+
+`Co/b` organic or biodynamic · `CS` sustainable · `PR` practicing
+
+### Icons
+
+**Sparkling:** ☁️⚖️💪 body · 🦴 Bone dry · 🍋 High acidity · 🍑 Fruit-forward · 🥐 Toasty/brioche · 🧈 Creamy mousse · 🌸 Floral · 🧂 Minerality · 🏺 Large format · 🍷 BTG
+
+**Whites:** ☁️⚖️💪 body · 🍋 High acidity · 🍑 Fruit-forward · 🌿 Herbal · 🧂 Minerality · 🍄 Earthy · 🪵 Oak/toasty · 🧈 Creamy · 🌸 Floral · 🍊 Natural/orange · 🏺 Large format · 🍷 BTG
+
+**Reds:** ☁️⚖️💪 body · 🍒 Red fruit · 🍑 Ripe · 🌿 Herbal · 🧂 Minerality · 🍄 Earthy · 🪵 Oak · 🌶️ Spice · 🌸 Floral · ☕ Firm tannins · 🧈 Silky tannins · 🏺 Large format · 🍷 BTG
+
+---
+
+## Bar
+
+### Pages
+
+- `bar.html`: hub with cross-section search.
+- `whisky.html`: bourbon, single barrel and barrel proof, rye, scotch, Irish, other.
+- `cocktails.html`: house cocktails, alcohol free, dessert cocktails, classics.
+- `beer.html`: beer and cider.
+- `afters.html`: amaro, vermouth, dessert wine, port, brandy.
+
+### bar.json fields
+
+Every record: `id`, `cat`, `type`, `producer`, `name`, `detail`, `abv`, `price`, `allocated`, `icons`, `notes`, `tableside`, `pairings`, `story`, `trivia`, `file`.
+
+- Whisky records add `mash_bill` and `why`.
+- Cocktail records add `na`, `star`, `glass` and `ingredients`.
+- Classic cocktail records add `tagline`, `recipe_method` and `one_liner`.
+
+`file` values: `spirits` (whisky page), `bar` (afters page), `cocktails`, `beer`.
+
+Categories: Bourbon · Single Barrel & Barrel Proof · Rye · Single Malt Scotch · Irish · Other · Beer & Cider · Afters · House Cocktails · Alcohol Free · Dessert Cocktails · Classic Cocktails.
+
+Many bottles are sold under the producer alone, with no separate `name`. That is valid. Having neither is not.
+
+### Behaviour
+
+- Hub search covers producer, name, category and type. It routes by category: whisky to `whisky.html#card-ID`, afters to `afters.html#card-ID`, beer to `beer.html?open=ID`, cocktails to `cocktails.html?open=ID`.
+- Whisky cards show tableside, tasting notes, mash bill, why this bottle, pairings, story and trivia. `?allocated=true` switches on the allocated filter. Section anchors: `#sec-bourbon`, `#sec-sbp`, `#sec-rye`, `#sec-scotch`, `#sec-irish`, `#sec-other`.
+- Cocktail section anchors: `#sec-house`, `#sec-na`, `#sec-dessert`, `#sec-classics`. Classics render the `one_liner` only.
+- The beer "Local" badge is computed from the producer, not stored in `icons`. The list lives in `LOCAL_PRODUCERS` in `beer.html`: ANXO, Aslin, Solace Brewing, Honor Brewing, Evolution, Ocelot, Denizens. `?local=true` switches on the local filter.
+- "Allocated" is not written into `detail` strings. The star badge shows it.
+- Serve instructions are not written into individual amaro and vermouth records. The section intro covers them: amaro and vermouth on the rocks with a lemon twist, port and brandy neat, dessert wines chilled.
+
+### Icons
+
+**Cocktails:** 🍋 Citrus · 🌸 Floral · 🌶️ Spicy · 🍓 Fruity · 🏔️ Smoky · 🥃 Spirit-Forward · 🥚 Egg White · 🍾 Large Format · ☕ Rich & Coffee · 🍯 Honey & Sweet
+
+**Whisky:** 🌶️ Spice · 🔥 High Proof · 🍯 Sweet · 🏔️ Smoky · 🍎 Fruit · 🍞 Malty · 🍫 Dark · 🪵 Oak · 🛢️ Cask Finish · ⭐ Allocated
+
+**Beer:** 🌾 Wheat & Hefe · 🍺 IPA · 🍂 Pale Ale · 🌑 Dark & Stout · 🍋 Sour · ⛪ Trappist · 🌿 Farmhouse · 🍎 Cider · 🫧 Lager · 🍾 Large Format · 📍 Local
+
+**Afters:** 🌿 Herbal · 🍊 Bitter · 🍯 Sweet · 🦴 Dry · 🌸 Floral · 🍎 Fruit · 🍫 Chocolate · 🌑 Dark & Rich · 🍷 Fortified · 🥃 Neat · 🛢️ Aged · 🪵 Oak · 🌶️ Intense
+
+Whisky price tiers: under $20 · $20 to $40 · $40 to $75 · $75 and up.
+
+**NA wines:** Virginia ABC treats wine under 0.5% ABV as legal to serve to guests under 21. House policy is not confirmed. Check with management before telling staff.
+
+---
+
+## Kitchen
+
+### Pages
+
+- `food.html`: hub with tonight's rotisserie banner, tasting menu banner, section cards and search.
+- `dinner.html`: dinner menu with allergen filters, section navigation and pairings.
+- `dessert.html`: dessert menu with after dinner drink pairings.
+- `allergies.html`: allergy briefing across dinner, dessert and the tasting menu. `?a=vegetarian` opens it on one allergen or diet.
+
+### food.json fields
+
+Every record: `id`, `menu` (`dinner` or `dessert`), `cat`, `name`, `price`, `description`, `tableside`, `ingredients`, `allergens`, `key_terms`, `sourcing`, `chef_notes`, `file`.
+
+Pairing fields:
+
+- `wine_pairings_btg`: `{id, name, note, price, file}`, plus `"coravin": true` for Coravin pours. The glass price is copied in.
+- `wine_pairings_bottle`: `{id, name, note, price, file}`. The bottle price is copied in.
+- `wine_pairings_whisky`: `{name, note, price, whisky_id}`. The price is copied from `bar.json`.
+- `afters_pairings` (desserts): `{name, why, price, afters_id, afters_page}`, where `afters_page` is `afters.html`, `whisky.html` or `cocktails.html`.
+
+Dinner sections: Appetizers · Bread Service · Spit Roasted · Daily Offerings · Sea · Land · Pasta & Rice · To Accompany.
+
+Dish IDs are not a contiguous range. Menu turnover leaves gaps and appends new IDs above the old ceiling. Read the file.
+
+### Allergens
+
+Each record's `allergens` object has nine keys: `shellfish`, `dairy`, `nuts`, `peanuts`, `gluten`, `eggs`, `soy`, `vegetarian`, `vegan`. Each value is an object:
+
+```json
+"dairy": { "status": "modifiable", "note": "Kitchen can leave off the feta." }
+```
+
+| Status | Meaning | Strict filter | Modifiable filter |
+| --- | --- | --- | --- |
+| `safe`, `yes` | Fine as served | Shown | Shown |
+| `modifiable`, `check` | Can be adapted, or must be confirmed with the kitchen | Hidden | Shown |
+| `contains`, `no` | Cannot be served | Hidden | Hidden |
+
+- Any other status string silently drops the dish from a filter a guest is relying on. `validate.html` catches typos.
+- **If the kitchen has not confirmed a dish, the status is `check`, never `safe`.** A note that says "expected" or "confirm with kitchen" does not belong on a `safe` status.
+- `nuts` means tree nuts. `peanuts` is separate. Shellfish is not shown on the dessert page.
+- Fish and sesame are not tracked.
+
+The filter buttons on `dinner.html` cycle through three states: strict, modifiable, off. `?filter=gluten-free` and `?filter=vegetarian` switch a filter on.
+
+### Pairing cap
+
+Soft cap of four pairings per dinner dish across glass, bottle and whisky (`PAIRING_CAP` in `validate.html`). Bread service and sides carry no pairings.
+
+### Price maintenance
+
+Prices are copied into `food.json` so pages don't cross-reference at render time. Every source price change needs the copies updated too.
+
+- BTG glass price: update `price` and `bottle_price` in `wines.json`, then the matching `wine_pairings_btg` entries.
+- Coravin price: update `coravin_price` in `wines.json`, then the matching `wine_pairings_btg` entries.
+- Bottle price: update the matching `wine_pairings_bottle` entries.
+- Whisky or afters price in `bar.json`: update the matching `wine_pairings_whisky` and `afters_pairings` entries.
+
+Then run `validate.html`. Catching a stale copy is what it does most often.
+
+### Tonight's rotisserie
+
+The banner on `food.html` and `dinner.html` picks the dish by day of the week. The map is hard-coded in `dinner.html`, keyed on `getDay()`:
+
+| Day | Dish | ID |
+| --- | --- | --- |
+| Tuesday | Ibérico Rack of Pork | `d18` |
+| Wednesday | Rack of Lamb | `d19` |
+| Thursday | Tomahawk Ribeye | `d20` |
+| Friday, Saturday | Prime Rib | `d21` |
+| Sunday, Monday | No feature | |
+
+If a rotisserie dish or its ID changes, update this map by hand in `dinner.html`.
+
+### Kitchen notes
+
+- Prime Rib: 10 oz or 16 oz. Always confirm with the guest.
+- Joyce Farm Chicken: half or whole. Always confirm.
+- Whole Roasted Fish: typically branzino. Confirm with the kitchen each evening.
+- Butcher Salad: typically shredded chicken and steak, subject to change.
+- Short rib: braised before service.
+- Salmon: chef's preference is medium rare. Always confirm temperature.
+- Scallops: 6 oz per guest regardless of count.
+- Belgian Seafood Stew: internal name Waterzooi, not on the printed menu.
+- Daily rotisserie features come with duck fat potatoes, so the sides are not vegetarian.
+
+Chef credits: `dinner.html` credits Executive Chef Zack Ridenhour. `dessert.html` credits Pastry Chef Amanda Siever.
+
+---
+
+## Tasting menu
+
+Changes monthly. `tasting.json` holds the current menu only: no archive and no reference to earlier menus.
+
+### tasting.json fields
+
+Top level: `theme`, `date`, `price`, `pairing_price`, `intro`, `courses`, and optional `accent` (three hex colours for the browse card on `food.html`, falling back to gold).
+
+Each course: `id`, `course` (number), `section` (the technique), `name`, `description`, `tableside`, `ingredients`, `allergens`, `key_terms`, `sourcing`, `chef_notes`, `pairing`, and optional `story`, `trivia`, `_verify`.
+
+`pairing`: `{wine_id, name, producer, grapes, region, vintage, note, in_list, bin, file}`.
+
+- `in_list: true` means the wine is on the list and needs a valid `bin` and `file` for the link.
+- `in_list: false` means tasting-menu-only. It renders with a "Tasting menu only" tag and no link.
+- A course without a pairing renders as "no pairing".
+
+### Page features
+
+- Printed menu block: the menu as a guest reads it. Tapping a course jumps to its card.
+- Course rail: sticky numbered strip built from `course` and `section`.
+- Allergen check: a verdict for the whole menu per allergen. A tasting menu is a fixed sequence, so the question is whether the table can be seated on it at all. Tapping an allergen marks affected courses and does not hide them.
+- Wine flight panel: all pours in course order with bin links.
+- URL params: `?open=ID`, `?flight=true`, `?allergen=nuts`.
+
+### Rule: nothing theme-specific in the HTML
+
+A monthly change is a `tasting.json` edit only. The rail and flight render from the data and do not assume a course count.
+
+### Monthly rollover
+
+1. Replace `theme`, `date`, `intro` and all `courses`.
+2. Optionally set `accent`.
+3. For each pairing, check `wine_id` and `bin` against the current `wines.json`. Set `in_list: false` for tasting-only bottles.
+4. Fill `allergens` for every course with valid status values.
+5. Add `story` and `trivia` where the kitchen supplied them.
+6. Commit, then run `validate.html`.
+
+---
+
+## Shared code
+
+`shared.js` holds three functions that were identical across the nine section pages: the controls-collapse handler, `scrollToEl()` and `applyScrollMargins()`. Each section page loads it with `<script src="shared.js?v=1"></script>` before its own inline script.
+
+- Only identical code belongs there. `render`, `buildFilters`, `clearAll`, `normalize` and `toggleCard` differ per page and stay inline. If a change needs an `if (page === 'reds')` branch, the function does not belong in `shared.js`.
+- After editing `shared.js`, bump the `?v=` number on all nine script tags, or browsers serve the cached copy.
+- If `shared.js` fails to load, pages still render and search still works. Scroll-into-view and the collapsing filter bar stop working.
+
+### Controls collapse
+
+The filter bar sits in normal flow, so collapsing it shortens the page. On a short filtered list that can pull the scroll position back under the threshold and re-expand the bar, which reads as a stutter. Two guards prevent it:
+
+- Split thresholds: collapse above 60px, expand below 24px.
+- Runway check: never collapse unless the page would still scroll past the threshold afterward.
+
+The handler is throttled with `requestAnimationFrame`. Each page calls `window.recheckControls()` at the end of `render()`.
+
+### Scrolling
+
+- CSS sets `scroll-margin-top` on every `[id^="sec-"]` and `[id^="card-"]`.
+- `scrollToEl(el)` scrolls with the sticky header height accounted for.
+- Section anchor `<span>` elements must sit outside the `section-head` div.
+
+---
+
+## Design
+
+The CSS variables in each page's `:root` are the authority. Current values:
+
+| Token | Value |
+| --- | --- |
+| `--bg` | `#0e0c0a` |
+| `--bg2` | `#161310` |
+| `--bg3` | `#1e1a16` |
+| `--card` | `#1a1612` |
+| `--gold` | `#c9a96e` |
+| `--gold2` | `#e8c98a` |
+| `--gold-dim` | `#8a6e42` |
+| `--cream` | `#f0e8d8` |
+| `--muted` | `#8a7e6e` |
+| `--green` | `#5a9a6a` |
+| `--red` | `#c94a4a` |
+| `--yellow` | `#c9a020` |
+| Coravin purple | `#b894e0` |
+
+- Cormorant Garamond for headings, prices, quotes and tableside lines. Outfit for UI, labels and body.
+- Sizes: 10px micro labels, 13px UI chrome, 15px body, 18px card titles, prices and tableside lines.
+- Cards expand on tap. Order inside: tableside line, then ingredients or tasting notes, then mash bill and why (whisky), then allergens or flavour notes, then story, trivia, key terms, sourcing, chef notes and pairings.
+- Pairing cards share one style: `--bg3` background, full border, 8px radius, name in cream, note in muted, price in gold serif on the right (purple for Coravin), and a section label under the price when the card links somewhere.
+- Wine section pages link back to `wines.html`, not `index.html`.
+
+### Hub shortcuts
+
+Shortcut cards on a hub should be deep links that pre-apply a filter or jump to a section. A card that only repeats a link one tap away is a duplicate.
+
+- `index.html`: `whisky.html?allocated=true`, `dinner.html`, `tasting.html`, `cocktails.html`
+- `wines.html`: `sparkling.html#sec-champagne`, `afters.html#sec-dessert`, `reds.html#sec-virginia`, `whites.html#sec-natural`
+- `bar.html`: `whisky.html?allocated=true`, `cocktails.html#sec-na`, `beer.html?local=true`, `cocktails.html#sec-dessert`
+- `food.html`: `allergies.html`, `allergies.html?a=vegetarian`, `reds.html?coravin=true`, `afters.html`
+
+### URL params
+
+| Param | Page | Effect |
+| --- | --- | --- |
+| `?open=ID` | sparkling, whites, reds, cocktails, beer, dinner, dessert, tasting | Opens and scrolls to one card |
+| `#card-ID` | whisky, afters | Opens and scrolls to one card |
+| `?allocated=true` | whisky | Allocated filter on |
+| `?coravin=true` | whites, reds | Coravin filter on |
+| `?local=true` | beer | Local filter on |
+| `?filter=gluten-free`, `?filter=vegetarian` | dinner | That filter on |
+| `?a=NAME` | allergies | Opens on one allergen or diet |
+| `?flight=true` | tasting | Opens the wine flight panel |
+| `?allergen=NAME` | tasting | Opens the allergen check on one allergen |
+
+---
+
+## Content rules
+
+- Trivia and story claims need a source. Name origins, founding dates, ownership, winemakers and scores are the usual failures. If a claim can't be confirmed, leave it out.
+- Tableside lines are things a server would say out loud.
+- Tasting notes are flavour descriptors only.
+- Story is producer background, not tasting notes repeated.
+- Chef notes are institutional knowledge: service timing and modification limits.
+- Whisky mash bill is factual and honest about undisclosed recipes.
+- Whisky "why" says what makes this bottle distinct, briefly.
+- Pairing notes lead with flavour logic. Say what the wine does to the food. No "classic pairing", "natural match", "beautifully", "genuinely", "one of the great".
+- No em dashes anywhere in copy.
+- Say "after dinner drinks", not "bar program".
+- No "learn it cold", "know it cold", "moment earns it".
+- No serve instructions in individual card detail fields.
+- Don't state a wine's age in words ("now six years old"). It goes stale every January.
+
+---
+
+## Known issues
+
+Found in the December 2026 review. Remove each line when it is fixed.
+
+- **Wine facts.** A fact check of every `wines.json` entry found well over 100 with at least one wrong or unsupported claim. The list, with fixes and sources: https://claude.ai/artifact/GGHQ95MC45pugVEy5pKjRE
+- **Hard-coded totals.** `index.html`, `wines.html` and `bar.html` print bottle, selection and dish counts typed into the HTML. They no longer match the data. Compute them from the JSON.
+- **Allergens marked safe on unconfirmed dishes.** Some `safe` statuses carry notes that say "expected" or ask staff to confirm. Those should be `check`.
+- **`modifiable` and `check` look the same.** Both render the same badge, so a server can't tell "kitchen can adapt it" from "nobody has confirmed it".
+- **No fish or sesame tracking.**
+- **Price slider label.** On the red and sparkling pages the label reads "All" from $600 up while the filter still excludes more expensive bottles.
+- **Low text contrast.** `--muted` on the dark background is below the 4.5:1 contrast that small text needs.
+- **Public and indexable.** The site has no `noindex` tag and no login, so search engines and guests can find staff notes and prices.
+- **Open `_verify` flags** on a few by-the-glass wines and one amaro. See `validate.html`.
+- **Leftover check.** `validate.html` still has a "Flight pours link to real wines" check, though the flight feature was removed.
+
+## Waiting on someone
+
+- Management: NA wine service policy for guests under 21.
+- Kitchen: Green Hill pork sourcing details.
+- Kitchen or sommelier: review of the dinner wine pairings.
+
+## Ideas not started
+
+- Service notes page fed from a Google Sheet.
+- Staff quiz mode.
+- A "recommend something" decision flow for servers.
+
+---
+
+## Changelog
+
+**December 2026**
+- README rewritten from the repo. Added `allergies.html`, the allergen object format, `_verify` flags, the current local brewery list and the known issues list. Removed service notes from the live file list because the files are not in the repo.
+
+**November 2026**
+- Menu update across dinner, dessert, cocktails, beer, afters and by the glass.
+
+**August 2026**
+- Tasting menu added (`tasting.html`, `tasting.json`).
+- `validate.html` added.
+- Controls collapse stutter fixed on all nine section pages.
+- Four Coravin pours moved from `wine_pairings_bottle` to `wine_pairings_btg`.
+- Beer and cider records re-routed to `file: "beer"`.
+- Wine flight feature removed.
+- `shared.js` extracted from nine identical copies.
