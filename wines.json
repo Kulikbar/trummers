@@ -1785,8 +1785,7 @@
       "The Gaisberg faces south-southwest, giving it significantly more sun exposure than north or east-facing sites — which is why the wine has more ripe fruit character than the Lamm.",
       "Hirsch is listed as a biodynamic estate."
     ],
-    "file": "whites",
-    "_verify": "Hirsch's Ried Gaisberg is a Riesling from Zöbing, but this entry is filed and described as Grüner Veltliner. Check the bottle. If it is the Riesling, move it to Riesling and rewrite. Cert code PR may also need changing: Hirsch is listed as biodynamic."
+    "file": "whites"
   },
   {
     "id": "831",
@@ -3432,8 +3431,7 @@
       "Ciringa sits in Štajerska, Slovenian Styria, right on the Austrian border.",
       "The fossilized marine sediments in Ciringa's soils date from when the area was covered by the ancient Tethys Sea."
     ],
-    "file": "whites",
-    "_verify": "Name changed from 'Fosilni Berg' to 'Fosilni Breg'. Check the label."
+    "file": "whites"
   },
   {
     "id": "337",
@@ -4027,7 +4025,7 @@
     "cat": "Chardonnay",
     "type": "white",
     "producer": "Rombauer",
-    "name": "'Special Selection,' Carneros",
+    "name": "'Proprietor Selection,' Carneros",
     "region": "Carneros, California",
     "vintage": "2022",
     "abv": "14.5%",
@@ -4053,14 +4051,13 @@
       "Foie gras",
       "Rich cream sauces"
     ],
-    "story": "The Special Selection is made from Rombauer's best Carneros vineyard blocks — lower yielding, older vines, and longer time in new French oak. The result is the Rombauer style taken to its logical conclusion: a full-throttle California Chardonnay of extraordinary richness and intensity. It's polarizing by design — guests who love it really love it.",
+    "story": "The Proprietor Selection is made from Rombauer's best Carneros vineyard blocks — lower yielding, older vines, and longer time in new French oak. The result is the Rombauer style taken to its logical conclusion: a full-throttle California Chardonnay of extraordinary richness and intensity. It's polarizing by design — guests who love it really love it.",
     "trivia": [
-      "The Special Selection is produced in significantly smaller quantities than the standard Carneros — it's a genuine step up in sourcing and production rather than just a marketing label.",
-      "Carneros's proximity to San Pablo Bay means the vineyards here receive significantly more cooling maritime influence than most of Napa and Sonoma — which is why even the richest Rombauer Special Selection retains some freshness.",
+      "The Proprietor Selection is produced in significantly smaller quantities than the standard Carneros — it's a genuine step up in sourcing and production rather than just a marketing label.",
+      "Carneros's proximity to San Pablo Bay means the vineyards here receive significantly more cooling maritime influence than most of Napa and Sonoma — which is why even the richest Rombauer Proprietor Selection retains some freshness.",
       "The use of American oak in some barrels — alongside French — adds a distinctive vanilla and coconut note that is considered a hallmark of the Rombauer style."
     ],
-    "file": "whites",
-    "_verify": "Rombauer's top Carneros Chardonnay is called Proprietor Selection, not Special Selection. Check the label and rename."
+    "file": "whites"
   },
   {
     "id": "417",
@@ -4925,7 +4922,7 @@
     "cat": "Other Whites",
     "type": "white",
     "producer": "Capolino Perlingieri",
-    "name": "Falanghina 'Preto,' Campania",
+    "name": "Falanghina 'Preta,' Campania",
     "region": "Campania, Italy",
     "vintage": "2022",
     "abv": "13%",
@@ -4955,8 +4952,7 @@
       "The name Falanghina may derive from the Latin word phalanga, meaning 'pole' — a reference to the stakes used to train the vines in the ancient Roman system.",
       "Campania has an extraordinary diversity of indigenous grape varieties — over 100 different native varieties have been identified in the region, more than almost any other comparably sized wine area in Italy."
     ],
-    "file": "whites",
-    "_verify": "Cuvée is spelled 'Preto' here but is believed to be 'Preta'. Check the label."
+    "file": "whites"
   },
   {
     "id": "724",
@@ -6485,8 +6481,8 @@
     "id": "7003",
     "cat": "Austrian Reds",
     "producer": "Krutzler",
-    "name": "Blaufränkisch 'Clemens,' Eisenberg DAC",
-    "region": "Eisenberg, Burgenland, Austria",
+    "name": "Blaufränkisch 'Clemens'",
+    "region": "Weinland, Austria",
     "vintage": "2016",
     "abv": "13.5%",
     "price": 220,
@@ -6507,21 +6503,18 @@
       "Tobacco",
       "Dark pepper"
     ],
-    "tableside": "One of the benchmark Blaufränkisch producers in Austria. The 'Clemens' is the flagship — named for a family member, from old vines, built for the long haul. If a table wants something serious and isn't afraid of structure, this is the bottle.",
+    "tableside": "A Blaufränkisch from the Krutzler family in Deutsch-Schützen, bottled under the name Clemens. Dark cherry, pepper and iron, with some bottle age on it. A structured red for a table that wants Austrian Blaufränkisch with grip.",
     "pairings": [
       "Braised beef short rib",
       "Wild boar",
       "Roast lamb",
       "Washed-rind cheeses"
     ],
-    "story": "The Krutzler family has been making Blaufränkisch in Eisenberg for three generations and is widely considered the reference producer for what this appellation can achieve. The Clemens comes from the estate's oldest vines on the steepest slopes — a site that produces concentrated, mineral-driven wine that needs years to open. At this price it's one of the best value-for-quality propositions for serious Blaufränkisch on the list.",
+    "story": "The front label reads Clemens, Blaufränkisch, 2016. The back label names the bottler as Krutzler in Deutsch-Schützen and classes the wine as Österreichischer Landwein from Weinland, so it is not an Eisenberg DAC bottling. Clemens Krutzler is the fifth generation of the family.",
     "trivia": [
-      "In blind tastings, Krutzler Blaufränkisch has been compared favorably to serious Barolo and Northern Rhône Syrah — a structural depth most casual drinkers don't expect from Austria.",
-      "Blaufränkisch is the same grape as Lemberger (Germany and Washington State) and Kékfrankos (Hungary) — all different names for a variety producing some of Central Europe's most age-worthy reds.",
-      "The Krutzler estate sits near an ancient Roman trade route through southern Burgenland — archaeological finds of Roman-era winemaking equipment have been made nearby."
+      "Blaufränkisch is the same grape as Lemberger (Germany and Washington State) and Kékfrankos (Hungary) — all different names for a variety producing some of Central Europe's most age-worthy reds."
     ],
-    "file": "reds",
-    "_verify": "Could not match a 2016 Krutzler 'Clemens' flagship. Clemens Krutzler is the fifth-generation son with his own entry-priced label; the estate flagship is Perwolff. Check the bottle and rewrite."
+    "file": "reds"
   },
   {
     "id": "7002",
@@ -11507,47 +11500,6 @@
     "file": "reds"
   },
   {
-    "id": "3039",
-    "cat": "French Reds",
-    "producer": "Château Meyney",
-    "name": "Cab Sauv/Merlot 'La Chapelle,' St-Estèphe",
-    "region": "Bordeaux, France",
-    "vintage": "2018",
-    "abv": "13.5%",
-    "price": 97,
-    "cert": "",
-    "btg": false,
-    "icons": [
-      "⚖️",
-      "🍒",
-      "🌿",
-      "🧂"
-    ],
-    "notes": [
-      "Dark cherry",
-      "Cedar",
-      "Tobacco",
-      "Light earth",
-      "Medium tannins",
-      "Elegant finish"
-    ],
-    "tableside": "La Chapelle is Meyney's second wine — lighter and more approachable than the grand vin, from younger vines and second-selection lots. The 2018 is drinking well now. A good entry point into Meyney's St-Estèphe style without the aging requirement of the grand vin.",
-    "pairings": [
-      "Beef",
-      "Duck",
-      "Lamb",
-      "Aged cheeses"
-    ],
-    "story": "Second wines in Bordeaux serve the same function as second labels in California — they offer access to an estate's terroir and philosophy at a lower price and earlier drinking window. La Chapelle draws its name from the historic chapel on the Meyney property, one of the oldest continuously operated winery buildings in St-Estèphe.",
-    "trivia": [
-      "Three vintages of Château Meyney on the list — La Chapelle 2018, grand vin 2022, and grand vin 2005 — make it the most extensively represented Bordeaux estate in the cellar. It's an unusual opportunity to understand a single producer across three very different expressions.",
-      "Second wines in Bordeaux originated as a way for estates to maintain quality standards for the grand vin by declassifying lots that didn't meet the bar. Over time, second wines have developed their own followings and market.",
-      "The chapel on the Meyney estate dates to the 17th century — the estate's full name, Prieuré de Saint-Estèphe, references the religious community that originally farmed the land."
-    ],
-    "file": "reds",
-    "_verify": "Meyney's second wine is Prieur de Meyney. No 'La Chapelle' could be found. Check the label and rename."
-  },
-  {
     "id": "3045",
     "cat": "French Reds",
     "producer": "Château Mondesir",
@@ -11981,8 +11933,7 @@
       "At $89, this is one of the most affordable Châteauneuf-du-Pape bottles available from a serious producer — reflecting the estate's size and limited international visibility rather than any compromise in quality.",
       "The 2022 vintage in Châteauneuf-du-Pape was one of the warmest on record. Early harvest dates preserved freshness in some estates; those who waited too long made overripe wines. Chambellan's timing was good."
     ],
-    "file": "reds",
-    "_verify": "Producer changed from 'Chabellan' to 'Chambellan'. Check the label."
+    "file": "reds"
   },
   {
     "id": "LF-DOMINUS",
@@ -12871,7 +12822,7 @@
     "type": "red",
     "file": "reds",
     "producer": "Hillinger",
-    "name": "'Small Hill' Merlot/Pinot Noir/St. Laurent, Leithaberg DAC, 2022",
+    "name": "'Small Hill' Merlot/Pinot Noir/St. Laurent, Burgenland, 2022",
     "region": "Burgenland, Austria",
     "vintage": "2022",
     "abv": "13.5%",
@@ -12904,8 +12855,7 @@
       "St. Laurent is closely related to Pinot Noir and shares its soft, cherry-led style.",
       "Lake Neusiedl, a large shallow steppe lake on the Hungarian border, moderates the climate of the Burgenland vineyards around it."
     ],
-    "bottle_price": 47,
-    "_verify": "Labelled Leithaberg DAC, but Leithaberg DAC reds must be Blaufränkisch-based and this is a Merlot blend. Check the label."
+    "bottle_price": 47
   },
   {
     "id": "627",
@@ -13185,47 +13135,6 @@
       "Niederösterreich is Austria's largest wine region by area and contains the Wachau, Kamptal, Kremstal, and Weinviertel."
     ],
     "file": "sparkling"
-  },
-  {
-    "id": "7017",
-    "cat": "Austrian Reds",
-    "type": "Red",
-    "producer": "Hillinger",
-    "name": "'Hillside' Syrah/Zweigelt/Merlot, Leithaberg DAC",
-    "region": "Burgenland, Austria",
-    "vintage": "2021",
-    "abv": 13.5,
-    "price": 62,
-    "cert": "",
-    "btg": false,
-    "icons": [
-      "⚖️",
-      "🍑",
-      "🌶️",
-      "🍒"
-    ],
-    "notes": [
-      "Black cherry",
-      "Pepper",
-      "Dark plum",
-      "Dried herbs",
-      "Cocoa"
-    ],
-    "tableside": "Hillinger's international blend: Syrah leads, with Zweigelt for acidity and Merlot for flesh. Medium bodied and peppery rather than heavy.",
-    "pairings": [
-      "Lamb",
-      "Duck",
-      "Grilled meats",
-      "Aged hard cheeses"
-    ],
-    "story": "Leo Hillinger is one of Burgenland's most visible producers, known as much for a striking modern winery as for the wines. Hillside is the international blend in the range, planted on the slopes of the Leithaberg where limestone and schist sit under the topsoil.",
-    "trivia": [
-      "Leithaberg DAC covers both red and white wines and requires them to reflect the limestone and schist soils of the Leitha mountains.",
-      "Syrah is a relative newcomer in Austria and only ripens reliably in the warmest Burgenland sites.",
-      "Zweigelt was bred in 1922 by Fritz Zweigelt, crossing Blaufränkisch with St. Laurent."
-    ],
-    "file": "reds",
-    "_verify": "Labelled Leithaberg DAC, but Leithaberg DAC reds must be Blaufränkisch-based and this is a Syrah blend. Check the label."
   },
   {
     "id": "969",
@@ -13698,15 +13607,14 @@
       "Light starters",
       "Strawberry desserts"
     ],
-    "story": "Secco is the Austrian term for lightly sparkling wines made by the tank method — CO2 is introduced after fermentation rather than through a secondary fermentation in bottle, producing a softer, more immediately approachable fizz than traditional method sparkling. Hillinger farms organically in Burgenland and this is their most casual, crowd-friendly bottle: a rosé fizz built entirely for pleasure. The Pinot Noir brings genuine red fruit rather than the neutral base you'd find in a lot of light sparkling rosés.",
+    "story": "Secco is the Austrian term for lightly sparkling wines made by the tank method, the same one used for Prosecco: the bubbles come from a second fermentation in a pressurised tank rather than in the bottle, producing a softer, more immediately approachable fizz than traditional method sparkling. Hillinger farms organically in Burgenland and this is their most casual, crowd-friendly bottle: a rosé fizz built entirely for pleasure. It is 100% Pinot Noir, which brings red fruit rather than the neutral base you'd find in a lot of light sparkling rosés.",
     "trivia": [
       "The tank method — also called the Charmat method — was developed by Eugène Charmat in France in 1907 and is the same process used for Prosecco. It preserves fresh, primary fruit flavors better than traditional method but produces softer, less persistent bubbles.",
       "Hillinger's organic certification means no synthetic pesticides, herbicides, or fertilizers — unusual for a producer at this price and volume level.",
       "Burgenland's warm Pannonian climate makes it one of Austria's most reliable regions for ripe, fruit-forward wines — the same warmth that produces great Blaufränkisch reds gives this rosé its generous strawberry character."
     ],
     "file": "sparkling",
-    "bottle_price": 60,
-    "_verify": "Story says CO2 is added after fermentation, but also says the wine is made like Prosecco (tank method). Settle which method this wine uses."
+    "bottle_price": 60
   },
   {
     "id": "BTG-001",
@@ -13754,7 +13662,7 @@
     "cat": "Champagne",
     "type": "Sparkling",
     "producer": "Laurent-Perrier",
-    "name": "Cuvée Brut, NV (375mL)",
+    "name": "'La Cuvée' Brut, NV",
     "region": "Champagne, France",
     "vintage": "NV",
     "abv": 12.0,
@@ -13774,7 +13682,7 @@
       "White flowers",
       "Crisp finish"
     ],
-    "tableside": "Laurent-Perrier's Brut NV in an individual 187ml split bottle — the perfect single-glass Champagne experience, or a beautiful way to start a meal for one. Same wine as a full bottle, just in a personal format.",
+    "tableside": "Laurent-Perrier's La Cuvée by the glass, poured from a full bottle with the sparkling Coravin so every glass is fresh. Citrus, green apple and brioche. It is also the first pairing on the tasting menu.",
     "pairings": [
       "Oysters",
       "Caviar",
@@ -13783,12 +13691,11 @@
     ],
     "story": "Laurent-Perrier is one of Champagne's great family-owned houses, headquartered in Tours-sur-Marne. Known for their elegant, Chardonnay-dominant house style, they are also the house behind Grand Siècle and the famous Laurent-Perrier Rosé — one of Champagne's most recognized bottles.",
     "trivia": [
-      "This is a split — a 187ml individual bottle, roughly one generous glass. It is priced as an individual serving rather than a full bottle.",
+      "We pour this by the glass with a sparkling Coravin, which keeps an open bottle under pressure so it does not go flat.",
       "Laurent-Perrier is one of the few remaining large Champagne houses still entirely family-owned — the Nonancourt family has controlled the estate since 1939.",
       "The house's Brut NV is among the most Chardonnay-dominant of the major Champagne house blends — typically around 50-60% Chardonnay — giving it the freshness and precision the style is known for."
     ],
-    "file": "sparkling",
-    "_verify": "Name says 375mL but the text says 187ml split. Check the bottle size."
+    "file": "sparkling"
   },
   {
     "id": "BTG-004",
@@ -13879,8 +13786,8 @@
     "producer": "Weingut Strauss",
     "name": "Sauvignon Blanc, Ried Gamlitzberg, Südsteiermark",
     "region": "Südsteiermark, Austria",
-    "vintage": "",
-    "abv": 13.0,
+    "vintage": "2025",
+    "abv": 13.5,
     "price": 15,
     "cert": "CS",
     "btg": true,
@@ -13910,8 +13817,7 @@
       "Südsteiermark became a DAC with the 2018 vintage, tying the region's name to its typical style."
     ],
     "file": "whites",
-    "bottle_price": 60,
-    "_verify": "Confirm vintage and ABV from the bottle."
+    "bottle_price": 60
   },
   {
     "id": "BTG-007",
@@ -13961,7 +13867,7 @@
     "producer": "Ontañon",
     "name": "Tempranillo/Garnacha, Crianza, Rioja, SP",
     "region": "Rioja, Spain",
-    "vintage": "2025",
+    "vintage": "2021",
     "abv": 13.5,
     "price": 16,
     "cert": "",
@@ -13993,8 +13899,7 @@
       "Ontañon's Gran Reserva appears elsewhere on the bottle list — having the Crianza as a BTG pour gives guests an opportunity to explore the same producer at different aging levels and price points."
     ],
     "file": "reds",
-    "bottle_price": 64,
-    "_verify": "Vintage is entered as 2025, which is impossible for a Crianza (two years of ageing). Check the bottle."
+    "bottle_price": 64
   },
   {
     "id": "BTG-013",
@@ -14125,8 +14030,8 @@
     "producer": "Château O'Brien",
     "name": "Viognier, Markham",
     "region": "Virginia",
-    "vintage": "",
-    "abv": "",
+    "vintage": "NV",
+    "abv": 13.5,
     "price": 13,
     "cert": "",
     "btg": true,
@@ -14155,8 +14060,7 @@
       "Viognier ripens to high sugar with naturally low acidity, which is why it reads round and perfumed rather than crisp."
     ],
     "file": "whites",
-    "bottle_price": 52,
-    "_verify": "Confirm vintage and ABV from the bottle."
+    "bottle_price": 52
   },
   {
     "id": "BTG-018",
@@ -14166,7 +14070,7 @@
     "name": "Super Tuscan, Toscana IGT",
     "region": "Tuscany, Italy",
     "vintage": "",
-    "abv": "",
+    "abv": 13.0,
     "price": 15,
     "cert": "",
     "btg": true,
@@ -14197,7 +14101,7 @@
     ],
     "file": "reds",
     "bottle_price": 60,
-    "_verify": "Confirm the exact label, blend, vintage and ABV. Tasting notes are typical of a Sangiovese-based Toscana IGT until checked."
+    "_verify": "Back label reads Toscana IGT Rosso, 13%, bottled by Vita S.C., Arezzo. The vintage stamp is hard to read in the photo. Confirm the vintage and the blend."
   },
   {
     "id": "BTG-019",
@@ -14206,8 +14110,8 @@
     "producer": "Two Mountain Winery",
     "name": "Cabernet Sauvignon, Yakima Valley",
     "region": "Yakima Valley, Washington",
-    "vintage": "",
-    "abv": "",
+    "vintage": "2024",
+    "abv": 13.9,
     "price": 16,
     "cert": "",
     "btg": true,
@@ -14237,8 +14141,7 @@
       "Washington's red wine country lies east of the Cascades in a rain shadow, so vineyards there depend on irrigation."
     ],
     "file": "reds",
-    "bottle_price": 64,
-    "_verify": "Confirm vintage and ABV from the bottle."
+    "bottle_price": 64
   },
   {
     "id": "2717",

@@ -1028,7 +1028,7 @@
     "wine_pairings_btg": [
       {
         "id": "BTG-002",
-        "name": "Laurent-Perrier Cuvée Brut, Champagne",
+        "name": "Laurent-Perrier La Cuvée Brut, Champagne",
         "note": "Champagne's acidity and bubbles cut through the caviar's fat and the fried brandade.",
         "price": 49,
         "file": "sparkling"
@@ -2576,15 +2576,7 @@
         "file": "reds"
       }
     ],
-    "wine_pairings_bottle": [
-      {
-        "id": "7017",
-        "name": "Hillinger 'Hillside' Syrah/Zweigelt/Merlot, Leithaberg DAC 2021",
-        "note": "Syrah's pepper meets the spice in the andouille, with enough body for braised beef.",
-        "price": 62,
-        "file": "reds"
-      }
-    ],
+    "wine_pairings_bottle": [],
     "file": "dinner"
   },
   {
