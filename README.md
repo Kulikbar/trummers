@@ -446,6 +446,7 @@ Found in the December 2026 review. Remove each line when it is fixed.
 ## Changelog
 
 **December 2026**
+- Whisky list matched to the printed menu: Stagg 26A, Cellar Aged 2025, Glenlivet 12, eight whiskies removed, thirteen added as short cards flagged `_verify` until checked against the bottle.
 - Bar content pass on `bar.json`: facts corrected across whisky, after dinner drinks, cocktails and beer, em dashes and banned words removed, stale references to retired cocktails dropped. Copper Fox Amaro y Arroyo removed (out of stock).
 - Food content pass on `food.json`: unconfirmed allergen statuses moved from `safe` to `check`, pairing notes and ingredient lists corrected, sourcing facts checked for Old Bay, Rohan duck, Riverence and lollipop kale.
 - Wine fact check applied to `wines.json`: facts, contradictions between entries, stale ages, garbled text and spellings. Nigl is no longer marked biodynamic, Ott Ried Stein is filed under Kamptal and Le Lion is Lalande-de-Pomerol. Unsettled entries carry `_verify` flags.
