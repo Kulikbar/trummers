@@ -392,45 +392,6 @@
     "why": "A rare commemorative release from Heaven Hill celebrating the distillery's 90th anniversary. Uses the same standard Heaven Hill mash bill but with exceptional barrel selection."
   },
   {
-    "id": "13",
-    "cat": "Bourbon",
-    "type": "bourbon",
-    "producer": "High West",
-    "name": "Cask Collection",
-    "detail": "Utah · 50% · Vermouth Cask Finish",
-    "abv": 50,
-    "price": 23,
-    "allocated": true,
-    "icons": [
-      "🌶️",
-      "🛢️",
-      "🍯"
-    ],
-    "notes": [
-      "Dried herbs",
-      "Caramel",
-      "Black pepper",
-      "Dried fruit",
-      "Light floral"
-    ],
-    "tableside": "High West finishes this in vermouth casks, which is unusual and interesting. You get the botanical, herbal notes of vermouth on top of a solid blended bourbon base. For a guest who loves cocktails, this is the neat version of a Manhattan.",
-    "pairings": [
-      "Charcuterie",
-      "Olive tapenade",
-      "Herb-roasted chicken",
-      "Manchego"
-    ],
-    "story": "High West Distillery in Park City, Utah was one of the first craft distilleries to make a name for itself through exceptional sourcing and blending rather than waiting decades to age its own stock. The Cask Collection series applies unusual finishing casks, including vermouth barrels, to already complex blended bourbons and ryes. The vermouth finish is inspired by the Manhattan cocktail, bringing the botanical, herbal character of the aperitif into the whiskey itself. It's a creative approach that respects both traditions.",
-    "trivia": [
-      "High West was the first distillery to legally operate in Utah since 1870, opening in 2006 in a converted livery stable in Park City.",
-      "Vermouth barrels retain botanicals and wine residue that impart herbal, floral notes distinctly different from wine or spirit cask finishes.",
-      "High West was acquired by Constellation Brands in 2016 but continues to operate with the same blending philosophy established by founder David Perkins."
-    ],
-    "file": "spirits",
-    "mash_bill": "Blend of MGP bourbons: 75% corn, 21% rye, 4% malted barley",
-    "why": "High West blends whiskeys the way a chef combines ingredients, this cask collection expression changes annually based on what the blenders find worth showcasing."
-  },
-  {
     "id": "14",
     "cat": "Bourbon",
     "type": "bourbon",
@@ -709,9 +670,9 @@
     "cat": "Bourbon",
     "type": "bourbon",
     "producer": "Maker's Mark",
-    "name": "Cellar Aged 2024",
-    "detail": "Kentucky · 59.65% · Blend of 12 & 13 Year",
-    "abv": 59.65,
+    "name": "Cellar Aged 2025",
+    "detail": "Kentucky · 56.45% · Blend of 11, 13 & 14 Year",
+    "abv": 56.45,
     "price": 50,
     "allocated": true,
     "icons": [
@@ -727,17 +688,17 @@
       "Rich oak",
       "Brown sugar"
     ],
-    "tableside": "The oldest Maker's Mark on the list, a blend of 12 and 13 year barrels, bottled at full strength. This is what happens when you give a wheated bourbon time to really develop. Soft sweetness has turned into something much more serious.",
+    "tableside": "The oldest Maker's Mark on the list, a blend of 11, 13 and 14 year barrels, bottled at full strength. This is what happens when you give a wheated bourbon time to really develop. Soft sweetness has turned into something much more serious.",
     "pairings": [
       "Crème brûlée",
       "Dark chocolate",
       "Aged manchego",
       "Walnut brittle"
     ],
-    "story": "Maker's Mark Cellar Aged 2024 represents the outer edge of what the distillery's wheated mashbill can become with extended aging. Blending barrels at 12 and 13 years, well beyond the typical Maker's aging cycle, produces a whiskey that retains the brand's signature soft sweetness while developing oak complexity and intensity that the standard expression never reaches. Released at full barrel strength without dilution, it's a limited annual release that gives longtime Maker's fans a reason to look at the brand with fresh eyes.",
+    "story": "Maker's Mark Cellar Aged 2025 represents the outer edge of what the distillery's wheated mashbill can become with extended aging. Blending barrels at 11, 13 and 14 years, well beyond the typical Maker's aging cycle, produces a whiskey that retains the brand's signature soft sweetness while developing oak complexity and intensity that the standard expression never reaches. Released at full barrel strength without dilution, it's a limited annual release that gives longtime Maker's fans a reason to look at the brand with fresh eyes.",
     "trivia": [
       "Wheat as a flavoring grain in bourbon produces softer, sweeter whiskey than rye, but it also develops differently with extended aging, becoming richer and more complex rather than spicier.",
-      "At nearly 60% ABV, Cellar Aged 2024 is among the highest proof expressions in the Maker's Mark portfolio, a significant departure from the brand's historically approachable positioning.",
+      "At over 56% ABV, Cellar Aged 2025 is among the highest proof expressions in the Maker's Mark portfolio, a significant departure from the brand's historically approachable positioning.",
       "The 'cellar aged' designation refers to the distillery's limestone cellar, where barrels age more slowly, allowing the distillery to build older stock without over-oaking."
     ],
     "file": "spirits",
@@ -941,45 +902,6 @@
     "file": "spirits",
     "mash_bill": "68% corn, 20% wheat, 12% malted barley (Heaven Hill wheated)",
     "why": "Two additional years in barrel beyond the 9 Year, increasing the oak influence and complexity. Old Fitzgerald bottled-in-bond releases are among the most anticipated annual wheated bourbon releases."
-  },
-  {
-    "id": "27",
-    "cat": "Bourbon",
-    "type": "bourbon",
-    "producer": "Old Forester",
-    "name": "1897",
-    "detail": "Kentucky · 50% · Bottled in Bond",
-    "abv": 50,
-    "price": 17,
-    "allocated": true,
-    "icons": [
-      "🍯",
-      "🌶️",
-      "🪵"
-    ],
-    "notes": [
-      "Caramel",
-      "Dark fruit",
-      "Rye spice",
-      "Toasted oak",
-      "Honey"
-    ],
-    "tableside": "Old Forester 1897 is Bottled-in-Bond at $17, one of the best value pours on the list. Named for the year the BIB standard was established, it's a deliberate tribute to the federal quality guarantee that defined American whiskey.",
-    "pairings": [
-      "Smoked meats",
-      "Sharp cheddar",
-      "Pecan desserts",
-      "Dark chocolate"
-    ],
-    "story": "Old Forester is America's oldest continuously produced bourbon, Brown-Forman has made it without interruption since 1870, including through Prohibition when they held one of the few licenses to produce medicinal whiskey. The 1897 expression is named for the year the Bottled-in-Bond Act was passed, and carries that designation as a point of pride: 100 proof, single distillery, single season, government bonded. At $17 it's an exceptional value for an authenticated, well-made Kentucky bourbon with deep historical roots.",
-    "trivia": [
-      "Old Forester was the first bourbon to be sold exclusively in sealed glass bottles, a practice George Garvin Brown began in 1870 to guarantee consistency and prevent adulteration.",
-      "Brown-Forman, which produces Old Forester, is one of the few remaining family-controlled companies in the Fortune 500, the Brown family has maintained control since the company's founding.",
-      "The Bottled-in-Bond Act of 1897, which the 1897 expression commemorates, was the first federal consumer protection law for food and drink in US history."
-    ],
-    "file": "spirits",
-    "mash_bill": "72% corn, 18% rye, 10% malted barley",
-    "why": "The 1897 commemorates the Bottled-in-Bond Act of 1897. It remains one of the best value bottled-in-bond bourbons available today."
   },
   {
     "id": "29",
@@ -1215,7 +1137,8 @@
     ],
     "file": "spirits",
     "mash_bill": "~76% corn, ~20% wheat, ~4% malted barley (BT wheated mash bill, undisclosed)",
-    "why": "Weller Antique 107 is bottled at 107 proof, higher than the other Weller expressions, which amplifies the sweetness of the wheated mash bill. Considered by many to be the best value in the Weller lineup."
+    "why": "Weller Antique 107 is bottled at 107 proof, higher than the other Weller expressions, which amplifies the sweetness of the wheated mash bill. Considered by many to be the best value in the Weller lineup.",
+    "_verify": "The printed menu lists this as 10 yr. Antique 107 normally carries no age statement, so the age was removed from the card. Check the bottle."
   },
   {
     "id": "36",
@@ -1980,7 +1903,7 @@
     "detail": "Kentucky · 65.5% · Barrel Proof",
     "abv": 65.5,
     "price": 45,
-    "allocated": true,
+    "allocated": false,
     "icons": [
       "🔥",
       "🍯",
@@ -2128,46 +2051,6 @@
     "file": "spirits",
     "mash_bill": "~87% corn, ~9% rye, ~4% malted barley (BT Mash Bill #2, undisclosed)",
     "why": "Named after the master distiller who created Blanton's Single Barrel. Elmer T. Lee is produced in extremely limited quantities from Buffalo Trace's Mash Bill 2, and is one of the most elusive bourbons on this list."
-  },
-  {
-    "id": "59",
-    "cat": "Single Barrel & Barrel Proof",
-    "type": "bourbon",
-    "producer": "Four Roses",
-    "name": "9 Year 9 Month",
-    "detail": "Kentucky · 59.4% · Single Barrel · Barrel Proof · VA Select",
-    "abv": 59.4,
-    "price": 33,
-    "allocated": true,
-    "icons": [
-      "🍯",
-      "🌶️",
-      "🔥",
-      "🍎"
-    ],
-    "notes": [
-      "Caramel",
-      "Rye spice",
-      "Tropical fruit",
-      "Toasted oak",
-      "Vanilla"
-    ],
-    "tableside": "Four Roses is unique in Kentucky bourbon, they use two mashbills and five yeast strains, creating ten distinct recipes they blend or bottle individually. This VA Select single barrel shows one specific recipe at full proof, chosen by Virginia buyers.",
-    "pairings": [
-      "Spiced chocolate",
-      "Tropical fruit",
-      "Aged cheddar",
-      "Smoked meats"
-    ],
-    "story": "Four Roses' production system is unlike any other Kentucky distillery: two mashbills (one high-rye, one low-rye) combined with five proprietary yeast strains produce ten distinct bourbon recipes, each identified by a letter code on the bottle. Single barrel expressions bottle one of these ten recipes from one specific barrel, making them the most transparent and traceable bourbons in Kentucky production. The VA Select 9 Year 9 Month was chosen by Virginia buyers from Four Roses' barrel proof inventory, a specific recipe, a specific barrel, a specific moment in time.",
-    "trivia": [
-      "Four Roses uses five yeast strains identified by the letters V, K, O, Q, and F, each produces distinctly different flavor compounds during fermentation, from floral and delicate to spicy and robust.",
-      "The two Four Roses mashbills are E (75% corn, 20% rye) and B (60% corn, 35% rye). Combined with five yeasts, these produce the ten recipes that define the distillery's output.",
-      "Four Roses was sold to Seagram's in the 1940s and its bourbon was redirected entirely to export markets for decades, American consumers couldn't buy Four Roses bourbon domestically until 2004."
-    ],
-    "file": "spirits",
-    "mash_bill": "60% corn, 35% rye, 5% malted barley (Four Roses B mash bill)",
-    "why": "Four Roses' OBSV recipe, their B mash bill (60% corn, 35% rye) with the V yeast strain, which adds floral and fruity notes. Selected at 9 years and 9 months old for an unusually specific age statement."
   },
   {
     "id": "60",
@@ -2335,7 +2218,7 @@
     "name": "Wood Finishing Series 2025",
     "detail": "Kentucky · 54.65% · Keeper's Release · Barrel Proof",
     "abv": 54.65,
-    "price": 20,
+    "price": 25,
     "allocated": true,
     "icons": [
       "🍯",
@@ -2490,9 +2373,9 @@
     "cat": "Single Barrel & Barrel Proof",
     "type": "bourbon",
     "producer": "Stagg",
-    "name": "Batch 25D",
-    "detail": "Kentucky · 63.2% · Barrel Proof",
-    "abv": 63.2,
+    "name": "Batch 26A",
+    "detail": "Kentucky · 64.65% · Barrel Proof",
+    "abv": 64.65,
     "price": 28,
     "allocated": true,
     "icons": [
@@ -2508,18 +2391,18 @@
       "Dried fruit",
       "Warm spice"
     ],
-    "tableside": "Stagg is the younger sibling of George T. Stagg, the most allocated bourbon in the Buffalo Trace Antique Collection. At 63.2% and $28, it's one of the most intense and best-value barrel proof bourbons on the list. This is not a casual pour.",
+    "tableside": "Stagg is the younger sibling of George T. Stagg, the most allocated bourbon in the Buffalo Trace Antique Collection. At 64.65% and $28, it's one of the most intense and best-value barrel proof bourbons on the list. This is not a casual pour.",
     "pairings": [
       "Dark chocolate 85%+",
       "Strong aged cheese",
       "Espresso",
       "Smoked meats"
     ],
-    "story": "Stagg (formerly known as Stagg Jr.) is named after George T. Stagg, the 19th century distillery owner whose name graces the most sought-after release in the Buffalo Trace Antique Collection. Where the original George T. Stagg is released once a year and nearly impossible to find, Stagg is released in numbered batches throughout the year, making it a more accessible entry point into the ultra-high-proof Buffalo Trace experience. Batch 25D designates the specific production batch, each batch varies slightly in proof and character based on the barrels selected.",
+    "story": "Stagg (formerly known as Stagg Jr.) is named after George T. Stagg, the 19th century distillery owner whose name graces the most sought-after release in the Buffalo Trace Antique Collection. Where the original George T. Stagg is released once a year and nearly impossible to find, Stagg is released in numbered batches throughout the year, making it a more accessible entry point into the ultra-high-proof Buffalo Trace experience. Batch 26A designates the specific production batch, each batch varies slightly in proof and character based on the barrels selected.",
     "trivia": [
       "George T. Stagg was a whiskey entrepreneur and distillery owner in the late 1800s who transformed what is now Buffalo Trace Distillery into one of the largest operations in Kentucky.",
-      "Stagg batch numbers follow a system where the first two digits indicate the year and the letter indicates the sequential batch within that year, 25D means the fourth batch released in 2025.",
-      "At over 63% ABV, Stagg is one of the highest-proof bourbons commercially available in the United States, only a handful of annual releases from Buffalo Trace reach higher proof levels."
+      "Stagg batch numbers follow a system where the first two digits indicate the year and the letter indicates the sequential batch within that year, 26A means the first batch released in 2026.",
+      "At over 64% ABV, Stagg is one of the highest-proof bourbons commercially available in the United States, only a handful of annual releases from Buffalo Trace reach higher proof levels."
     ],
     "file": "spirits",
     "mash_bill": "~75% corn, ~13% rye, ~12% malted barley (BT Mash Bill #1, undisclosed)",
@@ -3037,43 +2920,6 @@
     "why": "Parker's Heritage is Heaven Hill's annual limited collector's series. The 17th edition is a 10-year rye bottled at cask strength."
   },
   {
-    "id": "84",
-    "cat": "Rye",
-    "type": "rye",
-    "producer": "Rittenhouse",
-    "name": "",
-    "detail": "Kentucky · 50% · Bottled in Bond · VA Select",
-    "abv": 50,
-    "price": 11,
-    "allocated": true,
-    "icons": [
-      "🌶️",
-      "🪵"
-    ],
-    "notes": [
-      "Classic rye spice",
-      "Dry grain",
-      "Light oak",
-      "Vanilla",
-      "Pepper"
-    ],
-    "tableside": "Rittenhouse is the bartender's rye, 100 proof, Bottled in Bond, and the foundation of countless great Manhattans and Old Fashioneds. At $11 it's the best value pour on the rye list and a benchmark for the Pennsylvania rye style.",
-    "pairings": [
-      "Charcuterie",
-      "Sharp cheddar",
-      "Rye bread",
-      "Spiced nuts"
-    ],
-    "story": "Rittenhouse Rye is named after Rittenhouse Square in Philadelphia, a nod to the Pennsylvania rye tradition that dominated American whiskey before Prohibition. Now produced by Heaven Hill in Kentucky using a traditional rye mashbill, it has become the benchmark rye for the cocktail industry, bartenders from New York to Los Angeles reach for Rittenhouse when building a Manhattan or a Vieux Carré. At 100 proof and $11 a glass, it's the rare whiskey that is simultaneously a critical darling and a genuine value pour. The VA Select designation means Virginia buyers curated this specific barrel.",
-    "trivia": [
-      "Pennsylvania rye whiskey was America's most prestigious whiskey style before Prohibition, the Monongahela rye tradition produced dry, spicy expressions that defined the category for generations.",
-      "Rittenhouse Square in Philadelphia, for which the whiskey is named, was laid out by William Penn in 1682 as one of five original squares in the city's founding plan."
-    ],
-    "file": "spirits",
-    "mash_bill": "51% rye, 37% corn, 12% malted barley",
-    "why": "The benchmark American rye whiskey. Rittenhouse Bottled in Bond is 100 proof, at least 4 years old, and uses Heaven Hill's 51% rye mash bill. The standard against which cocktail ryes are measured."
-  },
-  {
     "id": "85",
     "cat": "Rye",
     "type": "rye",
@@ -3112,46 +2958,6 @@
     "file": "spirits",
     "mash_bill": "~55% rye, ~41% corn, ~4% malted barley (BT rye mash bill, undisclosed)",
     "why": "Part of Buffalo Trace's annual Antique Collection, one of the most sought-after rye releases in the world. Uncut, unfiltered, and released once a year in very limited quantities."
-  },
-  {
-    "id": "86",
-    "cat": "Rye",
-    "type": "rye",
-    "producer": "Wild Turkey",
-    "name": "Rare Breed",
-    "detail": "Kentucky · 56.1% · Barrel Proof",
-    "abv": 56.1,
-    "price": 20,
-    "allocated": true,
-    "icons": [
-      "🌶️",
-      "🔥",
-      "🪵",
-      "🍯"
-    ],
-    "notes": [
-      "Bold rye spice",
-      "Caramel",
-      "Toasted oak",
-      "Black pepper",
-      "Vanilla"
-    ],
-    "tableside": "Wild Turkey Rare Breed Rye at barrel proof, $20 for a full proof Kentucky rye from one of Kentucky's established distilleries. Wild Turkey's characteristic boldness applied to rye produces something assertive and impressive for the price.",
-    "pairings": [
-      "Smoked meats",
-      "Sharp aged cheddar",
-      "Spiced chocolate",
-      "Charcuterie"
-    ],
-    "story": "Wild Turkey Rare Breed Rye extends the barrel proof philosophy of the bourbon Rare Breed into the rye category, a blended barrel proof expression bottled without dilution to show Wild Turkey's rye distillate at full strength. The distillery's characteristic approach, bold fermentation, high char barrels, Kentucky climate exposure, produces rye with more backbone and tannic structure than most producers achieve. At $20 for barrel proof rye from a distillery with this heritage, it represents exceptional value in a category where serious proof typically commands serious prices.",
-    "trivia": [
-      "Wild Turkey Rare Breed Rye was introduced relatively recently compared to the bourbon version, reflecting the brand's recognition that their bold house style translates powerfully to the rye category.",
-      "Wild Turkey's rye mashbill uses a higher percentage of rye than their bourbon, the exact recipe is proprietary, but the resulting spice character is noticeably more intense than the bourbon's rye contribution.",
-      "Eddie Russell, who oversees Wild Turkey's production alongside his father Jimmy, has been particularly involved in developing the distillery's rye program as the category has grown."
-    ],
-    "file": "spirits",
-    "mash_bill": "51% rye, 37% corn, 12% malted barley",
-    "why": "Wild Turkey's cask strength rye, released in limited batches throughout the year. Uses the same 51% rye mash bill as standard Wild Turkey Rye but at natural barrel proof."
   },
   {
     "id": "87",
@@ -3271,45 +3077,6 @@
     "file": "spirits",
     "mash_bill": "Undisclosed, distilled at Willett, pot still single barrel rye",
     "why": "Distilled at the Willett Distillery using a pot still, rare for American rye whiskey. Single barrel, bottled at natural cask strength, with each barrel producing a different whiskey."
-  },
-  {
-    "id": "90",
-    "cat": "Rye",
-    "type": "rye",
-    "producer": "Woodford Reserve",
-    "name": "",
-    "detail": "Kentucky · 54.2% · Single Barrel · VA Select",
-    "abv": 54.2,
-    "price": 15,
-    "allocated": true,
-    "icons": [
-      "🌶️",
-      "🪵",
-      "🍯"
-    ],
-    "notes": [
-      "Rye spice",
-      "Caramel",
-      "Toasted oak",
-      "Vanilla",
-      "Dried grain"
-    ],
-    "tableside": "Woodford Reserve Rye VA Select, Virginia buyers picked this single barrel from Brown-Forman's rye program. At 54.2% it shows the full character of Woodford's triple-distilled rye distillate. Great value for a named distillery single barrel at $15.",
-    "pairings": [
-      "Smoked meats",
-      "Mild cheeses",
-      "Spiced chocolate",
-      "Charcuterie"
-    ],
-    "story": "Woodford Reserve Rye applies the distillery's triple distillation process, unusual in American whiskey, to rye grain, producing a cleaner and more refined rye distillate than column still alternatives. The historic Labrot and Graham Distillery in Versailles, Kentucky uses copper pot stills alongside a column still, a combination that produces the smooth, rounded character Woodford is known for across all its expressions. The Virginia ABC single barrel select program adds a layer of curation, with state buyers tasting through available barrels and choosing this specific one for Virginia distribution.",
-    "trivia": [
-      "Woodford Reserve uses copper pot stills for triple distillation, a method borrowed from Scottish single malt production that removes more congeners and produces a lighter, more refined distillate.",
-      "Woodford's triple distillation approach applied to rye grain creates a noticeably different flavor profile than column-still ryes, with more delicate grain character and less aggressive spice.",
-      "Virginia ABC select barrel programs have expanded significantly in recent years, with state buyers now visiting dozens of distilleries annually to curate exclusive single barrels across bourbon, rye, and other categories."
-    ],
-    "file": "spirits",
-    "mash_bill": "53% rye, 33% corn, 14% malted barley",
-    "why": "Woodford Reserve's rye is distilled at the historic Woodford Reserve Distillery using pot stills alongside column stills. One of the only ryes made with this combination of equipment."
   },
   {
     "id": "91",
@@ -3669,10 +3436,10 @@
     "cat": "Single Malt Scotch",
     "type": "scotch",
     "producer": "Glenlivet",
-    "name": "10 Year",
+    "name": "12 Year",
     "detail": "Speyside · 40% · Single Malt Scotch",
     "abv": 40,
-    "price": 14,
+    "price": 17,
     "allocated": false,
     "icons": [
       "🌸",
@@ -3686,14 +3453,14 @@
       "Light vanilla",
       "Soft grain"
     ],
-    "tableside": "The Glenlivet 10 Year is the most approachable and affordable Scotch on the list, floral, light, and easy to recommend to anyone new to the category. Glenlivet essentially invented the legal Scotch industry and this is the entry point to that legacy.",
+    "tableside": "The Glenlivet 12 Year is one of the most approachable Scotches on the list, floral, light, and easy to recommend to anyone new to the category. Glenlivet essentially invented the legal Scotch industry and this is the entry point to that legacy.",
     "pairings": [
       "Fresh apple",
       "Mild cheeses",
       "Light pastries",
       "Honey"
     ],
-    "story": "The Glenlivet has a unique place in Scotch whisky history: in 1824, George Smith became the first distiller in the Scottish Highlands to obtain a legal license under the Excise Act of 1823, which regularized the previously illicit trade. His whiskey became so popular and widely imitated that competitors began calling their products 'Glenlivet', leading to a legal battle that eventually gave George Smith's distillery the exclusive right to call itself 'The Glenlivet.' The 10 Year expression is the most accessible entry point to this historic name, with the light floral character typical of upper Speyside.",
+    "story": "The Glenlivet has a unique place in Scotch whisky history: in 1824, George Smith became the first distiller in the Scottish Highlands to obtain a legal license under the Excise Act of 1823, which regularized the previously illicit trade. His whiskey became so popular and widely imitated that competitors began calling their products 'Glenlivet', leading to a legal battle that eventually gave George Smith's distillery the exclusive right to call itself 'The Glenlivet.' The 12 Year expression is the most accessible entry point to this historic name, with the light floral character typical of upper Speyside.",
     "trivia": [
       "The Glenlivet was the first licensed distillery in the Scottish Highlands following the Excise Act of 1823, before this, Highland distilling was largely illegal and the industry operated in hiding.",
       "The legal battle over the name 'Glenlivet' resulted in a court ruling that only George Smith's distillery could use 'The Glenlivet', other Speyside producers who had been using the name had to add a hyphenated prefix.",
@@ -3701,7 +3468,7 @@
     ],
     "file": "spirits",
     "mash_bill": "100% malted barley (unpeated, distilled at Glenlivet, Speyside)",
-    "why": "Glenlivet 10 Year is one of the youngest expressions from one of Scotland's most historic distilleries, the first legally licensed distillery in the Scottish Highlands, established in 1824."
+    "why": "Glenlivet 12 Year is the core expression from one of Scotland's most historic distilleries, the first legally licensed distillery in the Scottish Highlands, established in 1824."
   },
   {
     "id": "103",
@@ -3906,8 +3673,8 @@
     "type": "other",
     "producer": "George Dickel",
     "name": "15 Year",
-    "detail": "Tennessee · 50.4% · Single Barrel",
-    "abv": 50.4,
+    "detail": "Tennessee · 50.6% · Single Barrel",
+    "abv": 50.6,
     "price": 22,
     "allocated": true,
     "icons": [
@@ -3922,7 +3689,7 @@
       "Vanilla",
       "Warm spice"
     ],
-    "tableside": "Fifteen years of Tennessee aging in a single barrel at 50.4%, this is George Dickel showing what patience produces. More oak and depth than the 12 Year, and the single barrel designation means every bottle reflects one specific cask. Still underpriced relative to comparable Kentucky bourbon.",
+    "tableside": "Fifteen years of Tennessee aging in a single barrel at 50.6%, this is George Dickel showing what patience produces. More oak and depth than the 12 Year, and the single barrel designation means every bottle reflects one specific cask. Still underpriced relative to comparable Kentucky bourbon.",
     "pairings": [
       "Dark chocolate",
       "Smoked brisket",
@@ -4182,7 +3949,7 @@
     "detail": "Tennessee · 64.05% · Single Barrel · Barrel Proof",
     "abv": 64.05,
     "price": 23,
-    "allocated": true,
+    "allocated": false,
     "icons": [
       "🍯",
       "🔥",
@@ -4288,44 +4055,6 @@
     "file": "spirits",
     "mash_bill": "Undisclosed American whiskey, not classified as bourbon or rye",
     "why": "Michter's Unblended American Whiskey is aged in barrels that previously held whiskey rather than in new charred oak, so it cannot be called bourbon. Unblended means no grain neutral spirit is added."
-  },
-  {
-    "id": "118",
-    "cat": "Other",
-    "type": "other",
-    "producer": "Murlarkey",
-    "name": "Smokehouse",
-    "detail": "Virginia · 45% · Pork Belly Smoked Staves",
-    "abv": 45,
-    "price": 17,
-    "allocated": false,
-    "icons": [
-      "🏔️",
-      "🍯",
-      "🪵"
-    ],
-    "notes": [
-      "Smoke",
-      "Caramel",
-      "Savory grain",
-      "Vanilla",
-      "Toasted wood"
-    ],
-    "tableside": "Murlarkey Smokehouse finishes in staves smoked with pork belly, yes, actually. It's a Virginia distillery doing something no one else is doing. The smoke is real, the savory quality is subtle but present, and it's a great conversation piece at $17.",
-    "pairings": [
-      "BBQ meats",
-      "Smoked cheddar",
-      "Dark chocolate",
-      "Charcuterie"
-    ],
-    "story": "Murlarkey Distillery in Bristow, Virginia produces Smokehouse using a finishing technique that is entirely unique in American whiskey, oak staves that have been infused with pork belly smoke are placed in the aging barrel, imparting a subtle savory, smoky character alongside the traditional wood influence. The result is a whiskey that sits at the intersection of Virginia's barbecue culture and its emerging craft spirits scene. It is unquestionably a novelty, but a novelty executed with genuine craft and a flavor profile that is more interesting and subtle than it sounds on paper.",
-    "trivia": [
-      "Murlarkey Distillery is located in Prince William County, Virginia, part of the growing Virginia craft spirits corridor that has developed around the state's permissive distilling regulations.",
-      "The pork belly smoke infusion technique used for Smokehouse is proprietary to Murlarkey, no other commercial distillery has used animal fat-smoked wood as a finishing element in American whiskey."
-    ],
-    "file": "spirits",
-    "mash_bill": "Undisclosed, American whiskey with smoked elements",
-    "why": "Murlarkey is a Virginia distillery. Smokehouse is finished with oak staves smoked with pork belly, which gives a different smoke from Scottish peated whisky."
   },
   {
     "id": "119",
@@ -7219,7 +6948,8 @@
       "Canadian producers usually distil each grain separately and blend afterwards, where American distillers ferment a mixed mash.",
       "The Pendleton Round-Up has run every September since 1910 and is one of the oldest rodeos in the United States."
     ],
-    "file": "spirits"
+    "file": "spirits",
+    "_verify": "The printed menu lists this at 45%. The record says 40%. Check the bottle."
   },
   {
     "id": "203",
@@ -7269,7 +6999,7 @@
     "detail": "50.5% · 8 Year",
     "abv": 50.5,
     "price": 15,
-    "allocated": false,
+    "allocated": true,
     "mash_bill": "75 percent corn, 13 percent rye, 12 percent malted barley.",
     "why": "The benchmark high-proof workhorse bourbon. 101 proof, aged around 8 years, and priced at $15, which makes it the most reliable cocktail-strength pour on the list.",
     "icons": [
@@ -7309,7 +7039,7 @@
     "detail": "56.65% · Wood Finishing Series",
     "abv": 56.65,
     "price": 23,
-    "allocated": false,
+    "allocated": true,
     "mash_bill": "70 percent corn, 16 percent red winter wheat, 14 percent malted barley. Wheated rather than rye.",
     "why": "The third of five releases in the second volume of the Wood Finishing Series, which began in 2019. This one honors the distillery's operations teams and is finished with ten toasted new white oak staves added to fully mature cask strength bourbon.",
     "icons": [
@@ -7388,7 +7118,7 @@
     "detail": "56.7% · Single Barrel · Barrel Proof · VA Select",
     "abv": 56.7,
     "price": 33,
-    "allocated": false,
+    "allocated": true,
     "mash_bill": "OBSK is one of Four Roses' ten recipes. B is the high-rye mash of 60 percent corn, 35 percent rye, 5 percent malted barley. K is the yeast strain, which contributes spice.",
     "why": "A Virginia ABC select barrel, meaning the state picked this specific cask. OBSK is the high-rye, spice-forward end of the Four Roses range.",
     "icons": [
@@ -7468,7 +7198,7 @@
     "detail": "56.9% · Single Barrel · Barrel Proof · VA Select",
     "abv": 56.9,
     "price": 20,
-    "allocated": false,
+    "allocated": true,
     "mash_bill": "65 percent corn, 30 percent rye, 5 percent malted barley. High rye, and bottled in bond standards are the house norm.",
     "why": "New Riff bottles without chill filtration at full barrel proof, and this is a Virginia ABC select cask. High rye content makes it noticeably spicier than most bourbon at this price.",
     "icons": [
@@ -7573,45 +7303,6 @@
       "Hood River Distillers received the first distiller's permit the State of Oregon ever issued, in 1934, and started out making fruit brandy.",
       "Only a portion of the blend goes into brandy barrels, and the percentage has never been disclosed.",
       "Because the spirit is distilled in Canada and finished in the United States, it can legally be called neither a bourbon nor a straight Canadian whisky."
-    ],
-    "file": "spirits"
-  },
-  {
-    "id": "212",
-    "cat": "Other",
-    "type": "other",
-    "producer": "Star Hill Farm",
-    "name": "(Maker's Mark)",
-    "detail": "58.2% · Wheat whiskey",
-    "abv": 58.2,
-    "price": 33,
-    "allocated": false,
-    "mash_bill": "Two mash bills blended: one entirely malted wheat, one 70 percent wheat and 30 percent malted barley. The final 2026 blend is 27 percent wheat, 62 percent malted wheat, and 11 percent malted barley. No corn at all.",
-    "why": "A wheat whiskey rather than a wheated bourbon, meaning there is no corn in it at all. The 2026 release blends seven and eight year whiskies at cask strength and adds hard red and hard white wheat alongside the soft red winter wheat used in the bourbon.",
-    "icons": [
-      "🔥",
-      "🍞",
-      "🍯"
-    ],
-    "notes": [
-      "Fresh bread",
-      "Honey",
-      "Soft spice",
-      "Vanilla",
-      "Golden raisin"
-    ],
-    "tableside": "Not a bourbon. Wheat is the main grain here rather than corn, so it reads softer and more bread-like than anything else on the list. This is Maker's Mark releasing under their farm name for the first time in seventy years.",
-    "pairings": [
-      "Roast chicken",
-      "Fresh bread and butter",
-      "Honeycomb",
-      "Mild cheeses"
-    ],
-    "story": "Star Hill Farm is the 1,100 acre property the Maker's Mark distillery sits on in Loretto, Kentucky, and giving the whisky the farm's name rather than the brand's is deliberate. This is the distillery's first new mash bill and first wheat whisky in roughly seventy years, released annually with the grain make-up shifting each time. It was the first product to carry Estate Whiskey Alliance certification, an initiative involving the University of Kentucky that requires production on site and at least two thirds of the grain grown on distillery controlled land. Maker's has farmed the surrounding land regeneratively for years, and this is the bottling that puts that work in the glass rather than in the marketing.",
-    "trivia": [
-      "A wheated bourbon still has corn as its dominant grain. A wheat whiskey has no corn requirement, and this one contains none.",
-      "Estate Whiskey certification, an initiative involving the University of Kentucky, requires production on site and at least two thirds of grain grown on distillery-controlled land.",
-      "The bottle does not carry the red wax seal. Maker's has said the wax is reserved for its bourbon only."
     ],
     "file": "spirits"
   },
