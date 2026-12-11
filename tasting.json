@@ -1,417 +1,416 @@
 {
- "theme": "Game",
- "date": "November 2026",
+ "theme": "The Holidays From All Around",
+ "date": "December 2026",
  "price": 95,
  "pairing_price": 62,
- "intro": "A five course menu built around game: wild boar, elk and duck. Each course is named for how it is cooked, raw, braised, seared and baked, and the menu runs from a one bite boar chop to a dessert made with duck fat. Japanese technique turns up early, with a yakitori glaze, furikake and a tataki, before the menu moves to Italy and the American South.",
+ "intro": "A holiday menu that borrows from several kitchens: a Vietnamese dressing on raw scallop, a latke with smoked whitefish and caviar, duck with Japanese soba and dashi, lamb with a French bordelaise, and a Southern sweet potato and pecan dessert. An amuse and four courses, with four pairings.",
  "courses": [
   {
    "id": "t1",
    "course": 1,
    "section": "amuse",
-   "name": "Wild Boar Chop",
-   "description": "Yakitori BBQ glaze, cornbread furikake",
-   "tableside": "A one bite wild boar chop to open the menu. It's lacquered with a yakitori style barbecue glaze, sweet and salty from soy and mirin, and finished with a furikake made from cornbread. Japanese seasoning on a Southern base, which sets up the rest of the menu.",
+   "name": "Scallop Crudo",
+   "description": "Satsuma, pickled red onion, nuoc cham, cilantro",
+   "tableside": "Raw scallop, sliced and dressed with satsuma, pickled red onion and cilantro. The dressing is nuoc cham, a Vietnamese sauce of fish sauce, lime and sugar, so it is salty, sour and sweet at once.",
    "ingredients": [
-    "Wild boar chop",
-    "Yakitori BBQ glaze",
-    "Cornbread furikake"
+    "Scallop",
+    "Satsuma",
+    "Pickled red onion",
+    "Nuoc cham",
+    "Cilantro"
    ],
    "allergens": {
     "shellfish": {
-     "status": "check",
-     "note": "No shellfish expected. Some furikake blends include dried shrimp. Confirm."
+     "status": "contains",
+     "note": "Scallop is the dish."
     },
     "dairy": {
      "status": "check",
-     "note": "Cornbread is usually made with butter or buttermilk. Confirm."
+     "note": "None listed on the menu. Not confirmed with the kitchen."
     },
     "nuts": {
-     "status": "safe",
-     "note": "No tree nuts expected."
+     "status": "check",
+     "note": "None listed on the menu. Not confirmed with the kitchen."
     },
     "peanuts": {
-     "status": "safe",
-     "note": "No peanuts."
+     "status": "check",
+     "note": "None listed on the menu. Not confirmed with the kitchen."
     },
     "gluten": {
-     "status": "contains",
-     "note": "Yakitori glaze is soy sauce based, and cornbread usually contains wheat flour."
+     "status": "check",
+     "note": "None listed on the menu. Not confirmed with the kitchen."
     },
     "eggs": {
      "status": "check",
-     "note": "Cornbread usually contains egg. Confirm."
+     "note": "None listed on the menu. Not confirmed with the kitchen."
     },
     "soy": {
-     "status": "contains",
-     "note": "Soy sauce in the glaze."
+     "status": "check",
+     "note": "None listed on the menu. Not confirmed with the kitchen."
     },
     "vegetarian": {
      "status": "no",
-     "note": "Contains wild boar."
+     "note": "Contains scallop and fish sauce."
     },
     "vegan": {
      "status": "no",
-     "note": "Contains wild boar."
+     "note": "Contains scallop and fish sauce."
     }
    },
    "key_terms": [
     {
-     "term": "Yakitori",
-     "definition": "Japanese skewered chicken grilled over charcoal. The glaze, called tare, is a reduction of soy sauce, mirin, sake and sugar, brushed on repeatedly so it builds into a lacquer."
+     "term": "Crudo",
+     "definition": "Italian for raw. Raw fish or shellfish, sliced and dressed with oil, citrus or another sauce."
     },
     {
-     "term": "Furikake",
-     "definition": "A dry Japanese seasoning sprinkled over rice, usually built on toasted sesame, nori, salt and sugar, and often dried bonito. Here the base is crumbled cornbread."
+     "term": "Satsuma",
+     "definition": "A small, seedless, easy peeling mandarin orange. Sweet and low in acid."
     },
     {
-     "term": "Wild Boar",
-     "definition": "The wild ancestor of the domestic pig. Leaner and darker than pork, with a deeper, slightly nutty flavour because the animals forage and move far more."
+     "term": "Nuoc Cham",
+     "definition": "A Vietnamese dipping sauce built on fish sauce, lime juice, sugar and water, usually with garlic and chili."
     }
    ],
    "sourcing": [],
-   "chef_notes": "One bite. Introduce the game theme as it lands. Allergens the grid does not track: furikake is typically sesame based and often contains bonito, so ask the kitchen for a guest with a sesame or fish allergy.",
-   "pairing": null
+   "chef_notes": "Raw course, so give the raw shellfish advisory when a guest asks. Nuoc cham is made with fish sauce, which matters for a fish allergy even though the grid does not track fish.",
+   "pairing": null,
+   "_verify": "Allergens are from the printed menu only. Confirm every check status with the kitchen."
   },
   {
    "id": "t2",
    "course": 2,
-   "section": "raw",
-   "name": "Elk Tataki",
-   "description": "Smoked ponzu, soy pearls, sriracha aioli, scallion",
-   "tableside": "Elk seared for a few seconds on the outside and left raw through the middle, then sliced thin. It sits in a smoked ponzu, a citrus soy sauce, with little pearls of soy, a sriracha aioli and scallion. Elk is lean and clean tasting, closer to beef than to venison.",
+   "section": "first",
+   "name": "Duck Fat Latke",
+   "description": "Smoked whitefish salad, red wine apple jam, N25 Kaluga reserve caviar, dill crema",
+   "tableside": "A potato latke fried in duck fat, topped with smoked whitefish salad, a red wine apple jam, dill crema and N25 Kaluga caviar. It plays on the two things people put on latkes, apple and sour cream, with smoked fish and caviar on top.",
    "ingredients": [
-    "Elk",
-    "Smoked ponzu",
-    "Soy pearls",
-    "Sriracha aioli",
-    "Scallion"
+    "Potato latke",
+    "Duck fat",
+    "Smoked whitefish salad",
+    "Red wine apple jam",
+    "N25 Kaluga reserve caviar",
+    "Dill crema"
    ],
    "allergens": {
     "shellfish": {
-     "status": "safe",
-     "note": "No shellfish."
+     "status": "check",
+     "note": "No shellfish listed. Confirm whether the fryer is shared."
     },
     "dairy": {
-     "status": "safe",
-     "note": "No dairy expected."
+     "status": "contains",
+     "note": "Dill crema."
     },
     "nuts": {
-     "status": "safe",
-     "note": "No tree nuts."
+     "status": "check",
+     "note": "None listed on the menu. Not confirmed with the kitchen."
     },
     "peanuts": {
-     "status": "safe",
-     "note": "No peanuts."
+     "status": "check",
+     "note": "None listed on the menu. Not confirmed with the kitchen."
     },
     "gluten": {
-     "status": "contains",
-     "note": "Ponzu and soy pearls are soy sauce based, which contains wheat unless made with tamari."
+     "status": "check",
+     "note": "Latkes are usually bound with flour or matzo meal, and it is fried. Confirm."
     },
     "eggs": {
-     "status": "contains",
-     "note": "Aioli is egg yolk based. Ask whether it can come off."
+     "status": "check",
+     "note": "Latkes are usually bound with egg, and whitefish salad is usually made with mayonnaise. Confirm."
     },
     "soy": {
-     "status": "contains",
-     "note": "Ponzu and soy pearls."
+     "status": "check",
+     "note": "None listed on the menu. Not confirmed with the kitchen."
     },
     "vegetarian": {
      "status": "no",
-     "note": "Contains elk."
+     "note": "Duck fat, whitefish and caviar."
     },
     "vegan": {
      "status": "no",
-     "note": "Contains elk and egg."
+     "note": "Duck fat, whitefish, caviar and dairy."
     }
    },
    "key_terms": [
     {
-     "term": "Tataki",
-     "definition": "A Japanese technique: meat or fish seared very briefly over high heat, chilled, then sliced thin so the outside is cooked and the inside raw. The word means pounded or hit."
+     "term": "Latke",
+     "definition": "A fried pancake of grated potato, traditional at Hanukkah. Usually served with applesauce or sour cream."
     },
     {
-     "term": "Ponzu",
-     "definition": "A Japanese sauce of citrus juice, soy sauce, mirin and rice vinegar, traditionally steeped with kombu and bonito flakes. The name comes from the Dutch pons, meaning punch."
+     "term": "Smoked Whitefish Salad",
+     "definition": "Flaked smoked whitefish bound with a creamy dressing. A staple of Jewish delicatessens."
     },
     {
-     "term": "Soy Pearls",
-     "definition": "Soy sauce set into small beads, usually with a seaweed derived gelling agent, so they burst on the tongue. The same idea as caviar, with soy in place of roe."
+     "term": "Kaluga",
+     "definition": "A very large sturgeon from the Amur River basin. Its eggs are large and buttery rather than briny."
     },
     {
-     "term": "Elk",
-     "definition": "A large North American deer. The meat is very lean and mild, with less of the iron edge people expect from venison, which is why it works served raw."
+     "term": "Crema",
+     "definition": "A cultured cream, thinner and less sour than sour cream. Here it is flavoured with dill."
     }
    ],
    "sourcing": [],
-   "chef_notes": "Raw course, so give the undercooked meat advisory when a guest asks. Traditional ponzu contains bonito, which matters for a fish allergy even though the grid does not track fish. Confirm with the kitchen.",
+   "chef_notes": "Two fish on the plate, whitefish and caviar, so it is out for any fish allergy. The red wine in the jam is cooked, but name it for a guest avoiding alcohol.",
    "pairing": {
-    "wine_id": "102",
-    "name": "Cabernet Sauvignon Rosé Sekt Reserve",
-    "producer": "Steininger",
-    "grapes": "Cabernet Sauvignon",
-    "region": "Niederösterreich, Austria",
-    "vintage": "2024",
-    "bin": "102",
+    "wine_id": "BTG-002",
+    "name": "'La Cuvée' Brut",
+    "producer": "Laurent-Perrier",
+    "grapes": "Chardonnay, Pinot Noir, Meunier",
+    "region": "Champagne, France",
+    "vintage": "NV",
+    "bin": "BTG-002",
     "file": "sparkling",
     "in_list": true,
-    "note": "A dry Austrian rosé Sekt made from Cabernet Sauvignon, with strawberry, rose hip and light red cherry. Red fruit is what lets a sparkling wine sit next to raw red meat: lean elk has a faint iron edge that a white would sharpen and this softens. The bubbles and acidity scrub the sriracha aioli off the palate, and because the wine is fully dry it stays clean against the salt and citrus of the ponzu instead of turning sweet. Cabernet keeps a little savoury grip even as a rosé, which gives it enough body for meat rather than fish. Also on our sparkling list by the bottle."
+    "note": "The bubbles and acidity cut the duck fat and the fried potato, and the wine's citrus keeps the smoked whitefish from reading heavy. Champagne is dry enough to stay clean against the caviar's salt. Also poured by the glass on our sparkling list."
    },
-   "_verify": "Printed menu pours the 2024. wines.json #102 lists the 2023. Confirm which vintage is in the cellar and update one or the other."
+   "_verify": "Allergens are from the printed menu only. Confirm every check status with the kitchen."
   },
   {
    "id": "t3",
    "course": 3,
-   "section": "braised",
-   "name": "Wild Boar Ragu",
-   "description": "Okinawan sweet potato gnocchi, brie fonduta, trumpet mushroom, sage crumble",
-   "tableside": "Wild boar braised down into a ragu, served over gnocchi made from Okinawan sweet potato, which is purple inside. There's a brie fonduta, a melted cheese sauce, with trumpet mushrooms and a crumble of sage on top. The richest course on the menu.",
+   "section": "second",
+   "name": "Pan Seared Duck Breast",
+   "description": "Buckwheat soba, broken yuzu-dashi vinaigrette, crispy shiitake, chili oil",
+   "tableside": "Seared duck breast over buckwheat soba noodles, dressed with a yuzu and dashi vinaigrette, with crispy shiitake and a little chili oil. The vinaigrette is left broken, so the oil and the citrus stock sit apart on the plate.",
    "ingredients": [
-    "Wild boar",
-    "Okinawan sweet potato gnocchi",
-    "Brie fonduta",
-    "Trumpet mushroom",
-    "Sage crumble"
+    "Duck breast",
+    "Buckwheat soba",
+    "Yuzu-dashi vinaigrette",
+    "Crispy shiitake",
+    "Chili oil"
    ],
    "allergens": {
     "shellfish": {
-     "status": "safe",
-     "note": "No shellfish."
+     "status": "check",
+     "note": "None listed on the menu. Not confirmed with the kitchen."
     },
     "dairy": {
-     "status": "contains",
-     "note": "Brie fonduta is the sauce."
+     "status": "check",
+     "note": "None listed on the menu. Not confirmed with the kitchen."
     },
     "nuts": {
      "status": "check",
-     "note": "No tree nuts expected. Confirm the sage crumble."
+     "note": "None listed on the menu. Not confirmed with the kitchen."
     },
     "peanuts": {
-     "status": "safe",
-     "note": "No peanuts."
+     "status": "check",
+     "note": "None listed on the menu. Not confirmed with the kitchen."
     },
     "gluten": {
-     "status": "contains",
-     "note": "Gnocchi is bound with wheat flour, and the crumble is likely bread or flour based."
+     "status": "check",
+     "note": "Most soba is made with some wheat flour alongside the buckwheat, and the vinaigrette may contain soy sauce. Confirm."
     },
     "eggs": {
      "status": "check",
-     "note": "Gnocchi dough and fonduta can both use egg. Confirm."
+     "note": "None listed on the menu. Not confirmed with the kitchen."
     },
     "soy": {
-     "status": "safe",
-     "note": "No soy expected."
+     "status": "check",
+     "note": "A yuzu and dashi vinaigrette often includes soy sauce. Confirm."
     },
     "vegetarian": {
      "status": "no",
-     "note": "Contains wild boar."
+     "note": "Contains duck."
     },
     "vegan": {
      "status": "no",
-     "note": "Contains wild boar and dairy."
+     "note": "Contains duck."
     }
    },
    "key_terms": [
     {
-     "term": "Okinawan Sweet Potato",
-     "definition": "A sweet potato with pale skin and deep purple flesh, the colour coming from anthocyanins. Drier, denser and less sugary than an orange sweet potato, which makes it good for gnocchi."
+     "term": "Soba",
+     "definition": "Japanese noodles made from buckwheat flour, often with some wheat flour added to hold them together. Buckwheat is a seed, not a wheat."
     },
     {
-     "term": "Fonduta",
-     "definition": "The Italian cousin of fondue, from Piedmont and the Aosta Valley, traditionally Fontina melted with milk, butter and egg yolk. This one is made with brie."
+     "term": "Dashi",
+     "definition": "Japanese stock, most often made from kombu seaweed and dried bonito flakes. The savoury base of much Japanese cooking."
     },
     {
-     "term": "Trumpet Mushroom",
-     "definition": "King trumpet, the largest of the oyster mushroom family. Thick white stem, small cap, and a meaty texture that holds up in a braise."
+     "term": "Yuzu",
+     "definition": "An East Asian citrus, tart and very aromatic, somewhere between lemon, mandarin and grapefruit."
     },
     {
-     "term": "Ragu",
-     "definition": "An Italian meat sauce cooked slowly until the meat breaks down. Bolognese is the best known, but the word covers any long cooked meat sauce."
+     "term": "Broken Vinaigrette",
+     "definition": "A vinaigrette left unemulsified on purpose, so the oil and the acid stay visibly separate."
     }
    ],
    "sourcing": [],
-   "chef_notes": "Gluten and dairy are both structural here. Egg is the open question: ask whether the gnocchi and the fonduta use it before answering an egg allergy.",
+   "chef_notes": "Dashi is usually made with bonito, which matters for a fish allergy even though the grid does not track fish. The chili oil brings some heat, so mention it to a guest who avoids spice.",
    "pairing": {
-    "wine_id": "5029",
-    "name": "'Basadone' Pelaverga, Verduno",
-    "producer": "Castello di Verduno",
-    "grapes": "Pelaverga",
-    "region": "Verduno, Piedmont, Italy",
-    "vintage": "2023",
-    "bin": "5029",
+    "wine_id": "7025",
+    "name": "Pinot Noir, Langenlois",
+    "producer": "Bründlmayer",
+    "grapes": "Pinot Noir",
+    "region": "Kamptal, Austria",
+    "vintage": "2020",
+    "bin": "7025",
     "file": "reds",
     "in_list": true,
-    "note": "Pelaverga is light, silky and perfumed: rose petal, white cherry, cranberry and a distinct white pepper note, at about 13 percent alcohol. It works by contrast. The ragu, the brie fonduta and the sweet potato gnocchi are all soft and rich, and the wine's acidity and pepper cut through them where a heavier red would add more weight to an already heavy course. Low tannin means nothing clashes with the sweetness of the gnocchi, and the tart red fruit lifts the braised boar. The grape is grown almost only in the commune of Verduno, next to Barolo. The printed menu spells it Pelavagra. Also on our list by the bottle."
-   }
+    "note": "Pinot Noir has enough red fruit and acidity for duck without the tannin that would clash with the chili oil. Its earthy side picks up the shiitake and the buckwheat, and the acidity meets the yuzu. Also on our red list by the bottle."
+   },
+   "_verify": "Allergens are from the printed menu only. Confirm every check status with the kitchen."
   },
   {
    "id": "t4",
    "course": 4,
-   "section": "seared",
-   "name": "Pistachio Crusted Duck Breast",
-   "description": "Crispy duck confit, collard greens, sour cherry demi-glace",
-   "tableside": "Duck two ways. A seared breast with a pistachio crust, served pink, alongside crispy duck confit, which is leg meat slow cooked in its own fat. Collard greens and a sour cherry demi-glace finish the plate. Pistachio is on the outside of the breast, so mention it.",
+   "section": "third",
+   "name": "Herb Crusted Rack of Lamb",
+   "description": "Roasted parsnip puree, charred broccolini, lingonberry bordelaise",
+   "tableside": "Rack of lamb roasted under an herb crust, with a roasted parsnip puree, charred broccolini and a bordelaise made with lingonberry, so the red wine sauce has a tart berry edge.",
    "ingredients": [
-    "Duck breast",
-    "Pistachio crust",
-    "Duck confit",
-    "Collard greens",
-    "Sour cherry demi-glace"
+    "Rack of lamb",
+    "Herb crust",
+    "Roasted parsnip puree",
+    "Charred broccolini",
+    "Lingonberry bordelaise"
    ],
    "allergens": {
     "shellfish": {
-     "status": "safe",
-     "note": "No shellfish."
+     "status": "check",
+     "note": "None listed on the menu. Not confirmed with the kitchen."
     },
     "dairy": {
      "status": "check",
-     "note": "Collards and the demi are often finished with butter. Confirm."
+     "note": "A puree and a bordelaise are usually finished with butter. Confirm."
     },
     "nuts": {
-     "status": "contains",
-     "note": "Pistachio crust on the breast."
+     "status": "check",
+     "note": "Some herb crusts include nuts. Confirm."
     },
     "peanuts": {
-     "status": "safe",
-     "note": "No peanuts."
+     "status": "check",
+     "note": "None listed on the menu. Not confirmed with the kitchen."
     },
     "gluten": {
      "status": "check",
-     "note": "Confirm whether the crust uses a flour or breadcrumb binder, and whether the confit is dusted before crisping."
+     "note": "An herb crust is often made with breadcrumbs. Confirm."
     },
     "eggs": {
      "status": "check",
-     "note": "Crusts are often bound with egg. Confirm."
+     "note": "None listed on the menu. Not confirmed with the kitchen."
     },
     "soy": {
      "status": "check",
-     "note": "Confirm the demi-glace."
+     "note": "None listed on the menu. Not confirmed with the kitchen."
     },
     "vegetarian": {
      "status": "no",
-     "note": "Contains duck."
+     "note": "Contains lamb."
     },
     "vegan": {
      "status": "no",
-     "note": "Contains duck."
+     "note": "Contains lamb."
     }
    },
    "key_terms": [
     {
-     "term": "Confit",
-     "definition": "From the French confire, to preserve. Duck legs are salt cured, then cooked slowly submerged in duck fat until tender. Crisped before serving."
+     "term": "Bordelaise",
+     "definition": "A French sauce of red wine reduced with shallots and stock, traditionally finished with bone marrow or butter."
     },
     {
-     "term": "Demi-Glace",
-     "definition": "A classical French sauce built by reducing veal or beef stock with wine until it is glossy and coats a spoon. Sour cherry gives this one acidity to cut the duck fat."
+     "term": "Lingonberry",
+     "definition": "A tart red berry from Northern Europe, similar to a cranberry."
     },
     {
-     "term": "Collard Greens",
-     "definition": "A sturdy leafy green in the cabbage family and a staple of Southern cooking, usually braised until tender. Slightly bitter, which balances rich meat."
+     "term": "Broccolini",
+     "definition": "A cross between broccoli and Chinese broccoli. Longer stems and smaller florets than broccoli, milder and sweeter."
     }
    ],
    "sourcing": [],
-   "chef_notes": "Pistachio is the obvious nut allergen and cannot be hidden, since it is on the outside of the breast. Ask whether the breast can go out without the crust. Collards in Southern cooking are often braised with pork, so confirm for a guest avoiding pork.",
+   "chef_notes": "Ask the guest for a temperature if the kitchen is taking them. The bordelaise is a red wine sauce, so name it for a guest avoiding alcohol.",
    "pairing": {
-    "wine_id": "2527",
-    "name": "Petite Sirah, Lytton Estate, Sonoma County",
-    "producer": "Ridge Vineyards",
-    "grapes": "Petite Sirah",
-    "region": "Sonoma County, California",
-    "vintage": "2022",
-    "bin": "2527",
-    "file": "reds",
-    "in_list": true,
-    "note": "Inky and dense, with blackberry, dark chocolate and black pepper over firm tannin. Two kinds of duck fat on one plate, crisp confit and a rendered breast, need that much tannin to cut through them. The wine's dark fruit sits alongside the sour cherry demi rather than competing with it, and the pepper meets the bitterness of the collards. The printed menu says Petit Syrah. The grape is Petite Sirah, also called Durif, and it is not the same grape as Syrah. Also on our list by the bottle."
-   }
+    "wine_id": null,
+    "name": "Cabernet Sauvignon/Merlot, Margaux",
+    "producer": "Monsieur Touton",
+    "grapes": "Cabernet Sauvignon, Merlot",
+    "region": "Margaux, Bordeaux, France",
+    "vintage": "2024",
+    "bin": "",
+    "file": "",
+    "in_list": false,
+    "note": "Cabernet's tannin grips the lamb fat and its dark fruit lines up with the lingonberry in the sauce. A Bordeaux blend with a bordelaise repeats the wine that is in the pan. Tasting menu only."
+   },
+   "_verify": "Allergens are from the printed menu only. Confirm every check status with the kitchen."
   },
   {
    "id": "t5",
    "course": 5,
-   "section": "baked",
-   "name": "Duck Fat Apple Tart",
-   "description": "Niman Ranch bacon, salted caramel, candied pecans, Buffalo Trace ice cream",
-   "tableside": "An apple tart with the pastry made with duck fat, which keeps the game theme running into dessert. It's topped with Niman Ranch bacon, salted caramel and candied pecans, with ice cream made with Buffalo Trace bourbon. Sweet and salty, and not one for a vegetarian.",
+   "section": "fourth",
+   "name": "Sweet Potato Galette",
+   "description": "Bourbon pecan praline, cinnamon ice cream, candied ginger",
+   "tableside": "A sweet potato galette with a bourbon pecan praline, cinnamon ice cream and candied ginger. It eats like sweet potato pie and pecan pie on one plate.",
    "ingredients": [
-    "Duck fat pastry",
-    "Apple",
-    "Niman Ranch bacon",
-    "Salted caramel",
-    "Candied pecans",
-    "Buffalo Trace ice cream"
+    "Sweet potato galette",
+    "Bourbon pecan praline",
+    "Cinnamon ice cream",
+    "Candied ginger"
    ],
    "allergens": {
     "shellfish": {
-     "status": "safe",
-     "note": "No shellfish."
+     "status": "check",
+     "note": "None listed on the menu. Not confirmed with the kitchen."
     },
     "dairy": {
      "status": "contains",
-     "note": "Ice cream and salted caramel."
+     "note": "Cinnamon ice cream."
     },
     "nuts": {
      "status": "contains",
-     "note": "Candied pecans."
+     "note": "Pecan praline."
     },
     "peanuts": {
-     "status": "safe",
-     "note": "No peanuts."
+     "status": "check",
+     "note": "None listed on the menu. Not confirmed with the kitchen."
     },
     "gluten": {
-     "status": "contains",
-     "note": "Tart pastry is wheat based."
+     "status": "check",
+     "note": "A galette is usually a wheat pastry. Confirm."
     },
     "eggs": {
      "status": "check",
-     "note": "Ice cream is usually a custard base. Confirm the ice cream and pastry."
+     "note": "Ice cream bases and pastry often contain egg. Confirm."
     },
     "soy": {
-     "status": "safe",
-     "note": "No soy expected."
+     "status": "check",
+     "note": "None listed on the menu. Not confirmed with the kitchen."
     },
     "vegetarian": {
-     "status": "no",
-     "note": "Duck fat pastry and bacon."
+     "status": "check",
+     "note": "No meat listed. Confirm there is no gelatin or lard in the pastry."
     },
     "vegan": {
      "status": "no",
-     "note": "Duck fat, bacon and dairy."
+     "note": "Ice cream is dairy."
     }
    },
    "key_terms": [
     {
-     "term": "Duck Fat Pastry",
-     "definition": "Pastry made with rendered duck fat in place of some or all of the butter. It bakes up flaky the way lard pastry does, with a savoury edge that suits apple and bacon."
+     "term": "Galette",
+     "definition": "A French word for a flat, round cake or free-form tart. Confirm with the kitchen which form this one takes."
     },
     {
-     "term": "Ice Cider",
-     "definition": "A Quebec born dessert drink made from apple juice concentrated by freezing, either by pressing frozen apples or by leaving pressed juice outside in winter so the water freezes off. The pairing on this course."
-    }
-   ],
-   "sourcing": [
-    {
-     "name": "Niman Ranch",
-     "description": "A network of independent American family farms. Its pork is raised without antibiotics or added hormones."
+     "term": "Praline",
+     "definition": "In the American South, pecans cooked in sugar and butter or cream. Here it is made with bourbon."
     },
     {
-     "name": "Buffalo Trace",
-     "description": "Bourbon from the Buffalo Trace Distillery in Frankfort, Kentucky. The same bourbon is on our whisky list, which is an easy suggestion for a guest who wants a glass after dinner."
+     "term": "Candied Ginger",
+     "definition": "Ginger root cooked in sugar syrup and dried. Sweet with a sharp heat."
     }
    ],
-   "chef_notes": "Not vegetarian in two ways: duck fat in the pastry and bacon on top. Bacon can presumably come off but the pastry cannot change. The ice cream is made with bourbon, so flag it for a guest avoiding alcohol. Pecans are on the plate.",
+   "sourcing": [],
+   "chef_notes": "The praline contains bourbon, so the dish carries some alcohol. Tell a parent before it goes to a child. Pecans are in the praline and cannot be picked out.",
    "pairing": {
     "wine_id": null,
-    "name": "Heirloom Blend Ice Cider",
-    "producer": "Eden Specialty Ciders",
-    "grapes": "Heirloom apples",
-    "region": "West Charleston, Vermont",
+    "name": "15 Year Carcavelos",
+    "producer": "Villa Oeiras",
+    "grapes": "Fortified white wine",
+    "region": "Carcavelos, Portugal",
     "vintage": "",
     "bin": "",
     "file": "",
     "in_list": false,
-    "note": "Ice cider made from a blend of heirloom Vermont apples, with the juice concentrated by winter cold before fermentation. Very sweet but with high acidity, so it reads as concentrated baked apple rather than syrup. Apple against apple is the obvious link, but the acidity does the work: it cuts the duck fat pastry and the salted caramel so the course does not cloy, and it is sweet enough to match the dessert without tasting thin beside it. Eden was Vermont's first ice cider producer, started in 2007 by Eleanor and Albert Leger on a former dairy farm. Not on our regular list."
+    "note": "A fortified wine with nutty, caramel character that sits with the pecan praline, and enough acidity to keep the sweet potato and ice cream from reading heavy. Tasting menu only."
    },
-   "_verify": "Printed menu gives no vintage for the Eden Heirloom Blend ice cider. Confirm with the somm and fill in pairing.vintage."
+   "_verify": "Allergens are from the printed menu only. Confirm every check status with the kitchen."
   }
  ]
 }
