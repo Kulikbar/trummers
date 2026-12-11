@@ -416,7 +416,7 @@ Shortcut cards on a hub should be deep links that pre-apply a filter or jump to 
 
 Found in the December 2026 review. Remove each line when it is fixed.
 
-- **Wine facts still to check against the bottle.** The December fact check (https://claude.ai/artifact/GGHQ95MC45pugVEy5pKjRE) has been applied to `wines.json`. Where it could not be settled without the bottle or label, the entry carries a `_verify` flag and its text is unchanged: wines H2, 7003, 3039, 427, BTG-011, BTG-002, BTG-009, 7013, 7017, 729, 327 and 3031. See `validate.html`.
+- **Wine facts still to check against the bottle.** The December fact check (https://claude.ai/artifact/GGHQ95MC45pugVEy5pKjRE) has been applied to `wines.json`. Where it could not be settled without the bottle or label, the entry carries a `_verify` flag saying what to check: wines H2, 7003, 3039, 427, BTG-011, BTG-002, BTG-009, 7013, 7017, 729, 327 and 3031. See `validate.html`.
 - **Stated ages.** The fact check removed stated ages ("now six years old") from the entries it listed. Other entries still state one.
 - **Hard-coded totals.** `index.html`, `wines.html` and `bar.html` print bottle, selection and dish counts typed into the HTML. They no longer match the data. Compute them from the JSON.
 - **Allergens marked safe on unconfirmed dishes.** Some `safe` statuses carry notes that say "expected" or ask staff to confirm. Those should be `check`.
