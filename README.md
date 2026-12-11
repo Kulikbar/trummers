@@ -425,7 +425,8 @@ Found in the December 2026 review. Remove each line when it is fixed.
 - **Price slider label.** On the red and sparkling pages the label reads "All" from $600 up while the filter still excludes more expensive bottles.
 - **Low text contrast.** `--muted` on the dark background is below the 4.5:1 contrast that small text needs.
 - **Public and indexable.** The site has no `noindex` tag and no login, so search engines and guests can find staff notes and prices.
-- **Open `_verify` flags** on a few by-the-glass wines, one amaro and the fact-check wines above. See `validate.html`.
+- **Open `_verify` flags** on a few by-the-glass wines, George Dickel 12 (bar 107), two dishes and the fact-check wines above. See `validate.html`.
+- **Em dashes in `wines.json`.** `bar.json` and `food.json` have none. `wines.json` still has well over a thousand.
 - **Leftover check.** `validate.html` still has a "Flight pours link to real wines" check, though the flight feature was removed.
 
 ## Waiting on someone
@@ -445,6 +446,7 @@ Found in the December 2026 review. Remove each line when it is fixed.
 ## Changelog
 
 **December 2026**
+- Bar content pass on `bar.json`: facts corrected across whisky, after dinner drinks, cocktails and beer, em dashes and banned words removed, stale references to retired cocktails dropped. Copper Fox Amaro y Arroyo removed (out of stock).
 - Food content pass on `food.json`: unconfirmed allergen statuses moved from `safe` to `check`, pairing notes and ingredient lists corrected, sourcing facts checked for Old Bay, Rohan duck, Riverence and lollipop kale.
 - Wine fact check applied to `wines.json`: facts, contradictions between entries, stale ages, garbled text and spellings. Nigl is no longer marked biodynamic, Ott Ried Stein is filed under Kamptal and Le Lion is Lalande-de-Pomerol. Unsettled entries carry `_verify` flags.
 - README rewritten from the repo. Added `allergies.html`, the allergen object format, `_verify` flags, the current local brewery list and the known issues list. Removed service notes from the live file list because the files are not in the repo.
