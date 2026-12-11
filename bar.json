@@ -27,9 +27,9 @@
       "Peach desserts",
       "Shortbread"
     ],
-    "story": "Basil Hayden's is part of Jim Beam's Small Batch Collection, named after a distiller from the late 1700s who was known for using a higher percentage of rye in his mash bill than was typical for the era. That tradition carries through today , the Old Grand-Dad mash bill at 27% rye gives it a distinctive peppery note that sets it apart from sweeter, corn-heavy bourbons. At 80 proof it is deliberately accessible, designed for the guest who finds most bourbon too aggressive. It introduced a generation of wine drinkers to bourbon in the early 2000s and has held that position on serious lists ever since.",
+    "story": "Basil Hayden's is part of Jim Beam's Small Batch Collection, named after a distiller from the late 1700s who was known for using a higher percentage of rye in his mash bill than was typical for the era. That tradition carries through today , the Old Grand-Dad mash bill at 27% rye gives it a distinctive peppery note that sets it apart from sweeter, corn-heavy bourbons. At 80 proof it is deliberately accessible, designed for the guest who finds most bourbon too aggressive.",
     "trivia": [
-      "Basil Hayden Sr. was a Catholic Maryland farmer who led a group of 25 families to Kentucky in 1796, where he began distilling.",
+      "Basil Hayden Sr. was a Catholic Maryland farmer who led a group of 25 families to Kentucky, where he began distilling.",
       "The high-rye mash bill used in Basil Hayden's is the same recipe used in Old Grand-Dad, another Beam product.",
       "At 40% ABV, Basil Hayden's is one of the lowest proof bourbons on the list — a deliberate choice to maximize approachability."
     ],
@@ -108,7 +108,7 @@
     ],
     "story": "Belle Meade is sourced from MGP's high-rye mash bills in Indiana and finished by Nashville's Nelson's Green Brier Distillery, a historic Tennessee distillery revived by brothers Charlie and Andy Nelson after over a century of dormancy. Their great-great-great-grandfather operated the original Green Brier Distillery in Tennessee before Prohibition shut it down in 1909. The 9 Year sherry cask finish adds dried fruit and European complexity that makes it stand out on any list. For a bourbon, it drinks unusually close to a Highlands Scotch, which makes it an excellent bridge bottle for guests who think they don't like bourbon.",
     "trivia": [
-      "Nelson's Green Brier was originally founded in the 1800s by Charles Nelson, whose descendants rediscovered the brand and relaunched it in 2014.",
+      "Nelson's Green Brier was originally founded in the 1800s by Charles Nelson, whose descendants rediscovered the brand and relaunched it.",
       "Sherry cask finishing adds esters and tannins from the fortified wine residue left in the wood, contributing dried fruit and nutty complexity.",
       "Belle Meade is named after a historic antebellum plantation near Nashville that was famous for its thoroughbred horse breeding."
     ],
@@ -225,15 +225,15 @@
       "Pecan desserts",
       "Smoked meats"
     ],
-    "story": "The Buffalo Trace Distillery in Frankfort, Kentucky is one of America's oldest continuously operating distilleries, established on a site where whiskey has been made since 1773 and surviving Prohibition by producing medicinal whiskey under government license. The distillery sits on the banks of the Kentucky River, on a path historically used by bison migrating north. Today it produces some of the most allocated bourbons in the world, including Pappy Van Winkle, George T. Stagg, Blanton's, and Eagle Rare, all from the same facility that makes this pour. Understanding Buffalo Trace is essential to understanding why so much of this list traces back to one address in Frankfort.",
+    "story": "The Buffalo Trace Distillery in Frankfort, Kentucky is one of America's oldest continuously operating distilleries, surviving Prohibition by producing medicinal whiskey under government license. The distillery sits on the banks of the Kentucky River, on a path historically used by bison migrating north. Today it produces some of the most allocated bourbons in the world, including Pappy Van Winkle, George T. Stagg, Blanton's, and Eagle Rare, all from the same facility that makes this pour. Understanding Buffalo Trace is essential to understanding why so much of this list traces back to one address in Frankfort.",
     "trivia": [
-      "Buffalo Trace has operated continuously since 1787, surviving Prohibition by obtaining a license to produce whiskey for medicinal purposes — one of only a handful of distilleries to do so.",
+      "Buffalo Trace kept operating through Prohibition by obtaining a license to produce whiskey for medicinal purposes — one of only a handful of distilleries to do so.",
       "The distillery operated under many names — Ancient Age, George T. Stagg, and Schenley — before taking the Buffalo Trace name in 1999.",
       "By law, bourbon must be made from at least 51% corn, aged in new charred oak containers, and entered into the barrel at no more than 125 proof."
     ],
     "file": "spirits",
     "mash_bill": "~75% corn, ~13% rye, ~12% malted barley (BT Mash Bill #1, undisclosed)",
-    "why": "The flagship of one of America's most storied distilleries, established in 1773. Low-rye recipe produces a smooth, approachable bourbon that outperforms its price point consistently."
+    "why": "The flagship of one of America's most storied distilleries. Low-rye recipe produces a smooth, approachable bourbon that outperforms its price point consistently."
   },
   {
     "id": "9",
@@ -263,7 +263,7 @@
       "Spiced nuts",
       "Grilled sausage"
     ],
-    "story": "Bulleit Bourbon is built around one of the highest rye percentages of any widely available bourbon at 28%, which gives it the dry, spicy character the brand is known for. Tom Bulleit revived a family recipe in 1987 attributed to his ancestor Augustus Bulleit, a Louisville distiller from the mid-1800s who disappeared without explanation while transporting a shipment of whiskey to New Orleans. Today Bulleit is distilled by Four Roses in Lawrenceburg under a supply agreement, and the high-rye mash bill remains unchanged. The frontier-style bottle is deliberate, designed to stand out on a back bar from across the room.",
+    "story": "Bulleit Bourbon is built around one of the highest rye percentages of any widely available bourbon at 28%, which gives it the dry, spicy character the brand is known for. Tom Bulleit revived a family recipe in 1987 attributed to his ancestor Augustus Bulleit, a Louisville distiller from the mid-1800s who disappeared without explanation while transporting a shipment of whiskey to New Orleans. The high-rye mash bill remains unchanged. The frontier-style bottle is deliberate, designed to stand out on a back bar from across the room.",
     "trivia": [
       "Bulleit's mash bill contains nearly twice the rye of most Kentucky bourbons, which is why it tastes significantly drier and spicier than corn-dominant expressions.",
       "Augustus Bulleit reportedly disappeared while transporting a shipment of whiskey from Louisville to New Orleans in the 1860s — his fate was never determined.",
@@ -310,7 +310,7 @@
     ],
     "file": "spirits",
     "mash_bill": "~75% corn, ~13% rye, ~12% malted barley (BT Mash Bill #1, undisclosed)",
-    "why": "Same mash bill as Buffalo Trace, aged longer in a different warehouse. A single barrel expression that consistently earns its reputation as one of the best bourbons under $40."
+    "why": "Same mash bill as Buffalo Trace, aged longer. It consistently earns its reputation as one of the best bourbons under $40."
   },
   {
     "id": "11",
@@ -341,7 +341,7 @@
       "Aged cheddar",
       "Spiced pecans"
     ],
-    "story": "Colonel Edmund Haynes Taylor Jr. is one of the most important figures in bourbon history , he lobbied for the Bottled-in-Bond Act of 1897, which established the first federal quality standards for American whiskey. The E.H. Taylor line from Buffalo Trace is a tribute to his legacy, and every expression carries the Bottled-in-Bond designation he fought for: 100 proof, produced at a single distillery in a single distilling season, aged at least four years in a federally bonded warehouse. The Small Batch is the entry point to the line and one of the best allocated deals on the list.",
+    "story": "Colonel Edmund Haynes Taylor Jr. is one of the most important figures in bourbon history , he lobbied for the Bottled-in-Bond Act of 1897, which established the first federal quality standards for American whiskey. The E.H. Taylor line from Buffalo Trace is a tribute to his legacy, and most expressions carry the Bottled-in-Bond designation he fought for: 100 proof, produced at a single distillery in a single distilling season, aged at least four years in a federally bonded warehouse. The Small Batch is the entry point to the line and one of the best allocated deals on the list.",
     "trivia": [
       "The Bottled-in-Bond Act of 1897 was passed partly in response to widespread adulteration of whiskey — producers were adding coloring, flavoring, and even dangerous chemicals to boost profits.",
       "E.H. Taylor Jr. also built the Old Taylor Distillery, now known as Castle & Key, which was restored and reopened in 2018.",
@@ -349,7 +349,7 @@
     ],
     "file": "spirits",
     "mash_bill": "~75% corn, ~13% rye, ~12% malted barley (BT Mash Bill #1, undisclosed)",
-    "why": "Named after the man who built Buffalo Trace Distillery. The Small Batch is the most accessible expression in the Colonel Taylor line , same low-rye mash bill as Buffalo Trace, with more time in oak."
+    "why": "Named after the man who built Buffalo Trace Distillery. The Small Batch is the most accessible expression in the Colonel Taylor line , same low-rye mash bill as Buffalo Trace."
   },
   {
     "id": "12",
@@ -385,7 +385,7 @@
     "trivia": [
       "The 1996 Heaven Hill fire was one of the largest bourbon-related disasters in history — burning whiskey flowed into nearby Bardstown roads and caught fire, creating rivers of flame.",
       "Heaven Hill owns more aging bourbon than almost any other producer, with warehouses holding millions of barrels across Bardstown.",
-      "The Shapira family has operated Heaven Hill for over 85 years without ever selling to a corporate parent — a rarity in the consolidated spirits industry."
+      "The Shapira family has operated Heaven Hill since 1935 without ever selling to a corporate parent — a rarity in the consolidated spirits industry."
     ],
     "file": "spirits",
     "mash_bill": "78% corn, 10% rye, 12% malted barley",
@@ -428,13 +428,13 @@
     ],
     "file": "spirits",
     "mash_bill": "Blend of MGP bourbons: 75% corn, 21% rye, 4% malted barley",
-    "why": "High West blends whiskeys the way a chef combines ingredients , this cask collection expression changes annually based on what master blender Brendan Coyle finds worth showcasing."
+    "why": "High West blends whiskeys the way a chef combines ingredients , this cask collection expression changes annually based on what the blenders find worth showcasing."
   },
   {
     "id": "14",
     "cat": "Bourbon",
     "type": "bourbon",
-    "producer": "Johnnie Drum",
+    "producer": "Johnny Drum",
     "name": "Private Stock",
     "detail": "Kentucky · 50.5%",
     "abv": 50.5,
@@ -452,22 +452,21 @@
       "Warm spice",
       "Honey"
     ],
-    "tableside": "Johnnie Drum Private Stock is the hidden gem of the allocated list — $17 for a well-aged, full-flavored Kentucky bourbon that most guests have never heard of. Easy to recommend when the more famous allocated bottles aren't available.",
+    "tableside": "Johnny Drum Private Stock is the hidden gem of the allocated list — $17 for a well-aged, full-flavored Kentucky bourbon that most guests have never heard of. Easy to recommend when the more famous allocated bottles aren't available.",
     "pairings": [
       "Pecan pralines",
       "Smoked sausage",
       "Sharp cheddar",
       "Bread pudding"
     ],
-    "story": "Johnnie Drum is produced by Heaven Hill and has been around since the 1970s, though it remains relatively obscure compared to the distillery's more famous labels. The Private Stock expression is bottled at a higher proof than the standard release, giving it more intensity and depth while maintaining Heaven Hill's signature approachable caramel and oak profile. Its allocated status is somewhat surprising given its modest price , a reflection of genuine demand from those who've discovered it rather than hype-driven scarcity.",
+    "story": "Johnny Drum is bottled by Willett's Kentucky Bourbon Distillers in Bardstown and remains relatively obscure compared with better known labels. The Private Stock expression is bottled at 101 proof, which gives it more intensity and depth.",
     "trivia": [
-      "Johnnie Drum has been produced at Heaven Hill since the 1970s but has never received the marketing investment of the distillery's more prominent brands.",
-      "Heaven Hill's house style — rich caramel, approachable sweetness, good oak — runs consistently across its many labels from Elijah Craig to Evan Williams to Johnnie Drum.",
-      "At $17, Johnnie Drum Private Stock represents one of the best value propositions among allocated bourbons anywhere in Virginia."
+      "Private Stock is bottled at 101 proof.",
+      "At $17, Johnny Drum Private Stock represents one of the best value propositions among allocated bourbons anywhere in Virginia."
     ],
     "file": "spirits",
-    "mash_bill": "75% corn, 13% rye, 12% malted barley",
-    "why": "A Kentucky bourbon named after a former owner of Heaven Hill Distillery. Private Stock is aged a minimum of 15 years, making it one of the longest-aged bourbons at its price point."
+    "mash_bill": "Undisclosed",
+    "why": "A Kentucky bourbon bottled by Willett's Kentucky Bourbon Distillers in Bardstown. Private Stock is bottled at 101 proof."
   },
   {
     "id": "15",
@@ -492,7 +491,7 @@
       "Toasted tobacco",
       "Rich oak"
     ],
-    "tableside": "Joseph Magnus is a DC distillery, and the Cigar Blend is their showpiece — finished in Cognac, Armagnac, and Sherry casks simultaneously. Rich, complex, and high proof. It's designed to stand up to a cigar, which means it stands up to anything.",
+    "tableside": "Joseph Magnus was revived in DC, and the Cigar Blend is the showpiece — finished in Cognac, Armagnac, and Sherry casks simultaneously. Rich, complex, and high proof. It's designed to stand up to a cigar, which means it stands up to anything.",
     "pairings": [
       "Dark chocolate with 70%+ cacao",
       "Dried figs",
@@ -507,7 +506,7 @@
     ],
     "file": "spirits",
     "mash_bill": "Undisclosed MGP sourced blend",
-    "why": "Sourced from MGP in Indiana and finished in a combination of Oloroso sherry, Pedro Ximenez sherry, and cognac casks , a triple finish that is extremely rare in American bourbon."
+    "why": "Sourced from MGP in Indiana and finished in a combination of Armagnac, sherry and cognac casks , a triple finish that is extremely rare in American bourbon."
   },
   {
     "id": "16",
@@ -532,7 +531,7 @@
       "Caramel",
       "Light spice"
     ],
-    "tableside": "The Murray Hill Club is Joseph Magnus's blended expression — more approachable than the Cigar Blend but still finished in European casks. Named after the DC neighborhood where Magnus had his office, it's a great introduction to what this distillery does.",
+    "tableside": "The Murray Hill Club is Joseph Magnus's blended expression — more approachable than the Cigar Blend but still finished in European casks. It's a great introduction to what this brand does.",
     "pairings": [
       "Apple desserts",
       "Mild brie",
@@ -578,7 +577,7 @@
       "Sharp cheddar",
       "Dark chocolate"
     ],
-    "story": "Knob Creek is part of Jim Beam's Small Batch Collection, named after the creek near Abraham Lincoln's boyhood home in Kentucky. The 9 Year was created in 1992 by Booker Noe, Jim Beam's grandson and a legendary figure in the industry who also created Booker's Bourbon and Baker's. His philosophy was straightforward: age it longer, bottle it at full 100 proof, and price it to be the best value serious bourbon available. Master distiller Fred Noe, Booker's son, continues that standard today and has never changed the formula.",
+    "story": "Knob Creek is part of Jim Beam's Small Batch Collection, named after the creek near Abraham Lincoln's boyhood home in Kentucky. The 9 Year was created in 1992 by Booker Noe, Jim Beam's grandson and a legendary figure in the industry who also created Booker's Bourbon and Baker's. His philosophy was straightforward: age it longer, bottle it at full 100 proof, and price it to be the best value serious bourbon available. Master distiller Fred Noe, Booker's son, continues that standard today.",
     "trivia": [
       "Knob Creek was temporarily discontinued in 2009 due to overwhelming demand depleting the aged supply — a shortage that became known as the 'bourbon drought.'",
       "Fred Noe, who oversees Knob Creek, is the great-grandson of James B. Beam, making him the seventh generation of the Beam family in the whiskey business.",
@@ -586,7 +585,7 @@
     ],
     "file": "spirits",
     "mash_bill": "75% corn, 13% rye, 12% malted barley",
-    "why": "Jim Beam's premium small batch expression aged 9 years. Uses four times more malted barley than the standard Jim Beam recipe, producing a noticeably richer mouthfeel."
+    "why": "Jim Beam's premium small batch expression aged 9 years."
   },
   {
     "id": "18",
@@ -655,7 +654,7 @@
       "Peach cobbler",
       "Caramel popcorn"
     ],
-    "story": "Maker's Mark was created in the 1950s by Bill Samuels Sr., who famously burned his family's 170-year-old bourbon recipe and started from scratch. His innovation was replacing rye with red winter wheat, producing a softer, sweeter bourbon that stood apart from every other expression on the market at the time. His wife Margie designed the iconic square bottle and hand-dipped red wax seal, making it one of the most recognizable bottles in spirits. The Loretto, Kentucky distillery is a National Historic Landmark, one of the most visited in the state, and has been making the same wheated recipe without interruption for nearly 70 years.",
+    "story": "Maker's Mark was created in the 1950s by Bill Samuels Sr., who famously burned his family's 170-year-old bourbon recipe and started from scratch. His innovation was replacing rye with red winter wheat, producing a softer, sweeter bourbon that stood apart from every other expression on the market at the time. His wife Margie designed the iconic square bottle and hand-dipped red wax seal, making it one of the most recognizable bottles in spirits. The Loretto, Kentucky distillery is a National Historic Landmark, one of the most visited in the state, and has been making the same wheated recipe without interruption since the 1950s.",
     "trivia": [
       "Bill Samuels Sr. literally burned his family's ancestral bourbon recipe when he decided to create Maker's Mark — a dramatic break with tradition that defined the brand's identity.",
       "The red wax dipping that seals every Maker's Mark bottle is still done by hand at the distillery, making each bottle slightly unique.",
@@ -663,7 +662,7 @@
     ],
     "file": "spirits",
     "mash_bill": "70% corn, 16% winter wheat, 14% malted barley",
-    "why": "One of the original wheated bourbons , Maker's replaced rye with red winter wheat in 1958, producing a softer, rounder spirit. The signature red wax dip is done by hand at the distillery."
+    "why": "One of the original wheated bourbons , Maker's uses red winter wheat in place of rye, producing a softer, rounder spirit. The signature red wax dip is done by hand at the distillery."
   },
   {
     "id": "20",
@@ -688,7 +687,7 @@
       "Baking spice",
       "Oak"
     ],
-    "tableside": "BEP stands for Batch Proof — this is Maker's Mark at full barrel strength, no water added. The lower entry proof experiment means the whiskey entered the barrel at lower strength, extracting wood differently. The result is noticeably richer and more intense than standard Maker's.",
+    "tableside": "BEP stands for Barrel Entry Proof — this is Maker's Mark at full barrel strength, no water added. The lower entry proof experiment means the whiskey entered the barrel at lower strength, extracting wood differently. The result is noticeably richer and more intense than standard Maker's.",
     "pairings": [
       "Caramel desserts",
       "Aged white cheddar",
@@ -703,7 +702,7 @@
     ],
     "file": "spirits",
     "mash_bill": "70% corn, 16% winter wheat, 14% malted barley",
-    "why": "BEP stands for Bourbon Enthusiast Program , a bottling done in collaboration with the Maker's Mark Ambassador program, using the same wheated mash bill at a slightly different proof point."
+    "why": "BEP stands for Barrel Entry Proof. This 2023 Wood Finishing Series release highlights Maker's practice of filling barrels at 110 proof, lower than the 125 the law allows."
   },
   {
     "id": "21",
@@ -739,11 +738,11 @@
     "trivia": [
       "Wheat as a flavoring grain in bourbon produces softer, sweeter whiskey than rye, but it also develops differently with extended aging — becoming richer and more complex rather than spicier.",
       "At nearly 60% ABV, Cellar Aged 2024 is among the highest proof expressions in the Maker's Mark portfolio, a significant departure from the brand's historically approachable positioning.",
-      "The 'cellar aged' designation refers to barrels stored in specific warehouse locations that age more slowly, allowing the distillery to build older stock without over-oaking."
+      "The 'cellar aged' designation refers to the distillery's limestone cellar, where barrels age more slowly, allowing the distillery to build older stock without over-oaking."
     ],
     "file": "spirits",
     "mash_bill": "70% corn, 16% winter wheat, 14% malted barley",
-    "why": "An extended cellar-aging expression that spends additional time in climate-controlled storage after barrel maturation. One of the more experimental releases in the Maker's Mark lineup."
+    "why": "An older Maker's Mark whose barrels finish their aging in the distillery's cool limestone cellar. One of the more experimental releases in the Maker's Mark lineup."
   },
   {
     "id": "22",
@@ -980,7 +979,7 @@
     ],
     "file": "spirits",
     "mash_bill": "72% corn, 18% rye, 10% malted barley",
-    "why": "The 1897 commemorates the year Old Forester first introduced bottled-in-bond standards. It remains one of the best value bottled-in-bond bourbons available today."
+    "why": "The 1897 commemorates the Bottled-in-Bond Act of 1897. It remains one of the best value bottled-in-bond bourbons available today."
   },
   {
     "id": "29",
@@ -1012,9 +1011,9 @@
       "Aged manchego",
       "Pecan pralines"
     ],
-    "story": "Old Forester Birthday Bourbon is released annually on September 2nd, George Garvin Brown's birthday, and is made from a single day's production , a tradition that dates back to 1987 and predates most of the current annual limited release craze in bourbon. Each vintage is aged 12 years and selected from specific warehouse locations, meaning the flavor profile shifts subtly from year to year. The 2025 release represents 12 years of patient aging from barrels laid down in 2013, making it a genuine time capsule from a specific moment in the distillery's history.",
+    "story": "Old Forester Birthday Bourbon is released annually on September 2nd, George Garvin Brown's birthday, and is made from a single day's production , a tradition that dates back to 2002 and predates much of the current annual limited release craze in bourbon. Each vintage is selected from specific warehouse locations, meaning the flavor profile shifts subtly from year to year. The 2025 release represents 12 years of patient aging from barrels laid down in 2013, making it a genuine time capsule from a specific moment in the distillery's history.",
     "trivia": [
-      "Old Forester Birthday Bourbon was one of the first annual limited releases in American bourbon — launched in 1987, decades before the practice became widespread.",
+      "Old Forester Birthday Bourbon was one of the first annual limited releases in American bourbon — launched in 2002, before the practice became widespread.",
       "The September 2nd release date honors George Garvin Brown, who founded Brown-Forman and began producing Old Forester in 1870.",
       "Each Birthday Bourbon vintage is selected from a single day's production, meaning every bottle shares the same distillation date — an unusual level of specificity in bourbon provenance."
     ],
@@ -1052,15 +1051,15 @@
       "Honey cake",
       "Spiced chocolate"
     ],
-    "story": "Penelope Bourbon is a Louisville-based brand founded by Mike Dedovich, named after his daughter. The Rio expression uses a double finish: first in American honey barrels, then in Amburana wood, a Brazilian timber used traditionally in the production of cachaça. Amburana is extraordinarily aromatic , it imparts cinnamon, clove, and tropical notes that are entirely foreign to the American whiskey tradition. The result is a bourbon that tastes like nothing else on any list, which makes it a compelling recommendation for guests who claim to have tried everything.",
+    "story": "Penelope Bourbon was founded by Mike Paladini and Danny Polise and is named after Paladini's daughter. The Rio expression uses a double finish: first in American honey barrels, then in Amburana wood, a Brazilian timber used traditionally in the production of cachaça. Amburana is extraordinarily aromatic , it imparts cinnamon, clove, and tropical notes that are entirely foreign to the American whiskey tradition. The result is a bourbon that tastes like nothing else on any list, which makes it a compelling recommendation for guests who claim to have tried everything.",
     "trivia": [
       "Amburana (Amburana cearensis) is a tropical hardwood native to South America, used for centuries in Brazilian spirit production for its intense aromatic compounds.",
-      "Penelope Bourbon was founded in 2019 and grew rapidly on the strength of its innovative finishing program, which includes several unusual wood and barrel combinations.",
+      "Penelope Bourbon grew rapidly on the strength of its innovative finishing program, which includes several unusual wood and barrel combinations.",
       "The combination of honey barrel and Amburana finishing is designed to layer sweetness — the honey barrel adds sugar compounds, while Amburana adds spice and exotic wood character."
     ],
     "file": "spirits",
     "mash_bill": "Undisclosed sourced blend — MGP high rye recipe",
-    "why": "Penelope is a Washington DC-based brand that sources and finishes bourbon. The Rio expression is finished in Oloroso sherry casks, adding a rich dried fruit sweetness to the MGP base."
+    "why": "Penelope sources and finishes bourbon. Rio is double finished, first in American honey barrels and then in Brazilian Amburana wood."
   },
   {
     "id": "32",
@@ -1092,7 +1091,7 @@
       "Pecan pralines",
       "Soft cheeses"
     ],
-    "story": "Widow Jane Distillery in Red Hook, Brooklyn draws its water from the Rosendale mine in upstate New York , a limestone aquifer that the distillery believes produces a distinctly clean, mineral-free water for dilution. The Decadence expression takes their 10 year aged bourbon and finishes it in barrels that previously held pure maple syrup, adding a natural sweetness and complexity that sets it apart from other finished bourbons. It's a Brooklyn-made product with genuine craft behind it, not just an interesting label.",
+    "story": "Widow Jane Distillery in Red Hook, Brooklyn draws its water from the Rosendale mine in upstate New York , a limestone aquifer that the distillery believes produces a distinctly clean, mineral-rich water for dilution. The Decadence expression takes their 10 year aged bourbon and finishes it in barrels that previously held pure maple syrup, adding a natural sweetness and complexity that sets it apart from other finished bourbons. It's a Brooklyn-made product with genuine craft behind it, not just an interesting label.",
     "trivia": [
       "Widow Jane uses water from the Rosendale limestone mines in New York, which provided cement for the Brooklyn Bridge and the base of the Statue of Liberty — the distillery considers the mineral content a defining quality factor.",
       "Maple syrup barrel finishing is rare in bourbon production — most finished bourbons use wine, spirit, or beer barrels rather than food-grade commodity barrels.",
@@ -1145,7 +1144,7 @@
     "cat": "Bourbon",
     "type": "bourbon",
     "producer": "Weller",
-    "name": "C.Y.B.P.",
+    "name": "C.Y.P.B.",
     "detail": "Kentucky · 47.5% · Crowd Sourced Recipe",
     "abv": 47.5,
     "price": 40,
@@ -1162,22 +1161,22 @@
       "Baking spice",
       "Wheat"
     ],
-    "tableside": "C.Y.B.P. stands for Craft Your Bourbon Profile — the recipe was developed through crowdsourcing, letting consumers vote on mashbill, aging, and proof. The result is a wheated bourbon dialed in by the people who drink it most.",
+    "tableside": "C.Y.P.B. stands for Craft Your Perfect Bourbon — the recipe was developed through crowdsourcing, letting consumers vote on mashbill, aging, and proof. The result is a wheated bourbon dialed in by the people who drink it most.",
     "pairings": [
       "Pecan desserts",
       "Aged cheddar",
       "Caramel sauce",
       "Smoked meats"
     ],
-    "story": "Weller C.Y.B.P. stands for Craft Your Bourbon Profile, an unusual experiment in which Buffalo Trace allowed Weller enthusiasts to vote on specific production decisions, from proof adjustments to barrel selection criteria. The result is a bourbon shaped directly by its most engaged drinkers rather than a master distiller working alone, which gives it a different kind of authenticity. It retains the Weller wheated character while reflecting a community's collective preference for balance and approachability. As an allocated Buffalo Trace wheater it carries the same demand as the rest of the Weller lineup.",
+    "story": "Weller C.Y.P.B. stands for Craft Your Perfect Bourbon, an unusual experiment in which Buffalo Trace allowed Weller enthusiasts to vote on specific production decisions, from proof adjustments to barrel selection criteria. The result is a bourbon shaped directly by its most engaged drinkers rather than a master distiller working alone, which gives it a different kind of authenticity. It retains the Weller wheated character while reflecting a community's collective preference for balance and approachability. As an allocated Buffalo Trace wheater it carries the same demand as the rest of the Weller lineup.",
     "trivia": [
-      "The crowdsourcing approach used for C.Y.B.P. is rare in bourbon production, where recipes are typically closely guarded and developed exclusively by distillery staff.",
-      "Buffalo Trace collected input from tens of thousands of Weller enthusiasts during the C.Y.B.P. development process, making it one of the most democratically produced bourbons in history.",
+      "The crowdsourcing approach used for C.Y.P.B. is rare in bourbon production, where recipes are typically closely guarded and developed exclusively by distillery staff.",
+      "Buffalo Trace collected input from tens of thousands of Weller enthusiasts during the C.Y.P.B. development process, making it one of the most democratically produced bourbons in history.",
       "The 47.5% ABV proof point was selected through the crowdsourcing process — slightly above the standard Weller Special Reserve but below barrel proof, reflecting a preference for balance."
     ],
     "file": "spirits",
     "mash_bill": "~76% corn, ~20% wheat, ~4% malted barley (BT wheated mash bill, undisclosed)",
-    "why": "CYBP stands for Craft Your Own Private Batch , a bottling program where participants blend their own expressions from three Weller barrels. The wheated mash bill and high proof make it one of the most coveted Weller releases."
+    "why": "CYPB stands for Craft Your Perfect Bourbon. Buffalo Trace ran an online poll asking drinkers to pick their ideal recipe, age, warehouse and proof, and bottled the most popular result as a wheated bourbon at 95 proof."
   },
   {
     "id": "35",
@@ -1185,7 +1184,7 @@
     "type": "bourbon",
     "producer": "Weller",
     "name": "Antique 107",
-    "detail": "Kentucky · 53.5% · 10 Year",
+    "detail": "Kentucky · 53.5%",
     "abv": 53.5,
     "price": 35,
     "allocated": true,
@@ -1202,18 +1201,17 @@
       "Dried fruit",
       "Warm spice"
     ],
-    "tableside": "Weller Antique 107 is 10 years old and 107 proof — the full-strength Weller experience. Same wheated mashbill, more age, more proof. For a guest who's worked through Special Reserve and wants to go further, this is the move.",
+    "tableside": "Weller Antique 107 is 107 proof — the full-strength Weller experience. Same wheated mashbill, more proof. For a guest who's worked through Special Reserve and wants to go further, this is the move.",
     "pairings": [
       "Smoked brisket",
       "Dark chocolate",
       "Aged blue cheese",
       "Pecan pie"
     ],
-    "story": "Weller Antique 107 occupies a distinctive place in the Weller lineup: 10 years of aging and 107 proof, which sits between the approachability of Special Reserve and the intensity of the Weller Full Proof. The extra proof and extended aging push the wheated character into more serious territory , bolder caramel, more oak, a warmth that the lower-proof expressions don't have. For guests who know the Weller line, it's the natural next step, and for those new to wheated bourbon it's an excellent showcase of what age and proof do to this style.",
+    "story": "Weller Antique 107 occupies a distinctive place in the Weller lineup: 107 proof, which sits between the approachability of Special Reserve and the intensity of the Weller Full Proof. The extra proof pushes the wheated character into more serious territory , bolder caramel, more oak, a warmth that the lower-proof expressions don't have. For guests who know the Weller line, it's the natural next step, and for those new to wheated bourbon it's an excellent showcase of what proof does to this style.",
     "trivia": [
       "107 proof (53.5% ABV) is a traditional bourbon proof point with roots in the nineteenth century, when higher-proof spirits were common before the industry standardized around 80 proof.",
-      "Weller Antique 107 was one of the first Weller expressions to gain significant collector attention, predating the current wheated bourbon craze by nearly a decade.",
-      "At 10 years old, Weller Antique 107 has spent more time in the barrel than many of its allocated counterparts at higher price points."
+      "Weller Antique 107 was one of the first Weller expressions to gain significant collector attention, predating the current wheated bourbon craze by nearly a decade."
     ],
     "file": "spirits",
     "mash_bill": "~76% corn, ~20% wheat, ~4% malted barley (BT wheated mash bill, undisclosed)",
@@ -1257,7 +1255,7 @@
     ],
     "file": "spirits",
     "mash_bill": "75% corn, 13% rye, 12% malted barley",
-    "why": "Master's Keep Voyage is finished in Spanish Oloroso sherry casks. Wild Turkey rarely does cask finishes, making this a notable departure from their standard lineup."
+    "why": "Master's Keep Voyage is finished in Jamaican rum casks from Appleton Estate. Wild Turkey rarely does cask finishes, making this a notable departure from their standard lineup."
   },
   {
     "id": "37",
@@ -1490,8 +1488,7 @@
     "story": "1792 is produced by Barton 1792 Distillery in Bardstown, Kentucky , one of the largest and oldest distilleries in the state, named for the year Kentucky became a state. The Bottled-in-Bond expression carries the full weight of that federal designation: 100 proof, single distillery, single season, aged in a government-bonded warehouse. The Virginia ABC select barrel program adds another layer of curation , state buyers tasting through available barrels and selecting specific ones for Virginia accounts. The result is a single barrel with regional provenance at an entry-level price.",
     "trivia": [
       "1792 is named for the year Kentucky was admitted to the Union as the 15th state — an appropriate name for a distillery in Bardstown, the heart of bourbon country.",
-      "The Virginia ABC select barrel program sends buyers to distilleries to hand-select individual barrels, which are then bottled and distributed exclusively through Virginia ABC stores.",
-      "Barton 1792 Distillery is one of the few remaining distilleries in Bardstown to operate its own on-site cooperage, allowing precise control over barrel specifications."
+      "The Virginia ABC select barrel program sends buyers to distilleries to hand-select individual barrels, which are then bottled and distributed exclusively through Virginia ABC stores."
     ],
     "file": "spirits",
     "mash_bill": "75% corn, 15% rye, 10% malted barley",
@@ -1654,7 +1651,7 @@
     ],
     "file": "spirits",
     "mash_bill": "~87% corn, ~9% rye, ~4% malted barley (BT Mash Bill #2, undisclosed)",
-    "why": "The original single barrel bourbon, first bottled in 1984 by Elmer T. Lee. Every bottle comes from a single barrel, hand-selected, and hand-dipped in red wax. The numbered stopper is a collector's piece in its own right."
+    "why": "The original single barrel bourbon, first bottled in 1984 by Elmer T. Lee. Every bottle comes from a single barrel. The numbered stopper is a collector's piece in its own right."
   },
   {
     "id": "47",
@@ -1774,7 +1771,7 @@
     ],
     "file": "spirits",
     "mash_bill": "75% corn, 13% rye, 12% malted barley",
-    "why": "Named after Booker Noe's late wife. Pinkie's Batch is an annual limited release in the Booker's lineup, which consistently produces some of the most intense uncut, unfiltered Jim Beam whiskey available."
+    "why": "Pinkie's Batch is a release in the Booker's lineup, which consistently produces some of the most intense uncut, unfiltered Jim Beam whiskey available."
   },
   {
     "id": "50",
@@ -1846,7 +1843,7 @@
       "Dark chocolate",
       "Smoked pepper"
     ],
-    "story": "Bulleit Barrel Proof takes the high-rye mash bill that defines the standard Bulleit, 68% corn and 28% rye, and bottles it straight from the barrel without dilution. The rye spice that gives standard Bulleit its dry character becomes markedly more pronounced at full proof. Bulleit sources its whiskey from Four Roses Distillery in Lawrenceburg under a supply agreement, meaning this is Four Roses distillate at its most transparent. At its price point it is one of the most accessible barrel proof expressions from a named Kentucky source on any serious list.",
+    "story": "Bulleit Barrel Proof takes the high-rye mash bill that defines the standard Bulleit, 68% corn and 28% rye, and bottles it straight from the barrel without dilution. The rye spice that gives standard Bulleit its dry character becomes markedly more pronounced at full proof. At its price point it is one of the most accessible barrel proof expressions on any serious list.",
     "trivia": [
       "Bulleit's 28% rye content in the mashbill is nearly double the rye percentage of most standard Kentucky bourbons, which typically use 10–15% rye.",
       "Barrel proof bourbon has become significantly more popular in recent years as consumers have grown more comfortable with high-proof spirits and more interested in unfiltered, uncompromised whiskey.",
@@ -1854,7 +1851,7 @@
     ],
     "file": "spirits",
     "mash_bill": "68% corn, 28% rye, 4% malted barley",
-    "why": "Bulleit's single barrel expression, selected from their high-rye mash bill barrels. The 28% rye content produces a notably spice-forward character that stands up to neat sipping at barrel proof."
+    "why": "Bulleit's barrel proof expression, selected from their high-rye mash bill barrels. The 28% rye content produces a notably spice-forward character that stands up to neat sipping at barrel proof."
   },
   {
     "id": "52",
@@ -1893,7 +1890,7 @@
     ],
     "file": "spirits",
     "mash_bill": "Undisclosed — sourced and aged by Clyde May's",
-    "why": "Clyde May's started as Alabama's official state spirit , the brand traces its roots to Clyde May, a legendary Alabama moonshiner. The 5 Year is one of the most unusual bourbons on the list."
+    "why": "Clyde May's is Alabama's official state spirit , the brand traces its roots to Clyde May, a legendary Alabama moonshiner. The 5 Year is one of the most unusual bourbons on the list."
   },
   {
     "id": "53",
@@ -1933,7 +1930,7 @@
     ],
     "file": "spirits",
     "mash_bill": "Undisclosed — sourced and aged by Clyde May's",
-    "why": "An additional year of aging beyond the 5 Year, allowing the wood influence to deepen. Clyde May's uses a proprietary mash bill and production process that sets it apart from Kentucky bourbons."
+    "why": "An additional year of aging beyond the 5 Year, allowing the wood influence to deepen."
   },
   {
     "id": "54",
@@ -2006,7 +2003,6 @@
     ],
     "story": "E.H. Taylor Barrel Proof is among the most allocated expressions in the Buffalo Trace portfolio, which is significant given how many sought-after releases the distillery manages annually. Released in limited quantities without dilution or chill filtration, it's the most intense Taylor expression available, showing what Buffalo Trace's Mash Bill 1 becomes when given full aging time and bottled without compromise. The Colonel Taylor Barrel Proof releases are numbered and traceable, maintaining the transparency and accountability standards that Colonel Taylor championed over a century ago.",
     "trivia": [
-      "E.H. Taylor Barrel Proof is one of the few expressions in the Buffalo Trace Antique Collection released outside of the annual fall window, making it available — when it appears — at unexpected moments.",
       "Chill filtration, which removes oils and compounds that can cause cloudiness at low temperatures, is deliberately omitted from barrel proof releases — preserving full flavor at the cost of cosmetic clarity.",
       "At 65.5%, E.H. Taylor Barrel Proof is among the highest-proof expressions in the Buffalo Trace lineup, second only to the George T. Stagg in some years."
     ],
@@ -2123,10 +2119,10 @@
       "Roasted nuts",
       "Light fruit desserts"
     ],
-    "story": "Elmer T. Lee spent over 40 years at Buffalo Trace Distillery, eventually retiring as master distiller in 1985, but not before creating Blanton's Original Single Barrel in 1984, which launched the entire single barrel category in American whiskey. Without Elmer T. Lee, there would be no Blanton's, no Buffalo Trace Antique Collection, and arguably no modern premium bourbon movement. The expression bearing his name was released after his passing in 2013 at age 93. It uses the same Warehouse H single barrel selection philosophy he pioneered, bottled at an approachable proof that reflects his preference for balance over intensity.",
+    "story": "Elmer T. Lee spent decades at Buffalo Trace Distillery, eventually retiring as master distiller in 1985, but not before creating Blanton's Original Single Barrel in 1984, which launched the entire single barrel category in American whiskey. Without Elmer T. Lee, there would be no Blanton's, no Buffalo Trace Antique Collection, and arguably no modern premium bourbon movement. The expression bearing his name was introduced during his lifetime. He died in 2013 at age 93. It uses the same Warehouse H single barrel selection philosophy he pioneered, bottled at an approachable proof that reflects his preference for balance over intensity.",
     "trivia": [
       "Elmer T. Lee's creation of Blanton's in 1984 is credited with launching the premium bourbon segment in America — before Blanton's, bourbon was largely considered a commodity spirit.",
-      "Lee worked at Buffalo Trace for over four decades, overseeing production through multiple ownership changes and the broader decline of American whiskey in the 1970s and 80s.",
+      "Lee worked at Buffalo Trace for decades, overseeing production through multiple ownership changes and the broader decline of American whiskey in the 1970s and 80s.",
       "The Elmer T. Lee expression is released in very limited quantities and has become increasingly allocated since his passing, driven by collector demand and genuine appreciation for his legacy."
     ],
     "file": "spirits",
@@ -2166,7 +2162,7 @@
     "story": "Four Roses' production system is unlike any other Kentucky distillery: two mashbills (one high-rye, one low-rye) combined with five proprietary yeast strains produce ten distinct bourbon recipes, each identified by a letter code on the bottle. Single barrel expressions bottle one of these ten recipes from one specific barrel, making them the most transparent and traceable bourbons in Kentucky production. The VA Select 9 Year 9 Month was chosen by Virginia buyers from Four Roses' barrel proof inventory , a specific recipe, a specific barrel, a specific moment in time.",
     "trivia": [
       "Four Roses uses five yeast strains identified by the letters V, K, O, Q, and F — each produces distinctly different flavor compounds during fermentation, from floral and delicate to spicy and robust.",
-      "The two Four Roses mashbills are OBSO (low rye, 60% corn) and OBSK (high rye, 75% corn) — combined with five yeasts, these produce the ten recipes that define the distillery's output.",
+      "The two Four Roses mashbills are E (75% corn, 20% rye) and B (60% corn, 35% rye). Combined with five yeasts, these produce the ten recipes that define the distillery's output.",
       "Four Roses was sold to Seagram's in the 1940s and its bourbon was redirected entirely to export markets for decades — American consumers couldn't buy Four Roses bourbon domestically until 2004."
     ],
     "file": "spirits",
@@ -2285,7 +2281,7 @@
     "story": "Henry McKenna 10 Year Bottled in Bond Single Barrel was a relatively quiet release until it won Best in Show at the 2019 San Francisco World Spirits Competition , one of the most prestigious blind tasting competitions in the industry. The win caused immediate and dramatic increases in demand, turning what had been an underappreciated value pour into a highly allocated bottle virtually overnight. The liquid itself hadn't changed: 100 proof, ten years old, single barrel, Heaven Hill production. The award simply focused attention on what attentive drinkers had known quietly for years.",
     "trivia": [
       "The 2019 SFWSC Best in Show win for Henry McKenna is one of the most dramatic examples of a spirits award immediately and permanently changing a product's market status.",
-      "Henry McKenna was an Irish immigrant who established a distillery in Fairfield, Kentucky in 1855 — his brand was acquired by Heaven Hill in 1941.",
+      "Henry McKenna was an Irish immigrant who established a distillery in Fairfield, Kentucky in 1855 — the brand is now made by Heaven Hill.",
       "At $30 for a BIB single barrel with a 10-year age statement, Henry McKenna remains one of the objectively best value propositions in allocated American whiskey."
     ],
     "file": "spirits",
@@ -2314,17 +2310,17 @@
       "Toasted grain",
       "Soft oak"
     ],
-    "tableside": "John J. Bowman is a Virginia bourbon — distilled at Buffalo Trace in Kentucky, then shipped to A. Smith Bowman Distillery in Fredericksburg for a second distillation and aging. The Virginia connection is real and the price is honest.",
+    "tableside": "John J. Bowman is a Virginia bourbon — distilled at Buffalo Trace in Kentucky, then shipped to A. Smith Bowman Distillery in Fredericksburg for a further distillation and aging. The Virginia connection is real and the price is honest.",
     "pairings": [
       "Mild cheeses",
       "Honey glazed meats",
       "Apple desserts",
       "Caramel"
     ],
-    "story": "John J. Bowman Single Barrel has a genuinely interesting production story: the distillate begins at Buffalo Trace in Kentucky, is shipped to A. Smith Bowman Distillery in Fredericksburg, Virginia, where it undergoes a second distillation before being barreled and aged in Virginia. This double distillation process produces a lighter, more delicate spirit than straight Kentucky bourbon, and the Virginia aging climate , slightly cooler and more humid than Kentucky , develops the wood influence differently. At $19 for a single barrel bourbon with this provenance, it represents exceptional value.",
+    "story": "John J. Bowman Single Barrel has a genuinely interesting production story: the distillate begins at Buffalo Trace in Kentucky, is shipped to A. Smith Bowman Distillery in Fredericksburg, Virginia, where it is distilled again before being barreled and aged in Virginia. The extra distillation produces a lighter, more delicate spirit than straight Kentucky bourbon, and the Virginia aging climate , slightly cooler and more humid than Kentucky , develops the wood influence differently. At $19 for a single barrel bourbon with this provenance, it represents exceptional value.",
     "trivia": [
       "A. Smith Bowman Distillery in Fredericksburg, Virginia is one of the oldest legal distilleries in the Mid-Atlantic region, with roots going back to a farm distillery founded by Abram Smith Bowman after Prohibition.",
-      "The double distillation process used for John J. Bowman — once at Buffalo Trace, once at A. Smith Bowman — is unusual in American whiskey production and produces a notably cleaner, lighter distillate.",
+      "The extra distillation at A. Smith Bowman, on top of Buffalo Trace's own, is unusual in American whiskey production and produces a notably cleaner, lighter distillate.",
       "Virginia's distilling history predates Kentucky's — George Washington operated one of the largest whiskey distilleries in the young nation at Mount Vernon in the 1790s."
     ],
     "file": "spirits",
@@ -2364,8 +2360,7 @@
     "story": "Maker's Mark Wood Finishing Series began as an experiment in applying secondary wood character without a full barrel change. Custom-crafted stave inserts made from different wood types are placed inside the aging barrel for a final maturation period, extracting flavor compounds from the new wood without the dramatic impact of a full barrel swap. The Keeper's Release is the barrel proof version of the series, bottled without dilution at full cask strength. It gives guests the most direct possible experience of this wood-forward approach from one of Kentucky's most historic and recognizable distilleries.",
     "trivia": [
       "The Wood Finishing Series stave inserts are made from American oak processed differently than standard barrel staves — air-dried, toasted, or charred to varying specifications to produce targeted flavor profiles.",
-      "Maker's Mark describes the Keeper's Release as the bottles set aside by distillery staff for their own enjoyment before the main allocation goes to market — a nod to the tradition of cellar masters keeping the best barrels.",
-      "The stave insert technique was developed by Maker's Mark master distiller Greg Davis as a way to add wood complexity without the risk of over-oaking that comes with a full secondary barrel finish."
+      "The Keeper's Release is the second of five releases in the second volume of the Wood Finishing Series, after The Heart Release in 2024."
     ],
     "file": "spirits",
     "mash_bill": "70% corn, 16% winter wheat, 14% malted barley",
@@ -2444,8 +2439,7 @@
     "story": "Russell's Reserve is Wild Turkey's tribute to Jimmy Russell , who spent over six decades at the distillery, making him the longest-tenured master distiller in bourbon history , and his son Eddie, who continues his legacy. The single barrel expression allows the Russells' preferred style , bold, high-proof, with Wild Turkey's characteristic tannic backbone , to shine without the softening effect of blending. The VA Select designation means Virginia buyers went to the distillery, tasted through available barrels, and chose this specific one for the Virginia market.",
     "trivia": [
       "Jimmy Russell began working at Wild Turkey in 1954 and has never worked anywhere else — his 70+ year tenure makes him the longest-serving active master distiller in the history of American whiskey.",
-      "Wild Turkey uses a higher char level on their barrels than most Kentucky distilleries and ages at a lower barrel entry proof, which contributes to the brand's distinctively bold, robust character.",
-      "Russell's Reserve was originally created as a 10-year expression specifically for Eddie Russell, who wanted a bourbon that reflected his own palate — richer and more structured than the standard Wild Turkey lineup."
+      "Wild Turkey uses a higher char level on their barrels than most Kentucky distilleries and ages at a lower barrel entry proof, which contributes to the brand's distinctively bold, robust character."
     ],
     "file": "spirits",
     "mash_bill": "75% corn, 13% rye, 12% malted barley",
@@ -2489,7 +2483,7 @@
     ],
     "file": "spirits",
     "mash_bill": "75% corn, 13% rye, 12% malted barley",
-    "why": "A 13-year single barrel expression from Russell's Reserve , one of the oldest regular single barrel releases from Wild Turkey. Each barrel is individually selected by Eddie Russell."
+    "why": "A 13-year barrel proof expression from Russell's Reserve , one of the oldest regular releases from Wild Turkey. Each barrel is individually selected by Eddie Russell."
   },
   {
     "id": "69",
@@ -2529,7 +2523,7 @@
     ],
     "file": "spirits",
     "mash_bill": "~75% corn, ~13% rye, ~12% malted barley (BT Mash Bill #1, undisclosed)",
-    "why": "George T. Stagg is part of Buffalo Trace's annual Antique Collection , the most allocated, most anticipated American whiskey release of the year. Uncut, unfiltered, and released once annually in very limited quantities."
+    "why": "Stagg, formerly Stagg Jr., is the younger sibling of George T. Stagg. Uncut, unfiltered, and released in numbered batches through the year."
   },
   {
     "id": "70",
@@ -2561,15 +2555,15 @@
       "Aged gouda",
       "Pecan pie"
     ],
-    "story": "Weller Full Proof is bottled at the exact proof at which the distillate entered the barrel , 114 proof (57% ABV) , which is the legal maximum for bourbon entry proof plus the natural concentration that occurs during aging. The concept is that this proof point represents the most direct expression of the distillate's character as it began its oak interaction, before water addition changes the balance. Combined with the Van Winkle-shared wheated mashbill, it produces the most intense standard Weller expression and one of the most sought-after wheated bourbons at any price.",
+    "story": "Weller Full Proof is bottled at the exact proof at which the distillate entered the barrel , 114 proof (57% ABV). The concept is that this proof point represents the most direct expression of the distillate's character as it began its oak interaction, before water addition changes the balance. Combined with the Van Winkle-shared wheated mashbill, it produces the most intense standard Weller expression and one of the most sought-after wheated bourbons at any price.",
     "trivia": [
-      "Bourbon law allows entry into the barrel at a maximum of 125 proof (62.5% ABV) — Weller Full Proof enters at 114 proof (57%), meaning some evaporation during aging has brought it to the same level as its bottling proof.",
+      "Bourbon law allows entry into the barrel at a maximum of 125 proof (62.5% ABV). Weller enters at 114 proof (57%), and Full Proof is bottled at that same strength.",
       "Full proof bottling — matching the bottling proof to the barrel entry proof — is a conceptually interesting approach that links the bottle's character directly to the distillation decisions made years earlier.",
       "Weller Full Proof is often cited as the best entry point into high-proof wheated bourbon for guests already familiar with the standard Weller expressions."
     ],
     "file": "spirits",
     "mash_bill": "~76% corn, ~20% wheat, ~4% malted barley (BT wheated mash bill, undisclosed)",
-    "why": "Weller Full Proof is bottled at 114 proof , the same proof at which it entered the barrel. No water is added, which means the whiskey you taste is as close to the barrel as possible without going fully cask strength."
+    "why": "Weller Full Proof is bottled at 114 proof, the same proof at which it entered the barrel, so what you taste is close to the barrel without going fully cask strength."
   },
   {
     "id": "71",
@@ -2608,7 +2602,7 @@
     ],
     "file": "spirits",
     "mash_bill": "75% corn, 13% rye, 12% malted barley",
-    "why": "Kentucky Spirit is Wild Turkey's single barrel expression. Each barrel is individually selected by master distiller Eddie Russell, who has been making Wild Turkey since 1964."
+    "why": "Kentucky Spirit is Wild Turkey's single barrel expression. Each barrel is individually selected by master distiller Eddie Russell, who has been making Wild Turkey since 1981."
   },
   {
     "id": "72",
@@ -2724,7 +2718,7 @@
       "The pre-Prohibition American whiskey landscape was dominated by rye from Maryland and Pennsylvania distilleries — bourbon's rise to prominence came after many of those operations never reopened."
     ],
     "file": "spirits",
-    "mash_bill": "100% rye, 0% corn (rye and malted barley only, BT recipe)",
+    "mash_bill": "Rye and malted barley only, no corn (BT recipe, percentages undisclosed)",
     "why": "The E.H. Taylor Rye uses a unique two-grain mash bill of rye and malted barley only , no corn. One of the only ryes from a major distillery to omit corn entirely, producing an intensely grain-forward character."
   },
   {
@@ -2765,7 +2759,7 @@
     ],
     "file": "spirits",
     "mash_bill": "51% rye, 35% corn, 14% malted barley",
-    "why": "Heaven Hill's standard rye expression using a barely-legal 51% rye mash bill. The lower rye percentage produces a rounder, more bourbon-adjacent character that serves well as a Manhattan rye."
+    "why": "Heaven Hill's rye, using a barely-legal 51% rye mash bill. The lower rye percentage produces a rounder, more bourbon-adjacent character that serves well as a Manhattan rye."
   },
   {
     "id": "76",
@@ -2790,17 +2784,17 @@
       "Chocolate",
       "Toasted oak"
     ],
-    "tableside": "High West's winter seasonal — a blended rye finished in French oak port barrels, with additional finishing in sauternes, French oak, and other casks depending on the chapter. Rich, complex, and genuinely seasonal. One of the most anticipated annual rye releases.",
+    "tableside": "High West's winter seasonal — a blended rye finished in port and French oak barrels. Rich, complex, and genuinely seasonal. One of the most anticipated annual rye releases.",
     "pairings": [
       "Dark chocolate truffles",
       "Dried cherry desserts",
       "Aged blue cheese",
       "Fig jam"
     ],
-    "story": "High West Distillery in Park City, Utah was founded by David Perkins, a former biochemist, who studied the science of whiskey before building one of the first urban distilleries in the state since Prohibition. The Midwinter's Night Dram is an annual limited release designed to be the whiskey equivalent of a winter celebration, rich, warming, and complex enough to anchor a special occasion. The base is High West's Rendezvous Rye, finished in French oak port casks and then in French oak casks that previously held a rare Armagnac. Each annual chapter adds or modifies the finishing elements, making every vintage genuinely different from the last.",
+    "story": "High West Distillery in Park City, Utah was founded by David Perkins, a former biochemist, who studied the science of whiskey before building one of the first urban distilleries in the state since Prohibition. The Midwinter's Night Dram is an annual limited release designed to be the whiskey equivalent of a winter celebration, rich, warming, and complex enough to anchor a special occasion. The base is High West's Rendezvous Rye, finished in port and French oak barrels. Each annual chapter adds or modifies the finishing elements, making every vintage genuinely different from the last.",
     "trivia": [
       "High West names each annual Midwinter's Night Dram release a 'chapter,' acknowledging the ongoing nature of the expression and the year-to-year variations in finishing.",
-      "The Rendezvous Rye base used for Midwinter's Night Dram blends ryes of different ages and mashbills — typically a 16-year Barton rye and a younger MGP rye — before the finishing program begins.",
+      "The Rendezvous Rye base used for Midwinter's Night Dram blends ryes of different ages and mashbills before the finishing program begins.",
       "High West releases Midwinter's Night Dram in October, timed for the beginning of the holiday season, and it typically sells out within days of release."
     ],
     "file": "spirits",
@@ -2839,13 +2833,12 @@
     ],
     "story": "Kentucky Owl is a luxury bourbon and rye brand revived by Dixon Dedman, whose family produced whiskey in Kentucky before Prohibition. The Mardi Gras XO expression celebrates Louisiana's French Caribbean heritage by finishing 11-year Kentucky rye in XO rum casks from Louisiana producers , a geographical and cultural bridge between Kentucky whiskey tradition and Gulf Coast spirits culture. XO rum casks carry particularly complex residue from extended rum aging, adding layers of tropical fruit and molasses that transform the already mature rye into something genuinely extraordinary.",
     "trivia": [
-      "XO rum must be aged a minimum of six years — the casks used for Kentucky Owl Mardi Gras carry residue from some of the most complex and aged rum available in Louisiana production.",
-      "Kentucky Owl was originally founded in 1935 by C.M. Dedman after Prohibition ended — the brand was revived by his great-grandson Dixon Dedman in 2015 after the family rediscovered the historical records.",
+      "Kentucky Owl was founded by C.M. Dedman in the 1800s and closed by Prohibition. His descendant Dixon Dedman revived the brand.",
       "Louisiana has a small but growing rum production industry tied to its sugarcane agriculture — the XO rum casks used for this expression represent genuine regional American craft rather than imported Caribbean barrels."
     ],
     "file": "spirits",
     "mash_bill": "Undisclosed blend — sourced from multiple distilleries, 11 year",
-    "why": "Kentucky Owl is a blending house that sources exceptional aged whiskey and assembles it without releasing the sources. The Mardi Gras XO 11 Year is a blend of aged ryes finished in XO Cognac barrels."
+    "why": "Kentucky Owl is a blending house that sources exceptional aged whiskey and assembles it without releasing the sources. The Mardi Gras XO 11 Year is a blend of aged ryes finished in Louisiana XO rum barrels."
   },
   {
     "id": "79",
@@ -2878,9 +2871,7 @@
     ],
     "story": "Michter's US*1 Rye is the entry expression in the distillery's rye lineup, a single barrel release at a deliberately approachable proof designed to showcase rye character without the intensity that can put off new drinkers. Michter's operates from a historic fort distillery site in Louisville and is known for low barrel entry proof and extended aging, practices that produce particularly even and consistent maturation. The US*1 Rye is released in small batches and reflects that philosophy at its most accessible. It is a reliable, well-made rye that makes a strong case for the category to guests who are not sure they like it.",
     "trivia": [
-      "Michter's US*1 designation refers to the distillery's commitment to producing single barrel expressions at every level of their lineup — 'US' for United States, '*1' for single barrel.",
-      "At 42.4% ABV, Michter's US*1 Rye is one of the lower-proof ryes on the list — a deliberate choice to emphasize grain character over alcohol intensity.",
-      "Michter's has been named 'American Whiskey Producer of the Year' multiple times by Whisky Advocate magazine, with the consistent quality of expressions like US*1 Rye cited as a primary factor."
+      "At 42.4% ABV, Michter's US*1 Rye is one of the lower-proof ryes on the list — a deliberate choice to emphasize grain character over alcohol intensity."
     ],
     "file": "spirits",
     "mash_bill": "Undisclosed — Kentucky rye, approximately 51% rye minimum",
@@ -2956,7 +2947,7 @@
       "Aged manchego",
       "Espresso"
     ],
-    "story": "Michter's 10 Year Single Barrel Rye represents the pinnacle of the distillery's rye program and is released in extremely limited quantities each year. A decade of aging in Michter's climate-controlled warehouses develops a complexity in rye whiskey that most producers never pursue. The grain's natural spice character evolves into something more refined, with dried fruit, leather, and deep oak joining the pepper and herb foundation. Master distiller Joe Magliocco has confirmed that no barrel in the Michter's 10 Year program, bourbon or rye, has ever been released under 11.5 years old, making the age statement conservative by design.",
+    "story": "Michter's 10 Year Single Barrel Rye represents the pinnacle of the distillery's rye program and is released in extremely limited quantities each year. A decade of aging in Michter's climate-controlled warehouses develops a complexity in rye whiskey that most producers never pursue. The grain's natural spice character evolves into something more refined, with dried fruit, leather, and deep oak joining the pepper and herb foundation.",
     "trivia": [
       "Aged rye whiskey is significantly rarer than aged bourbon because far fewer distilleries have maintained continuous rye production long enough to have 10-year inventory.",
       "Michter's 10 Year Rye is released without a fixed schedule — the distillery waits until barrels have developed to their standard rather than pulling at a predetermined date.",
@@ -2964,7 +2955,7 @@
     ],
     "file": "spirits",
     "mash_bill": "Undisclosed — approximately 53% rye, 33% corn, 14% malted barley (rumored Brown-Forman recipe)",
-    "why": "The rarest and oldest regular release in the Michter's rye lineup, aged at least 11.5 years by master distiller Joe Magliocco's confirmed standard. Released annually in very limited quantities."
+    "why": "The rarest and oldest regular release in the Michter's rye lineup. Released annually in very limited quantities."
   },
   {
     "id": "82",
@@ -3003,8 +2994,8 @@
       "Brown-Forman's decision to release a barrel proof rye reflects the company's recognition that rye drinkers skew toward high-proof, uncompromising expressions more than the average bourbon consumer."
     ],
     "file": "spirits",
-    "mash_bill": "72% corn, 18% rye, 10% malted barley (Old Forester rye uses same distillery recipe)",
-    "why": "Old Forester's rye uses the same Brown-Forman distillery as the bourbon lineup. A 100-proof, bottled-in-bond rye that is one of the best values in the category."
+    "mash_bill": "65% rye, 20% malted barley, 15% corn",
+    "why": "Old Forester's rye at single barrel strength, made at the same Brown-Forman distillery as the bourbon lineup. One of the better barrel proof values in the category."
   },
   {
     "id": "83",
@@ -3036,15 +3027,14 @@
       "Smoked meats",
       "Walnut cake"
     ],
-    "story": "Parker's Heritage Collection is Heaven Hill's annual limited release series, named for Parker Beam who served as master distiller for over 30 years before being diagnosed with ALS in 2012. Each release donates a portion of proceeds to ALS research, making every bottle both a prestige whiskey purchase and a charitable act. The 17th Edition is a 10-year rye at full barrel proof , Parker Beam's own preference for high-proof, uncompromising whiskey expressed through the grain he worked with throughout his career. It is among the finest and most emotionally significant releases in American whiskey.",
+    "story": "Parker's Heritage Collection is Heaven Hill's annual limited release series, named for Parker Beam who served as master distiller for over 30 years before being diagnosed with ALS. Each release donates a portion of proceeds to ALS research, making every bottle both a prestige whiskey purchase and a charitable act. The 17th Edition is a 10-year rye at full barrel proof , Parker Beam's own preference for high-proof, uncompromising whiskey expressed through the grain he worked with throughout his career. It is among the finest and most emotionally significant releases in American whiskey.",
     "trivia": [
-      "Parker Beam was diagnosed with ALS (Lou Gehrig's Disease) in 2012 and passed away in 2017 — the Parker's Heritage Collection raises funds for ALS research in his memory with each annual release.",
-      "Parker Beam represented the seventh generation of the Beam family in whiskey, a lineage that has shaped American bourbon more profoundly than any other family in the industry's history.",
+      "Parker Beam was diagnosed with ALS (Lou Gehrig's Disease) and died in 2017 — the Parker's Heritage Collection raises funds for ALS research in his memory with each annual release.",
       "Heaven Hill's ability to release a 10-year barrel proof rye reflects their extraordinary aging inventory — one of the deepest and most varied in American whiskey production."
     ],
     "file": "spirits",
-    "mash_bill": "Undisclosed — Heaven Hill wheated recipe variant",
-    "why": "Parker's Heritage is Heaven Hill's annual limited collector's series. The 17th edition is a rare wheated rye expression , using wheat as the flavoring grain rather than the standard corn."
+    "mash_bill": "Undisclosed. Heaven Hill rye mash bill",
+    "why": "Parker's Heritage is Heaven Hill's annual limited collector's series. The 17th edition is a 10-year rye bottled at cask strength."
   },
   {
     "id": "84",
@@ -3052,7 +3042,7 @@
     "type": "rye",
     "producer": "Rittenhouse",
     "name": "",
-    "detail": "Pennsylvania · 50% · Bottled in Bond · VA Select",
+    "detail": "Kentucky · 50% · Bottled in Bond · VA Select",
     "abv": 50,
     "price": 11,
     "allocated": true,
@@ -3076,7 +3066,6 @@
     ],
     "story": "Rittenhouse Rye is named after Rittenhouse Square in Philadelphia, a nod to the Pennsylvania rye tradition that dominated American whiskey before Prohibition. Now produced by Heaven Hill in Kentucky using a traditional rye mashbill, it has become the benchmark rye for the cocktail industry , bartenders from New York to Los Angeles reach for Rittenhouse when building a Manhattan or a Vieux Carré. At 100 proof and $11 a glass, it's the rare whiskey that is simultaneously a critical darling and a genuine value pour. The VA Select designation means Virginia buyers curated this specific barrel.",
     "trivia": [
-      "Rittenhouse Rye won 'Best American Whiskey' at the Tales of the Cocktail Spirited Awards multiple times, cementing its status as the bartender's benchmark rye.",
       "Pennsylvania rye whiskey was America's most prestigious whiskey style before Prohibition — the Monongahela rye tradition produced dry, spicy expressions that defined the category for generations.",
       "Rittenhouse Square in Philadelphia, for which the whiskey is named, was laid out by William Penn in 1682 as one of five original squares in the city's founding plan."
     ],
@@ -3234,7 +3223,7 @@
       "Dried figs and walnuts",
       "Espresso"
     ],
-    "story": "Whistlepig 18 Year pushes aged rye whiskey to the outer limit of what extended oak contact can achieve. Three additional years beyond the already impressive 15 Year add layers of dried fruit, leather, and deep wood character that only come with serious time. At $100 a glass it is the most expensive rye on the list, but it represents a genuinely rare category of whiskey , rye with the kind of age typically associated with prestige Scotch expressions. For guests who appreciate aged spirits at a high level, the Whistlepig 18 Year is a significant and memorable pour.",
+    "story": "Whistlepig 18 Year pushes aged rye whiskey to the outer limit of what extended oak contact can achieve. Three additional years beyond the already impressive 15 Year add layers of dried fruit, leather, and deep wood character that only come with serious time. At $100 a glass it represents a genuinely rare category of whiskey , rye with the kind of age typically associated with prestige Scotch expressions. For guests who appreciate aged spirits at a high level, the Whistlepig 18 Year is a significant and memorable pour.",
     "trivia": [
       "18-year-old rye whiskey is extraordinarily rare in commercial production — most rye is released between 4 and 12 years, making the Whistlepig 18 Year an outlier in terms of maturation.",
       "Whistlepig sources its aged rye from Alberta, Canada, where the Alberta Distillers Ltd. has maintained stocks of very old rye that are among the rarest aged grain spirits in North America.",
@@ -3248,7 +3237,7 @@
     "id": "89",
     "cat": "Rye",
     "type": "rye",
-    "producer": "Willet",
+    "producer": "Willett",
     "name": "Family Estate Rye 4 Year",
     "detail": "Kentucky · 55.3% · Barrel Proof",
     "abv": 55.3,
@@ -3266,22 +3255,22 @@
       "Bold pepper",
       "Toasted oak"
     ],
-    "tableside": "Willet Family Estate is a small Kentucky distillery producing rye from their own grain at their own facility — genuinely farm-to-bottle. At four years and full barrel proof, it's young and assertive, but the craftsmanship is evident. A different kind of rye from the big-distillery expressions.",
+    "tableside": "Willett Family Estate is a small Kentucky distillery producing rye at their own facility. At four years and full barrel proof, it's young and assertive, but the craftsmanship is evident. A different kind of rye from the big-distillery expressions.",
     "pairings": [
       "Charcuterie",
       "Sharp cheddar",
       "Spiced nuts",
       "Dark chocolate"
     ],
-    "story": "Willet Distillery in Bardstown, Kentucky is a family operation that spent years as a bottler and blender before investing in their own distillation program. The Family Estate Rye is made from grain grown on or near the distillery property, distilled at Willet, and aged in their own warehouses , a level of vertical integration that is genuinely unusual in bourbon country. At four years old it's a young whiskey, but the quality of the distillate and the care of the aging program produce something that rewards attention despite its youth. Each barrel is bottled individually at full proof.",
+    "story": "Willett Distillery in Bardstown, Kentucky is a family operation that spent years as a bottler and blender before investing in their own distillation program. The Family Estate Rye is distilled at Willett and aged in their own warehouses , a level of vertical integration that is genuinely unusual in bourbon country. At four years old it's a young whiskey, but the quality of the distillate and the care of the aging program produce something that rewards attention despite its youth. Each barrel is bottled individually at full proof.",
     "trivia": [
-      "Willet Distillery was founded in 1935 by Lambert Willet and has remained in the Kulsveen family — who married into the Willet family — through multiple generations of Kentucky whiskey history.",
-      "For decades, Willet operated primarily as a non-distillery producer, sourcing and bottling other distilleries' whiskey under the Willet name — a practice that built their reputation before their own distillate came of age.",
-      "The Family Estate designation on Willet bottles guarantees that the whiskey was produced entirely at the Bardstown distillery from grain through bottling — a significant commitment in a state where sourcing is common."
+      "Willett Distillery was founded in the 1930s by the Willett family and has remained in the Kulsveen family — who married into the Willett family — through multiple generations of Kentucky whiskey history.",
+      "For decades, Willett operated primarily as a non-distillery producer, sourcing and bottling other distilleries' whiskey under the Willett name — a practice that built their reputation before their own distillate came of age.",
+      "The Family Estate designation on Willett bottles guarantees that the whiskey was produced entirely at the Bardstown distillery from grain through bottling — a significant commitment in a state where sourcing is common."
     ],
     "file": "spirits",
-    "mash_bill": "Undisclosed — distilled at Willet, pot still single barrel rye",
-    "why": "Distilled at the Willet Distillery using a pot still , rare for American rye whiskey. Single barrel, bottled at natural cask strength, with each barrel producing a genuinely different whiskey."
+    "mash_bill": "Undisclosed — distilled at Willett, pot still single barrel rye",
+    "why": "Distilled at the Willett Distillery using a pot still , rare for American rye whiskey. Single barrel, bottled at natural cask strength, with each barrel producing a genuinely different whiskey."
   },
   {
     "id": "90",
@@ -3353,8 +3342,8 @@
     ],
     "story": "Old Bushmills Distillery in County Antrim, Northern Ireland holds a claim to being the world's oldest licensed distillery, with a license granted in 1608, though distilling on the site likely predates that by centuries. The distillery uses 100% malted barley and triple distillation in copper pot stills, a combination that produces a lighter, more approachable spirit than the double distillation used in Scotch production. The water comes from Saint Columb's Rill, a tributary of the River Bush, and has been the source for every bottle since the beginning. The 10 Year represents the entry point to the Bushmills aged single malt range.",
     "trivia": [
-      "Bushmills holds a Royal Warrant dating to 1608 when King James I granted a license to distill in the area — making it one of the oldest documented whiskey producers in the world.",
-      "Irish whiskey law requires triple distillation in copper pot stills for single malt expressions, producing a lighter, more delicate spirit than the typically double-distilled Scotch single malt.",
+      "Bushmills traces its history to 1608, when King James I granted a license to distill in the area — making it one of the oldest documented whiskey producers in the world.",
+      "Bushmills triple distils its single malt in copper pot stills, which gives a lighter, more delicate spirit than the typically double-distilled Scotch single malt.",
       "The Old Bushmills Distillery sits on the banks of the Saint Columb's Rill, a tributary of the River Bush — the local water source that has defined the whiskey's character for centuries."
     ],
     "file": "spirits",
@@ -3391,7 +3380,7 @@
       "Apple desserts",
       "Honey glazed pork"
     ],
-    "story": "Bushmills 12 Year is matured in a combination of bourbon and sherry casks before a final period in Oloroso sherry barrels, adding layers of dried fruit and subtle sweetness to the malt foundation that defines the 10 Year. The Old Bushmills Distillery in County Antrim is the only distillery in Northern Ireland producing single malt Irish whiskey, giving it a geographic uniqueness within the category. The additional aging and sherry influence represent a meaningful evolution from the entry expression, same triple-distilled lightness but with more complexity and a longer finish.",
+    "story": "Bushmills 12 Year is matured in a combination of bourbon and sherry casks before a final period in Oloroso sherry barrels, adding layers of dried fruit and subtle sweetness to the malt foundation that defines the 10 Year. The additional aging and sherry influence represent a meaningful evolution from the entry expression, same triple-distilled lightness but with more complexity and a longer finish.",
     "trivia": [
       "Bushmills 12 Year uses Oloroso sherry casks for finishing — Oloroso is a dry, oxidatively aged sherry that contributes dried fruit, nut, and dark spice notes to the whiskey.",
       "The combination of ex-bourbon and ex-sherry maturation is common in Irish whiskey production, reflecting both the availability of these cask types and their complementary flavor contributions.",
@@ -3518,7 +3507,7 @@
     ],
     "file": "spirits",
     "mash_bill": "Single pot still: minimum 30% malted barley, 30% unmalted barley, remainder mixed grain (Midleton)",
-    "why": "Green Spot is produced at Midleton Distillery in Cork as a single pot still Irish whiskey , a style native to Ireland made from a blend of malted and unmalted barley. Matured exclusively in bourbon casks."
+    "why": "Green Spot is produced at Midleton Distillery in Cork as a single pot still Irish whiskey , a style native to Ireland made from a blend of malted and unmalted barley. Matured in bourbon and sherry casks."
   },
   {
     "id": "96",
@@ -3552,13 +3541,12 @@
     ],
     "story": "Gold Spot is the premium expression in the Spot Whiskey family, aged nine years and bottled at full strength without dilution , a significant departure from the standard Green Spot in terms of both age and intensity. The pot still whiskey style, with its characteristic mix of malted and unmalted barley, develops beautifully with extended aging , the creamy, oily texture of younger pot still whiskey transforms into something richer and more complex while maintaining the apple and honey character that defines the family. At $75 for a full-strength, nine-year Irish pot still whiskey, it is genuinely exceptional value.",
     "trivia": [
-      "Gold Spot was historically a 12-year whiskey in the mid-twentieth century before production was discontinued — the modern revival uses a 9-year age statement reflecting current stock availability.",
       "The 51.4% ABV of Gold Spot is a natural cask strength — the whiskey is bottled without dilution at the proof the barrels produced after nine years of aging.",
       "Mitchell & Son, the Dublin merchant behind the Spot Whiskey range, has been in business since 1805 — making it one of the oldest wine and spirits merchants in Ireland."
     ],
     "file": "spirits",
     "mash_bill": "Single pot still: minimum 30% malted barley, 30% unmalted barley, remainder mixed grain (Midleton)",
-    "why": "Gold Spot is Green Spot's premium expression, aged 9 years in a combination of bourbon, sherry, and Marsala wine casks. Named after the original Mitchell & Son wine merchant's labeling system from the 19th century."
+    "why": "Gold Spot is Green Spot's premium expression, aged 9 years in a combination of cask types. Named after the original Mitchell & Son wine merchant's labeling system from the 19th century."
   },
   {
     "id": "97",
@@ -3581,14 +3569,14 @@
       "Soft fruit",
       "Gentle spice"
     ],
-    "tableside": "Jameson is the world's best-selling Irish whiskey and the entry point for most guests into the category. Smooth, approachable, and never wrong. At $10 it's the most accessible spirit on the list and a reliable answer to any guest who wants something easy.",
+    "tableside": "Jameson is the world's best-selling Irish whiskey and the entry point for most guests into the category. Smooth, approachable, and never wrong. At $10 it's one of the most accessible spirits on the list and a reliable answer to any guest who wants something easy.",
     "pairings": [
       "Ginger ale",
       "Mild cheeses",
       "Light fruit",
       "Caramel"
     ],
-    "story": "Jameson Irish Whiskey is produced at the Midleton Distillery in County Cork , the largest and most important whiskey facility in Ireland. It is a blended Irish whiskey combining single pot still and grain whiskeys, triple distilled for smoothness, and aged in a combination of ex-bourbon and ex-sherry casks. The result is a whiskey specifically engineered to be universally approachable , light, slightly sweet, and devoid of the challenging characteristics that make other whiskey styles polarizing. It is the world's fastest-growing major spirits brand and the gateway Irish whiskey for millions of drinkers annually.",
+    "story": "Jameson Irish Whiskey is produced at the Midleton Distillery in County Cork , the largest and most important whiskey facility in Ireland. It is a blended Irish whiskey combining single pot still and grain whiskeys, triple distilled for smoothness, and aged in a combination of ex-bourbon and ex-sherry casks. The result is a whiskey specifically engineered to be universally approachable , light, slightly sweet, and devoid of the challenging characteristics that make other whiskey styles polarizing. It is the gateway Irish whiskey for millions of drinkers annually.",
     "trivia": [
       "Jameson is the third best-selling whiskey in the world by volume, behind only Johnnie Walker and Jack Daniel's — it sells over 10 million cases per year globally.",
       "John Jameson, a Scottish lawyer, founded his Dublin distillery in 1780 — his family's whiskey became so successful that the distillery eventually merged with others to form Irish Distillers, which Pernod Ricard acquired in 1988.",
@@ -3669,7 +3657,7 @@
     "story": "Glenfiddich Distillery was founded on Christmas Day 1887 by William Grant in Dufftown, Speyside, with equipment purchased second-hand from the Cardhu Distillery. It remains family-owned across five generations, a genuine rarity among major Scotch producers in an era of consolidation. The 12 Year is matured in a combination of European oak sherry casks and American oak bourbon barrels, producing the clean fruit and cream character that has made it the world's best-selling single malt Scotch whisky for decades. Speyside is Scotland's most prolific whisky-producing region, defined by gentle, fruity, non-peated expressions, and Glenfiddich 12 Year is the archetype of that style.",
     "trivia": [
       "Glenfiddich is the world's best-selling single malt Scotch whisky, selling over 14 million bottles annually — roughly one in every five bottles of single malt consumed globally.",
-      "William Grant built Glenfiddich Distillery largely by hand with his sons, reportedly hauling stones from a nearby field — the family has maintained ownership for over 135 years.",
+      "William Grant built Glenfiddich Distillery largely by hand with his sons, reportedly hauling stones from a nearby field — the family has owned it since 1887.",
       "Glenfiddich means 'Valley of the Deer' in Scottish Gaelic — the stag that appears on the label is a direct reference to the distillery's name and the wildlife of Speyside."
     ],
     "file": "spirits",
@@ -3831,8 +3819,8 @@
       "At 25 years old, Muckety Muck is the oldest expression on the Scotch list — and one of the oldest spirits poured by the glass anywhere in the region at its price point."
     ],
     "file": "spirits",
-    "mash_bill": "100% malted barley (distilled at Strathmill, Speyside — 25 year orphan barrel release)",
-    "why": "Orphan Barrel Muckety Muck is whisky distilled at the now-demolished Strathmill Distillery in Speyside and aged for 25 years. It is one of the oldest single malts on the list and cannot be reproduced."
+    "mash_bill": "Single grain Scotch, distilled at the closed Port Dundas distillery in Glasgow",
+    "why": "Orphan Barrel Muckety Muck is single grain Scotch distilled at the now-closed Port Dundas distillery in Glasgow and aged for 25 years. It cannot be reproduced."
   },
   {
     "id": "106",
@@ -3869,8 +3857,8 @@
       "The absence of barrel aging in Bo and Ivy means the color, aroma, and flavor come entirely from the grain and the distillation process — a transparency that reveals the distiller's craft without wood to mask imperfections."
     ],
     "file": "spirits",
-    "mash_bill": "Undisclosed American whiskey blend",
-    "why": "Bo and Ivy is a small-batch American whiskey blend produced in Virginia. The name references the original owners of the land on which the distillery stands."
+    "mash_bill": "Corn. Unaged corn whiskey, recipe undisclosed",
+    "why": "An unaged corn whiskey from Virginia, bottled straight from the still with no barrel time."
   },
   {
     "id": "107",
@@ -3909,7 +3897,8 @@
     ],
     "file": "spirits",
     "mash_bill": "84% corn, 8% rye, 8% malted barley",
-    "why": "George Dickel is one of the few major Tennessee whiskey producers outside of Jack Daniel's. The 12 Year uses the Lincoln County Process , charcoal mellowing , and is aged significantly longer than most Tennessee whiskeys."
+    "why": "George Dickel is one of the few major Tennessee whiskey producers outside of Jack Daniel's. The 12 Year uses the Lincoln County Process , charcoal mellowing , and is aged significantly longer than most Tennessee whiskeys.",
+    "_verify": "Detail says Bottled in Bond at 45.2%, but bonded whiskey must be 50%. Check the bottle."
   },
   {
     "id": "108",
@@ -4018,7 +4007,7 @@
       "Light fruit",
       "Caramel"
     ],
-    "story": "Gentleman Jack is Jack Daniel's premium expression, distinguished from the standard Old No. 7 by a double charcoal mellowing process. The Lincoln County Process filters new spirit through sugar maple charcoal before barrel entry as standard practice at the distillery. For Gentleman Jack, that process is repeated a second time after aging, producing a noticeably smoother and more refined version of the Tennessee whiskey character. Jack Daniel's has been producing whiskey in Lynchburg, Tennessee since 1875, and Gentleman Jack was introduced in 1988 as the brand's first new expression in over a century.",
+    "story": "Gentleman Jack is Jack Daniel's premium expression, distinguished from the standard Old No. 7 by a double charcoal mellowing process. The Lincoln County Process filters new spirit through sugar maple charcoal before barrel entry as standard practice at the distillery. For Gentleman Jack, that process is repeated a second time after aging, producing a noticeably smoother and more refined version of the Tennessee whiskey character. Gentleman Jack was introduced in 1988.",
     "trivia": [
       "Jack Daniel's Lincoln County Process filters new spirit through ten feet of sugar maple charcoal — Gentleman Jack adds a second filtration after aging, which removes additional congeners and softens the final spirit.",
       "Jack Daniel's is technically not bourbon under Tennessee law, despite meeting all federal bourbon requirements, because the Lincoln County Process is considered an additional step that differentiates it from Kentucky-style production.",
@@ -4061,11 +4050,10 @@
     "story": "Heaven Hill Heritage Collection 2025 is a straight wheat whiskey , a category where wheat is the majority grain in the mashbill rather than corn, making it legally distinct from bourbon and producing a distinctly different flavor profile. Wheat whiskey is extraordinarily rare in American production, with very few distilleries producing it at all, and even fewer aging it to the level of complexity that Heaven Hill's deep inventory makes possible. For guests who love the soft, sweet character of wheated bourbons like Weller or Maker's Mark, straight wheat whiskey represents the logical extreme of that style , all wheat, all the time.",
     "trivia": [
       "Straight wheat whiskey must contain at least 51% wheat in the mashbill — compared to bourbon's 51% corn requirement — and be aged in new charred oak, just like bourbon.",
-      "Heaven Hill's ability to release a prestige wheat whiskey reflects their extraordinary aging inventory, which includes barrels of rare grain combinations laid down across decades of production.",
-      "The Heritage Collection was established to honor Parker Beam's legacy and raises funds for ALS research — making the 2025 wheat whiskey both a rare spirit purchase and a contribution to a meaningful cause."
+      "Heaven Hill's ability to release a prestige wheat whiskey reflects their extraordinary aging inventory, which includes barrels of rare grain combinations laid down across decades of production."
     ],
     "file": "spirits",
-    "mash_bill": "78% corn, 10% rye, 12% malted barley (Heaven Hill)",
+    "mash_bill": "51% wheat, 37% corn, 12% malted barley (Heaven Hill wheat whiskey)",
     "why": "Heaven Hill's annual Heritage Collection is one of the distillery's most limited and highly regarded releases. The 2025 edition is a specific barrel selection chosen to showcase a particular aspect of Heaven Hill's aging program."
   },
   {
@@ -4175,7 +4163,7 @@
       "Mild cheeses",
       "BBQ"
     ],
-    "story": "Jack Daniel's Old No. 7 Tennessee Whiskey is the best-selling American whiskey in the world , over 13 million cases sold annually across more than 170 countries. Produced at the distillery Jasper Newton 'Jack' Daniel established in Lynchburg, Tennessee in 1875, it uses the Lincoln County Process , filtering new spirit through sugar maple charcoal , to produce the smooth, slightly sweet character that has made it globally ubiquitous. The distillery survived Prohibition, two World Wars, and the rise of vodka to become the defining symbol of American whiskey internationally.",
+    "story": "Jack Daniel's Old No. 7 Tennessee Whiskey is the best-selling American whiskey in the world , over 13 million cases sold annually across more than 170 countries. Produced at the distillery Jasper Newton 'Jack' Daniel established in Lynchburg, Tennessee, it uses the Lincoln County Process , filtering new spirit through sugar maple charcoal , to produce the smooth, slightly sweet character that has made it globally ubiquitous. The distillery survived Prohibition, two World Wars, and the rise of vodka to become the defining symbol of American whiskey internationally.",
     "trivia": [
       "Jack Daniel died in 1911 from a blood infection that began in his toe — reportedly caused by kicking his safe in frustration when he couldn't remember the combination early one morning.",
       "The 'Old No. 7' designation's origin is disputed — various theories include a reference to a federal distillery registration number, a lucky number, or a girlfriend — the distillery maintains it doesn't know for certain.",
@@ -4208,14 +4196,14 @@
       "Warm spice",
       "Dark fruit"
     ],
-    "tableside": "Jack Daniel's at full barrel strength — 64.05% with no dilution, no charcoal mellowing bypass. This is what Old No. 7 tastes like before water brings it down to 40%. A genuinely revelatory pour for anyone who thinks they know Jack Daniel's.",
+    "tableside": "Jack Daniel's at full barrel strength — 64.05% with no dilution. This is what Old No. 7 tastes like before water brings it down to 40%. A genuinely revelatory pour for anyone who thinks they know Jack Daniel's.",
     "pairings": [
       "Dark chocolate",
       "Smoked meats",
       "Aged cheddar",
       "Espresso"
     ],
-    "story": "Jack Daniel's Single Barrel Barrel Proof is the most intense expression the distillery produces, one barrel at full cask strength without the significant dilution that brings standard Jack Daniel's down to 40% ABV. The single barrels are selected from the highest reaches of Warehouse D, where extreme temperature fluctuation during Kentucky summers and winters accelerates aging and concentrates flavor. At over 64%, it reveals the full character of the Tennessee distillate that the familiar bottle obscures: bold caramel and toasted oak with a weight and intensity that bears little resemblance to the everyday expression. For guests who underestimate Jack Daniel's, this is the corrective pour.",
+    "story": "Jack Daniel's Single Barrel Barrel Proof is the most intense expression the distillery produces, one barrel at full cask strength without the significant dilution that brings standard Jack Daniel's down to 40% ABV. The single barrels are selected from the highest reaches of Warehouse D, where extreme temperature fluctuation during Tennessee summers and winters accelerates aging and concentrates flavor. At over 64%, it reveals the full character of the Tennessee distillate that the familiar bottle obscures: bold caramel and toasted oak with a weight and intensity that bears little resemblance to the everyday expression. For guests who underestimate Jack Daniel's, this is the corrective pour.",
     "trivia": [
       "Jack Daniel's Single Barrel expressions are selected from the highest floors of the distillery's barrel houses, where the most dramatic temperature swings produce the boldest, most concentrated whiskey.",
       "The significant proof difference between standard Jack Daniel's (40%) and the Barrel Proof (64.05%) reflects how much water is added during normal production — the barrel proof version shows the undiluted Tennessee distillate.",
@@ -4223,7 +4211,7 @@
     ],
     "file": "spirits",
     "mash_bill": "80% corn, 8% rye, 12% malted barley (charcoal mellowed, Jack Daniel's)",
-    "why": "The Jack Daniel's Single Barrel is selected from the highest reaches of Warehouse D, where temperature fluctuation produces the most developed flavor. Each barrel is bottled individually at 94 proof."
+    "why": "The Jack Daniel's Single Barrel is selected from the highest reaches of Warehouse D, where temperature fluctuation produces the most developed flavor. Each barrel is bottled individually at its own barrel strength."
   },
   {
     "id": "116",
@@ -4293,15 +4281,13 @@
       "Honey cake",
       "Shortbread"
     ],
-    "story": "Michter's US*1 Unblended American Whiskey is a single barrel expression that uses a grain recipe falling outside the legal definitions of bourbon, rye, or wheat whiskey, categorized simply as American Whiskey by the federal government. Michter's was originally founded in Pennsylvania in 1753 and is one of America's oldest whiskey brands, though the modern operation in Louisville is a revival. The unblended designation means every bottle comes from a single cask rather than a batch blend, adding complete provenance to an already unusual product. It represents Michter's philosophy of making interesting whiskey regardless of whether it fits an established category.",
+    "story": "Michter's US*1 Unblended American Whiskey is aged in barrels that previously held whiskey, which puts it outside the legal definition of bourbon, and is categorized simply as American Whiskey by the federal government. Michter's was originally founded in Pennsylvania in 1753 and is one of America's oldest whiskey brands, though the modern operation in Louisville is a revival. The unblended designation means no grain neutral spirit is added. It represents Michter's philosophy of making interesting whiskey regardless of whether it fits an established category.",
     "trivia": [
-      "The 'American Whiskey' designation on Michter's Unblended American reflects a mashbill and production process that doesn't meet the specific requirements for bourbon, rye, wheat, or other defined American whiskey categories.",
-      "Michter's US*1 Unblended American is bottled from individual barrels rather than batches — each release reflects one specific barrel's development, creating natural variation between releases.",
       "The American Whiskey category is one of the broadest in federal spirits law — it simply requires that the spirit be distilled from a grain mash in the United States and aged in oak, without the specific constraints that define bourbon or rye."
     ],
     "file": "spirits",
     "mash_bill": "Undisclosed American whiskey — not classified as bourbon or rye",
-    "why": "Michter's Unblended American Whiskey is made from a mash that doesn't qualify as bourbon or rye under federal standards. It is an exploration of what American whiskey tastes like outside of legal category requirements."
+    "why": "Michter's Unblended American Whiskey is aged in barrels that previously held whiskey rather than in new charred oak, so it cannot be called bourbon. Unblended means no grain neutral spirit is added."
   },
   {
     "id": "118",
@@ -4335,12 +4321,11 @@
     "story": "Murlarkey Distillery in Bristow, Virginia produces Smokehouse using a finishing technique that is entirely unique in American whiskey , oak staves that have been infused with pork belly smoke are placed in the aging barrel, imparting a subtle savory, smoky character alongside the traditional wood influence. The result is a whiskey that sits at the intersection of Virginia's barbecue culture and its emerging craft spirits scene. It is unquestionably a novelty, but a novelty executed with genuine craft and a flavor profile that is more interesting and subtle than it sounds on paper.",
     "trivia": [
       "Murlarkey Distillery is located in Prince William County, Virginia — part of the growing Virginia craft spirits corridor that has developed around the state's permissive distilling regulations.",
-      "The pork belly smoke infusion technique used for Smokehouse is proprietary to Murlarkey — no other commercial distillery has used animal fat-smoked wood as a finishing element in American whiskey.",
-      "Virginia is one of the fastest-growing craft distilling states in the country, with over 100 licensed distilleries operating as of 2024 — a dramatic increase from fewer than ten a decade ago."
+      "The pork belly smoke infusion technique used for Smokehouse is proprietary to Murlarkey — no other commercial distillery has used animal fat-smoked wood as a finishing element in American whiskey."
     ],
     "file": "spirits",
     "mash_bill": "Undisclosed — American whiskey with smoked elements",
-    "why": "Murlarkey is a Virginia distillery that specializes in smoked expressions. The Smokehouse whiskey uses a smoked grain in the mash rather than peated malt, producing a different character from Scottish-style peated whisky."
+    "why": "Murlarkey is a Virginia distillery. Smokehouse is finished with oak staves smoked with pork belly, which gives a different smoke from Scottish peated whisky."
   },
   {
     "id": "119",
@@ -4379,7 +4364,7 @@
       "Wheated bourbon aged at barrel proof is relatively uncommon — most wheated expressions are released at lower proof to emphasize the style's natural softness, making 'The Beast' an unusual combination of style and intensity."
     ],
     "file": "spirits",
-    "mash_bill": "Undisclosed wheated bourbon — Old Elk, Colorado",
+    "mash_bill": "51% corn, 45% wheat, 4% malted barley",
     "why": "Old Elk's Wheated Bourbon 7 Year uses 45% soft red winter wheat , one of the highest wheat percentages of any bourbon. The Slow Cut proofing process takes weeks rather than hours, preserving flavor that rapid dilution would destroy."
   },
   {
@@ -4419,8 +4404,8 @@
       "Old Elk's decision to produce both wheated bourbon and straight wheat whiskey at comparable specifications allows for one of the clearest grain comparison opportunities available in American craft whiskey."
     ],
     "file": "spirits",
-    "mash_bill": "100% wheat whiskey",
-    "why": "Old Elk Straight Wheat Whiskey is made from 100% wheat , not classified as bourbon because corn is not the dominant grain. One of the only widely available wheat whiskeys in the American market."
+    "mash_bill": "95% wheat, 5% malted barley",
+    "why": "Old Elk Straight Wheat Whiskey is made from 95% wheat , not classified as bourbon because corn is not the dominant grain. One of the only widely available wheat whiskeys in the American market."
   },
   {
     "id": "121",
@@ -4460,7 +4445,7 @@
     ],
     "file": "spirits",
     "mash_bill": "Undisclosed — Heaven Hill limited Heritage release",
-    "why": "Parker's Heritage 18th Edition is Heaven Hill's annual limited collector's release, chosen personally by the Parker family. Each year's expression is a fundamentally different whiskey."
+    "why": "Parker's Heritage 18th Edition is Heaven Hill's annual limited collector's release. Each year's expression is a fundamentally different whiskey."
   },
   {
     "id": "122",
@@ -4492,7 +4477,7 @@
       "Strong aged cheese",
       "Espresso"
     ],
-    "story": "Parker's Heritage 19th Edition is an 11-year straight American whiskey released at full barrel proof, the most powerful release in the series to date at 61.25%. Without the softening effect of a cask finish or dilution, the full character of Heaven Hill's distillate at 11 years of age is presented without compromise. The Parker's Heritage Collection was established to honor Parker Beam, who served as Heaven Hill's master distiller for over 30 years before being diagnosed with ALS in 2012. A portion of every bottle sold contributes to ALS research in his memory, making it both one of the most powerful and most meaningful releases on the list.",
+    "story": "Parker's Heritage 19th Edition is an 11-year straight American whiskey released at full barrel proof at 61.25%. Without the softening effect of a cask finish or dilution, the full character of Heaven Hill's distillate at 11 years of age is presented without compromise. The Parker's Heritage Collection was established to honor Parker Beam, who served as Heaven Hill's master distiller for over 30 years before being diagnosed with ALS. A portion of every bottle sold contributes to ALS research in his memory, making it both one of the most powerful and most meaningful releases on the list.",
     "trivia": [
       "The 19th consecutive annual release of Parker's Heritage marks nearly two decades of Heaven Hill honoring Parker Beam — a sustained commitment that has raised significant funds for ALS research.",
       "At 61.25% ABV, the 19th Edition is among the highest-proof expressions in the Parker's Heritage series — a deliberate choice to showcase the full intensity of Heaven Hill's distillate without dilution.",
@@ -4570,7 +4555,7 @@
       "Light fruit",
       "Cola"
     ],
-    "story": "Crown Royal was created in 1939 specifically as a gift for King George VI and Queen Elizabeth during their royal tour of Canada , the first visit of a reigning British monarch to the country. Samuel Bronfman of Seagram's blended 600 different whiskies to create a spirit worthy of royalty, and the distinctive purple bag and crown-shaped bottle have remained unchanged since. Canadian whisky law allows blending of grain spirits with small amounts of other spirits, and the smoothness that defines Crown Royal comes from this flexibility , corn whisky blended with rye whisky for just enough spice to be interesting.",
+    "story": "Crown Royal was created in 1939 specifically as a gift for King George VI and Queen Elizabeth during their royal tour of Canada , the first visit of a reigning British monarch to the country. Samuel Bronfman of Seagram's trialled hundreds of blends to create a spirit worthy of royalty, and the distinctive purple bag and crown-shaped bottle have remained unchanged since. Canadian whisky law allows blending of grain spirits with small amounts of other spirits, and the smoothness that defines Crown Royal comes from this flexibility , corn whisky blended with rye whisky for just enough spice to be interesting.",
     "trivia": [
       "Crown Royal was created specifically for the 1939 royal visit — Samuel Bronfman reportedly taste-tested hundreds of blends before settling on the one he considered worthy of the King and Queen.",
       "Canadian whisky law allows up to 9.09% of the blend to consist of other spirits — including bourbon, sherry, or wine — which gives Canadian blenders significant flexibility that American distillers don't have.",
@@ -4617,7 +4602,7 @@
     ],
     "file": "spirits",
     "mash_bill": "Blended Scotch whisky — grain and malt whiskies (Chivas Regal)",
-    "why": "Chivas Regal 12 Year is one of Scotland's most recognizable blended Scotch whiskies, consistently produced since 1909. Blended from over 20 malt and grain whiskies aged a minimum of 12 years."
+    "why": "Chivas Regal 12 Year is one of Scotland's most recognizable blended Scotch whiskies. Blended from over 20 malt and grain whiskies aged a minimum of 12 years."
   },
   {
     "id": "126",
@@ -4650,7 +4635,7 @@
     ],
     "story": "Dewar's was founded by John Dewar in Perth, Scotland in 1846, and his sons Tommy and John Alexander Dewar were responsible for turning it into one of the first globally recognized Scotch brands in the late nineteenth century. Tommy Dewar famously circled the world promoting the whisky and became one of the most colorful figures in spirits marketing history. The 12 Year uses Dewar's proprietary double maturation process, where blended whiskies are returned to casks for additional aging together after assembly. This secondary maturation allows the components to integrate more fully, producing a smoother and more cohesive result than standard blended Scotch at this price.",
     "trivia": [
-      "Dewar's double maturation process — aging the blend a second time after initial blending — was developed by master blender Tom Aitken and is now a defining characteristic of the brand's production method.",
+      "Dewar's double maturation process — aging the blend a second time after initial blending — is now a defining characteristic of the brand's production method.",
       "John Dewar founded his whisky business in Perth, Scotland in 1846 — his sons Tommy and John Jr. expanded the brand internationally, with Tommy Dewar becoming one of the most celebrated whisky ambassadors of his era.",
       "Dewar's is now owned by Bacardi, which has invested significantly in the double maturation program and the brand's premium positioning since acquiring it in 1998."
     ],
@@ -4764,9 +4749,9 @@
       "Oysters",
       "Light seafood"
     ],
-    "story": "ANXO Cidery is Washington DC's first cidery, founded in 2015 and rooted in the traditional cider traditions of the Basque Country and Brittany rather than the sweet American cider market. The Cidre Blanc is made from a blend of bittersweet and bittersharp apples , varieties grown specifically for cider production rather than eating , which produce the dry, tannic character that defines traditional European cider. The result drinks more like a natural white wine than anything you'd find in a supermarket, and it's a genuine point of DC pride.",
+    "story": "ANXO Cidery is a Washington DC cidery rooted in the traditional cider traditions of the Basque Country and Brittany rather than the sweet American cider market. The Cidre Blanc is fermented dry. The result drinks more like a natural white wine than anything you'd find in a supermarket, and it's a genuine point of DC pride.",
     "trivia": [
-      "ANXO takes its name from a Basque word meaning 'angel' — a nod to the Basque Country's deep cider-making tradition, where cider houses called sagardotegiak have operated for centuries.",
+      "The Basque Country has a deep cider-making tradition, where cider houses called sagardotegiak have operated for centuries.",
       "Traditional cider apples are high in tannins and acidity but low in sweetness — they're essentially inedible raw but produce complex, dry fermented cider that table apples can't match.",
       "DC has a surprisingly strong cider culture for an urban market — ANXO has helped establish the city as a serious destination for craft cider in a way that few American cities can claim."
     ],
@@ -4803,7 +4788,6 @@
     "story": "De Ranke is a small Belgian brewery in Dottignies, Hainaut, founded by Nino Bacelle and Guido Devos in 1994. The XX Bitter was their first and defining beer , a deliberate reaction against the sweetness that dominated Belgian ale production at the time. Using Hallertau and Brewer's Gold hops in unusually generous quantities for the Belgian style, it produces a beer of remarkable bitterness and floral complexity that has influenced a generation of European craft brewers. It is considered one of the finest Belgian pale ales in existence.",
     "trivia": [
       "De Ranke uses whole flower hops rather than pellets in their brewing process — a traditional approach that produces a more complex and nuanced bitterness than compressed hop pellets.",
-      "The 'XX' in the name references the double hopping rate used in production — significantly more hops than a standard Belgian pale ale recipe would call for.",
       "De Ranke's small production volumes and commitment to traditional methods have made them a cult brewery among Belgian beer enthusiasts — their beers are often unavailable outside of specialty accounts and import channels."
     ],
     "file": "beer"
@@ -4877,7 +4861,7 @@
     "trivia": [
       "The Nonino family has been distilling grappa in Friuli since 1897 — their decision to use aged grappa as the base for their amaro was a deliberate statement about quality that distinguished them from most other amaro producers.",
       "Saffron, one of the key botanicals in Nonino, is the world's most expensive spice by weight — harvested by hand from the stigmas of Crocus sativus flowers, with each flower producing only three stigmas.",
-      "Nonino Amaro became internationally famous partly through its appearance in the Aperol Spritz's upscale cousin — the 'Paper Plane' cocktail, created by bartender Sam Ross, uses equal parts Nonino, bourbon, Aperol, and lemon juice."
+      "Nonino became widely known through the Paper Plane, a cocktail by bartender Sam Ross made with equal parts Nonino, bourbon, Aperol and lemon juice."
     ],
     "file": "bar"
   },
@@ -4945,9 +4929,9 @@
       "Olives",
       "Savory pastries"
     ],
-    "story": "Cynar is an Italian amaro produced since 1952, named for Cynara scolymus , the botanical name for the globe artichoke, which is the primary flavoring ingredient. The artichoke contributes a distinctive earthy, slightly savory bitterness that sets Cynar apart from fruit and herb-forward amaros. At 16.5% ABV it is one of the lower-proof options on the list, making it more approachable and genuinely digestif in function , the artichoke compounds are believed to stimulate bile production, supporting digestion after a rich meal. The penguin on the label is one of the most recognizable icons in Italian spirits.",
+    "story": "Cynar is an Italian amaro produced since 1952, named for Cynara scolymus , the botanical name for the globe artichoke, which is the primary flavoring ingredient. The artichoke contributes a distinctive earthy, slightly savory bitterness that sets Cynar apart from fruit and herb-forward amaros. At 16.5% ABV it is one of the lower-proof options on the list, making it more approachable and genuinely digestif in function , the artichoke compounds are believed to stimulate bile production, supporting digestion after a rich meal.",
     "trivia": [
-      "Cynarin, the primary compound in artichokes, has a documented effect of making water taste sweet after exposure — it temporarily suppresses sweet taste receptors, then releases them. This is why artichoke is considered particularly effective as a digestive aid.",
+      "Cynarin, the primary compound in artichokes, has a documented effect of making water taste sweet after exposure — it temporarily suppresses sweet taste receptors, then releases them.",
       "Cynar's famous advertising campaign in Italy used the slogan 'Contro il logorio della vita moderna' — 'Against the wear and tear of modern life' — positioning the bitter amaro as a remedy for stress and overindulgence.",
       "The globe artichoke, Cynara scolymus, is actually a cultivated variety of cardoon — a thistle native to the Mediterranean that has been cultivated for food and medicine since ancient Greek and Roman times."
     ],
@@ -4981,7 +4965,7 @@
       "Dark chocolate",
       "Strong cheeses"
     ],
-    "story": "Don Ciccio & Figli is a Washington DC craft distillery founded by Francesco Amodeo, a Neapolitan distiller who brought traditional Italian liqueur-making techniques to the American capital. Their Don Fernet is a DC-made interpretation of the fernet style , intensely bitter, menthol-forward, and deeply herbal in the tradition of the great Italian amari. The fact that a DC distillery is producing a genuinely competitive fernet-style amaro is a testament to both Amodeo's craft and the maturation of the American artisan spirits movement. It also appears in the Ye Who Enter Here cocktail on the main menu.",
+    "story": "Don Ciccio & Figli is a Washington DC craft distillery founded by Francesco Amodeo, a Neapolitan distiller who brought traditional Italian liqueur-making techniques to the American capital. Their Don Fernet is a DC-made interpretation of the fernet style , intensely bitter, menthol-forward, and deeply herbal in the tradition of the great Italian amari. The fact that a DC distillery is producing a genuinely competitive fernet-style amaro is a testament to both Amodeo's craft and the maturation of the American artisan spirits movement.",
     "trivia": [
       "Fernet-style amaro is defined by its intense bitterness and pronounced menthol character, derived from a high concentration of herbs including gentian root, myrrh, chamomile, cardamom, and saffron — exact recipes are closely guarded.",
       "Don Ciccio & Figli's founder Francesco Amodeo comes from a family with centuries of liqueur-making history in the Campania region of Italy — his DC distillery is an extension of that heritage applied to American craft production.",
@@ -5029,7 +5013,7 @@
     "id": "147",
     "cat": "Afters",
     "type": "vermouth",
-    "producer": "Di9Dante",
+    "producer": "9diDante",
     "name": "Purgatorio Extra-Dry",
     "detail": "Italy · 18% · Extra-Dry Vermouth",
     "abv": 18,
@@ -5046,17 +5030,17 @@
       "Light citrus",
       "Clean"
     ],
-    "tableside": "Di9Dante Purgatorio is an Italian extra-dry vermouth, bone dry, herbal, and floral. One of the more interesting standalone digestivos on the list, and the vermouth that appears in the Ye Who Enter Here cocktail. For guests who enjoy dry martinis, this is the conversation to have.",
+    "tableside": "9diDante Purgatorio is an Italian extra-dry vermouth, bone dry, herbal, and floral. One of the more interesting standalone digestivos on the list. For guests who enjoy dry martinis, this is the conversation to have.",
     "pairings": [
       "Olives",
       "Mild seafood",
       "Light cheeses",
       "Marcona almonds"
     ],
-    "story": "Di9Dante is an Italian vermouth producer whose lineup is named after the three realms of Dante's Divine Comedy , Inferno (red, intense), Purgatorio (extra-dry, white), and implied Paradiso. The Purgatorio Extra-Dry represents the middle ground in the lineup: drier and more restrained than a sweet vermouth but with more botanical complexity than a simple dry white wine. Vermouth is fortified wine , wine strengthened with neutral spirit and infused with botanicals including wormwood, the defining ingredient that gives vermouth its name (from the German 'Wermut,' meaning wormwood).",
+    "story": "9diDante is an Italian vermouth producer whose lineup is named after the three realms of Dante's Divine Comedy , Inferno (red, intense), Purgatorio (extra-dry, white), and implied Paradiso. The Purgatorio Extra-Dry represents the middle ground in the lineup: drier and more restrained than a sweet vermouth but with more botanical complexity than a simple dry white wine. Vermouth is fortified wine , wine strengthened with neutral spirit and infused with botanicals including wormwood, the defining ingredient that gives vermouth its name (from the German 'Wermut,' meaning wormwood).",
     "trivia": [
       "The word 'vermouth' derives from the German 'Wermut,' meaning wormwood — Artemisia absinthium, the same plant used in absinthe production, is the defining botanical ingredient that all vermouth must contain by law.",
-      "Di9Dante's naming convention references Dante Alighieri's 14th-century epic poem, with Purgatorio representing the middle realm between Hell and Paradise — an apt name for a vermouth that sits between the intensity of a red amaro and the sweetness of a dessert wine.",
+      "9diDante's naming convention references Dante Alighieri's 14th-century epic poem, with Purgatorio representing the middle realm between Hell and Paradise — an apt name for a vermouth that sits between the intensity of a red amaro and the sweetness of a dessert wine.",
       "Extra-dry vermouth was historically associated with American martini culture — as American tastes for dry martinis grew through the 20th century, demand for dry vermouth drove producers to create increasingly lean, bone-dry expressions."
     ],
     "file": "bar"
@@ -5089,9 +5073,9 @@
       "Mild cheeses",
       "Almonds"
     ],
-    "story": "Dolin Vermouth de Chambéry has been produced in the alpine town of Chambéry, Savoie, since 1821 , making it one of the oldest continuously produced vermouth brands in the world. Chambéry holds a protected appellation for vermouth, one of only two in France, reflecting the town's historic importance in the category. Dolin's dry expression uses mountain herbs and flowers from the surrounding Alps alongside the required wormwood base, producing a lighter, more delicate style than the fuller-bodied Italian dry vermouths. It is the first choice of serious bartenders for classic dry martinis.",
+    "story": "Dolin Vermouth de Chambéry has been produced in the alpine town of Chambéry, Savoie, since 1821 , making it one of the oldest continuously produced vermouth brands in the world. Chambéry holds a protected appellation for vermouth, reflecting the town's historic importance in the category. Dolin's dry expression uses mountain herbs and flowers from the surrounding Alps alongside the required wormwood base, producing a lighter, more delicate style than the fuller-bodied Italian dry vermouths. It is the first choice of serious bartenders for classic dry martinis.",
     "trivia": [
-      "Chambéry, where Dolin is produced, holds one of only two French appellations for vermouth — the Chambéry designation requires the use of specific local Alpine plants in the botanical blend.",
+      "Chambéry, where Dolin is produced, has its own protected designation for vermouth.",
       "Dolin was virtually unknown outside of France and professional bartender circles until the craft cocktail renaissance of the 2000s brought renewed attention to vermouth quality — it is now considered the benchmark for French dry vermouth globally.",
       "Vermouth oxidizes and loses its character relatively quickly once opened — unlike spirits, it should be refrigerated after opening and consumed within a few weeks, which is why quality vermouth programs at serious bars are maintained carefully."
     ],
@@ -5125,7 +5109,7 @@
       "Fresh berries",
       "Shortbread"
     ],
-    "story": "Dolin Blanc is the middle expression in the Dolin lineup , a blanc or bianco vermouth that occupies the space between dry and sweet. The style originated in the Piedmont region of Italy but Dolin's French interpretation uses Alpine botanicals to produce something lighter and more floral than Italian bianco vermouths. It is the least known of the three Dolin expressions but arguably the most versatile , approachable enough for guests new to vermouth while interesting enough for those who know the category well.",
+    "story": "Dolin Blanc is the middle expression in the Dolin lineup , a blanc or bianco vermouth that occupies the space between dry and sweet. Dolin uses Alpine botanicals to produce something lighter and more floral than Italian bianco vermouths. It is the least known of the three Dolin expressions but arguably the most versatile , approachable enough for guests new to vermouth while interesting enough for those who know the category well.",
     "trivia": [
       "Blanc vermouth — sometimes called bianco in Italian — uses white wine as its base but adds sugar to bring sweetness between dry and sweet expressions, then infuses with a lighter botanical profile than sweet red vermouth.",
       "The Blanc style was historically popular in France as a standalone aperitivo drink rather than a cocktail ingredient — drinking vermouth on its own, chilled with ice and a citrus twist, is a traditional French and Italian practice.",
@@ -5236,9 +5220,7 @@
     ],
     "story": "Furlani is a small Italian vermouth producer whose Bianco represents a more ambitious and botanical-forward interpretation of the bianco style compared to most commercial expressions. The honey and dried flower character suggests a botanical blend that emphasizes floral and aromatic herbs over the vanilla-forward profile of simpler bianco vermouths. Small production and careful sourcing place it at the premium end of the Italian bianco category.",
     "trivia": [
-      "The bianco vermouth style originated in Turin, Piedmont in the early 19th century — the same region that gave birth to the sweet red vermouth tradition that defines the classic Manhattan and Negroni.",
-      "Dried flowers as a botanical ingredient in vermouth production contribute aromatic compounds that fresh flowers don't — the drying process concentrates volatile oils and creates depth that fresh flowers lack.",
-      "Italy's vermouth tradition is so deeply embedded in the country's food culture that the Slow Food movement has included several traditional vermouth producers in their Ark of Taste — a catalog of culturally significant foods and drinks at risk of disappearing."
+      "Dried flowers as a botanical ingredient in vermouth production contribute aromatic compounds that fresh flowers don't — the drying process concentrates volatile oils and creates depth that fresh flowers lack."
     ],
     "file": "bar"
   },
@@ -5274,7 +5256,7 @@
     "trivia": [
       "The Spanish vermouth ritual — drinking 'el vermut' before Sunday lunch, often accompanied by olives and anchovies — is one of the most enduring food customs in Spain, particularly in Barcelona and the surrounding Catalan region.",
       "Spain produces some of the world's most celebrated vermouths, including expressions from the Priorat and Penedès regions — but the category remains less internationally recognized than Italian vermouth despite comparable quality.",
-      "At 15% ABV, Vittore Blanc is the lowest-proof pour in the Afters section — its gentleness makes it particularly suitable for guests who want to end the meal with something light rather than contemplative."
+      "At 15% ABV, Vittore Blanc is the lightest vermouth in the Afters section — its gentleness makes it particularly suitable for guests who want to end the meal with something light rather than contemplative."
     ],
     "file": "bar"
   },
@@ -5308,7 +5290,6 @@
     ],
     "story": "Rockwell Amber represents American vermouth production , a category that has grown significantly as craft distillers have applied the European digestivo tradition to locally sourced botanicals. Amber vermouth sits in an interesting stylistic space: darker and richer than blanc expressions, but not as heavy as traditional sweet red vermouth. The American interpretation tends to emphasize different botanical profiles than European producers, drawing on native herbs and spices that reflect regional flavor traditions.",
     "trivia": [
-      "American vermouth production was essentially nonexistent before 2010 — the category was entirely dominated by European imports. The craft spirits movement changed this dramatically, with dozens of American producers now making serious vermouth.",
       "Amber vermouth gets its color from a combination of base wine choice, botanical infusion, and sometimes the addition of caramel for color consistency — unlike red vermouth which uses red or rosé wine as its base.",
       "The American craft vermouth movement has been particularly influential in challenging the perception that vermouth must be European — producers from California, New York, and Virginia are producing expressions that compete seriously with the best European imports."
     ],
@@ -5392,7 +5373,7 @@
     "id": "157",
     "cat": "Afters",
     "type": "vermouth",
-    "producer": "Di9Dante",
+    "producer": "9diDante",
     "name": "Inferno Rosso",
     "detail": "Italy · 18% · Sweet Red Vermouth",
     "abv": 18,
@@ -5410,18 +5391,17 @@
       "Caramel",
       "Intense"
     ],
-    "tableside": "Di9Dante Inferno Rosso is the darkest, most intense vermouth on the list — the third Dante realm, and it earns the name. Richer and more bitter than the Poli Rosso or Dolin Rouge, with a spice and herb intensity that makes it the most complex standalone pour. For the serious digestivo guest.",
+    "tableside": "9diDante Inferno Rosso is the darkest, most intense vermouth on the list — the third Dante realm, and it earns the name. Richer and more bitter than the Poli Rosso or Dolin Rouge, with a spice and herb intensity that makes it the most complex standalone pour. For the serious digestivo guest.",
     "pairings": [
       "Dark chocolate 70%+",
       "Strong aged cheeses",
       "Dried figs",
       "Espresso"
     ],
-    "story": "Di9Dante Inferno Rosso is the third and most intense expression in the Di9Dante Dante-themed lineup , following Purgatorio (extra-dry) and arriving at Inferno (intensely bitter sweet red). Where most sweet red vermouths balance bitterness with sweetness to produce a harmonious whole, Inferno Rosso pushes the bitter botanical character further, creating something more challenging and complex than a standard rosso. It is the most ambitious vermouth on the list and the one most worth discussing with guests who are genuinely curious about the category.",
+    "story": "9diDante Inferno Rosso is the third and most intense expression in the 9diDante Dante-themed lineup , following Purgatorio (extra-dry) and arriving at Inferno (intensely bitter sweet red). Where most sweet red vermouths balance bitterness with sweetness to produce a harmonious whole, Inferno Rosso pushes the bitter botanical character further, creating something more challenging and complex than a standard rosso. It is the most ambitious vermouth on the list and the one most worth discussing with guests who are genuinely curious about the category.",
     "trivia": [
-      "Dante Alighieri's Inferno — the first canticle of the Divine Comedy — describes nine circles of Hell in elaborate allegorical detail, written between 1308 and 1320. Di9Dante's naming convention positions their most intense expression as the infernal counterpart to the lighter Purgatorio.",
-      "Bitter botanical intensity in vermouth comes primarily from gentian root and wormwood — both are extremely bitter compounds that must be carefully balanced against sweetness and other aromatics. Inferno Rosso's decision to lean into this bitterness is a deliberate stylistic choice.",
-      "The Di9Dante lineup appears in two places on the Trummer's menu — Purgatorio in the Afters vermouth section and Inferno in the Ye Who Enter Here cocktail — making it one of the few producers with a presence in both the bar and afters programs."
+      "Dante Alighieri's Inferno — the first canticle of the Divine Comedy — describes nine circles of Hell in elaborate allegorical detail, written between 1308 and 1320. 9diDante's naming convention positions their most intense expression as the infernal counterpart to the lighter Purgatorio.",
+      "Bitter botanical intensity in vermouth comes primarily from gentian root and wormwood — both are extremely bitter compounds that must be carefully balanced against sweetness and other aromatics. Inferno Rosso's decision to lean into this bitterness is a deliberate stylistic choice."
     ],
     "file": "bar"
   },
@@ -5490,11 +5470,11 @@
       "Pumpkin Basque Cheesecake",
       "Foie gras"
     ],
-    "story": "Château Doisy-Védrines is a Second Growth Sauternes estate in the Barsac appellation of Bordeaux , one of only a handful of properties classified in the historic 1855 classification of Sauternes. Sauternes is produced from Sémillon, Sauvignon Blanc, and Muscadelle grapes affected by Botrytis cinerea , 'noble rot' , a beneficial fungal infection that dehydrates the grapes and concentrates sugars, acids, and aromatic compounds to extraordinary levels. The result is one of the world's most complex and age-worthy sweet wines. A glass of Sauternes with the cheese board is one of the great classic pairings in all of gastronomy.",
+    "story": "Château Doisy-Védrines is a Second Growth Sauternes estate in the Barsac appellation of Bordeaux , one of the properties classified in the historic 1855 classification of Sauternes. Sauternes is produced from Sémillon, Sauvignon Blanc, and Muscadelle grapes affected by Botrytis cinerea , 'noble rot' , a beneficial fungal infection that dehydrates the grapes and concentrates sugars, acids, and aromatic compounds to extraordinary levels. The result is one of the world's most complex and age-worthy sweet wines. A glass of Sauternes with the cheese board sets sweetness against salt.",
     "trivia": [
       "Botrytis cinerea — noble rot — attacks the grape skin, allowing moisture to evaporate while concentrating sugars and developing unique flavor compounds including sotolon, which contributes the characteristic curry and saffron notes found in aged Sauternes.",
       "Château d'Yquem, the only Premier Cru Supérieur in the 1855 Sauternes classification, is considered the greatest dessert wine in the world — Doisy-Védrines as a Second Growth sits just below that pinnacle in the same classification.",
-      "The classic pairing of Sauternes with foie gras — both rich, both from the Bordeaux region — is one of the most celebrated food and wine combinations in French gastronomy, representing a regional marriage that makes geographical and flavor sense simultaneously."
+      "The classic pairing of Sauternes with foie gras — both rich, both from south-west France — is one of the most celebrated food and wine combinations in French gastronomy, representing a regional marriage that makes geographical and flavor sense simultaneously."
     ],
     "file": "bar"
   },
@@ -5643,7 +5623,7 @@
       "Dark chocolate 85%+",
       "Nothing — it is the experience"
     ],
-    "story": "Graham's 40 Year Tawny represents the outer limit of what tawny port aging can achieve. Four decades in small oak barrels have reduced the wine to an intensely concentrated, deeply complex expression where the original grape character is a distant memory and what remains is pure time, craft, and transformation. The color has shifted to deep amber-mahogany; the aroma is a meditation on dried fruit, roasted nuts, coffee, and rancio that evolves continuously in the glass. It is the most expensive and extraordinary pour in the Afters section , appropriate only for tables who understand and appreciate it, but unforgettable for those who do.",
+    "story": "Graham's 40 Year Tawny represents the outer limit of what tawny port aging can achieve. Four decades in small oak barrels have reduced the wine to an intensely concentrated, deeply complex expression where the original grape character is a distant memory and what remains is pure time, craft, and transformation. The color has shifted to deep amber-mahogany; the aroma is a meditation on dried fruit, roasted nuts, coffee, and rancio that evolves continuously in the glass. It is the most extraordinary port in the Afters section , appropriate only for tables who understand and appreciate it, but unforgettable for those who do.",
     "trivia": [
       "A 40 Year Tawny blend contains wines that average 40 years of age — some components may be 50 or 60 years old, representing a living connection to the history of the Graham's estate and the Douro Valley.",
       "The volume of wine in a tawny port barrel decreases by roughly 3-4% per year through evaporation — by the time a wine has aged 40 years, as much as 75% of the original volume has been lost to the 'angel's share,' concentrating what remains dramatically.",
@@ -5753,7 +5733,7 @@
       "Nothing — Paradis is the experience",
       "If anything: dark chocolate or espresso"
     ],
-    "story": "Hennessy Paradis is named after the 'Paradis' , the sacred cellar at Hennessy where the oldest and most precious eaux-de-vie are stored in ancient glass demijohns rather than oak barrels, preserving them without further wood aging. The blend draws from these century-old reserves alongside younger components to achieve a complexity and refinement that no single vintage or age statement could produce. Master blender Yann Fillioux selects each component personally from the Paradis reserve. At $183 a glass it is reserved for guests who understand what they're ordering , and for servers who know when to mention it.",
+    "story": "Hennessy Paradis is named after the 'Paradis' , the sacred cellar at Hennessy where the oldest and most precious eaux-de-vie are stored in ancient glass demijohns rather than oak barrels, preserving them without further wood aging. The blend draws from these century-old reserves alongside younger components to achieve a complexity and refinement that no single vintage or age statement could produce. The master blender selects each component from the Paradis reserve. At $183 a glass it is reserved for guests who understand what they're ordering , and for servers who know when to mention it.",
     "trivia": [
       "The Hennessy 'Paradis' cellar stores eaux-de-vie in ancient glass demijohns rather than oak barrels — once a Cognac has absorbed sufficient oak character, further barrel aging would over-oak it, so the oldest reserves are preserved in neutral glass.",
       "Some of the eaux-de-vie blended into Hennessy Paradis date back to the early 20th century — they were distilled before World War I and have been aging in the Paradis cellar for over a hundred years.",
@@ -6144,7 +6124,7 @@
     "tableside": "DHOS Bittersweet with yuzu and jalapeño, served on the rocks. Bitter, citrusy, and spicy - this is the mocktail for the guest who would otherwise order a Negroni. Not sweet, not fruity. More complex than most alcohol-free options.",
     "story": "Hot to Trot is built around DHOS Bittersweet, a non-alcoholic botanical spirit designed specifically to replicate the bitter, aromatic profile of classic aperitivo spirits. The yuzu - a Japanese citrus fruit with more complexity than lemon - provides acid and brightness, and the jalapeño adds a clean, direct heat. The result is genuinely spirit-forward for a non-alcoholic drink.",
     "trivia": [
-      "DHOS stands for Drink Healthy, Outstanding Spirits. The Bittersweet expression uses gentian root, bitter orange peel, and other botanicals to replicate aperitivo character without alcohol.",
+      "DHOS Bittersweet is a non-alcoholic take on a bitter aperitivo.",
       "Yuzu is a citrus fruit used widely in Japanese and Korean cooking. The juice has more aromatic complexity than lemon or lime - closer to a cross between grapefruit, mandarin, and lemon - which makes it particularly effective in drinks where citrus needs to do heavy lifting.",
       "Capsaicin, the compound responsible for jalapeño heat, binds to pain receptors rather than taste receptors - which is why heat from a cocktail is felt as a physical sensation rather than a flavor in the traditional sense."
     ],
@@ -6296,7 +6276,7 @@
     "tableside": "A French non-alcoholic mimosa in a bottle - de-alcoholized white wine blended with natural orange flavoring and fine bubbles. Bright yellow with a slight cloudiness, intense citrus on the nose. Under 0.5% ABV, vegan, and gluten-free. Sold as a 750mL bottle - a different conversation than a single mocktail.",
     "story": "The Nozeco Mimosa is a pre-bottled non-alcoholic take on the classic brunch cocktail. Rather than mixing sparkling wine with orange juice tableside, Nozeco blends de-alcoholized white wine with natural orange flavoring and fine bubbles in a single bottle. The result captures the color, fizz, and citrus character of a mimosa without any alcohol - produced in France by Les Grands Chais de France, one of the country's largest wine producers.",
     "trivia": [
-      "The Nozeco Mimosa contains under 0.5% ABV - the same threshold used across the European Union to classify a drink as non-alcoholic. For reference, ripe bananas naturally contain up to 0.6% ABV.",
+      "The Nozeco Mimosa contains under 0.5% ABV.",
       "Les Grands Chais de France, the producer behind Nozeco, manages over 3,700 hectares of vineyards across multiple French regions and is one of the largest private wine producers in the country.",
       "De-alcoholized wine retains the aromatic compounds from the original fermentation but has the alcohol removed through vacuum distillation - preserving flavor at low temperature without heat damage."
     ],
@@ -6402,7 +6382,7 @@
       "Rich foam"
     ],
     "tableside": "Stoli Vanilla, Kahlúa, Grand Marnier, and fresh espresso shaken hard and served in a martini glass. The thick foam on top comes from the coffee oils emulsifying when shaken - no egg white involved. The Grand Marnier is the detail that lifts it above the standard version.",
-    "story": "The Espresso Martini was created by Dick Bradsell in London in 1983, reportedly at the request of a model who asked for something to wake her up. It became one of the most iconic cocktails of the late 20th century and has experienced a massive global revival over the past five years.",
+    "story": "The Espresso Martini was created by Dick Bradsell in London in 1983, reportedly at the request of a model who asked for something to wake her up. It became one of the most iconic cocktails of the late 20th century and has experienced a massive global revival in recent years.",
     "trivia": [
       "Dick Bradsell is credited with creating the Espresso Martini at the Soho Brasserie in London in 1983 and is widely considered one of the most influential bartenders in modern cocktail history.",
       "The thick foam on top comes from the emulsification of coffee oils when shaken vigorously - no added egg white or cream.",
@@ -6444,7 +6424,7 @@
     "story": "Irish Coffee was invented by Joe Sheridan at Foynes Airport in Ireland in 1943 to warm passengers forced to turn back due to bad weather. Brought to the US by travel writer Stanton Delaplane, who introduced it to San Francisco's Buena Vista Café in 1952.",
     "trivia": [
       "The Buena Vista Café in San Francisco has served over 30 million Irish Coffees since Stanton Delaplane introduced the recipe in 1952.",
-      "The flambé caramelizes the sugar before the coffee is added, creating a richer, more complex sweetness than simply dissolving sugar in hot coffee. The alcohol burns off completely.",
+      "The flambé caramelizes the sugar before the coffee is added, creating a richer, more complex sweetness than simply dissolving sugar in hot coffee.",
       "Jameson is triple-distilled, producing a notably smooth character compared to Scotch or bourbon. The smoothness is what makes it work in a coffee cocktail where the spirit is not meant to dominate."
     ],
     "pairings": [],
@@ -6599,7 +6579,7 @@
     "tableside": "Stir all ingredients with ice until cold. Strain into a chilled coupe or rocks glass.",
     "tagline": "Rye or bourbon, sweet vermouth, bitters - stirred, never shaken.",
     "recipe_method": "Stir all ingredients with ice until cold. Strain into a chilled coupe or rocks glass.",
-    "story": "The Manhattan is where whiskey and European wine culture meet. The sweet vermouth transforms the whiskey into something more complex and aromatic without fighting it. Understanding the Manhattan is the fastest way to explain Ye Who Enter Here - same structure, different ingredients.",
+    "story": "The Manhattan is where whiskey and European wine culture meet. The sweet vermouth transforms the whiskey into something more complex and aromatic without fighting it.",
     "trivia": [
       "The Manhattan was reportedly created at the Manhattan Club in New York City in the 1870s.",
       "The debate between rye and bourbon Manhattans is genuine: rye produces a drier, spicier drink while bourbon produces a sweeter, rounder one. Both are correct."
@@ -6679,7 +6659,7 @@
     "tableside": "Shake with ice (dry shake first if using egg white). Strain.",
     "tagline": "The three-part template that explains half the cocktail menu.",
     "recipe_method": "Shake with ice (dry shake first if using egg white). Strain.",
-    "story": "Spirit, citrus, sweetener. Once you understand this ratio you can explain almost any citrus-forward cocktail on the menu. Trummer's Sour, Pain and Pleasure, and Sage all follow this logic in different ways. The egg white version adds foam and texture but no flavor.",
+    "story": "Spirit, citrus, sweetener. Once you understand this ratio you can explain almost any citrus-forward cocktail on the menu. Pain and Pleasure, Sage and Cherry on Top all follow this logic in different ways. The egg white version adds foam and texture but no flavor.",
     "trivia": [
       "The Whiskey Sour is the most commonly ordered sour-template cocktail globally and predates the Margarita, Daiquiri, and Cosmopolitan by decades.",
       "The egg white in a sour adds no flavor - only texture and foam. Guests with egg allergies can request it without and the drink tastes identical."
@@ -7001,7 +6981,7 @@
       "Light citrus",
       "Bubblegum"
     ],
-    "tableside": "From the oldest brewery in the world, brewing on the same hill since 1040. The banana and clove notes come from the yeast rather than anything added, which surprises most guests when you tell them. The natural partner to the schnitzel.",
+    "tableside": "From the oldest brewery in the world, brewing on the same hill since 1040. The banana and clove notes come from the yeast rather than anything added, which surprises most guests when you tell them. A good call with the schnitzel.",
     "pairings": [
       "Sausages",
       "Roast pork",
@@ -7435,7 +7415,7 @@
     "trivia": [
       "In the code, the first and third letters are always O and S, marking the Lawrenceburg distillery and straight whiskey.",
       "The five yeast strains are labelled V, K, O, Q, and F, and each contributes a distinct aromatic signature.",
-      "Four Roses was owned by Seagram for decades and sold only overseas in the United States market until 2002."
+      "Four Roses was owned by Seagram for decades, and its bourbon was sold only overseas until Kirin bought the distillery in 2002."
     ],
     "file": "spirits"
   },
@@ -7553,7 +7533,7 @@
     "trivia": [
       "The stills stand over five metres, roughly the height of an adult giraffe, which the distillery has leaned on in its own marketing.",
       "Glenmorangie manages its own American oak forests to control the wood going into its casks.",
-      "Highland is the largest Scotch region by area, and its wines range from delicate to heavily peated depending on the distillery."
+      "Highland is the largest Scotch region by area, and its whiskies range from delicate to heavily peated depending on the distillery."
     ],
     "file": "spirits"
   },
@@ -7581,7 +7561,7 @@
       "Caramelized banana",
       "Walnut"
     ],
-    "tableside": "Canadian whisky, distilled in Canada and finished in Oregon with glacier water off Mount Hood. Part of the blend sits over six years in American brandy barrels, which is why it reads dark fruit and nuts rather than the vanilla you expect. At $11 it is the cheapest pour on the list and punches well above that.",
+    "tableside": "Canadian whisky, distilled in Canada and finished in Oregon with glacier water off Mount Hood. Part of the blend sits over six years in American brandy barrels, which is why it reads dark fruit and nuts rather than the vanilla you expect. At $11 it punches well above its price.",
     "pairings": [
       "Roast duck",
       "Stone fruit desserts",
