@@ -419,7 +419,7 @@ Found in the December 2026 review. Remove each line when it is fixed.
 - **Wine facts still to check against the bottle.** The December fact check (https://claude.ai/artifact/GGHQ95MC45pugVEy5pKjRE) has been applied to `wines.json`. Where it could not be settled without the bottle or label, the entry carries a `_verify` flag saying what to check: wines H2, 7003, 3039, 427, BTG-011, BTG-002, BTG-009, 7013, 7017, 729, 327 and 3031. See `validate.html`.
 - **Stated ages.** The fact check removed stated ages ("now six years old") from the entries it listed. Other entries still state one.
 - **Hard-coded totals.** `index.html`, `wines.html` and `bar.html` print bottle, selection and dish counts typed into the HTML. They no longer match the data. Compute them from the JSON.
-- **Allergens marked safe on unconfirmed dishes.** Some `safe` statuses carry notes that say "expected" or ask staff to confirm. Those should be `check`.
+- **Allergen statuses waiting on the kitchen.** Every `safe` or `yes` whose note said "expected" or "confirm" is now `check`. Each one needs a kitchen answer before it can go back to `safe`. Shrimp and Grits (d12, pine nuts in the chili crisp) and Whole Roasted Fish (d17, species) also carry `_verify` flags.
 - **`modifiable` and `check` look the same.** Both render the same badge, so a server can't tell "kitchen can adapt it" from "nobody has confirmed it".
 - **No fish or sesame tracking.**
 - **Price slider label.** On the red and sparkling pages the label reads "All" from $600 up while the filter still excludes more expensive bottles.
@@ -445,6 +445,7 @@ Found in the December 2026 review. Remove each line when it is fixed.
 ## Changelog
 
 **December 2026**
+- Food content pass on `food.json`: unconfirmed allergen statuses moved from `safe` to `check`, pairing notes and ingredient lists corrected, sourcing facts checked for Old Bay, Rohan duck, Riverence and lollipop kale.
 - Wine fact check applied to `wines.json`: facts, contradictions between entries, stale ages, garbled text and spellings. Nigl is no longer marked biodynamic, Ott Ried Stein is filed under Kamptal and Le Lion is Lalande-de-Pomerol. Unsettled entries carry `_verify` flags.
 - README rewritten from the repo. Added `allergies.html`, the allergen object format, `_verify` flags, the current local brewery list and the known issues list. Removed service notes from the live file list because the files are not in the repo.
 
