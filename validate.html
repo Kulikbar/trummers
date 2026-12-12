@@ -450,6 +450,70 @@ const CHECKS = [
 },
 
 {
+  name: 'Field types',
+  why: 'Pages do arithmetic on prices and strengths and loop over lists. A price typed as "65" or tasting notes typed as one string still load, but they sort wrong, add up wrong, or print one letter per pill.',
+  severity: 'error',
+  run(D) {
+    const kind = v => v === null ? 'null' : Array.isArray(v) ? 'list' : typeof v;
+    // Each field: the kinds it may be. A field listed under `optional` may be absent.
+    const SHAPES = {
+      'wines.json': {
+        required: { id: 'string', cat: 'string', producer: 'string', name: 'string', region: 'string', vintage: 'string',
+                    abv: 'number|null', price: 'number', cert: 'string', icons: 'list', notes: 'list', tableside: 'string',
+                    pairings: 'list', story: 'string', trivia: 'list', file: 'string' },
+        optional: { type: 'string', btg: 'boolean', lf: 'boolean', coravin: 'boolean', coravin_price: 'number',
+                    bottle_price: 'number', btg_price: 'number', _verify: 'string' }
+      },
+      'bar.json': {
+        required: { id: 'string', cat: 'string', type: 'string', producer: 'string', name: 'string', abv: 'number',
+                    price: 'number', allocated: 'boolean', icons: 'list', notes: 'list', tableside: 'string',
+                    pairings: 'list', story: 'string', trivia: 'list', file: 'string' },
+        optional: { origin: 'string', style: 'list', detail: 'string', mash_bill: 'string', why: 'string', na: 'boolean',
+                    star: 'boolean', glass: 'string', ingredients: 'list', tagline: 'string', recipe_method: 'string',
+                    one_liner: 'string', _verify: 'string' }
+      },
+      'food.json': {
+        required: { id: 'string', menu: 'string', cat: 'string', name: 'string', price: 'number', description: 'string',
+                    tableside: 'string', ingredients: 'list', allergens: 'object', key_terms: 'list', sourcing: 'list',
+                    chef_notes: 'string', file: 'string' },
+        optional: { wine_pairings_btg: 'list', wine_pairings_bottle: 'list', wine_pairings_whisky: 'list',
+                    afters_pairings: 'list', _verify: 'string' }
+      }
+    };
+    const out = [];
+    const scan = (label, arr) => {
+      const shape = SHAPES[label];
+      arr.forEach(x => {
+        const where = `${label} ${x.id} · ${x.name || x.producer || 'unnamed'}`;
+        Object.entries(shape.required).forEach(([field, want]) => {
+          if (x[field] === undefined) out.push({ where, what: `<code>${field}</code> is missing.`, fix: `Add it as ${want.replace('|', ' or ')}.` });
+          else if (!want.split('|').includes(kind(x[field]))) out.push({ where, what: `<code>${field}</code> is a ${kind(x[field])}, expected ${want.replace('|', ' or ')}.`, fix: 'Retype the value in the right form. Numbers have no quotes or symbols.' });
+        });
+        Object.entries(shape.optional).forEach(([field, want]) => {
+          if (x[field] !== undefined && !want.split('|').includes(kind(x[field]))) out.push({ where, what: `<code>${field}</code> is a ${kind(x[field])}, expected ${want}.`, fix: 'Retype the value in the right form. Numbers have no quotes or symbols.' });
+        });
+        Object.keys(x).filter(field => !(field in shape.required) && !(field in shape.optional)).forEach(field => out.push({
+          where, what: `<code>${field}</code> is not a field any page reads.`, fix: 'Check the spelling, or remove it.'
+        }));
+      });
+    };
+    scan('wines.json', D.wines); scan('bar.json', D.bar); scan('food.json', D.food);
+
+    // The detail line is built from origin, abv and style everywhere but cocktails.
+    D.bar.forEach(b => {
+      const where = `bar.json ${b.id} · ${[b.producer, b.name].filter(Boolean).join(' ')}`;
+      if (b.file === 'cocktails') {
+        if (b.detail === undefined) out.push({ where, what: 'A cocktail with no <code>detail</code>.', fix: 'Add detail, even if it is an empty string.' });
+      } else {
+        if (b.detail !== undefined) out.push({ where, what: 'Carries a hand-typed <code>detail</code>, which hides the line built from origin, abv and style.', fix: 'Move the text into origin and style, then delete detail.' });
+        if (b.origin === undefined || b.style === undefined) out.push({ where, what: 'Missing <code>origin</code> or <code>style</code>.', fix: 'Add origin (a string, may be empty) and style (a list, may be empty).' });
+      }
+    });
+    return out;
+  }
+},
+
+{
   name: 'Required fields present',
   why: 'A missing field renders as the word undefined on a card in front of a guest.',
   severity: 'error',
