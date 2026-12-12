@@ -49,7 +49,6 @@
   .home-chip { min-height: 48px; padding: 6px 2px; background: rgba(240,232,216,0.08); border-radius: 10px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-decoration: none; color: var(--cream); font-size: var(--fs-small); }
   .home-chip span { font-size: var(--fs-label); color: var(--muted); }
   .home-chip span:empty { display: none; }
-  .home-link { font-size: var(--fs-small); color: var(--muted); text-decoration: underline; text-underline-offset: 2px; align-self: flex-start; min-height: 32px; display: inline-flex; align-items: center; }
 
   .home-allergy { min-height: 52px; border-radius: 12px; background: var(--accent); color: var(--on-accent); font-size: var(--fs-body); font-weight: 500; display: flex; align-items: center; justify-content: center; text-decoration: none; }
 
@@ -111,7 +110,6 @@
           <a class="home-chip" href="beer.html">Beer<span id="count-beer"></span></a>
           <a class="home-chip" href="afters.html">Afters<span id="count-bar"></span></a>
         </div>
-        <a class="home-link" href="whisky.html?allocated=true">Allocated whisky</a>
       </div>
 
       <div class="home-card" data-section="kitchen">
@@ -255,10 +253,23 @@ function handleSearch() {
     </a>`).join('');
 }
 
-// Coming back with the browser's Back button restores this page as it was
-// left, but the search box comes back empty. Re-run the search so what is on
-// screen always matches what is in the box.
-window.addEventListener('pageshow', e => { if (e.persisted) handleSearch(); });
+// Leaving this page and coming back with the Back button must land on a clean
+// page, not on the last search. Browsers keep a snapshot of the page as it was
+// left, and iPhone Safari empties the search box when it restores that
+// snapshot without telling the page. So the search is cleared in both
+// directions: as the page is left, so the snapshot is already clean, and again
+// when it is shown from a snapshot.
+function resetSearch() {
+  const box = document.getElementById('home-search');
+  if (box) box.value = '';
+  handleSearch();
+}
+window.addEventListener('pagehide', resetSearch);
+window.addEventListener('pageshow', e => {
+  if (!e.persisted) return;
+  resetSearch();
+  setTimeout(resetSearch, 60);
+});
 
 Promise.all([loadJson('wines.json'), loadJson('bar.json'), loadJson('food.json'), loadJson('tasting.json')])
   .then(([wines, bar, food, tasting]) => {

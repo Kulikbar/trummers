@@ -282,10 +282,23 @@ function handleSearch() {
   }).join('');
 }
 
-// Coming back with the browser's Back button restores this page as it was
-// left, but the search box comes back empty. Re-run the search so what is on
-// screen always matches what is in the box.
-window.addEventListener('pageshow', e => { if (e.persisted) handleSearch(); });
+// Leaving this page and coming back with the Back button must land on a clean
+// page, not on the last search. Browsers keep a snapshot of the page as it was
+// left, and iPhone Safari empties the search box when it restores that
+// snapshot without telling the page. So the search is cleared in both
+// directions: as the page is left, so the snapshot is already clean, and again
+// when it is shown from a snapshot.
+function resetSearch() {
+  const box = document.getElementById('search');
+  if (box) box.value = '';
+  handleSearch();
+}
+window.addEventListener('pagehide', resetSearch);
+window.addEventListener('pageshow', e => {
+  if (!e.persisted) return;
+  resetSearch();
+  setTimeout(resetSearch, 60);
+});
 </script>
 </body>
 </html>

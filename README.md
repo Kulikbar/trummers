@@ -408,7 +408,7 @@ Section names are 26px serif, prices 24px serif, tableside lines 20px serif ital
 
 Shortcut cards on a hub should be deep links that pre-apply a filter or jump to a section. A card that only repeats a link one tap away is a duplicate.
 
-- `index.html`: `whisky.html?allocated=true`. The home page links straight to every section page, so it needs few shortcuts.
+- `index.html`: none. The home page links straight to every section page.
 - `wines.html`: `sparkling.html#sec-champagne`, `afters.html#sec-dessert`, `reds.html#sec-virginia`, `whites.html#sec-natural`
 - `bar.html`: `whisky.html?allocated=true`, `cocktails.html#sec-na`, `beer.html?local=true`, `cocktails.html#sec-dessert`
 - `food.html`: `allergies.html`, `allergies.html?a=vegetarian`, `reds.html?coravin=true`, `afters.html`
