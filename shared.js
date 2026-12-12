@@ -181,3 +181,14 @@ function applyScrollMargins() {
     controls.classList.remove('collapsed');
   };
 })();
+
+// ── TONIGHT'S ROTISSERIE ─────────────────────────────────────
+// Which dish comes off the rotisserie on which night, keyed on getDay()
+// (0 is Sunday). Only the dish ID lives here. The name and description are
+// read from food.json, so a menu change cannot leave this out of step.
+const ROTISSERIE_DAYS = { 2: 'd18', 3: 'd19', 4: 'd20', 5: 'd21', 6: 'd21' };
+
+function rotisserieTonight(dishes) {
+  const id = ROTISSERIE_DAYS[new Date().getDay()];
+  return id ? (dishes.find(d => d.id === id) || null) : null;
+}

@@ -155,7 +155,7 @@
   </div>
 </div>
 
-<script src="shared.js?v=2"></script>
+<script src="shared.js?v=3"></script>
 <script>
 let DISHES = [];
 let activeCat = 'All';
@@ -192,28 +192,20 @@ const SECTION_INTROS = {
   'To Accompany': 'Three sides, all worth recommending on their own merits. The Watermelon Salad is the easiest to modify, since the feta and cashews are both removable garnishes. The Brussels are one of the most frequently reordered items on the menu.'
 };
 
-const DAILY_FEATURES = {
-  2: { name: 'Ibérico Rack of Pork', detail: 'with aleppo chili crisp', id: 'd18' },
-  3: { name: 'Rack of Lamb', detail: 'with basil & pine nut-arugula pesto', id: 'd19' },
-  4: { name: 'Tomahawk Ribeye', detail: 'with salsa verde', id: 'd20' },
-  5: { name: 'Prime Rib', detail: 'with horseradish cream', id: 'd21' },
-  6: { name: 'Prime Rib', detail: 'with horseradish cream', id: 'd21' }
-};
 
 const ALLERGEN_LABELS = { shellfish:'🦐', dairy:'🥛', nuts:'🌰', gluten:'🌾', eggs:'🥚', soy:'🫘', peanuts:'🥜', vegetarian:'🌿', vegan:'🌱' };
 
 // ── TONIGHT BANNER ──────────────────────────────────────────────────────────
 function buildBanner() {
-  const day = new Date().getDay();
   const wrap = document.getElementById('tonight-banner-wrap');
-  const feature = DAILY_FEATURES[day];
+  const feature = rotisserieTonight(DISHES);
   if (feature) {
     wrap.innerHTML = `<div class="tonight-banner" style="margin:0.75rem 1rem 0;cursor:pointer;" onclick="toggleCard('${esc(feature.id)}')">
       <div class="tonight-dot"></div>
       <div>
         <div class="tonight-label">Tonight from the Rotisserie</div>
         <div class="tonight-name">${esc(feature.name)}</div>
-        <div class="tonight-detail">${esc(feature.detail)} · served with duck fat potatoes · limited availability</div>
+        <div class="tonight-detail">${esc(feature.description)} · limited availability</div>
         <div class="tonight-link" style="font-size:15px;color:var(--gold-dim);margin-top:3px;">View dish details →</div>
       </div>
     </div>`;
@@ -321,8 +313,7 @@ function getAllergenNote(dish, key) {
 
 function render() {
   const q = normalize(document.getElementById('search').value);
-  const day = new Date().getDay();
-  const todayFeatureId = DAILY_FEATURES[day]?.id;
+  const todayFeatureId = rotisserieTonight(DISHES)?.id;
 
   const filtered = DISHES.filter(d => {
     if (activeCat !== 'All' && d.cat !== activeCat) return false;
