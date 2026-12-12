@@ -66,7 +66,7 @@ Current checks:
 - Flight pours link to real wines
 - Beer records routed to beer
 - No duplicate IDs
-- Allergen values recognised
+- Allergen keys and values (all ten keys present, each with a word that key accepts)
 - Pairing count within cap
 - Required fields present
 
@@ -216,22 +216,28 @@ Dish IDs are not a contiguous range. Menu turnover leaves gaps and appends new I
 
 ### Allergens
 
-Each record's `allergens` object has nine keys: `shellfish`, `dairy`, `nuts`, `peanuts`, `gluten`, `eggs`, `soy`, `vegetarian`, `vegan`. Each value is an object:
+Each record's `allergens` object has ten keys: `shellfish`, `dairy`, `nuts`, `peanuts`, `gluten`, `eggs`, `soy`, `sesame`, then the two diet keys `vegetarian` and `vegan`. Each value is an object:
 
 ```json
 "dairy": { "status": "modifiable", "note": "Kitchen can leave off the feta." }
 ```
 
-| Status | Meaning | Strict filter | Modifiable filter |
-| --- | --- | --- | --- |
-| `safe`, `yes` | Fine as served | Shown | Shown |
-| `modifiable`, `check` | Can be adapted, or must be confirmed with the kitchen | Hidden | Shown |
-| `contains`, `no` | Cannot be served | Hidden | Hidden |
+Allergen keys take one of four words. The diet keys take the same four meanings with `yes` and `no` at the ends:
 
-- Any other status string silently drops the dish from a filter a guest is relying on. `validate.html` catches typos.
+| Allergen status | Diet status | Badge | Meaning | Strict filter | Modifiable filter |
+| --- | --- | --- | --- | --- | --- |
+| `contains` | `no` | Contains (filled red), or No | Cannot be served | Hidden | Hidden |
+| `check` | `check` | Ask kitchen (filled amber) | Nobody has confirmed it. Ask before promising. | Hidden | Shown |
+| `modifiable` | `modifiable` | Can adapt (blue outline) | The kitchen can do it. A server can promise it. | Hidden | Shown |
+| `safe` | `yes` | Safe (green outline), or Yes | Fine as served | Shown | Shown |
+
+- The four badges differ by fill and wording as well as colour. `check` and `modifiable` must never look alike: one means ask first, the other means yes.
+- Any other status string, or a missing key, shows as "Ask kitchen". `validate.html` flags both.
 - **If the kitchen has not confirmed a dish, the status is `check`, never `safe`.** A note that says "expected" or "confirm with kitchen" does not belong on a `safe` status.
-- `nuts` means tree nuts. `peanuts` is separate. Shellfish is not shown on the dessert page.
-- Fish and sesame are not tracked.
+- `nuts` means tree nuts and is labelled "Tree nuts" on cards. `peanuts` is separate.
+- Sesame was added in December 2026. Every dish started as `check` except the two with tahini (d16, d23), which are `contains`.
+- Fish is not tracked. That was a decision, not an oversight: the fish dishes are obvious from the menu. It does mean hidden fish (fish sauce, dashi, anchovy) is not flagged anywhere.
+- `dinner.html` and `dessert.html` build the badges and the open-card list with `allergyDots()` and `allergenList()` in `shared.js`. `tasting.html` does not load `shared.js` and repeats the small template. `validate.html` and `allergies.html` keep their own key lists. A new allergen key has to be added in all five places and in the data.
 
 The filter buttons on `dinner.html` cycle through three states: strict, modifiable, off. `?filter=gluten-free` and `?filter=vegetarian` switch a filter on.
 
@@ -321,7 +327,7 @@ A monthly change is a `tasting.json` edit only. The rail and flight render from 
 
 ## Shared code
 
-`shared.js` holds the code that is identical across the nine section pages: the filter panel handler, `scrollToEl()`, `applyScrollMargins()`, `esc()`, `foldText()`, `abvText()`, `binText()`, `styleLine()` and the rotisserie rotation. Each section page and the home page loads it with `<script src="shared.js?v=3"></script>` before its own inline script.
+`shared.js` holds the code that is identical across the nine section pages: the filter panel handler, `scrollToEl()`, `applyScrollMargins()`, `esc()`, `foldText()`, `abvText()`, `binText()`, `styleLine()`, the allergen badges and list, and the rotisserie rotation. Each section page and the home page loads it with `<script src="shared.js?v=4"></script>` before its own inline script.
 
 - Only identical code belongs there. `render`, `buildFilters`, `clearAll`, `normalize` and `toggleCard` differ per page and stay inline. If a change needs an `if (page === 'reds')` branch, the function does not belong in `shared.js`.
 - After editing `shared.js`, bump the `?v=` number on all ten script tags, or browsers serve the cached copy.
@@ -330,7 +336,7 @@ A monthly change is a `tasting.json` edit only. The rail and flight render from 
 
 ### Shared styles
 
-`site.css` holds every CSS rule that is identical across the pages that use it, plus the `:root` variables that have one value site-wide. Each page links it with `<link rel="stylesheet" href="site.css?v=2">` before its own inline `<style>`.
+`site.css` holds every CSS rule that is identical across the pages that use it, plus the `:root` variables that have one value site-wide. Each page links it with `<link rel="stylesheet" href="site.css?v=3">` before its own inline `<style>`.
 
 - A rule stays inline in a page only when it is unique to that page or differs from the shared version. An inline rule with the same selector as one in `site.css` is a deliberate override, so check it before deleting it.
 - Change a shared style in `site.css`, not in a page. After editing it, bump the `?v=` number on all 16 link tags.
@@ -377,7 +383,8 @@ The accent is used for the page title, section names, whatever is active (chip, 
 | `--muted` | `#b8ad9a` (secondary text, labels) |
 | `--border` | `rgba(240,232,216,0.12)` |
 | `--border2` | `rgba(240,232,216,0.22)` |
-| `--green`, `--red`, `--yellow` | `#5a9a6a`, `#c94a4a`, `#c9a020` (allergen status only) |
+| `--alg-contains`, `--alg-ask`, `--alg-adapt`, `--alg-safe` | `#f08a7a`, `#f0b952`, `#8fb8e8`, `#9ccfa8` (allergen badges only) |
+| `--green`, `--red`, `--yellow` | `#5a9a6a`, `#c94a4a`, `#c9a020` (older allergen colours, still used by the filter buttons and the allergy briefing) |
 
 `--gold`, `--gold2` and `--gold-dim` still exist as aliases for cream and muted so nothing breaks. Do not use them in new rules.
 
@@ -450,8 +457,6 @@ Found in the December 2026 review. Remove each line when it is fixed.
 - **Wine facts still to check against the bottle.** The December fact check (https://claude.ai/artifact/GGHQ95MC45pugVEy5pKjRE) has been applied to `wines.json`. Where it could not be settled without the bottle or label, the entry carried a `_verify` flag. All have since been answered from the cellar except BTG-018, whose vintage and blend are still open. See `validate.html`.
 - **Stated ages.** The fact check removed stated ages ("now six years old") from the entries it listed. Other entries still state one.
 - **Allergen statuses waiting on the kitchen.** Every `safe` or `yes` whose note said "expected" or "confirm" is now `check`. Each one needs a kitchen answer before it can go back to `safe`. Shrimp and Grits (d12, pine nuts in the chili crisp) and Whole Roasted Fish (d17, species) also carry `_verify` flags.
-- **`modifiable` and `check` look the same.** Both render the same badge, so a server can't tell "kitchen can adapt it" from "nobody has confirmed it".
-- **No fish or sesame tracking.**
 - **Price slider label.** On the red and sparkling pages the label reads "All" from $600 up while the filter still excludes more expensive bottles.
 - **Public and indexable.** The site has no `noindex` tag and no login, so search engines and guests can find staff notes and prices.
 - **Open `_verify` flags** on a few by-the-glass wines, George Dickel 12 (bar 107), two dishes and the fact-check wines above. See `validate.html`.
@@ -478,6 +483,7 @@ Found in the December 2026 review. Remove each line when it is fixed.
 ## Changelog
 
 **December 2026**
+- Phase 3 of the restructure, allergens: four distinct badges (Contains, Ask kitchen, Can adapt, Safe) on dinner, dessert and the tasting menu, and a sesame key on every dish and course.
 - Phase 2 of the restructure, the new look: one accent colour per section, cream prices, lighter secondary text and a five-step type scale. Home page rebuilt around search and tonight's menu. Section pages got a compact header, one chip row, folded filters and a redesigned card. Emoji labels replaced with words. Tonight's rotisserie dish is read from `food.json`.
 - Phase 1 of the restructure: shared styles moved into `site.css`, hub totals computed from the JSON, `esc()` added to `shared.js` and applied on the nine section pages. A stray CSS fragment in `sparkling.html` that dropped the list padding was removed.
 - Tasting menu rolled over to The Holidays From All Around. Allergens on every course wait on the kitchen.
