@@ -123,7 +123,7 @@
     <div class="loading-text">Loading cocktails…</div>
   </div>
 </div>
-<script src="shared.js?v=1"></script>
+<script src="shared.js?v=2"></script>
 <script>
 let ALL_DATA = [];
 let activeCat = 'All', activeIcons = new Set(), openId = null;
@@ -141,10 +141,10 @@ const SECTION_INTROS = {
 
 function buildFilters() {
   document.getElementById('cat-filters').innerHTML = ['All','Cocktails','Alcohol Free'].map(c =>
-    `<button class="filter-btn${activeCat===c?' active':''}" onclick="setCat('${c}')">${c}</button>`
+    `<button class="filter-btn${activeCat===c?' active':''}" onclick="setCat('${esc(c)}')">${esc(c)}</button>`
   ).join('');
   document.getElementById('icon-filters').innerHTML = Object.entries(ICON_LABELS).map(([e,l]) =>
-    `<button class="icon-btn${activeIcons.has(e)?' active':''}" onclick="toggleIcon('${e}')">${e} ${l}</button>`
+    `<button class="icon-btn${activeIcons.has(e)?' active':''}" onclick="toggleIcon('${e}')">${e} ${esc(l)}</button>`
   ).join('');
 }
 
@@ -162,7 +162,7 @@ function updateActiveSummary() {
   const s = document.getElementById('active-summary');
   if (!tags.length) { s.innerHTML = ''; return; }
   window._ct = tags.map(t => t.clear);
-  s.innerHTML = tags.map((t,i) => `<span class="active-tag">${t.label}<button onclick="window._ct[${i}]()">✕</button></span>`).join('') + `<button class="clear-all" onclick="clearAll()">Clear all</button>`;
+  s.innerHTML = tags.map((t,i) => `<span class="active-tag">${esc(t.label)}<button onclick="window._ct[${esc(i)}]()">✕</button></span>`).join('') + `<button class="clear-all" onclick="clearAll()">Clear all</button>`;
 }
 
 function normalize(s) { return (s||'').toLowerCase().replace(/[^a-z0-9\s]/g,'').replace(/\s+/g,' ').trim(); }
@@ -193,7 +193,7 @@ function render() {
     if (!items.length) continue;
     total += sec !== 'Classic Cocktails' ? items.length : 0;
     const anchor = SECTION_ANCHORS[sec];
-    html += `${anchor ? `<span id="${anchor}" style="display:block;visibility:hidden;height:0;"></span>` : ''}<div class="section-head"><span class="section-name">${sec}</span><div class="section-intro">${SECTION_INTROS[sec]}</div></div>`;
+    html += `${anchor ? `<span id="${anchor}" style="display:block;visibility:hidden;height:0;"></span>` : ''}<div class="section-head"><span class="section-name">${esc(sec)}</span><div class="section-intro">${SECTION_INTROS[sec]}</div></div>`;
     items.forEach(c => { html += sec === 'Classic Cocktails' ? buildClassic(c) : buildCard(c); });
   }
 
@@ -210,15 +210,15 @@ function render() {
 
 function buildCard(c) {
   const isOpen = openId === c.id;
-  return `<div class="cocktail-card${isOpen?' open':''}${c.star?' star':''}" id="card-${c.id}" onclick="toggleCard('${c.id}')">
+  return `<div class="cocktail-card${isOpen?' open':''}${c.star?' star':''}" id="card-${esc(c.id)}" onclick="toggleCard('${esc(c.id)}')">
     <div class="cocktail-card-top">
       <div class="cocktail-dot${c.star?' gold':''}"></div>
       <div class="cocktail-main">
-        <div class="cocktail-type">${c.type}${c.glass?' · '+c.glass:''}</div>
-        <div class="cocktail-name">${[c.producer, c.name].filter(Boolean).join(' ')}</div>
-        <div class="cocktail-ingredients">${(c.ingredients||[]).join(', ')}</div>
+        <div class="cocktail-type">${esc(c.type)}${esc(c.glass?' · '+c.glass:'')}</div>
+        <div class="cocktail-name">${esc([c.producer, c.name].filter(Boolean).join(' '))}</div>
+        <div class="cocktail-ingredients">${esc((c.ingredients||[]).join(', '))}</div>
         <div class="cocktail-icons">
-          ${(c.icons||[]).map(i=>`<span class="cocktail-icon-badge">${i}</span>`).join('')}
+          ${(c.icons||[]).map(i=>`<span class="cocktail-icon-badge">${esc(i)}</span>`).join('')}
           ${c.star?'<span class="star-badge">★ Signature</span>':''}
           ${c.na&&c.type==='Mocktail'?'<span class="na-badge">🌿 Alcohol Free</span>':''}
           ${c.type==='Non-Alcoholic Wine'?'<span class="na-badge">🍾 Non-Alcoholic Wine</span>':''}
@@ -235,30 +235,30 @@ function buildCard(c) {
 
 function buildExpand(c) {
   return `<div class="cocktail-expand">
-    ${c.tableside ? `<div class="tableside-line">${c.tableside}</div>` : ''}
+    ${c.tableside ? `<div class="tableside-line">${esc(c.tableside)}</div>` : ''}
     <div class="detail-label">Ingredients</div>
-    <div class="ingredient-pills">${(c.ingredients||[]).map(i=>`<span class="ingredient-pill">${i}</span>`).join('')}</div>
-    ${c.story ? `<div class="expand-section"><div class="expand-section-title" onclick="toggleSec(event,'${c.id}-story')">The Story <span id="arr-${c.id}-story">▾</span></div><div class="expand-section-body" id="sec-${c.id}-story">${c.story}</div></div>` : ''}
-    ${(c.trivia||[]).length ? `<div class="expand-section"><div class="expand-section-title" onclick="toggleSec(event,'${c.id}-trivia')">Trivia <span id="arr-${c.id}-trivia">▾</span></div><div class="expand-section-body" id="sec-${c.id}-trivia">${c.trivia.map(t=>`<div class="trivia-item"><span class="trivia-bullet">◆</span><span>${t}</span></div>`).join('')}</div></div>` : ''}
+    <div class="ingredient-pills">${(c.ingredients||[]).map(i=>`<span class="ingredient-pill">${esc(i)}</span>`).join('')}</div>
+    ${c.story ? `<div class="expand-section"><div class="expand-section-title" onclick="toggleSec(event,'${esc(c.id)}-story')">The Story <span id="arr-${esc(c.id)}-story">▾</span></div><div class="expand-section-body" id="sec-${esc(c.id)}-story">${esc(c.story)}</div></div>` : ''}
+    ${(c.trivia||[]).length ? `<div class="expand-section"><div class="expand-section-title" onclick="toggleSec(event,'${esc(c.id)}-trivia')">Trivia <span id="arr-${esc(c.id)}-trivia">▾</span></div><div class="expand-section-body" id="sec-${esc(c.id)}-trivia">${c.trivia.map(t=>`<div class="trivia-item"><span class="trivia-bullet">◆</span><span>${esc(t)}</span></div>`).join('')}</div></div>` : ''}
   </div>`;
 }
 
 function buildClassic(c) {
   const isOpen = openId === c.id;
-  return `<div class="cocktail-card${isOpen?' open':''}" id="card-${c.id}" onclick="toggleCard('${c.id}')">
+  return `<div class="cocktail-card${isOpen?' open':''}" id="card-${esc(c.id)}" onclick="toggleCard('${esc(c.id)}')">
     <div class="cocktail-card-top">
       <div class="cocktail-dot"></div>
       <div class="cocktail-main">
-        <div class="cocktail-type">${c.detail||''}</div>
-        <div class="cocktail-name">${c.name}</div>
-        <div class="cocktail-ingredients">${c.tagline||''}</div>
+        <div class="cocktail-type">${esc(c.detail||'')}</div>
+        <div class="cocktail-name">${esc(c.name)}</div>
+        <div class="cocktail-ingredients">${esc(c.tagline||'')}</div>
       </div>
       <div class="chevron">▾</div>
     </div>
     ${isOpen ? `<div class="cocktail-expand">
-      <div class="tableside-line">${c.one_liner||''}</div>
-      <div style="font-size:15px;color:var(--muted);line-height:1.7;margin-top:4px;">${c.story||''}</div>
-      ${(c.trivia||[]).length ? `<div class="expand-section"><div class="expand-section-title" onclick="toggleSec(event,'${c.id}-trivia')">Trivia <span id="arr-${c.id}-trivia">▾</span></div><div class="expand-section-body" id="sec-${c.id}-trivia">${c.trivia.map(t=>`<div class="trivia-item"><span class="trivia-bullet">◆</span><span>${t}</span></div>`).join('')}</div></div>` : ''}
+      <div class="tableside-line">${esc(c.one_liner||'')}</div>
+      <div style="font-size:15px;color:var(--muted);line-height:1.7;margin-top:4px;">${esc(c.story||'')}</div>
+      ${(c.trivia||[]).length ? `<div class="expand-section"><div class="expand-section-title" onclick="toggleSec(event,'${esc(c.id)}-trivia')">Trivia <span id="arr-${esc(c.id)}-trivia">▾</span></div><div class="expand-section-body" id="sec-${esc(c.id)}-trivia">${c.trivia.map(t=>`<div class="trivia-item"><span class="trivia-bullet">◆</span><span>${esc(t)}</span></div>`).join('')}</div></div>` : ''}
     </div>` : ''}
   </div>`;
 }

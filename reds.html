@@ -136,7 +136,7 @@
   <div class="loading-text">Loading wines…</div>
 </div></div>
 
-<script src="shared.js?v=1"></script>
+<script src="shared.js?v=2"></script>
 <script>
 const PRICE_MAX = 900;
 let activeCat='All', activeIcons=new Set(), priceMin=0, priceMax=PRICE_MAX, activePreset=null, openId=null, btgOnly=false, coravinOnly=false;
@@ -202,11 +202,11 @@ function buildFilters() {
   const cats = ['All', ...Object.keys(SECTION_INTROS).filter(k => WINES.some(w => w.cat === k))];
   window.CAT_LIST = cats;
   document.getElementById('cat-filters').innerHTML = cats.map((c,idx) =>
-    `<button class="filter-btn${activeCat===c?' active':''}" onclick="setCat(CAT_LIST[${idx}])">${c}</button>`
+    `<button class="filter-btn${activeCat===c?' active':''}" onclick="setCat(CAT_LIST[${idx}])">${esc(c)}</button>`
   ).join('');
   const usedIcons = new Set(WINES.flatMap(w => w.icons));
   document.getElementById('icon-filters').innerHTML = ICON_ORDER.filter(i => usedIcons.has(i)).map(i =>
-    `<button class="icon-btn${activeIcons.has(i)?' active':''}" onclick="toggleIcon('${i}')">${i} ${ICON_LABELS[i]||''}</button>`
+    `<button class="icon-btn${activeIcons.has(i)?' active':''}" onclick="toggleIcon('${esc(i)}')">${esc(i)} ${ICON_LABELS[i]||''}</button>`
   ).join('');
   let btgBtn = document.getElementById('btg-filter');
   if(btgBtn) btgBtn.className = 'icon-btn' + (btgOnly ? ' active' : '');
@@ -239,7 +239,7 @@ function buildSummary() {
   if(coravinOnly) tags.push({label:'⚗️ Coravin',clear:()=>{coravinOnly=false;buildFilters();render();}});
   const s=document.getElementById('active-summary');
   if(!tags.length){s.innerHTML='';return;}
-  s.innerHTML=tags.map((t,i)=>{window._clearTag=window._clearTag||[];window._clearTag[i]=t.clear;return `<span class="active-tag">${t.label}<button onclick="window._clearTag[${i}]()">✕</button></span>`;}).join('')+`<button class="clear-all" onclick="clearAll()">Clear all</button>`;
+  s.innerHTML=tags.map((t,i)=>{window._clearTag=window._clearTag||[];window._clearTag[i]=t.clear;return `<span class="active-tag">${esc(t.label)}<button onclick="window._clearTag[${esc(i)}]()">✕</button></span>`;}).join('')+`<button class="clear-all" onclick="clearAll()">Clear all</button>`;
 }
 
 function clearAll(){activeCat='All';btgOnly=false;coravinOnly=false;activeIcons.clear();priceMin=0;priceMax=PRICE_MAX;activePreset=null;openId=null;document.getElementById('search').value='';document.querySelectorAll('.preset-btn').forEach(b=>b.classList.remove('active'));updateSliderUI();buildFilters();render();}
@@ -271,21 +271,21 @@ function render() {
   for(const[cat,wines]of Object.entries(grouped)){
     const anchor=CAT_ANCHORS[cat]||'';
     html+=`<div class="section-head">${anchor?`<span id="${anchor}" style="display:block;position:relative;top:0;visibility:hidden;"></span>`:''}
-      <span class="section-name">${cat}</span>
+      <span class="section-name">${esc(cat)}</span>
       ${SECTION_INTROS[cat]?`<div class="section-intro">${SECTION_INTROS[cat]}</div>`:''}
     </div>`;
     wines.forEach(w=>{
       const isOpen=openId===w.id;
-      html+=`<div class="wine-card${isOpen?' open':''}" id="card-${w.id}" onclick="toggleCard('${w.id}')">
+      html+=`<div class="wine-card${isOpen?' open':''}" id="card-${esc(w.id)}" onclick="toggleCard('${esc(w.id)}')">
         <div class="wine-card-top">
           <div class="wine-dot" style="background:${dotColor(w.cat)}"></div>
           <div class="wine-main">
-            <div class="wine-number">${w.id} · ${w.vintage} · ${w.abv}</div>
-            <div class="wine-producer">${w.producer}</div>
-            <div class="wine-name-line">${w.name}</div>
-            <div class="wine-name-line" style="font-size:15px;margin-top:1px;">${w.region}</div>
+            <div class="wine-number">${esc(w.id)} · ${esc(w.vintage)} · ${esc(w.abv)}</div>
+            <div class="wine-producer">${esc(w.producer)}</div>
+            <div class="wine-name-line">${esc(w.name)}</div>
+            <div class="wine-name-line" style="font-size:15px;margin-top:1px;">${esc(w.region)}</div>
             <div class="wine-icons">
-              ${w.icons.map(i=>`<span class="wine-icon-badge">${i}</span>`).join('')}
+              ${w.icons.map(i=>`<span class="wine-icon-badge">${esc(i)}</span>`).join('')}
               ${w.cert?`<span class="cert-badge">${certLabel(w.cert)}</span>`:''}
               ${w.btg?'<span class="btg-badge">🍷</span>':''}${w.coravin?'<span class="coravin-badge">⚗️ Coravin</span>':''}
             </div>
@@ -294,25 +294,25 @@ function render() {
             <div>
               <div class="wine-price">$${w.btg_price || w.price}</div>
               <div style="font-size:15px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-dim);text-align:right;">glass</div>
-              <div style="font-family:'Cormorant Garamond',serif;font-size:15px;color:var(--gold-dim);margin-top:3px;">$${w.bottle_price}</div>
+              <div style="font-family:'Cormorant Garamond',serif;font-size:15px;color:var(--gold-dim);margin-top:3px;">$${esc(w.bottle_price)}</div>
               <div style="font-size:15px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:right;">bottle</div>
             </div>` : w.coravin ? `
             <div>
-              <div class="wine-price">$${w.price}</div>
+              <div class="wine-price">$${esc(w.price)}</div>
               <div style="font-size:15px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-dim);text-align:right;">bottle</div>
-              <div style="font-family:'Cormorant Garamond',serif;font-size:15px;color:#b894e0;margin-top:3px;">$${w.coravin_price}</div>
+              <div style="font-family:'Cormorant Garamond',serif;font-size:15px;color:#b894e0;margin-top:3px;">$${esc(w.coravin_price)}</div>
               <div style="font-size:15px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:right;">glass</div>
-            </div>` : `<div class="wine-price">$${w.price}</div>`}
+            </div>` : `<div class="wine-price">$${esc(w.price)}</div>`}
           <div class="chevron">▾</div></div>
         </div>
         ${isOpen?`<div class="wine-expand">
-          <div class="tableside-line">${w.tableside}</div>
+          <div class="tableside-line">${esc(w.tableside)}</div>
           <div class="detail-grid">
-            <div class="detail-block full"><div class="detail-label">Tasting Notes</div><div class="note-pills">${w.notes.map(n=>`<span class="note-pill">${n}</span>`).join('')}</div></div>
-            <div class="detail-block full"><div class="detail-label">Food Pairings</div><div class="pairing-tags">${w.pairings.map(p=>`<span class="pairing-tag">${p}</span>`).join('')}</div></div>
+            <div class="detail-block full"><div class="detail-label">Tasting Notes</div><div class="note-pills">${w.notes.map(n=>`<span class="note-pill">${esc(n)}</span>`).join('')}</div></div>
+            <div class="detail-block full"><div class="detail-label">Food Pairings</div><div class="pairing-tags">${w.pairings.map(p=>`<span class="pairing-tag">${esc(p)}</span>`).join('')}</div></div>
           </div>
-          <div class="expand-section"><div class="expand-section-title" onclick="toggleSec(event,'${w.id}-story')">The Story <span id="arr-${w.id}-story">▾</span></div><div class="expand-section-body" id="sec-${w.id}-story"><p>${w.story}</p></div></div>
-          <div class="expand-section"><div class="expand-section-title" onclick="toggleSec(event,'${w.id}-trivia')">Trivia &amp; Context <span id="arr-${w.id}-trivia">▾</span></div><div class="expand-section-body" id="sec-${w.id}-trivia">${(w.trivia||[]).map(t=>`<div class="trivia-item"><span class="trivia-bullet">◆</span><span>${t}</span></div>`).join('')}</div></div>
+          <div class="expand-section"><div class="expand-section-title" onclick="toggleSec(event,'${esc(w.id)}-story')">The Story <span id="arr-${esc(w.id)}-story">▾</span></div><div class="expand-section-body" id="sec-${esc(w.id)}-story"><p>${esc(w.story)}</p></div></div>
+          <div class="expand-section"><div class="expand-section-title" onclick="toggleSec(event,'${esc(w.id)}-trivia')">Trivia &amp; Context <span id="arr-${esc(w.id)}-trivia">▾</span></div><div class="expand-section-body" id="sec-${esc(w.id)}-trivia">${(w.trivia||[]).map(t=>`<div class="trivia-item"><span class="trivia-bullet">◆</span><span>${esc(t)}</span></div>`).join('')}</div></div>
         </div>`:''}
       </div>`;
     });

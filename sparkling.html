@@ -120,7 +120,7 @@
   <div class="loading-spinner"></div>
   <div class="loading-text">Loading wines…</div>
 </div></div>
-<script src="shared.js?v=1"></script>
+<script src="shared.js?v=2"></script>
 <script>
 const SECTION_INTROS = {
   "Champagne": "The real thing. Every bottle in this section is from the Champagne appellation in northeastern France, the only place in the world legally permitted to call itself Champagne. Method, terroir, and house style vary enormously. Know the differences and you'll be able to steer any guest to exactly what they want.",
@@ -167,7 +167,7 @@ function updateSliderUI() {
 }
 function buildFilters() {
   document.getElementById('cat-filters').innerHTML = CATS.map((c,idx) =>
-    `<button class="filter-btn${activeCat===c?' active':''}" onclick="setCat(CATS[${idx}])">${c}</button>`).join('');
+    `<button class="filter-btn${activeCat===c?' active':''}" onclick="setCat(CATS[${idx}])">${esc(c)}</button>`).join('');
   document.getElementById('icon-filters').innerHTML = ICONS.map(ic =>
     `<button class="icon-btn${activeIcons.has(ic)?' active':''}" onclick="toggleIcon('${ic}')">${ic} ${ICON_LABELS[ic]}</button>`).join('');
   const btgBtn = document.getElementById('btg-filter');
@@ -197,7 +197,7 @@ function buildSummary() {
   if(btgOnly) tags.push({label:'🍷 By the Glass',clear:()=>{btgOnly=false;buildFilters();render();}});
   const s=document.getElementById('active-summary');
   if(!tags.length){s.innerHTML='';return;}
-  s.innerHTML=tags.map((t,i)=>{window._clearTag=window._clearTag||[];window._clearTag[i]=t.clear;return `<span class="active-tag">${t.label}<button onclick="window._clearTag[${i}]()">✕</button></span>`;}).join('')+`<button class="clear-all" onclick="clearAll()">Clear all</button>`;
+  s.innerHTML=tags.map((t,i)=>{window._clearTag=window._clearTag||[];window._clearTag[i]=t.clear;return `<span class="active-tag">${esc(t.label)}<button onclick="window._clearTag[${esc(i)}]()">✕</button></span>`;}).join('')+`<button class="clear-all" onclick="clearAll()">Clear all</button>`;
 }
 
 function clearAll(){activeCat='All';activeIcons.clear();priceMin=0;priceMax=PRICE_MAX;activePreset=null;openId=null;document.getElementById('search').value='';document.querySelectorAll('.preset-btn').forEach(b=>b.classList.remove('active'));updateSliderUI();buildFilters();render();}
@@ -220,37 +220,37 @@ function render() {
   let html='';
   for(const[cat,wines]of Object.entries(grouped)){
     const anchor=CAT_ANCHORS[cat]||'';
-    html+=`<div class="section-head">${anchor?`<span id="${anchor}" style="display:block;position:relative;top:0;visibility:hidden;"></span>`:''}<span class="section-name">${cat}</span>${SECTION_INTROS[cat]?`<div class="section-intro">${SECTION_INTROS[cat]}</div>`:''}</div>`;
+    html+=`<div class="section-head">${anchor?`<span id="${anchor}" style="display:block;position:relative;top:0;visibility:hidden;"></span>`:''}<span class="section-name">${esc(cat)}</span>${SECTION_INTROS[cat]?`<div class="section-intro">${SECTION_INTROS[cat]}</div>`:''}</div>`;
     wines.forEach(w=>{
       const isOpen=openId===w.id;
       const dc=w.type==='red'?'#8b2020':w.cat==='Champagne'||w.cat==='Other Bubbles'?'#5a8fa8':w.cat==='Rosé'?'#b85a7a':w.cat==='Natural & Orange'?'#5a8a5a':'#c9a96e';
-      html+=`<div class="wine-card${isOpen?' open':''}" id="card-${w.id}" onclick="toggleCard('${w.id}')">
+      html+=`<div class="wine-card${isOpen?' open':''}" id="card-${esc(w.id)}" onclick="toggleCard('${esc(w.id)}')">
         <div class="wine-card-top">
           <div class="wine-dot" style="background:${dc}"></div>
           <div class="wine-main">
-            <div class="wine-number">${w.id} · ${w.vintage} · ${w.abv}</div>
-            <div class="wine-producer">${w.producer}</div>
-            <div class="wine-name-line">${w.name}</div>
-            <div class="wine-name-line" style="font-size:15px;margin-top:1px;">${w.region}</div>
-            <div class="wine-icons">${w.icons.map(i=>`<span class="wine-icon-badge">${i}</span>`).join('')}${w.cert?`<span class="cert-badge">${w.cert==='Co/b'?'Organic/Bio':w.cert==='CS'?'Sustainable':'Practicing'}</span>`:''}${w.btg?'<span class="btg-badge">🍷</span>':''}</div>
+            <div class="wine-number">${esc(w.id)} · ${esc(w.vintage)} · ${esc(w.abv)}</div>
+            <div class="wine-producer">${esc(w.producer)}</div>
+            <div class="wine-name-line">${esc(w.name)}</div>
+            <div class="wine-name-line" style="font-size:15px;margin-top:1px;">${esc(w.region)}</div>
+            <div class="wine-icons">${w.icons.map(i=>`<span class="wine-icon-badge">${esc(i)}</span>`).join('')}${w.cert?`<span class="cert-badge">${esc(w.cert==='Co/b'?'Organic/Bio':w.cert==='CS'?'Sustainable':'Practicing')}</span>`:''}${w.btg?'<span class="btg-badge">🍷</span>':''}</div>
           </div>
           <div class="wine-right">${w.btg && w.bottle_price ? `
             <div>
-              <div class="wine-price">$${w.price}</div>
+              <div class="wine-price">$${esc(w.price)}</div>
               <div style="font-size:15px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-dim);text-align:right;">glass</div>
-              <div style="font-family:'Cormorant Garamond',serif;font-size:15px;color:var(--gold-dim);margin-top:3px;">$${w.bottle_price}</div>
+              <div style="font-family:'Cormorant Garamond',serif;font-size:15px;color:var(--gold-dim);margin-top:3px;">$${esc(w.bottle_price)}</div>
               <div style="font-size:15px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:right;">bottle</div>
             </div>` : `<div class="wine-price">$${w.btg_price || w.price}</div>`}
           <div class="chevron">▾</div></div>
         </div>
         ${isOpen?`<div class="wine-expand">
-          <div class="tableside-line">${w.tableside}</div>
+          <div class="tableside-line">${esc(w.tableside)}</div>
           <div class="detail-grid">
-            <div class="detail-block full"><div class="detail-label">Tasting Notes</div><div class="note-pills">${w.notes.map(n=>`<span class="note-pill">${n}</span>`).join('')}</div></div>
-            <div class="detail-block full"><div class="detail-label">Food Pairings</div><div class="pairing-tags">${w.pairings.map(p=>`<span class="pairing-tag">${p}</span>`).join('')}</div></div>
+            <div class="detail-block full"><div class="detail-label">Tasting Notes</div><div class="note-pills">${w.notes.map(n=>`<span class="note-pill">${esc(n)}</span>`).join('')}</div></div>
+            <div class="detail-block full"><div class="detail-label">Food Pairings</div><div class="pairing-tags">${w.pairings.map(p=>`<span class="pairing-tag">${esc(p)}</span>`).join('')}</div></div>
           </div>
-          <div class="expand-section"><div class="expand-section-title" onclick="toggleSec(event,'${w.id}-story')">The Story <span id="arr-${w.id}-story">▾</span></div><div class="expand-section-body" id="sec-${w.id}-story"><p>${w.story}</p></div></div>
-          <div class="expand-section"><div class="expand-section-title" onclick="toggleSec(event,'${w.id}-trivia')">Trivia & Context <span id="arr-${w.id}-trivia">▾</span></div><div class="expand-section-body" id="sec-${w.id}-trivia">${(w.trivia||[]).map(t=>`<div class="trivia-item"><span class="trivia-bullet">◆</span><span>${t}</span></div>`).join('')}</div></div>
+          <div class="expand-section"><div class="expand-section-title" onclick="toggleSec(event,'${esc(w.id)}-story')">The Story <span id="arr-${esc(w.id)}-story">▾</span></div><div class="expand-section-body" id="sec-${esc(w.id)}-story"><p>${esc(w.story)}</p></div></div>
+          <div class="expand-section"><div class="expand-section-title" onclick="toggleSec(event,'${esc(w.id)}-trivia')">Trivia & Context <span id="arr-${esc(w.id)}-trivia">▾</span></div><div class="expand-section-body" id="sec-${esc(w.id)}-trivia">${(w.trivia||[]).map(t=>`<div class="trivia-item"><span class="trivia-bullet">◆</span><span>${esc(t)}</span></div>`).join('')}</div></div>
         </div>`:''}
       </div>`;
     });

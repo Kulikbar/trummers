@@ -127,7 +127,7 @@
   </div>
 </div>
 
-<script src="shared.js?v=1"></script>
+<script src="shared.js?v=2"></script>
 <script>
 let AFTERS = [];
 let activeCat = 'All';
@@ -180,7 +180,7 @@ function buildFilters() {
   const catEl = document.getElementById('cat-filters');
   const cats = ['All', ...CAT_ORDER];
   catEl.innerHTML = cats.map(c =>
-    `<button class="filter-btn${activeCat === c ? ' active' : ''}" onclick="setCat('${c}')">${c === 'All' ? 'All' : CAT_LABELS[c]}</button>`
+    `<button class="filter-btn${activeCat === c ? ' active' : ''}" onclick="setCat('${esc(c)}')">${c === 'All' ? 'All' : CAT_LABELS[c]}</button>`
   ).join('');
 
   const iconEl = document.getElementById('icon-filters');
@@ -189,7 +189,7 @@ function buildFilters() {
   iconEl.innerHTML = Object.entries(ICON_LABELS)
     .filter(([emoji]) => usedIcons.has(emoji))
     .map(([emoji, label]) =>
-      `<button class="icon-btn${activeIcons.has(emoji) ? ' active' : ''}" onclick="toggleIcon('${emoji}')">${emoji} ${label}</button>`
+      `<button class="icon-btn${activeIcons.has(emoji) ? ' active' : ''}" onclick="toggleIcon('${emoji}')">${emoji} ${esc(label)}</button>`
     ).join('');
 }
 
@@ -231,7 +231,7 @@ function updateActiveSummary() {
   if (!tags.length) { s.innerHTML = ''; return; }
   window._clearTag = tags.map(t => t.clear);
   s.innerHTML = tags.map((t, i) =>
-    `<span class="active-tag">${t.label}<button onclick="window._clearTag[${i}]()">✕</button></span>`
+    `<span class="active-tag">${esc(t.label)}<button onclick="window._clearTag[${esc(i)}]()">✕</button></span>`
   ).join('') + `<button class="clear-all" onclick="clearAll()">Clear all</button>`;
 }
 
@@ -286,41 +286,41 @@ function render() {
     items.forEach(a => {
       const isOpen = openId === a.id;
       const fullName = [a.producer, a.name].filter(Boolean).join(' ');
-      html += `<div class="afters-card${isOpen ? ' open' : ''}" id="card-${a.id}" onclick="toggleCard('${a.id}')">
+      html += `<div class="afters-card${isOpen ? ' open' : ''}" id="card-${esc(a.id)}" onclick="toggleCard('${esc(a.id)}')">
         <div class="afters-card-top">
           <div class="afters-dot"></div>
           <div class="afters-main">
-            <div class="afters-detail">${a.detail}</div>
-            <div class="afters-producer">${fullName}</div>
+            <div class="afters-detail">${esc(a.detail)}</div>
+            <div class="afters-producer">${esc(fullName)}</div>
             <div class="afters-icons">
-              ${a.icons.map(i => `<span class="afters-icon-badge">${i}</span>`).join('')}
+              ${a.icons.map(i => `<span class="afters-icon-badge">${esc(i)}</span>`).join('')}
             </div>
           </div>
           <div class="afters-right">
-            <div class="afters-price">$${a.price}</div>
+            <div class="afters-price">$${esc(a.price)}</div>
             <div class="chevron">▾</div>
           </div>
         </div>
         ${isOpen ? `<div class="afters-expand">
-          <div class="tableside-line">${a.tableside}</div>
+          <div class="tableside-line">${esc(a.tableside)}</div>
           <div class="detail-grid">
             <div class="detail-block full">
               <div class="detail-label">Tasting Notes</div>
-              <div class="note-pills">${a.notes.map(n => `<span class="note-pill">${n}</span>`).join('')}</div>
+              <div class="note-pills">${a.notes.map(n => `<span class="note-pill">${esc(n)}</span>`).join('')}</div>
             </div>
             <div class="detail-block full">
               <div class="detail-label">Pairings</div>
-              <div class="pairing-tags">${a.pairings.map(p => `<span class="pairing-tag">${p}</span>`).join('')}</div>
+              <div class="pairing-tags">${a.pairings.map(p => `<span class="pairing-tag">${esc(p)}</span>`).join('')}</div>
             </div>
           </div>
           <div class="expand-section">
-            <div class="expand-section-title" onclick="toggleSec(event,'${a.id}-story')">The Story <span id="arr-${a.id}-story">▾</span></div>
-            <div class="expand-section-body" id="sec-${a.id}-story">${a.story}</div>
+            <div class="expand-section-title" onclick="toggleSec(event,'${esc(a.id)}-story')">The Story <span id="arr-${esc(a.id)}-story">▾</span></div>
+            <div class="expand-section-body" id="sec-${esc(a.id)}-story">${esc(a.story)}</div>
           </div>
           <div class="expand-section">
-            <div class="expand-section-title" onclick="toggleSec(event,'${a.id}-trivia')">Trivia &amp; Context <span id="arr-${a.id}-trivia">▾</span></div>
-            <div class="expand-section-body" id="sec-${a.id}-trivia">
-              ${(a.trivia || []).map(t => `<div class="trivia-item"><span class="trivia-bullet">◆</span><span>${t}</span></div>`).join('')}
+            <div class="expand-section-title" onclick="toggleSec(event,'${esc(a.id)}-trivia')">Trivia &amp; Context <span id="arr-${esc(a.id)}-trivia">▾</span></div>
+            <div class="expand-section-body" id="sec-${esc(a.id)}-trivia">
+              ${(a.trivia || []).map(t => `<div class="trivia-item"><span class="trivia-bullet">◆</span><span>${esc(t)}</span></div>`).join('')}
             </div>
           </div>
         </div>` : ''}

@@ -13,6 +13,17 @@
 // Cache busting: bump the ?v= number on the script tags after editing.
 // ─────────────────────────────────────────────────────────────
 
+// ── HTML ESCAPING ────────────────────────────────────────────
+// Every value from the JSON files that is written into a page as HTML goes
+// through esc(), so a stray <, & or quote in the data shows as text instead of
+// breaking the card it sits in. Use it inside innerHTML templates only. Text
+// set with textContent, and values used for lookups or search, stay raw.
+function esc(v) {
+  return String(v).replace(/[&<>"']/g, ch => (
+    { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]
+  ));
+}
+
 // ── SCROLL POSITIONING ───────────────────────────────────────
 let _scrollSettleAbort = null;
 

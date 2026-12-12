@@ -148,7 +148,7 @@
   </div>
 </div>
 
-<script src="shared.js?v=1"></script>
+<script src="shared.js?v=2"></script>
 <script>
 // ── STATE ────────────────────────────────────────────────────────────────────
 let SPIRITS = [];
@@ -198,14 +198,14 @@ function buildFilters() {
   const catEl = document.getElementById('cat-filters');
   const cats = ['All', ...CAT_ORDER];
   catEl.innerHTML = cats.map(c =>
-    `<button class="filter-btn${activeCat === c ? ' active' : ''}" onclick="setCat('${c}')">${c}</button>`
+    `<button class="filter-btn${activeCat === c ? ' active' : ''}" onclick="setCat('${esc(c)}')">${esc(c)}</button>`
   ).join('');
 
   // Icon buttons
   const iconEl = document.getElementById('icon-filters');
   const icons = Object.entries(ICON_LABELS);
   iconEl.innerHTML = icons.map(([emoji, label]) =>
-    `<button class="icon-btn${activeIcons.has(emoji) ? ' active' : ''}" onclick="toggleIcon('${emoji}')">${emoji} ${label}</button>`
+    `<button class="icon-btn${activeIcons.has(emoji) ? ' active' : ''}" onclick="toggleIcon('${emoji}')">${emoji} ${esc(label)}</button>`
   ).join('') +
   `<button class="icon-btn${allocatedOnly ? ' active' : ''}" onclick="toggleAllocated()">⭐ Allocated</button>`;
 }
@@ -277,7 +277,7 @@ function updateActiveSummary() {
   if (!tags.length) { s.innerHTML = ''; return; }
   window._clearTag = tags.map(t => t.clear);
   s.innerHTML = tags.map((t, i) =>
-    `<span class="active-tag">${t.label}<button onclick="window._clearTag[${i}]()">✕</button></span>`
+    `<span class="active-tag">${esc(t.label)}<button onclick="window._clearTag[${esc(i)}]()">✕</button></span>`
   ).join('') + `<button class="clear-all" onclick="clearAll()">Clear all</button>`;
 }
 
@@ -328,57 +328,57 @@ function render() {
     const anchor = CAT_ANCHORS[cat] || '';
     html += `<div class="section-head">
       ${anchor ? `<span id="${anchor}" style="display:block;position:relative;top:0;visibility:hidden;"></span>` : ''}
-      <span class="section-name">${cat}</span>
+      <span class="section-name">${esc(cat)}</span>
       ${SECTION_INTROS[cat] ? `<div class="section-intro">${SECTION_INTROS[cat]}</div>` : ''}
     </div>`;
 
     spirits.forEach(s => {
       const isOpen = openId === s.id;
       const fullName = [s.producer, s.name].filter(Boolean).join(' ');
-      html += `<div class="spirit-card${isOpen ? ' open' : ''}" id="card-${s.id}" onclick="toggleCard('${s.id}')">
+      html += `<div class="spirit-card${isOpen ? ' open' : ''}" id="card-${esc(s.id)}" onclick="toggleCard('${esc(s.id)}')">
         <div class="spirit-card-top">
           <div class="spirit-dot"></div>
           <div class="spirit-main">
-            <div class="spirit-detail">${s.detail}</div>
-            <div class="spirit-producer">${fullName}</div>
+            <div class="spirit-detail">${esc(s.detail)}</div>
+            <div class="spirit-producer">${esc(fullName)}</div>
             <div class="spirit-icons">
-              ${s.icons.map(i => `<span class="spirit-icon-badge">${i}</span>`).join('')}
+              ${s.icons.map(i => `<span class="spirit-icon-badge">${esc(i)}</span>`).join('')}
               ${s.allocated ? `<span class="allocated-badge">⭐ Allocated</span>` : ''}
             </div>
           </div>
           <div class="spirit-right">
-            <div class="spirit-price">$${s.price}</div>
+            <div class="spirit-price">$${esc(s.price)}</div>
             <div class="chevron">▾</div>
           </div>
         </div>
         ${isOpen ? `<div class="spirit-expand">
-          <div class="tableside-line">${s.tableside}</div>
+          <div class="tableside-line">${esc(s.tableside)}</div>
           <div class="detail-grid">
             <div class="detail-block full">
               <div class="detail-label">Tasting Notes</div>
-              <div class="note-pills">${s.notes.map(n => `<span class="note-pill">${n}</span>`).join('')}</div>
+              <div class="note-pills">${s.notes.map(n => `<span class="note-pill">${esc(n)}</span>`).join('')}</div>
             </div>
             ${s.mash_bill ? `<div class="detail-block full">
               <div class="detail-label">Mash Bill</div>
-              <div style="font-size:15px;color:var(--muted);line-height:1.6;">${s.mash_bill}</div>
+              <div style="font-size:15px;color:var(--muted);line-height:1.6;">${esc(s.mash_bill)}</div>
             </div>` : ''}
             ${s.why ? `<div class="detail-block full">
               <div class="detail-label">Why This Bottle</div>
-              <div style="font-size:15px;color:var(--muted);line-height:1.6;">${s.why}</div>
+              <div style="font-size:15px;color:var(--muted);line-height:1.6;">${esc(s.why)}</div>
             </div>` : ''}
             <div class="detail-block full">
               <div class="detail-label">Food Pairings</div>
-              <div class="pairing-tags">${s.pairings.map(p => `<span class="pairing-tag">${p}</span>`).join('')}</div>
+              <div class="pairing-tags">${s.pairings.map(p => `<span class="pairing-tag">${esc(p)}</span>`).join('')}</div>
             </div>
           </div>
           <div class="expand-section">
-            <div class="expand-section-title" onclick="toggleSec(event,'${s.id}-story')">The Story <span id="arr-${s.id}-story">▾</span></div>
-            <div class="expand-section-body" id="sec-${s.id}-story">${s.story}</div>
+            <div class="expand-section-title" onclick="toggleSec(event,'${esc(s.id)}-story')">The Story <span id="arr-${esc(s.id)}-story">▾</span></div>
+            <div class="expand-section-body" id="sec-${esc(s.id)}-story">${esc(s.story)}</div>
           </div>
           <div class="expand-section">
-            <div class="expand-section-title" onclick="toggleSec(event,'${s.id}-trivia')">Trivia &amp; Context <span id="arr-${s.id}-trivia">▾</span></div>
-            <div class="expand-section-body" id="sec-${s.id}-trivia">
-              ${(s.trivia || []).map(t => `<div class="trivia-item"><span class="trivia-bullet">◆</span><span>${t}</span></div>`).join('')}
+            <div class="expand-section-title" onclick="toggleSec(event,'${esc(s.id)}-trivia')">Trivia &amp; Context <span id="arr-${esc(s.id)}-trivia">▾</span></div>
+            <div class="expand-section-body" id="sec-${esc(s.id)}-trivia">
+              ${(s.trivia || []).map(t => `<div class="trivia-item"><span class="trivia-bullet">◆</span><span>${esc(t)}</span></div>`).join('')}
             </div>
           </div>
         </div>` : ''}
