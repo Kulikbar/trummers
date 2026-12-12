@@ -28,6 +28,7 @@ This file covers structure, conventions and decisions: things that don't change 
 | Kitchen sections | `dinner.html`, `dessert.html` |
 | Tasting menu | `tasting.html` |
 | Allergy briefing | `allergies.html` (reads `food.json` and `tasting.json`, linked from `food.html`) |
+| Shared styles | `site.css` (linked by all 16 pages) |
 | Shared code | `shared.js` (loaded by the nine section pages) |
 | Data check | `validate.html` (manager-facing, not linked from the hubs) |
 | Data | `wines.json`, `bar.json`, `food.json`, `tasting.json` |
@@ -320,11 +321,20 @@ A monthly change is a `tasting.json` edit only. The rail and flight render from 
 
 ## Shared code
 
-`shared.js` holds three functions that were identical across the nine section pages: the controls-collapse handler, `scrollToEl()` and `applyScrollMargins()`. Each section page loads it with `<script src="shared.js?v=1"></script>` before its own inline script.
+`shared.js` holds the code that is identical across the nine section pages: the controls-collapse handler, `scrollToEl()`, `applyScrollMargins()` and `esc()`. Each section page loads it with `<script src="shared.js?v=2"></script>` before its own inline script.
 
 - Only identical code belongs there. `render`, `buildFilters`, `clearAll`, `normalize` and `toggleCard` differ per page and stay inline. If a change needs an `if (page === 'reds')` branch, the function does not belong in `shared.js`.
 - After editing `shared.js`, bump the `?v=` number on all nine script tags, or browsers serve the cached copy.
-- If `shared.js` fails to load, pages still render and search still works. Scroll-into-view and the collapsing filter bar stop working.
+- Every JSON value written into an `innerHTML` template goes through `esc()`, so a stray `<`, `&` or quote in the data shows as text. Do not use it for `textContent`, search or lookups. The hubs, `allergies.html`, `tasting.html` and `validate.html` do not load `shared.js` and do not escape yet.
+- If `shared.js` fails to load, the section pages do not render, because their templates call `esc()`.
+
+### Shared styles
+
+`site.css` holds every CSS rule that is identical across the pages that use it, plus the `:root` variables that have one value site-wide. Each page links it with `<link rel="stylesheet" href="site.css?v=1">` before its own inline `<style>`.
+
+- A rule stays inline in a page only when it is unique to that page or differs from the shared version. An inline rule with the same selector as one in `site.css` is a deliberate override, so check it before deleting it.
+- Change a shared style in `site.css`, not in a page. After editing it, bump the `?v=` number on all 16 link tags.
+- `--muted` is still set per page because its value differs between pages.
 
 ### Controls collapse
 
@@ -345,7 +355,7 @@ The handler is throttled with `requestAnimationFrame`. Each page calls `window.r
 
 ## Design
 
-The CSS variables in each page's `:root` are the authority. Current values:
+The CSS variables in `site.css` are the authority (`--muted` is the exception, still set in each page). Current values:
 
 | Token | Value |
 | --- | --- |
@@ -418,7 +428,6 @@ Found in the December 2026 review. Remove each line when it is fixed.
 
 - **Wine facts still to check against the bottle.** The December fact check (https://claude.ai/artifact/GGHQ95MC45pugVEy5pKjRE) has been applied to `wines.json`. Where it could not be settled without the bottle or label, the entry carried a `_verify` flag. All have since been answered from the cellar except BTG-018, whose vintage and blend are still open. See `validate.html`.
 - **Stated ages.** The fact check removed stated ages ("now six years old") from the entries it listed. Other entries still state one.
-- **Hard-coded totals.** `index.html`, `wines.html` and `bar.html` print bottle, selection and dish counts typed into the HTML. They no longer match the data. Compute them from the JSON.
 - **Allergen statuses waiting on the kitchen.** Every `safe` or `yes` whose note said "expected" or "confirm" is now `check`. Each one needs a kitchen answer before it can go back to `safe`. Shrimp and Grits (d12, pine nuts in the chili crisp) and Whole Roasted Fish (d17, species) also carry `_verify` flags.
 - **`modifiable` and `check` look the same.** Both render the same badge, so a server can't tell "kitchen can adapt it" from "nobody has confirmed it".
 - **No fish or sesame tracking.**
@@ -446,6 +455,7 @@ Found in the December 2026 review. Remove each line when it is fixed.
 ## Changelog
 
 **December 2026**
+- Phase 1 of the restructure: shared styles moved into `site.css`, hub totals computed from the JSON, `esc()` added to `shared.js` and applied on the nine section pages. A stray CSS fragment in `sparkling.html` that dropped the list padding was removed.
 - Tasting menu rolled over to The Holidays From All Around. Allergens on every course wait on the kitchen.
 - Bottle checks applied to `wines.json`: fact-check flags answered, two 86'd wines removed, by the glass vintages and ABVs filled in.
 - Whisky list matched to the printed menu: Stagg 26A, Cellar Aged 2025, Glenlivet 12, eight whiskies removed, thirteen added as short cards flagged `_verify` until checked against the bottle.
