@@ -5,27 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Data Check — Staff Reference</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css?v=1">
 <style>
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  
   :root {
-    --bg: #0e0c0a; --bg2: #161310; --bg3: #1e1a16; --card: #1a1612;
-    --gold: #c9a96e; --gold2: #e8c98a; --gold-dim: #8a6e42;
-    --cream: #f0e8d8; --muted: #8a7e6e; --border: rgba(201,169,110,0.15);
-    --border2: rgba(201,169,110,0.3);
-    --red: #c94a4a; --red-dim: rgba(201,74,74,0.12);
-    --green: #5a9a6a; --green-dim: rgba(90,154,106,0.12);
-    --yellow: #c9a020; --yellow-dim: rgba(201,160,32,0.12);
-  }
-  html { scroll-behavior: smooth; }
-  body { background: var(--bg); color: var(--cream); font-family: 'Outfit', sans-serif; font-weight: 300; min-height: 100vh; -webkit-font-smoothing: antialiased; }
+    --muted: #8a7e6e; }
 
   .site-header { padding: 2.25rem 1.5rem 1.5rem; text-align: center; border-bottom: 1px solid var(--border); position: relative; overflow: hidden; }
-  .site-header::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 0%, rgba(139,100,32,0.06) 0%, transparent 70%); pointer-events: none; }
-  .header-eyebrow { font-size: 15px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold-dim); margin-bottom: 0.75rem; }
+
   .header-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.1rem, 9vw, 3.1rem); font-weight: 300; color: var(--cream); line-height: 1; margin-bottom: 0.4rem; }
-  .header-subtitle { font-family: 'Cormorant Garamond', serif; font-size: 1rem; color: var(--gold-dim); font-style: italic; }
-  .header-nav { margin-top: 1.25rem; display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
-  .header-nav a { font-size: 13px; padding: 4px 14px; border-radius: 20px; border: 1px solid var(--border2); color: var(--gold-dim); text-decoration: none; }
+
   .header-nav a:hover { border-color: var(--gold-dim); color: var(--gold); }
 
   .verdict { margin: 1.25rem 1rem 0; padding: 1.5rem 1.25rem; border-radius: 12px; text-align: center; border: 1px solid var(--border); background: var(--bg2); }

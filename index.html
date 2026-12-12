@@ -5,15 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Trummer's on Main — Staff Reference</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css?v=1">
 <style>
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  
   :root {
-    --bg: #0e0c0a; --card: #1a1612; --card2: #1e1a15;
-    --gold: #c9a96e; --gold2: #e8c98a; --gold-dim: #8a6e42;
-    --cream: #f0e8d8; --muted: #7a6e5e; --border: rgba(201,169,110,0.15);
-    --border2: rgba(201,169,110,0.3);
-  }
-  html { scroll-behavior: smooth; }
+    --muted: #7a6e5e; }
+  
   body { background: var(--bg); font-family: 'Outfit', sans-serif; font-weight: 300; min-height: 100vh; -webkit-font-smoothing: antialiased; color: var(--cream); }
   .wrap { max-width: 420px; margin: 0 auto; min-height: 100vh; display: flex; flex-direction: column; padding-bottom: 4rem; }
 
@@ -29,8 +26,7 @@
   .divider-ornament-dot { width: 4px; height: 4px; border-radius: 50%; background: var(--gold-dim); }
 
   /* ── MAIN CARDS ── */
-  .divider { height: 1px; background: var(--border); margin: 1.75rem 1.5rem 0; }
-  .section-label { font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold-dim); padding: 1.25rem 1.5rem 0.75rem; }
+
   .main-cards { padding: 0 1rem; display: flex; flex-direction: column; gap: 10px; }
 
   .main-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; text-decoration: none; display: block; color: inherit; transition: border-color 0.2s; overflow: hidden; }
@@ -43,7 +39,7 @@
   .main-card-quote { font-family: 'Cormorant Garamond', serif; font-size: 15px; font-style: italic; color: var(--muted); line-height: 1.65; margin-bottom: 0.85rem; }
   .main-card-quote-attr { font-style: normal; font-size: 15px; color: var(--gold-dim); letter-spacing: 0.04em; }
   .main-card-pills { display: flex; flex-wrap: wrap; gap: 5px; }
-  .pill { font-size: 13px; padding: 3px 10px; border-radius: 20px; border: 1px solid var(--border); color: var(--gold-dim); }
+  
   .pill-hl { background: rgba(201,169,110,0.08); border-color: var(--border2); color: var(--gold); }
 
   /* Color accent bars */
@@ -53,9 +49,9 @@
   .bar-food { background: linear-gradient(90deg, #3a6a4a, #6a9a6a, #4a7a3a); }
 
   /* ── QUICK ACCESS ── */
-  .quick-cards { padding: 0 1rem; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  
   .quick-card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 0.85rem 1rem; text-decoration: none; color: inherit; display: block; transition: border-color 0.2s; }
-  .quick-card:hover { border-color: var(--border2); }
+  
   .quick-label { font-size: 15px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold-dim); margin-bottom: 0.25rem; }
   .quick-title { font-family: 'Cormorant Garamond', serif; font-size: 1rem; color: var(--cream); line-height: 1.3; }
 
