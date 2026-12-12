@@ -458,7 +458,6 @@ Found in the December 2026 review. Remove each line when it is fixed.
 - **Wine facts still to check against the bottle.** The December fact check (https://claude.ai/artifact/GGHQ95MC45pugVEy5pKjRE) has been applied to `wines.json`. Where it could not be settled without the bottle or label, the entry carried a `_verify` flag. All have since been answered from the cellar except BTG-018, whose vintage and blend are still open. See `validate.html`.
 - **Allergen statuses waiting on the kitchen.** Every `safe` or `yes` whose note said "expected" or "confirm" is now `check`. Each one needs a kitchen answer before it can go back to `safe`. Shrimp and Grits (d12, pine nuts in the chili crisp) and Whole Roasted Fish (d17, species) also carry `_verify` flags.
 - **Price slider label.** On the red and sparkling pages the label reads "All" from $600 up while the filter still excludes more expensive bottles.
-- **Public and indexable.** The site has no `noindex` tag and no login, so search engines and guests can find staff notes and prices.
 - **Open `_verify` flags** on a few by-the-glass wines, George Dickel 12 (bar 107), two dishes and the fact-check wines above. See `validate.html`.
 - **Em dashes in page text.** The data files have none. A few fixed labels in the HTML (the allergen filter guide on `dinner.html` and `dessert.html`, page titles) still do.
 - **Leftover check.** `validate.html` still has a "Flight pours link to real wines" check, though the flight feature was removed.
@@ -482,6 +481,7 @@ Found in the December 2026 review. Remove each line when it is fixed.
 ## Changelog
 
 **December 2026**
+- Every page carries `<meta name="robots" content="noindex, nofollow">`, asking search engines not to list staff notes and prices. The site is still public to anyone with the link. A new page needs the same tag.
 - Home-screen icon added: a gold T in a double ring on the site's near-black. Every page links the icon files and `site.webmanifest`, so the site saves to a phone with a proper icon and opens without the browser bars. A new page needs the same five header lines as the others.
 - Phase 4 of the restructure, the data: pairings in `food.json` hold only an ID and a note, with names and prices looked up at the source. The whisky, afters and beer detail line is built from `origin`, `abv` and `style`. Wine ABV is a number. `validate.html` checks field types and section intros. Section intros moved out of the HTML into `sections.json` and were corrected against the current menu. `wines.json` got a style pass: no em dashes, banned words or stated ages.
 - Home page reworked as a homage to the original: the masthead, card names, quotations and gradient lines are back, around the search box, section buttons and Allergen check from the redesign. The Tonight panel was removed. Quotations were checked: Stevenson's is quoted as written in *The Silverado Squatters* (1883), Homer Simpson's as spoken in "Homer vs. the Eighteenth Amendment" (1997), and the M.F.K. Fisher line is marked "attributed" because no source for it could be confirmed.
