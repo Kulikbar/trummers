@@ -281,6 +281,11 @@ function handleSearch() {
     </a>`;
   }).join('');
 }
+
+// Coming back with the browser's Back button restores this page as it was
+// left, but the search box comes back empty. Re-run the search so what is on
+// screen always matches what is in the box.
+window.addEventListener('pageshow', e => { if (e.persisted) handleSearch(); });
 </script>
 </body>
 </html>
