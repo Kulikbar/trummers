@@ -176,7 +176,12 @@ function render() {
   const grouped={};
   filtered.forEach(w=>{if(!grouped[w.cat])grouped[w.cat]=[];grouped[w.cat].push(w);});
   let html='';
-  for(const[cat,wines]of Object.entries(grouped)){
+  // Sections follow the order in sections.json (the same order as the chips),
+  // not the order records happen to sit in wines.json.
+  const sectionOrder=Object.keys(SECTION_INTROS);
+  const rank=c=>{const i=sectionOrder.indexOf(c);return i<0?sectionOrder.length:i;};
+  for(const cat of Object.keys(grouped).sort((a,b)=>rank(a)-rank(b))){
+    const wines=grouped[cat];
     const anchor=CAT_ANCHORS[cat]||'';
     html+=`<div class="section-head">${anchor?`<span id="${anchor}" style="display:block;position:relative;top:0;visibility:hidden;"></span>`:''}<span class="section-name">${esc(cat)}</span>${SECTION_INTROS[cat]?`<div class="section-intro" onclick="this.classList.toggle('open')">${esc(SECTION_INTROS[cat])}</div>`:''}</div>`;
     wines.forEach(w=>{
