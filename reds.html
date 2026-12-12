@@ -85,7 +85,7 @@
   <div class="loading-text">Loading wines…</div>
 </div></div>
 
-<script src="shared.js?v=8"></script>
+<script src="shared.js?v=9"></script>
 <script>
 const PRICE_MAX = 900;
 let activeCat='All', activeIcons=new Set(), priceMin=0, priceMax=PRICE_MAX, activePreset=null, openId=null, btgOnly=false, coravinOnly=false;
@@ -169,13 +169,6 @@ function buildSummary() {
 
 function clearAll(){activeCat='All';btgOnly=false;coravinOnly=false;activeIcons.clear();priceMin=0;priceMax=PRICE_MAX;activePreset=null;openId=null;document.getElementById('search').value='';document.querySelectorAll('.preset-btn').forEach(b=>b.classList.remove('active'));updateSliderUI();buildFilters();render();}
 
-function dotColor(cat) {
-  const map={'Austrian Reds':'#7a1a2a','Pinot Noir':'#9b3040','Merlot':'#7b2020','Syrah/Shiraz':'#5a1818','Zinfandel':'#8a2828','Cabernet':'#6b1010','Meritage & Bordeaux Blends':'#8b2020','Other Red Blends':'#a03030','Other Reds':'#b04030','Virginia Reds':'#7a2438','French Reds':'#6b1c30','Spanish Reds':'#8a2010','Italian Reds':'#9b2818','Last Chance':'#6a6a6a'};
-  return map[cat]||'#8b2020';
-}
-
-function certLabel(c){return c==='Co/b'?'Organic/Bio':c==='CS'?'Sustainable':c==='PR'?'Practicing':'';}
-
 function render() {
   const q=normalize(document.getElementById('search').value);
   const filtered=WINES.filter(w=>{
@@ -190,70 +183,13 @@ function render() {
   document.getElementById('result-count').textContent=filtered.length===WINES.length?`${WINES.length} wines`:`${filtered.length} of ${WINES.length} wines`;
   const list=document.getElementById('wine-list');
   if(!filtered.length){list.innerHTML='<div class="empty">No wines match your selection.</div>';return;}
-  const grouped={};
-  filtered.forEach(w=>{if(!grouped[w.cat])grouped[w.cat]=[];grouped[w.cat].push(w);});
-  let html='';
-  // Sections follow the order in sections.json (the same order as the chips),
-  // not the order records happen to sit in wines.json.
-  const sectionOrder=Object.keys(SECTION_INTROS);
-  const rank=c=>{const i=sectionOrder.indexOf(c);return i<0?sectionOrder.length:i;};
-  for(const cat of Object.keys(grouped).sort((a,b)=>rank(a)-rank(b))){
-    const wines=grouped[cat];
-    const anchor=CAT_ANCHORS[cat]||'';
-    html+=`<div class="section-head">${anchor?`<span id="${anchor}" style="display:block;position:relative;top:0;visibility:hidden;"></span>`:''}
-      <span class="section-name">${esc(cat)}</span>
-      ${SECTION_INTROS[cat]?`<div class="section-intro" onclick="this.classList.toggle('open')">${esc(SECTION_INTROS[cat])}</div>`:''}
-    </div>`;
-    wines.forEach(w=>{
-      const isOpen=openId===w.id;
-      html+=`<div class="wine-card${isOpen?' open':''}" id="card-${esc(w.id)}" onclick="toggleCard('${esc(w.id)}')">
-        <div class="wine-card-top">
-          <div class="wine-dot" style="background:${dotColor(w.cat)}"></div>
-          <div class="wine-main">
-            <div class="wine-producer">${esc(w.producer)}</div>
-            <div class="wine-name-line">${esc(w.name)}</div>
-            <div class="wine-meta">${esc([w.region, w.vintage].filter(Boolean).join(' · '))}</div>
-            <div class="wine-icons">
-              ${w.cert?`<span class="cert-badge">${certLabel(w.cert)}</span>`:''}
-              ${w.btg?'<span class="btg-badge">By the glass</span>':''}${w.coravin?'<span class="coravin-badge">Coravin</span>':''}
-            </div>
-          </div>
-          <div class="wine-right">${w.btg && w.bottle_price ? `
-            <div>
-              <div class="wine-price">$${w.btg_price || w.price}</div>
-              <div class="price-unit">glass</div>
-              <div class="price-second">$${esc(w.bottle_price)}</div>
-              <div class="price-unit">bottle</div>
-            </div>` : w.coravin ? `
-            <div>
-              <div class="wine-price">$${esc(w.price)}</div>
-              <div class="price-unit">bottle</div>
-              <div class="price-second coravin">$${esc(w.coravin_price)}</div>
-              <div class="price-unit">glass</div>
-            </div>` : `<div class="wine-price">$${esc(w.price)}</div>`}
-          <div class="wine-bin">${esc(binText(w.id))}</div><div class="chevron">▾</div></div>
-        </div>
-        ${isOpen?`<div class="wine-expand">
-          <div class="tableside-line">${esc(w.tableside)}</div>
-          ${styleLine(w.icons, ICON_LABELS, abvText(w.abv))}
-          <div class="detail-grid">
-            <div class="detail-block full"><div class="detail-label">Tasting Notes</div><div class="note-pills">${w.notes.map(n=>`<span class="note-pill">${esc(n)}</span>`).join('')}</div></div>
-            <div class="detail-block full"><div class="detail-label">Food Pairings</div><div class="pairing-tags">${w.pairings.map(p=>`<span class="pairing-tag">${esc(p)}</span>`).join('')}</div></div>
-          </div>
-          <div class="expand-section"><div class="expand-section-title" onclick="toggleSec(event,'${esc(w.id)}-story')">The Story <span id="arr-${esc(w.id)}-story">▸</span></div><div class="expand-section-body" id="sec-${esc(w.id)}-story" style="display:none"><p>${esc(w.story)}</p></div></div>
-          <div class="expand-section"><div class="expand-section-title" onclick="toggleSec(event,'${esc(w.id)}-trivia')">Trivia &amp; Context <span id="arr-${esc(w.id)}-trivia">▸</span></div><div class="expand-section-body" id="sec-${esc(w.id)}-trivia" style="display:none">${(w.trivia||[]).map(t=>`<div class="trivia-item"><span class="trivia-bullet">◆</span><span>${esc(t)}</span></div>`).join('')}</div></div>
-        </div>`:''}
-      </div>`;
-    });
-  }
-  list.innerHTML=html;
+  list.innerHTML=wineListHtml(filtered, openId, ICON_LABELS, CAT_ANCHORS);
   // List length just changed, so re-evaluate whether the controls bar still
   // has room to collapse before the next scroll event fires.
   if (window.recheckControls) window.recheckControls();
 }
 
 function toggleCard(id){openId=openId===id?null:id;render();if(openId)setTimeout(()=>{ scrollToEl(document.getElementById('card-'+id)); }, 50);}
-function toggleSec(e,secId){e.stopPropagation();const sec=document.getElementById('sec-'+secId),arr=document.getElementById('arr-'+secId);if(!sec)return;const hidden=sec.style.display==='none';sec.style.display=hidden?'':'none';if(arr)arr.textContent=hidden?'▾':'▸';}
 
 
 

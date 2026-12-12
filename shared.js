@@ -405,3 +405,182 @@ function hubChips(el, page, cats, order, opts) {
   const more = el.querySelector('.hub-more');
   if (more) more.onclick = () => { el.dataset.open = '1'; hubChips(el, page, cats, order, opts); };
 }
+
+// ── Card kit ─────────────────────────────────────────────────
+// The pieces every section page builds its cards from. A page decides which
+// records to show and in what order; these decide what a card looks like, so a
+// change to a card is made here once.
+
+// Opens or closes one folded part of an open card.
+function toggleSec(e, secId) {
+  e.stopPropagation();
+  const sec = document.getElementById('sec-' + secId);
+  const arr = document.getElementById('arr-' + secId);
+  if (!sec) return;
+  const hidden = sec.style.display === 'none';
+  sec.style.display = hidden ? '' : 'none';
+  if (arr) arr.textContent = hidden ? '▾' : '▸';
+}
+
+// A section heading with its intro. `anchor` is the id a link jumps to. Two
+// pages (cocktails, dinner) put that marker just above the heading.
+function sectionHead(name, anchor, intro, markerAbove) {
+  const mark = !anchor ? '' : markerAbove
+    ? `<span id="${anchor}" style="display:block;visibility:hidden;height:0;"></span>`
+    : `<span id="${anchor}" style="display:block;position:relative;top:0;visibility:hidden;"></span>`;
+  return `${markerAbove ? mark : ''}<div class="section-head">${markerAbove ? '' : mark}<span class="section-name">${esc(name)}</span>${
+    intro ? `<div class="section-intro" onclick="this.classList.toggle('open')">${esc(intro)}</div>` : ''}</div>`;
+}
+
+// The card frame. `kind` is the class prefix (wine, spirit, afters, beer,
+// cocktail, dish). `p` holds the parts: main (the lines on the left), right
+// (price and chevron), expand (the open part), and optional cls, dotCls,
+// dotStyle.
+function cardShell(kind, id, open, p) {
+  const i = esc(id);
+  return `<div class="${kind}-card${open ? ' open' : ''}${p.cls || ''}" id="card-${i}" onclick="toggleCard('${i}')">` +
+    `<div class="${kind}-card-top"><div class="${kind}-dot${p.dotCls || ''}"${p.dotStyle ? ` style="${p.dotStyle}"` : ''}></div>` +
+    `<div class="${kind}-main">${p.main}</div>${p.right}</div>${open ? p.expand : ''}</div>`;
+}
+function priceRight(kind, priceHtml, extra) {
+  return `<div class="${kind}-right"><div class="${kind}-price">${priceHtml}</div>${extra || ''}<div class="chevron">▾</div></div>`;
+}
+
+function tablesideLine(text) {
+  return `<div class="tableside-line">${esc(text)}</div>`;
+}
+// A row of small pills: tasting notes, pairings, ingredients.
+function pills(items, wrapCls, pillCls) {
+  return `<div class="${wrapCls}">${(items || []).map(x => `<span class="${pillCls}">${esc(x)}</span>`).join('')}</div>`;
+}
+function detailBlock(label, inner) {
+  return `<div class="detail-block full"><div class="detail-label">${label}</div>${inner}</div>`;
+}
+function detailText(text) {
+  return `<div style="font-size:15px;color:var(--muted);line-height:1.6;">${esc(text)}</div>`;
+}
+// A folded part of an open card. `title` and `body` are HTML. Closed unless
+// o.open; o.plainBody leaves the body without the indented text style.
+function fold(id, key, title, body, o) {
+  o = o || {};
+  const i = esc(id);
+  return `<div class="expand-section"><div class="expand-section-title" onclick="toggleSec(event,'${i}-${key}')">${title} ` +
+    `<span id="arr-${i}-${key}">${o.open ? '▾' : '▸'}</span></div>` +
+    `<div${o.plainBody ? '' : ' class="expand-section-body"'} id="sec-${i}-${key}"${o.open ? '' : ' style="display:none"'}>${body}</div></div>`;
+}
+function triviaItems(list) {
+  return (list || []).map(t => `<div class="trivia-item"><span class="trivia-bullet">◆</span><span>${esc(t)}</span></div>`).join('');
+}
+
+// ── Wine card (sparkling, whites, reds) ──────────────────────
+const RED_DOTS = { 'Austrian Reds': '#7a1a2a', 'Pinot Noir': '#9b3040', 'Merlot': '#7b2020', 'Syrah/Shiraz': '#5a1818',
+  'Zinfandel': '#8a2828', 'Cabernet': '#6b1010', 'Meritage & Bordeaux Blends': '#8b2020', 'Other Red Blends': '#a03030',
+  'Other Reds': '#b04030', 'Virginia Reds': '#7a2438', 'French Reds': '#6b1c30', 'Spanish Reds': '#8a2010',
+  'Italian Reds': '#9b2818', 'Last Chance': '#6a6a6a' };
+function wineDot(w) {
+  if (w.file === 'reds') return RED_DOTS[w.cat] || '#8b2020';
+  return w.type === 'red' ? '#8b2020'
+    : w.cat === 'Champagne' || w.cat === 'Other Bubbles' ? '#5a8fa8'
+    : w.cat === 'Rosé' ? '#b85a7a'
+    : w.cat === 'Natural & Orange' ? '#5a8a5a' : '#c9a96e';
+}
+function certLabel(c) {
+  return c === 'Co/b' ? 'Organic/Bio' : c === 'CS' ? 'Sustainable' : c === 'PR' ? 'Practicing' : '';
+}
+// Glass and bottle for a by-the-glass wine, bottle and Coravin glass for a
+// Coravin wine, otherwise the bottle price alone.
+function winePrices(w) {
+  if (w.btg && w.bottle_price) return `<div><div class="wine-price">$${esc(w.btg_price || w.price)}</div><div class="price-unit">glass</div>` +
+    `<div class="price-second">$${esc(w.bottle_price)}</div><div class="price-unit">bottle</div></div>`;
+  if (w.coravin) return `<div><div class="wine-price">$${esc(w.price)}</div><div class="price-unit">bottle</div>` +
+    `<div class="price-second coravin">$${esc(w.coravin_price)}</div><div class="price-unit">glass</div></div>`;
+  return `<div class="wine-price">$${esc(w.price)}</div>`;
+}
+function wineCard(w, open, iconLabels) {
+  return cardShell('wine', w.id, open, {
+    dotStyle: `background:${wineDot(w)}`,
+    main: `<div class="wine-producer">${esc(w.producer)}</div><div class="wine-name-line">${esc(w.name)}</div>` +
+      `<div class="wine-meta">${esc([w.region, w.vintage].filter(Boolean).join(' · '))}</div>` +
+      `<div class="wine-icons">${w.cert ? `<span class="cert-badge">${certLabel(w.cert)}</span>` : ''}` +
+      `${w.btg ? '<span class="btg-badge">By the glass</span>' : ''}${w.coravin ? '<span class="coravin-badge">Coravin</span>' : ''}</div>`,
+    right: `<div class="wine-right">${winePrices(w)}<div class="wine-bin">${esc(binText(w.id))}</div><div class="chevron">▾</div></div>`,
+    expand: !open ? '' : `<div class="wine-expand">${tablesideLine(w.tableside)}${styleLine(w.icons, iconLabels, abvText(w.abv))}` +
+      `<div class="detail-grid">${detailBlock('Tasting Notes', pills(w.notes, 'note-pills', 'note-pill'))}` +
+      `${detailBlock('Food Pairings', pills(w.pairings, 'pairing-tags', 'pairing-tag'))}</div>` +
+      fold(w.id, 'story', 'The Story', `<p>${esc(w.story)}</p>`) +
+      fold(w.id, 'trivia', 'Trivia &amp; Context', triviaItems(w.trivia)) + `</div>`
+  });
+}
+// The whole list for a wine page: sections in sections.json order, each with
+// its heading and cards.
+function wineListHtml(wines, openId, iconLabels, anchors) {
+  const order = Object.keys(SECTION_INTROS);
+  const rank = c => { const i = order.indexOf(c); return i < 0 ? order.length : i; };
+  const grouped = {};
+  wines.forEach(w => { (grouped[w.cat] = grouped[w.cat] || []).push(w); });
+  return Object.keys(grouped).sort((a, b) => rank(a) - rank(b)).map(cat =>
+    sectionHead(cat, anchors[cat], SECTION_INTROS[cat]) +
+    grouped[cat].map(w => wineCard(w, openId === w.id, iconLabels)).join('')
+  ).join('');
+}
+
+// ── Bar card (whisky, afters, beer) ──────────────────────────
+// o.badges: HTML for the badge row. o.notes / o.pairings: the two block
+// labels. o.blocks: extra detail blocks between them.
+function barCard(kind, r, open, iconLabels, o) {
+  o = o || {};
+  return cardShell(kind, r.id, open, {
+    main: `<div class="${kind}-detail">${esc(barDetail(r))}</div>` +
+      `<div class="${kind}-producer">${esc([r.producer, r.name].filter(Boolean).join(' '))}</div>` +
+      `<div class="${kind}-icons">${o.badges || ''}</div>`,
+    right: priceRight(kind, '$' + esc(r.price)),
+    expand: !open ? '' : `<div class="${kind}-expand">${tablesideLine(r.tableside)}${styleLine(r.icons, iconLabels)}` +
+      `<div class="detail-grid">${detailBlock(o.notes || 'Tasting Notes', pills(r.notes, 'note-pills', 'note-pill'))}${o.blocks || ''}` +
+      `${detailBlock(o.pairings || 'Food Pairings', pills(r.pairings, 'pairing-tags', 'pairing-tag'))}</div>` +
+      fold(r.id, 'story', 'The Story', esc(r.story)) +
+      fold(r.id, 'trivia', 'Trivia &amp; Context', triviaItems(r.trivia)) + `</div>`
+  });
+}
+
+// ── Dish card (dinner, dessert) ──────────────────────────────
+// o.catLine: the small line above the name. o.tonight: tonight's rotisserie
+// dish. o.dots: allergen keys shown on the closed card. o.price / o.priceNote.
+// o.ingredients: label for the ingredient pills. o.wine: show wine pairings.
+function dishCard(d, open, o) {
+  const veg = allergyStatus(d.allergens, 'vegetarian'), vegan = allergyStatus(d.allergens, 'vegan');
+  const onRequest = (s, word) => s === 'yes' || s === 'modifiable'
+    ? `<span class="${word === 'Vegan' ? 'vegan' : 'veg'}-badge">${s === 'yes' ? word : word + ' on request'}</span>` : '';
+  return cardShell('dish', d.id, open, {
+    cls: o.tonight ? ' tonight' : '',
+    main: (o.catLine !== undefined ? `<div class="dish-cat-line">${esc(o.catLine)}</div>` : '') +
+      `<div class="dish-name">${esc(d.name)}</div><div class="dish-desc">${esc(d.description)}</div>` +
+      `<div class="badge-row">${o.tonight ? '<span class="tonight-badge">Tonight</span>' : ''}${onRequest(veg, 'Vegetarian')}${onRequest(vegan, 'Vegan')}</div>` +
+      `<div class="allergen-dots">${allergyDots(d.allergens, o.dots)}</div>`,
+    right: priceRight('dish', o.price, o.priceNote ? `<div class="dish-price-note">${esc(o.priceNote)}</div>` : ''),
+    expand: !open ? '' : dishExpand(d, o)
+  });
+}
+function dishExpand(d, o) {
+  const terms = (d.key_terms || []).map(t =>
+    `<div class="term-item"><div class="term-name">${esc(t.term)}</div><div class="term-def">${esc(t.definition)}</div></div>`).join('');
+  const sourcing = (d.sourcing || []).map(s =>
+    `<div class="sourcing-item"><div class="sourcing-name">${esc(s.name)}</div><div class="sourcing-desc">${esc(s.description)}</div></div>`).join('');
+  const group = (label, list, fn) => list.length
+    ? `<div class="detail-label">${label}</div><div class="pairing-cards">${list.map(fn).join('')}</div>` : '';
+  const btg = d.wine_pairings_btg || [], bottle = d.wine_pairings_bottle || [], whisky = d.wine_pairings_whisky || [];
+  const afters = d.afters_pairings || [];
+  return `<div class="dish-expand">${tablesideLine(d.tableside || '')}` +
+    `<div class="detail-label">${o.ingredients}</div>${pills(d.ingredients, 'ingredient-tags', 'ingredient-tag')}` +
+    fold(d.id, 'allergy', 'Dietary &amp; Allergens', allergenList(d.allergens), { open: true, plainBody: true }) +
+    (terms ? fold(d.id, 'terms', 'Key Terms', terms) : '') +
+    (sourcing ? fold(d.id, 'sourcing', 'Sourcing &amp; Provenance', sourcing, { plainBody: true }) : '') +
+    (d.chef_notes ? fold(d.id, 'chef', 'Chef &amp; Service Notes',
+      `<div class="chef-note"><div class="chef-note-label">From the kitchen</div>${esc(d.chef_notes)}</div>`, { plainBody: true }) : '') +
+    (o.wine && (btg.length || bottle.length || whisky.length) ? fold(d.id, 'wine', 'Wine &amp; Drink Pairings',
+      group('By the Glass', btg, p => winePairing(p, true)) + group('Bottle', bottle, p => winePairing(p, false)) +
+      group('Whisky', whisky, barPairing), { open: true, plainBody: true }) : '') +
+    (afters.length ? fold(d.id, 'afters', 'Bar &amp; Afters Pairings',
+      `<div class="pairing-cards">${afters.map(barPairing).join('')}</div>`, { open: true, plainBody: true }) : '') +
+    `</div>`;
+}
+
