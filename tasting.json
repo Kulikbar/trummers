@@ -48,6 +48,10 @@
      "status": "check",
      "note": "None listed on the menu. Not confirmed with the kitchen."
     },
+    "sesame": {
+     "status": "check",
+     "note": "Not confirmed with the kitchen."
+    },
     "vegetarian": {
      "status": "no",
      "note": "Contains scallop and fish sauce."
@@ -119,6 +123,10 @@
     "soy": {
      "status": "check",
      "note": "None listed on the menu. Not confirmed with the kitchen."
+    },
+    "sesame": {
+     "status": "check",
+     "note": "Not confirmed with the kitchen."
     },
     "vegetarian": {
      "status": "no",
@@ -206,6 +214,10 @@
      "status": "check",
      "note": "A yuzu and dashi vinaigrette often includes soy sauce. Confirm."
     },
+    "sesame": {
+     "status": "check",
+     "note": "Confirm whether the chili oil has sesame."
+    },
     "vegetarian": {
      "status": "no",
      "note": "Contains duck."
@@ -292,6 +304,10 @@
      "status": "check",
      "note": "None listed on the menu. Not confirmed with the kitchen."
     },
+    "sesame": {
+     "status": "check",
+     "note": "Not confirmed with the kitchen."
+    },
     "vegetarian": {
      "status": "no",
      "note": "Contains lamb."
@@ -372,6 +388,10 @@
     "soy": {
      "status": "check",
      "note": "None listed on the menu. Not confirmed with the kitchen."
+    },
+    "sesame": {
+     "status": "check",
+     "note": "Not confirmed with the kitchen."
     },
     "vegetarian": {
      "status": "check",

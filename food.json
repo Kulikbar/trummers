@@ -44,6 +44,10 @@
         "status": "safe",
         "note": "No soy."
       },
+      "sesame": {
+        "status": "check",
+        "note": "Not confirmed with the kitchen."
+      },
       "vegetarian": {
         "status": "yes",
         "note": "No meat or fish."
@@ -134,6 +138,10 @@
       "soy": {
         "status": "safe",
         "note": "No soy."
+      },
+      "sesame": {
+        "status": "check",
+        "note": "Not confirmed with the kitchen."
       },
       "vegetarian": {
         "status": "no",
@@ -237,6 +245,10 @@
         "status": "check",
         "note": "Chili crisp commonly contains soy. Confirm the brand or preparation."
       },
+      "sesame": {
+        "status": "check",
+        "note": "Confirm whether the aleppo chili crisp has sesame."
+      },
       "vegetarian": {
         "status": "no",
         "note": "Contains shrimp."
@@ -333,6 +345,10 @@
         "status": "check",
         "note": "No soy expected."
       },
+      "sesame": {
+        "status": "check",
+        "note": "Not confirmed with the kitchen."
+      },
       "vegetarian": {
         "status": "check",
         "note": "Confirm the stock is vegetable rather than chicken."
@@ -422,6 +438,10 @@
       "soy": {
         "status": "check",
         "note": "Confirm the buffalo sauce and prawn chips."
+      },
+      "sesame": {
+        "status": "check",
+        "note": "Not confirmed with the kitchen."
       },
       "vegetarian": {
         "status": "no",
@@ -527,6 +547,10 @@
         "status": "safe",
         "note": "No soy."
       },
+      "sesame": {
+        "status": "check",
+        "note": "Not confirmed with the kitchen."
+      },
       "vegetarian": {
         "status": "yes",
         "note": "Suitable as written."
@@ -618,6 +642,10 @@
       "soy": {
         "status": "check",
         "note": "BBQ glazes frequently contain soy. Confirm."
+      },
+      "sesame": {
+        "status": "check",
+        "note": "Not confirmed with the kitchen."
       },
       "vegetarian": {
         "status": "no",
@@ -720,6 +748,10 @@
         "status": "check",
         "note": "No soy expected. Confirm the gastrique."
       },
+      "sesame": {
+        "status": "check",
+        "note": "Not confirmed with the kitchen."
+      },
       "vegetarian": {
         "status": "no",
         "note": "Contains fish."
@@ -817,6 +849,10 @@
         "status": "check",
         "note": "No soy expected."
       },
+      "sesame": {
+        "status": "check",
+        "note": "Not confirmed with the kitchen."
+      },
       "vegetarian": {
         "status": "yes",
         "note": "No meat or fish."
@@ -910,6 +946,10 @@
         "status": "check",
         "note": "No soy expected."
       },
+      "sesame": {
+        "status": "check",
+        "note": "Not confirmed with the kitchen."
+      },
       "vegetarian": {
         "status": "no",
         "note": "Sausage."
@@ -994,6 +1034,10 @@
       "soy": {
         "status": "check",
         "note": "No soy expected."
+      },
+      "sesame": {
+        "status": "check",
+        "note": "Not confirmed with the kitchen."
       },
       "vegetarian": {
         "status": "no",
@@ -1093,6 +1137,10 @@
         "status": "check",
         "note": "No soy expected."
       },
+      "sesame": {
+        "status": "check",
+        "note": "Not confirmed with the kitchen."
+      },
       "vegetarian": {
         "status": "yes",
         "note": "No meat or fish."
@@ -1160,6 +1208,10 @@
         "status": "check",
         "note": "No soy expected."
       },
+      "sesame": {
+        "status": "check",
+        "note": "Not confirmed with the kitchen."
+      },
       "vegetarian": {
         "status": "yes",
         "note": "No meat or fish."
@@ -1226,6 +1278,10 @@
       "soy": {
         "status": "check",
         "note": "Depends on the night's meat preparation."
+      },
+      "sesame": {
+        "status": "check",
+        "note": "Not confirmed with the kitchen."
       },
       "vegetarian": {
         "status": "no",
@@ -1317,6 +1373,10 @@
       "soy": {
         "status": "check",
         "note": "No soy expected. Confirm the tahini blend."
+      },
+      "sesame": {
+        "status": "contains",
+        "note": "The lemon herb tahini is ground sesame."
       },
       "vegetarian": {
         "status": "no",
@@ -1419,6 +1479,10 @@
         "status": "check",
         "note": "Confirm the green curry paste."
       },
+      "sesame": {
+        "status": "check",
+        "note": "Not confirmed with the kitchen."
+      },
       "vegetarian": {
         "status": "no",
         "note": "Contains fish."
@@ -1519,6 +1583,10 @@
         "status": "check",
         "note": "Confirm the chili crisp."
       },
+      "sesame": {
+        "status": "check",
+        "note": "Confirm whether the aleppo chili crisp has sesame."
+      },
       "vegetarian": {
         "status": "no",
         "note": "Contains duck."
@@ -1617,6 +1685,10 @@
       "soy": {
         "status": "safe",
         "note": "No soy."
+      },
+      "sesame": {
+        "status": "check",
+        "note": "Not confirmed with the kitchen."
       },
       "vegetarian": {
         "status": "no",
@@ -1720,6 +1792,10 @@
         "status": "safe",
         "note": "No soy."
       },
+      "sesame": {
+        "status": "check",
+        "note": "Not confirmed with the kitchen."
+      },
       "vegetarian": {
         "status": "no",
         "note": "Contains beef."
@@ -1817,6 +1893,10 @@
       "soy": {
         "status": "check",
         "note": "Confirm the jus."
+      },
+      "sesame": {
+        "status": "check",
+        "note": "Not confirmed with the kitchen."
       },
       "vegetarian": {
         "status": "no",
@@ -1916,6 +1996,10 @@
       "soy": {
         "status": "check",
         "note": "No soy expected."
+      },
+      "sesame": {
+        "status": "check",
+        "note": "Not confirmed with the kitchen."
       },
       "vegetarian": {
         "status": "no",
@@ -2017,6 +2101,10 @@
         "status": "check",
         "note": "No soy expected."
       },
+      "sesame": {
+        "status": "contains",
+        "note": "The spinach hummus is made with tahini, which is ground sesame."
+      },
       "vegetarian": {
         "status": "no",
         "note": "Contains shellfish."
@@ -2116,6 +2204,10 @@
       "soy": {
         "status": "safe",
         "note": "No soy."
+      },
+      "sesame": {
+        "status": "check",
+        "note": "Not confirmed with the kitchen."
       },
       "vegetarian": {
         "status": "no",
@@ -2217,6 +2309,10 @@
       "soy": {
         "status": "safe",
         "note": "No soy."
+      },
+      "sesame": {
+        "status": "check",
+        "note": "Not confirmed with the kitchen."
       },
       "vegetarian": {
         "status": "no",
@@ -2322,6 +2418,10 @@
       "soy": {
         "status": "safe",
         "note": "No soy."
+      },
+      "sesame": {
+        "status": "check",
+        "note": "Not confirmed with the kitchen."
       },
       "vegetarian": {
         "status": "no",
@@ -2440,6 +2540,10 @@
         "status": "safe",
         "note": "Fried in canola oil."
       },
+      "sesame": {
+        "status": "check",
+        "note": "Not confirmed with the kitchen."
+      },
       "vegetarian": {
         "status": "no",
         "note": "Contains pork."
@@ -2535,6 +2639,10 @@
         "status": "check",
         "note": "Confirm the braising liquid."
       },
+      "sesame": {
+        "status": "check",
+        "note": "Not confirmed with the kitchen."
+      },
       "vegetarian": {
         "status": "no",
         "note": "Beef, chicken and sausage."
@@ -2622,6 +2730,10 @@
       "soy": {
         "status": "check",
         "note": "No soy expected."
+      },
+      "sesame": {
+        "status": "check",
+        "note": "Not confirmed with the kitchen."
       },
       "vegetarian": {
         "status": "no",
@@ -2716,6 +2828,10 @@
         "status": "check",
         "note": "No soy expected."
       },
+      "sesame": {
+        "status": "check",
+        "note": "Not confirmed with the kitchen."
+      },
       "vegetarian": {
         "status": "check",
         "note": "Confirm the truffle pâté is mushroom based and the stock is vegetable."
@@ -2807,6 +2923,10 @@
         "status": "check",
         "note": "Confirm the frying oil."
       },
+      "sesame": {
+        "status": "check",
+        "note": "Not confirmed with the kitchen."
+      },
       "vegetarian": {
         "status": "check",
         "note": "No meat. Confirm the blue cheese rennet if the guest is strict."
@@ -2872,6 +2992,10 @@
       "soy": {
         "status": "check",
         "note": "No soy expected."
+      },
+      "sesame": {
+        "status": "check",
+        "note": "Not confirmed with the kitchen."
       },
       "vegetarian": {
         "status": "check",
@@ -2939,6 +3063,10 @@
         "status": "check",
         "note": "No soy expected."
       },
+      "sesame": {
+        "status": "check",
+        "note": "Not confirmed with the kitchen."
+      },
       "vegetarian": {
         "status": "no",
         "note": "Caviar."
@@ -2999,6 +3127,10 @@
       "soy": {
         "status": "check",
         "note": "No soy expected."
+      },
+      "sesame": {
+        "status": "check",
+        "note": "Not confirmed with the kitchen."
       },
       "vegetarian": {
         "status": "no",
@@ -3065,6 +3197,10 @@
       "soy": {
         "status": "check",
         "note": "No soy expected."
+      },
+      "sesame": {
+        "status": "check",
+        "note": "Not confirmed with the kitchen."
       },
       "vegetarian": {
         "status": "yes",
@@ -3147,6 +3283,10 @@
       "soy": {
         "status": "check",
         "note": "No soy expected."
+      },
+      "sesame": {
+        "status": "check",
+        "note": "Not confirmed with the kitchen."
       },
       "vegetarian": {
         "status": "check",
@@ -3233,6 +3373,10 @@
       "soy": {
         "status": "check",
         "note": "No soy expected."
+      },
+      "sesame": {
+        "status": "check",
+        "note": "Not confirmed with the kitchen."
       },
       "vegetarian": {
         "status": "check",
@@ -3325,6 +3469,10 @@
         "status": "check",
         "note": "Confirm the chocolate."
       },
+      "sesame": {
+        "status": "check",
+        "note": "Not confirmed with the kitchen."
+      },
       "vegetarian": {
         "status": "check",
         "note": "No meat or gelatin expected."
@@ -3410,6 +3558,10 @@
         "status": "check",
         "note": "Confirm the chocolate."
       },
+      "sesame": {
+        "status": "check",
+        "note": "Not confirmed with the kitchen."
+      },
       "vegetarian": {
         "status": "check",
         "note": "No meat or gelatin expected."
@@ -3491,6 +3643,10 @@
         "status": "safe",
         "note": "No soy."
       },
+      "sesame": {
+        "status": "check",
+        "note": "Not confirmed with the kitchen."
+      },
       "vegetarian": {
         "status": "yes",
         "note": "Fruit and sugar."
@@ -3567,6 +3723,10 @@
       "soy": {
         "status": "check",
         "note": "No soy expected."
+      },
+      "sesame": {
+        "status": "check",
+        "note": "Not confirmed with the kitchen."
       },
       "vegetarian": {
         "status": "check",
