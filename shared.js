@@ -330,3 +330,14 @@ function barPairing(p) {
     link: page ? page.label : ''
   });
 }
+
+// ── BAR DETAIL LINE ──────────────────────────────────────────
+// The small line above a whisky, afters or beer name: where it is from, its
+// strength, then anything else worth a word ("Single Barrel", "Tawny Port").
+// It is built from origin, abv and style so the strength can never disagree
+// with the record. Cocktails keep a hand-written detail, because theirs is a
+// glass or a template and comes from nowhere else.
+function barDetail(rec) {
+  if (rec.detail !== undefined) return rec.detail || '';
+  return [rec.origin, rec.abv ? rec.abv + '%' : ''].concat(rec.style || []).filter(Boolean).join(' · ');
+}

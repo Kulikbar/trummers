@@ -5,7 +5,8 @@
     "type": "bourbon",
     "producer": "Basil Hayden's",
     "name": "",
-    "detail": "Kentucky · 40%",
+    "origin": "Kentucky",
+    "style": [],
     "abv": 40,
     "price": 15,
     "allocated": false,
@@ -43,7 +44,8 @@
     "type": "bourbon",
     "producer": "Basil Hayden's",
     "name": "10 Year",
-    "detail": "Kentucky · 40%",
+    "origin": "Kentucky",
+    "style": [],
     "abv": 40,
     "price": 28,
     "allocated": true,
@@ -82,7 +84,10 @@
     "type": "bourbon",
     "producer": "Belle Meade",
     "name": "9 Year",
-    "detail": "Tennessee · 45.2% · Sherry Cask Finish",
+    "origin": "Tennessee",
+    "style": [
+      "Sherry Cask Finish"
+    ],
     "abv": 45.2,
     "price": 35,
     "allocated": true,
@@ -122,7 +127,10 @@
     "type": "bourbon",
     "producer": "Blood Oath",
     "name": "Pact #8",
-    "detail": "Kentucky · 49.3% · Calvados Finish",
+    "origin": "Kentucky",
+    "style": [
+      "Calvados Finish"
+    ],
     "abv": 49.3,
     "price": 45,
     "allocated": true,
@@ -162,7 +170,10 @@
     "type": "bourbon",
     "producer": "Blood Oath",
     "name": "Pact #10",
-    "detail": "Kentucky · 49.3% · Cab Franc & Merlot Finish",
+    "origin": "Kentucky",
+    "style": [
+      "Cab Franc & Merlot Finish"
+    ],
     "abv": 49.3,
     "price": 45,
     "allocated": true,
@@ -202,7 +213,8 @@
     "type": "bourbon",
     "producer": "Buffalo Trace",
     "name": "",
-    "detail": "Kentucky · 45%",
+    "origin": "Kentucky",
+    "style": [],
     "abv": 45,
     "price": 17,
     "allocated": true,
@@ -241,7 +253,8 @@
     "type": "bourbon",
     "producer": "Bulleit",
     "name": "",
-    "detail": "Kentucky · 45%",
+    "origin": "Kentucky",
+    "style": [],
     "abv": 45,
     "price": 11,
     "allocated": false,
@@ -279,7 +292,8 @@
     "type": "bourbon",
     "producer": "Eagle Rare",
     "name": "10 Year",
-    "detail": "Kentucky · 45%",
+    "origin": "Kentucky",
+    "style": [],
     "abv": 45,
     "price": 20,
     "allocated": true,
@@ -318,7 +332,10 @@
     "type": "bourbon",
     "producer": "E.H. Taylor",
     "name": "Small Batch",
-    "detail": "Kentucky · 50% · Bottled in Bond",
+    "origin": "Kentucky",
+    "style": [
+      "Bottled in Bond"
+    ],
     "abv": 50,
     "price": 20,
     "allocated": true,
@@ -357,7 +374,10 @@
     "type": "bourbon",
     "producer": "Heaven Hill",
     "name": "90th Anniversary",
-    "detail": "Kentucky · 53.5% · 9 Year 8 Month",
+    "origin": "Kentucky",
+    "style": [
+      "9 Year 8 Month"
+    ],
     "abv": 53.5,
     "price": 40,
     "allocated": true,
@@ -397,7 +417,8 @@
     "type": "bourbon",
     "producer": "Johnny Drum",
     "name": "Private Stock",
-    "detail": "Kentucky · 50.5%",
+    "origin": "Kentucky",
+    "style": [],
     "abv": 50.5,
     "price": 17,
     "allocated": true,
@@ -435,7 +456,10 @@
     "type": "bourbon",
     "producer": "Joseph Magnus",
     "name": "Cigar Blend",
-    "detail": "Washington DC · 57.73% · Cognac, Armagnac & Sherry Finish",
+    "origin": "Washington DC",
+    "style": [
+      "Cognac, Armagnac & Sherry Finish"
+    ],
     "abv": 57.73,
     "price": 45,
     "allocated": true,
@@ -475,7 +499,10 @@
     "type": "bourbon",
     "producer": "Joseph Magnus",
     "name": "Murray Hill Club",
-    "detail": "Washington DC · 51.5% · Blended",
+    "origin": "Washington DC",
+    "style": [
+      "Blended"
+    ],
     "abv": 51.5,
     "price": 37,
     "allocated": true,
@@ -515,7 +542,8 @@
     "type": "bourbon",
     "producer": "Knob Creek",
     "name": "9 Year",
-    "detail": "Kentucky · 50%",
+    "origin": "Kentucky",
+    "style": [],
     "abv": 50,
     "price": 13,
     "allocated": false,
@@ -554,7 +582,8 @@
     "type": "bourbon",
     "producer": "Knob Creek",
     "name": "12 Year",
-    "detail": "Kentucky · 50%",
+    "origin": "Kentucky",
+    "style": [],
     "abv": 50,
     "price": 25,
     "allocated": true,
@@ -593,7 +622,8 @@
     "type": "bourbon",
     "producer": "Maker's Mark",
     "name": "",
-    "detail": "Kentucky · 45%",
+    "origin": "Kentucky",
+    "style": [],
     "abv": 45,
     "price": 12,
     "allocated": false,
@@ -631,7 +661,10 @@
     "type": "bourbon",
     "producer": "Maker's Mark",
     "name": "BEP 2023",
-    "detail": "Kentucky · 54.8% · Lower Entry Proof",
+    "origin": "Kentucky",
+    "style": [
+      "Lower Entry Proof"
+    ],
     "abv": 54.8,
     "price": 23,
     "allocated": true,
@@ -671,7 +704,10 @@
     "type": "bourbon",
     "producer": "Maker's Mark",
     "name": "Cellar Aged 2025",
-    "detail": "Kentucky · 56.45% · Blend of 11, 13 & 14 Year",
+    "origin": "Kentucky",
+    "style": [
+      "Blend of 11, 13 & 14 Year"
+    ],
     "abv": 56.45,
     "price": 50,
     "allocated": true,
@@ -711,7 +747,8 @@
     "type": "bourbon",
     "producer": "Michter's",
     "name": "Small Batch",
-    "detail": "Kentucky · 45.7%",
+    "origin": "Kentucky",
+    "style": [],
     "abv": 45.7,
     "price": 17,
     "allocated": false,
@@ -750,7 +787,8 @@
     "type": "bourbon",
     "producer": "Michter's",
     "name": "Toasted Barrel Finish",
-    "detail": "Kentucky · 45.7%",
+    "origin": "Kentucky",
+    "style": [],
     "abv": 45.7,
     "price": 35,
     "allocated": true,
@@ -790,7 +828,10 @@
     "type": "bourbon",
     "producer": "Old Charter Oak",
     "name": "",
-    "detail": "Kentucky · 45% · Finest Oak",
+    "origin": "Kentucky",
+    "style": [
+      "Finest Oak"
+    ],
     "abv": 45,
     "price": 26,
     "allocated": true,
@@ -829,7 +870,10 @@
     "type": "bourbon",
     "producer": "Old Fitzgerald",
     "name": "9 Year",
-    "detail": "Kentucky · 50% · Bottled in Bond",
+    "origin": "Kentucky",
+    "style": [
+      "Bottled in Bond"
+    ],
     "abv": 50,
     "price": 45,
     "allocated": true,
@@ -869,7 +913,10 @@
     "type": "bourbon",
     "producer": "Old Fitzgerald",
     "name": "11 Year",
-    "detail": "Kentucky · 50% · Bottled in Bond",
+    "origin": "Kentucky",
+    "style": [
+      "Bottled in Bond"
+    ],
     "abv": 50,
     "price": 45,
     "allocated": true,
@@ -909,7 +956,10 @@
     "type": "bourbon",
     "producer": "Old Forester",
     "name": "Birthday Bourbon 2025",
-    "detail": "Kentucky · 46% · 12 Year",
+    "origin": "Kentucky",
+    "style": [
+      "12 Year"
+    ],
     "abv": 46,
     "price": 60,
     "allocated": false,
@@ -949,7 +999,10 @@
     "type": "bourbon",
     "producer": "Penelope",
     "name": "Rio",
-    "detail": "Kentucky · 49% · American Honey & Amburana Finish",
+    "origin": "Kentucky",
+    "style": [
+      "American Honey & Amburana Finish"
+    ],
     "abv": 49,
     "price": 33,
     "allocated": true,
@@ -989,7 +1042,11 @@
     "type": "bourbon",
     "producer": "Widow Jane",
     "name": "Decadence",
-    "detail": "Kentucky · 45.5% · 10 Year · Maple Finish",
+    "origin": "Kentucky",
+    "style": [
+      "10 Year",
+      "Maple Finish"
+    ],
     "abv": 45.5,
     "price": 33,
     "allocated": true,
@@ -1029,7 +1086,8 @@
     "type": "bourbon",
     "producer": "Weller",
     "name": "Special Reserve",
-    "detail": "Kentucky · 45%",
+    "origin": "Kentucky",
+    "style": [],
     "abv": 45,
     "price": 20,
     "allocated": true,
@@ -1067,7 +1125,10 @@
     "type": "bourbon",
     "producer": "Weller",
     "name": "C.Y.P.B.",
-    "detail": "Kentucky · 47.5% · Crowd Sourced Recipe",
+    "origin": "Kentucky",
+    "style": [
+      "Crowd Sourced Recipe"
+    ],
     "abv": 47.5,
     "price": 40,
     "allocated": true,
@@ -1106,7 +1167,8 @@
     "type": "bourbon",
     "producer": "Weller",
     "name": "Antique 107",
-    "detail": "Kentucky · 53.5%",
+    "origin": "Kentucky",
+    "style": [],
     "abv": 53.5,
     "price": 35,
     "allocated": true,
@@ -1146,7 +1208,10 @@
     "type": "bourbon",
     "producer": "Wild Turkey",
     "name": "Master's Keep Voyage",
-    "detail": "Kentucky · 53% · Appleton Rum Finish",
+    "origin": "Kentucky",
+    "style": [
+      "Appleton Rum Finish"
+    ],
     "abv": 53,
     "price": 69,
     "allocated": true,
@@ -1186,7 +1251,8 @@
     "type": "bourbon",
     "producer": "Woodford Reserve",
     "name": "",
-    "detail": "Kentucky · 45.2%",
+    "origin": "Kentucky",
+    "style": [],
     "abv": 45.2,
     "price": 13,
     "allocated": false,
@@ -1225,7 +1291,8 @@
     "type": "bourbon",
     "producer": "Woodford Reserve",
     "name": "Batch Proof",
-    "detail": "Kentucky · 62.35%",
+    "origin": "Kentucky",
+    "style": [],
     "abv": 62.35,
     "price": 38,
     "allocated": true,
@@ -1265,7 +1332,10 @@
     "type": "bourbon",
     "producer": "Woodford Reserve",
     "name": "19th Master's Collection",
-    "detail": "Kentucky · 45.2% · Sonoma Brandy & Pinot Noir Finish",
+    "origin": "Kentucky",
+    "style": [
+      "Sonoma Brandy & Pinot Noir Finish"
+    ],
     "abv": 45.2,
     "price": 50,
     "allocated": true,
@@ -1305,7 +1375,10 @@
     "type": "bourbon",
     "producer": "Woodford Reserve",
     "name": "20th Master's Collection",
-    "detail": "Kentucky · 45.2% · Madeira Finish",
+    "origin": "Kentucky",
+    "style": [
+      "Madeira Finish"
+    ],
     "abv": 45.2,
     "price": 49,
     "allocated": true,
@@ -1345,7 +1418,10 @@
     "type": "bourbon",
     "producer": "Woodford Reserve",
     "name": "21st Master's Collection",
-    "detail": "Kentucky · 55.2% · Chinkapin Sweet Oak",
+    "origin": "Kentucky",
+    "style": [
+      "Chinkapin Sweet Oak"
+    ],
     "abv": 55.2,
     "price": 52,
     "allocated": true,
@@ -1385,7 +1461,12 @@
     "type": "bourbon",
     "producer": "1792",
     "name": "Bottled in Bond",
-    "detail": "Kentucky · 50% · Sazerac BBL · Single Barrel · VA Select",
+    "origin": "Kentucky",
+    "style": [
+      "Sazerac BBL",
+      "Single Barrel",
+      "VA Select"
+    ],
     "abv": 50,
     "price": 16,
     "allocated": true,
@@ -1423,7 +1504,12 @@
     "type": "bourbon",
     "producer": "Angel's Envy",
     "name": "VA Select, Port Cask",
-    "detail": "Kentucky · 55% · Port Cask · Single Barrel · VA Select",
+    "origin": "Kentucky",
+    "style": [
+      "Port Cask",
+      "Single Barrel",
+      "VA Select"
+    ],
     "abv": 55,
     "price": 30,
     "allocated": true,
@@ -1463,7 +1549,12 @@
     "type": "bourbon",
     "producer": "Angel's Envy",
     "name": "VA Select, Tawny Cask",
-    "detail": "Kentucky · 55% · Tawny Cask · Single Barrel · VA Select",
+    "origin": "Kentucky",
+    "style": [
+      "Tawny Cask",
+      "Single Barrel",
+      "VA Select"
+    ],
     "abv": 55,
     "price": 38,
     "allocated": true,
@@ -1503,7 +1594,11 @@
     "type": "bourbon",
     "producer": "Belle Meade",
     "name": "9 Year Sour Mash",
-    "detail": "Tennessee · 54.85% · Single Barrel · Limited Release",
+    "origin": "Tennessee",
+    "style": [
+      "Single Barrel",
+      "Limited Release"
+    ],
     "abv": 54.85,
     "price": 35,
     "allocated": true,
@@ -1543,7 +1638,10 @@
     "type": "bourbon",
     "producer": "Blanton's",
     "name": "",
-    "detail": "Kentucky · 46.5% · Single Barrel",
+    "origin": "Kentucky",
+    "style": [
+      "Single Barrel"
+    ],
     "abv": 46.5,
     "price": 30,
     "allocated": true,
@@ -1582,7 +1680,10 @@
     "type": "bourbon",
     "producer": "Blanton's",
     "name": "Gold",
-    "detail": "Kentucky · 51.5% · Single Barrel",
+    "origin": "Kentucky",
+    "style": [
+      "Single Barrel"
+    ],
     "abv": 51.5,
     "price": 50,
     "allocated": true,
@@ -1622,7 +1723,11 @@
     "type": "bourbon",
     "producer": "Blanton's",
     "name": "Straight from the Barrel",
-    "detail": "Kentucky · 67.2% · Single Barrel · Barrel Proof",
+    "origin": "Kentucky",
+    "style": [
+      "Single Barrel",
+      "Barrel Proof"
+    ],
     "abv": 67.2,
     "price": 70,
     "allocated": true,
@@ -1662,7 +1767,10 @@
     "type": "bourbon",
     "producer": "Booker's",
     "name": "Pinkie's Batch",
-    "detail": "Kentucky · 61.2% · Barrel Proof",
+    "origin": "Kentucky",
+    "style": [
+      "Barrel Proof"
+    ],
     "abv": 61.2,
     "price": 30,
     "allocated": true,
@@ -1702,7 +1810,11 @@
     "type": "bourbon",
     "producer": "Booker's",
     "name": "Little Book 2025",
-    "detail": "Kentucky · 60.9% · Chapter 9 'None For Granted' · Barrel Proof",
+    "origin": "Kentucky",
+    "style": [
+      "Chapter 9 'None For Granted'",
+      "Barrel Proof"
+    ],
     "abv": 60.9,
     "price": 45,
     "allocated": true,
@@ -1742,7 +1854,10 @@
     "type": "bourbon",
     "producer": "Bulleit",
     "name": "",
-    "detail": "Kentucky · 60.9% · Barrel Proof",
+    "origin": "Kentucky",
+    "style": [
+      "Barrel Proof"
+    ],
     "abv": 60.9,
     "price": 20,
     "allocated": true,
@@ -1782,7 +1897,11 @@
     "type": "bourbon",
     "producer": "Clyde May's",
     "name": "5 Year",
-    "detail": "Alabama · 52.5% · Single Barrel · VA Select",
+    "origin": "Alabama",
+    "style": [
+      "Single Barrel",
+      "VA Select"
+    ],
     "abv": 52.5,
     "price": 18,
     "allocated": true,
@@ -1821,7 +1940,11 @@
     "type": "bourbon",
     "producer": "Clyde May's",
     "name": "6 Year",
-    "detail": "Alabama · 53.4% · Single Barrel · VA Select",
+    "origin": "Alabama",
+    "style": [
+      "Single Barrel",
+      "VA Select"
+    ],
     "abv": 53.4,
     "price": 18,
     "allocated": true,
@@ -1861,7 +1984,11 @@
     "type": "bourbon",
     "producer": "E.H. Taylor",
     "name": "",
-    "detail": "Kentucky · 50% · Bottled in Bond · Single Barrel",
+    "origin": "Kentucky",
+    "style": [
+      "Bottled in Bond",
+      "Single Barrel"
+    ],
     "abv": 50,
     "price": 35,
     "allocated": true,
@@ -1900,7 +2027,10 @@
     "type": "bourbon",
     "producer": "E.H. Taylor",
     "name": "Barrel Proof",
-    "detail": "Kentucky · 65.5% · Barrel Proof",
+    "origin": "Kentucky",
+    "style": [
+      "Barrel Proof"
+    ],
     "abv": 65.5,
     "price": 45,
     "allocated": false,
@@ -1939,7 +2069,12 @@
     "type": "bourbon",
     "producer": "Elijah Craig",
     "name": "VA Select",
-    "detail": "Kentucky · 62.15% · Single Barrel · Barrel Proof · VA Select",
+    "origin": "Kentucky",
+    "style": [
+      "Single Barrel",
+      "Barrel Proof",
+      "VA Select"
+    ],
     "abv": 62.15,
     "price": 28,
     "allocated": true,
@@ -1979,7 +2114,10 @@
     "type": "bourbon",
     "producer": "Elijah Craig",
     "name": "18 Year",
-    "detail": "Kentucky · 45% · Single Barrel",
+    "origin": "Kentucky",
+    "style": [
+      "Single Barrel"
+    ],
     "abv": 45,
     "price": 50,
     "allocated": true,
@@ -2019,7 +2157,10 @@
     "type": "bourbon",
     "producer": "Elmer T. Lee",
     "name": "",
-    "detail": "Kentucky · 45% · Single Barrel",
+    "origin": "Kentucky",
+    "style": [
+      "Single Barrel"
+    ],
     "abv": 45,
     "price": 30,
     "allocated": true,
@@ -2058,7 +2199,10 @@
     "type": "bourbon",
     "producer": "Four Roses",
     "name": "Limited Edition 2024",
-    "detail": "Kentucky · 54.1% · Small Batch",
+    "origin": "Kentucky",
+    "style": [
+      "Small Batch"
+    ],
     "abv": 54.1,
     "price": 60,
     "allocated": true,
@@ -2098,7 +2242,10 @@
     "type": "bourbon",
     "producer": "Four Roses",
     "name": "Limited Edition 2025",
-    "detail": "Kentucky · 54.5% · Small Batch",
+    "origin": "Kentucky",
+    "style": [
+      "Small Batch"
+    ],
     "abv": 54.5,
     "price": 60,
     "allocated": true,
@@ -2138,7 +2285,11 @@
     "type": "bourbon",
     "producer": "Henry McKenna",
     "name": "10 Year",
-    "detail": "Kentucky · 50% · Bottled in Bond · Single Barrel",
+    "origin": "Kentucky",
+    "style": [
+      "Bottled in Bond",
+      "Single Barrel"
+    ],
     "abv": 50,
     "price": 30,
     "allocated": true,
@@ -2177,7 +2328,10 @@
     "type": "bourbon",
     "producer": "John J. Bowman",
     "name": "",
-    "detail": "Virginia · 50% · Single Barrel",
+    "origin": "Virginia",
+    "style": [
+      "Single Barrel"
+    ],
     "abv": 50,
     "price": 19,
     "allocated": true,
@@ -2216,7 +2370,11 @@
     "type": "bourbon",
     "producer": "Maker's Mark",
     "name": "Wood Finishing Series 2025",
-    "detail": "Kentucky · 54.65% · Keeper's Release · Barrel Proof",
+    "origin": "Kentucky",
+    "style": [
+      "Keeper's Release",
+      "Barrel Proof"
+    ],
     "abv": 54.65,
     "price": 25,
     "allocated": true,
@@ -2255,7 +2413,12 @@
     "type": "bourbon",
     "producer": "Oak and Eden",
     "name": "4 Grain",
-    "detail": "Texas · 57% · Stave Spiral in Bottle · Single Barrel · VA Select",
+    "origin": "Texas",
+    "style": [
+      "Stave Spiral in Bottle",
+      "Single Barrel",
+      "VA Select"
+    ],
     "abv": 57,
     "price": 22,
     "allocated": true,
@@ -2295,7 +2458,11 @@
     "type": "bourbon",
     "producer": "Russell's Reserve",
     "name": "",
-    "detail": "Kentucky · 58.6% · Single Barrel · VA Select",
+    "origin": "Kentucky",
+    "style": [
+      "Single Barrel",
+      "VA Select"
+    ],
     "abv": 58.6,
     "price": 23,
     "allocated": true,
@@ -2334,7 +2501,11 @@
     "type": "bourbon",
     "producer": "Russell's Reserve",
     "name": "13 Year",
-    "detail": "Kentucky · 61.8% · Spring 2025 · Barrel Proof",
+    "origin": "Kentucky",
+    "style": [
+      "Spring 2025",
+      "Barrel Proof"
+    ],
     "abv": 61.8,
     "price": 50,
     "allocated": true,
@@ -2374,7 +2545,10 @@
     "type": "bourbon",
     "producer": "Stagg",
     "name": "Batch 26A",
-    "detail": "Kentucky · 64.65% · Barrel Proof",
+    "origin": "Kentucky",
+    "style": [
+      "Barrel Proof"
+    ],
     "abv": 64.65,
     "price": 28,
     "allocated": true,
@@ -2414,7 +2588,8 @@
     "type": "bourbon",
     "producer": "Weller",
     "name": "Full Proof",
-    "detail": "Kentucky · 57%",
+    "origin": "Kentucky",
+    "style": [],
     "abv": 57,
     "price": 35,
     "allocated": true,
@@ -2454,7 +2629,10 @@
     "type": "bourbon",
     "producer": "Wild Turkey",
     "name": "Kentucky Spirit",
-    "detail": "Kentucky · 50.2% · Single Barrel",
+    "origin": "Kentucky",
+    "style": [
+      "Single Barrel"
+    ],
     "abv": 50.2,
     "price": 20,
     "allocated": true,
@@ -2493,7 +2671,10 @@
     "type": "rye",
     "producer": "Angel's Envy",
     "name": "",
-    "detail": "Kentucky · 50% · Rum Cask Finish",
+    "origin": "Kentucky",
+    "style": [
+      "Rum Cask Finish"
+    ],
     "abv": 50,
     "price": 33,
     "allocated": false,
@@ -2533,7 +2714,8 @@
     "type": "rye",
     "producer": "Bulleit",
     "name": "",
-    "detail": "Kentucky · 45%",
+    "origin": "Kentucky",
+    "style": [],
     "abv": 45,
     "price": 12,
     "allocated": false,
@@ -2571,7 +2753,10 @@
     "type": "rye",
     "producer": "E.H. Taylor",
     "name": "",
-    "detail": "Kentucky · 50% · Bottled in Bond",
+    "origin": "Kentucky",
+    "style": [
+      "Bottled in Bond"
+    ],
     "abv": 50,
     "price": 30,
     "allocated": true,
@@ -2610,7 +2795,10 @@
     "type": "rye",
     "producer": "Elijah Craig",
     "name": "",
-    "detail": "Kentucky · 47% · Toasted Barrel Finish",
+    "origin": "Kentucky",
+    "style": [
+      "Toasted Barrel Finish"
+    ],
     "abv": 47,
     "price": 18,
     "allocated": false,
@@ -2650,7 +2838,10 @@
     "type": "rye",
     "producer": "High West",
     "name": "Midwinter's Night Dram",
-    "detail": "Utah · 49.3% · Port Finish",
+    "origin": "Utah",
+    "style": [
+      "Port Finish"
+    ],
     "abv": 49.3,
     "price": 50,
     "allocated": true,
@@ -2690,7 +2881,11 @@
     "type": "rye",
     "producer": "Kentucky Owl",
     "name": "Mardi Gras XO 11 Year",
-    "detail": "Kentucky · 51.4% · Louisiana XO Rum Finish · 11 Year",
+    "origin": "Kentucky",
+    "style": [
+      "Louisiana XO Rum Finish",
+      "11 Year"
+    ],
     "abv": 51.4,
     "price": 150,
     "allocated": true,
@@ -2729,7 +2924,10 @@
     "type": "rye",
     "producer": "Michter's",
     "name": "",
-    "detail": "Kentucky · 42.4% · Single Barrel",
+    "origin": "Kentucky",
+    "style": [
+      "Single Barrel"
+    ],
     "abv": 42.4,
     "price": 17,
     "allocated": false,
@@ -2766,7 +2964,11 @@
     "type": "rye",
     "producer": "Michter's",
     "name": "Barrel Proof",
-    "detail": "Kentucky · 55.25% · Single Barrel · Barrel Proof",
+    "origin": "Kentucky",
+    "style": [
+      "Single Barrel",
+      "Barrel Proof"
+    ],
     "abv": 55.25,
     "price": 40,
     "allocated": true,
@@ -2806,7 +3008,10 @@
     "type": "rye",
     "producer": "Michter's",
     "name": "10 Year",
-    "detail": "Kentucky · 42.4% · Single Barrel",
+    "origin": "Kentucky",
+    "style": [
+      "Single Barrel"
+    ],
     "abv": 42.4,
     "price": 60,
     "allocated": true,
@@ -2846,7 +3051,11 @@
     "type": "rye",
     "producer": "Old Forester",
     "name": "",
-    "detail": "Kentucky · 64.15% · Single Barrel · Barrel Proof",
+    "origin": "Kentucky",
+    "style": [
+      "Single Barrel",
+      "Barrel Proof"
+    ],
     "abv": 64.15,
     "price": 28,
     "allocated": true,
@@ -2886,7 +3095,10 @@
     "type": "rye",
     "producer": "Parker's Heritage",
     "name": "17th Edition",
-    "detail": "Kentucky · 64.4% · 10 Year",
+    "origin": "Kentucky",
+    "style": [
+      "10 Year"
+    ],
     "abv": 64.4,
     "price": 62,
     "allocated": true,
@@ -2925,7 +3137,10 @@
     "type": "rye",
     "producer": "Thomas Handy Sazerac",
     "name": "",
-    "detail": "Kentucky · 64.4% · Barrel Proof",
+    "origin": "Kentucky",
+    "style": [
+      "Barrel Proof"
+    ],
     "abv": 64.4,
     "price": 70,
     "allocated": true,
@@ -2965,7 +3180,8 @@
     "type": "rye",
     "producer": "Whistlepig",
     "name": "15 Year",
-    "detail": "Vermont · 46%",
+    "origin": "Vermont",
+    "style": [],
     "abv": 46,
     "price": 75,
     "allocated": true,
@@ -3005,7 +3221,8 @@
     "type": "rye",
     "producer": "Whistlepig",
     "name": "18 Year",
-    "detail": "Vermont · 46%",
+    "origin": "Vermont",
+    "style": [],
     "abv": 46,
     "price": 100,
     "allocated": true,
@@ -3045,7 +3262,10 @@
     "type": "rye",
     "producer": "Willett",
     "name": "Family Estate Rye 4 Year",
-    "detail": "Kentucky · 55.3% · Barrel Proof",
+    "origin": "Kentucky",
+    "style": [
+      "Barrel Proof"
+    ],
     "abv": 55.3,
     "price": 25,
     "allocated": true,
@@ -3084,7 +3304,10 @@
     "type": "irish",
     "producer": "Bushmills",
     "name": "10 Year",
-    "detail": "Northern Ireland · 40% · Irish Single Malt",
+    "origin": "Northern Ireland",
+    "style": [
+      "Irish Single Malt"
+    ],
     "abv": 40,
     "price": 17,
     "allocated": false,
@@ -3123,7 +3346,10 @@
     "type": "irish",
     "producer": "Bushmills",
     "name": "12 Year",
-    "detail": "Northern Ireland · 40% · Irish Single Malt",
+    "origin": "Northern Ireland",
+    "style": [
+      "Irish Single Malt"
+    ],
     "abv": 40,
     "price": 20,
     "allocated": false,
@@ -3163,7 +3389,11 @@
     "type": "irish",
     "producer": "Bushmills",
     "name": "16 Year",
-    "detail": "Northern Ireland · 40% · Irish Single Malt · Port Cask Finish",
+    "origin": "Northern Ireland",
+    "style": [
+      "Irish Single Malt",
+      "Port Cask Finish"
+    ],
     "abv": 40,
     "price": 50,
     "allocated": false,
@@ -3203,7 +3433,11 @@
     "type": "irish",
     "producer": "Bushmills",
     "name": "21 Year",
-    "detail": "Northern Ireland · 46% · Irish Single Malt · Madeira Finish",
+    "origin": "Northern Ireland",
+    "style": [
+      "Irish Single Malt",
+      "Madeira Finish"
+    ],
     "abv": 46,
     "price": 90,
     "allocated": false,
@@ -3243,7 +3477,10 @@
     "type": "irish",
     "producer": "Green Spot",
     "name": "",
-    "detail": "Ireland · 40% · Irish Whiskey",
+    "origin": "Ireland",
+    "style": [
+      "Irish Whiskey"
+    ],
     "abv": 40,
     "price": 18,
     "allocated": false,
@@ -3282,7 +3519,11 @@
     "type": "irish",
     "producer": "Gold Spot",
     "name": "",
-    "detail": "Ireland · 51.4% · 9 Year · Irish Whiskey",
+    "origin": "Ireland",
+    "style": [
+      "9 Year",
+      "Irish Whiskey"
+    ],
     "abv": 51.4,
     "price": 75,
     "allocated": false,
@@ -3321,7 +3562,10 @@
     "type": "irish",
     "producer": "Jameson",
     "name": "",
-    "detail": "Ireland · 40% · Irish Whiskey",
+    "origin": "Ireland",
+    "style": [
+      "Irish Whiskey"
+    ],
     "abv": 40,
     "price": 10,
     "allocated": false,
@@ -3359,7 +3603,10 @@
     "type": "scotch",
     "producer": "Ardbeg",
     "name": "10 Year",
-    "detail": "Islay · 46% · Single Malt Scotch",
+    "origin": "Islay",
+    "style": [
+      "Single Malt Scotch"
+    ],
     "abv": 46,
     "price": 23,
     "allocated": false,
@@ -3398,7 +3645,10 @@
     "type": "scotch",
     "producer": "Glenfiddich",
     "name": "12 Year",
-    "detail": "Speyside · 40% · Single Malt Scotch",
+    "origin": "Speyside",
+    "style": [
+      "Single Malt Scotch"
+    ],
     "abv": 40,
     "price": 17,
     "allocated": false,
@@ -3437,7 +3687,10 @@
     "type": "scotch",
     "producer": "Glenlivet",
     "name": "12 Year",
-    "detail": "Speyside · 40% · Single Malt Scotch",
+    "origin": "Speyside",
+    "style": [
+      "Single Malt Scotch"
+    ],
     "abv": 40,
     "price": 17,
     "allocated": false,
@@ -3476,7 +3729,10 @@
     "type": "scotch",
     "producer": "Laphroaig",
     "name": "10 Year",
-    "detail": "Islay · 40% · Single Malt Scotch",
+    "origin": "Islay",
+    "style": [
+      "Single Malt Scotch"
+    ],
     "abv": 40,
     "price": 21,
     "allocated": false,
@@ -3515,7 +3771,11 @@
     "type": "scotch",
     "producer": "Macallan",
     "name": "12 Year",
-    "detail": "Speyside · 40% · Single Malt Scotch · Sherry Cask",
+    "origin": "Speyside",
+    "style": [
+      "Single Malt Scotch",
+      "Sherry Cask"
+    ],
     "abv": 40,
     "price": 21,
     "allocated": false,
@@ -3555,7 +3815,10 @@
     "type": "scotch",
     "producer": "Orphan Barrel",
     "name": "Muckety Muck 25 Year",
-    "detail": "Scotland · 45.5% · Single Grain Scotch",
+    "origin": "Scotland",
+    "style": [
+      "Single Grain Scotch"
+    ],
     "abv": 45.5,
     "price": 63,
     "allocated": false,
@@ -3595,7 +3858,10 @@
     "type": "other",
     "producer": "Bo and Ivy",
     "name": "",
-    "detail": "Virginia · 50% · Unaged Corn Whiskey",
+    "origin": "Virginia",
+    "style": [
+      "Unaged Corn Whiskey"
+    ],
     "abv": 50,
     "price": 9,
     "allocated": false,
@@ -3633,7 +3899,10 @@
     "type": "other",
     "producer": "George Dickel",
     "name": "12 Year",
-    "detail": "Tennessee · 45.2% · Bottled in Bond",
+    "origin": "Tennessee",
+    "style": [
+      "Bottled in Bond"
+    ],
     "abv": 45.2,
     "price": 15,
     "allocated": true,
@@ -3673,7 +3942,10 @@
     "type": "other",
     "producer": "George Dickel",
     "name": "15 Year",
-    "detail": "Tennessee · 50.6% · Single Barrel",
+    "origin": "Tennessee",
+    "style": [
+      "Single Barrel"
+    ],
     "abv": 50.6,
     "price": 22,
     "allocated": true,
@@ -3712,7 +3984,10 @@
     "type": "other",
     "producer": "George Dickel",
     "name": "17 Year",
-    "detail": "Tennessee · 47% · Barrel Proof",
+    "origin": "Tennessee",
+    "style": [
+      "Barrel Proof"
+    ],
     "abv": 47,
     "price": 63,
     "allocated": true,
@@ -3752,7 +4027,10 @@
     "type": "other",
     "producer": "Gentleman Jack",
     "name": "",
-    "detail": "Tennessee · 40% · Double Mellowed",
+    "origin": "Tennessee",
+    "style": [
+      "Double Mellowed"
+    ],
     "abv": 40,
     "price": 13,
     "allocated": false,
@@ -3790,7 +4068,10 @@
     "type": "other",
     "producer": "Heaven Hill",
     "name": "Heritage Collection 2025",
-    "detail": "Kentucky · 50% · Straight Wheat Whiskey",
+    "origin": "Kentucky",
+    "style": [
+      "Straight Wheat Whiskey"
+    ],
     "abv": 50,
     "price": 90,
     "allocated": true,
@@ -3829,7 +4110,10 @@
     "type": "other",
     "producer": "High West",
     "name": "Bourye",
-    "detail": "Utah · 46% · Blend of Bourbon & Rye",
+    "origin": "Utah",
+    "style": [
+      "Blend of Bourbon & Rye"
+    ],
     "abv": 46,
     "price": 33,
     "allocated": true,
@@ -3868,7 +4152,10 @@
     "type": "other",
     "producer": "High West",
     "name": "Campfire",
-    "detail": "Utah · 46% · Blend of Scotch, Bourbon & Rye",
+    "origin": "Utah",
+    "style": [
+      "Blend of Scotch, Bourbon & Rye"
+    ],
     "abv": 46,
     "price": 27,
     "allocated": true,
@@ -3908,7 +4195,8 @@
     "type": "other",
     "producer": "Jack Daniel's",
     "name": "",
-    "detail": "Tennessee · 40%",
+    "origin": "Tennessee",
+    "style": [],
     "abv": 40,
     "price": 9,
     "allocated": false,
@@ -3946,7 +4234,11 @@
     "type": "other",
     "producer": "Jack Daniel's",
     "name": "Single Barrel",
-    "detail": "Tennessee · 64.05% · Single Barrel · Barrel Proof",
+    "origin": "Tennessee",
+    "style": [
+      "Single Barrel",
+      "Barrel Proof"
+    ],
     "abv": 64.05,
     "price": 23,
     "allocated": false,
@@ -3986,7 +4278,10 @@
     "type": "other",
     "producer": "Jacob's Pardon",
     "name": "Batch #3 18 Year",
-    "detail": "America · 71.35% · American Light Whiskey",
+    "origin": "America",
+    "style": [
+      "American Light Whiskey"
+    ],
     "abv": 71.35,
     "price": 70,
     "allocated": true,
@@ -4025,7 +4320,8 @@
     "type": "other",
     "producer": "Michter's",
     "name": "Unblended American",
-    "detail": "Kentucky · 41.7%",
+    "origin": "Kentucky",
+    "style": [],
     "abv": 41.7,
     "price": 16,
     "allocated": false,
@@ -4062,7 +4358,12 @@
     "type": "other",
     "producer": "Old Elk",
     "name": "Wheated 7 Year 'The Beast'",
-    "detail": "Colorado · 57.15% · Single Barrel · Barrel Proof · VA Select",
+    "origin": "Colorado",
+    "style": [
+      "Single Barrel",
+      "Barrel Proof",
+      "VA Select"
+    ],
     "abv": 57.15,
     "price": 31,
     "allocated": true,
@@ -4102,7 +4403,12 @@
     "type": "other",
     "producer": "Old Elk",
     "name": "Straight Wheat 7 Year",
-    "detail": "Colorado · 57.15% · Single Barrel · Barrel Proof · VA Select",
+    "origin": "Colorado",
+    "style": [
+      "Single Barrel",
+      "Barrel Proof",
+      "VA Select"
+    ],
     "abv": 57.15,
     "price": 31,
     "allocated": true,
@@ -4142,7 +4448,12 @@
     "type": "other",
     "producer": "Parker's Heritage",
     "name": "18th Edition",
-    "detail": "Kentucky · 53.5% · 14 Year · Malt Whiskey · Cognac Finish",
+    "origin": "Kentucky",
+    "style": [
+      "14 Year",
+      "Malt Whiskey",
+      "Cognac Finish"
+    ],
     "abv": 53.5,
     "price": 50,
     "allocated": true,
@@ -4182,7 +4493,12 @@
     "type": "other",
     "producer": "Parker's Heritage",
     "name": "19th Edition",
-    "detail": "Kentucky · 61.25% · 11 Year · Straight Whiskey · Barrel Proof",
+    "origin": "Kentucky",
+    "style": [
+      "11 Year",
+      "Straight Whiskey",
+      "Barrel Proof"
+    ],
     "abv": 61.25,
     "price": 50,
     "allocated": true,
@@ -4222,7 +4538,12 @@
     "type": "other",
     "producer": "Uncle Nearest",
     "name": "",
-    "detail": "Tennessee · 60.15% · Single Barrel · Barrel Proof · VA Select",
+    "origin": "Tennessee",
+    "style": [
+      "Single Barrel",
+      "Barrel Proof",
+      "VA Select"
+    ],
     "abv": 60.15,
     "price": 30,
     "allocated": true,
@@ -4262,7 +4583,10 @@
     "type": "other",
     "producer": "Crown Royal",
     "name": "",
-    "detail": "Canada · 40% · Canadian Whisky",
+    "origin": "Canada",
+    "style": [
+      "Canadian Whisky"
+    ],
     "abv": 40,
     "price": 10,
     "allocated": false,
@@ -4300,7 +4624,10 @@
     "type": "other",
     "producer": "Chivas Regal",
     "name": "12 Year",
-    "detail": "Scotland · 40% · Blended Scotch",
+    "origin": "Scotland",
+    "style": [
+      "Blended Scotch"
+    ],
     "abv": 40,
     "price": 12,
     "allocated": false,
@@ -4339,7 +4666,10 @@
     "type": "other",
     "producer": "Dewar's",
     "name": "12 Year",
-    "detail": "Scotland · 40% · Blended Scotch",
+    "origin": "Scotland",
+    "style": [
+      "Blended Scotch"
+    ],
     "abv": 40,
     "price": 13,
     "allocated": false,
@@ -4378,7 +4708,11 @@
     "type": "other",
     "producer": "Johnnie Walker",
     "name": "Black",
-    "detail": "Scotland · 40% · Blended Scotch · 12 Year",
+    "origin": "Scotland",
+    "style": [
+      "Blended Scotch",
+      "12 Year"
+    ],
     "abv": 40,
     "price": 14,
     "allocated": false,
@@ -4417,7 +4751,11 @@
     "type": "other",
     "producer": "Johnnie Walker",
     "name": "Green",
-    "detail": "Scotland · 43% · Blended Malt Scotch · 15 Year",
+    "origin": "Scotland",
+    "style": [
+      "Blended Malt Scotch",
+      "15 Year"
+    ],
     "abv": 43,
     "price": 21,
     "allocated": false,
@@ -4457,7 +4795,10 @@
     "type": "cider",
     "producer": "ANXO",
     "name": "Cidre Blanc",
-    "detail": "Washington DC · 6.9% · Dry Cider",
+    "origin": "Washington DC",
+    "style": [
+      "Dry Cider"
+    ],
     "abv": 6.9,
     "price": 9,
     "allocated": false,
@@ -4492,7 +4833,10 @@
     "type": "beer",
     "producer": "De Ranke",
     "name": "XX Bitter",
-    "detail": "Dottignies, Belgium · 6% · Belgian Pale Ale",
+    "origin": "Dottignies, Belgium",
+    "style": [
+      "Belgian Pale Ale"
+    ],
     "abv": 6,
     "price": 12,
     "allocated": false,
@@ -4527,7 +4871,10 @@
     "type": "amaro",
     "producer": "Montenegro",
     "name": "",
-    "detail": "Italy · 23% · Amaro",
+    "origin": "Italy",
+    "style": [
+      "Amaro"
+    ],
     "abv": 23,
     "price": 13,
     "allocated": false,
@@ -4563,7 +4910,10 @@
     "type": "amaro",
     "producer": "Nonino",
     "name": "",
-    "detail": "Italy · 35% · Amaro",
+    "origin": "Italy",
+    "style": [
+      "Amaro"
+    ],
     "abv": 35,
     "price": 20,
     "allocated": false,
@@ -4600,7 +4950,10 @@
     "type": "amaro",
     "producer": "Artemisia Farm & Vineyard",
     "name": "Nocino",
-    "detail": "Bentonville, VA · 30% · Walnut Liqueur",
+    "origin": "Bentonville, VA",
+    "style": [
+      "Walnut Liqueur"
+    ],
     "abv": 30,
     "price": 10,
     "allocated": false,
@@ -4636,7 +4989,10 @@
     "type": "amaro",
     "producer": "Cynar",
     "name": "",
-    "detail": "Italy · 16.5% · Artichoke Amaro",
+    "origin": "Italy",
+    "style": [
+      "Artichoke Amaro"
+    ],
     "abv": 16.5,
     "price": 11,
     "allocated": false,
@@ -4672,7 +5028,10 @@
     "type": "amaro",
     "producer": "Don Ciccio",
     "name": "Don Fernet",
-    "detail": "Washington DC · 40% · Fernet-Style Amaro",
+    "origin": "Washington DC",
+    "style": [
+      "Fernet-Style Amaro"
+    ],
     "abv": 40,
     "price": 14,
     "allocated": false,
@@ -4708,7 +5067,10 @@
     "type": "amaro",
     "producer": "Fernet Branca",
     "name": "",
-    "detail": "Italy · 39% · Fernet",
+    "origin": "Italy",
+    "style": [
+      "Fernet"
+    ],
     "abv": 39,
     "price": 10,
     "allocated": false,
@@ -4744,7 +5106,10 @@
     "type": "vermouth",
     "producer": "9diDante",
     "name": "Purgatorio Extra-Dry",
-    "detail": "Italy · 18% · Extra-Dry Vermouth",
+    "origin": "Italy",
+    "style": [
+      "Extra-Dry Vermouth"
+    ],
     "abv": 18,
     "price": 9,
     "allocated": false,
@@ -4780,7 +5145,10 @@
     "type": "vermouth",
     "producer": "Dolin",
     "name": "Dry",
-    "detail": "France · 17.5% · Dry Vermouth",
+    "origin": "France",
+    "style": [
+      "Dry Vermouth"
+    ],
     "abv": 17.5,
     "price": 9,
     "allocated": false,
@@ -4816,7 +5184,10 @@
     "type": "vermouth",
     "producer": "Dolin",
     "name": "Blanc",
-    "detail": "France · 17.5% · Blanc Vermouth",
+    "origin": "France",
+    "style": [
+      "Blanc Vermouth"
+    ],
     "abv": 17.5,
     "price": 9,
     "allocated": false,
@@ -4852,7 +5223,10 @@
     "type": "vermouth",
     "producer": "Alois & Manfred",
     "name": "Alfred Semi-Dry",
-    "detail": "Austria · 18% · Semi-Dry Vermouth",
+    "origin": "Austria",
+    "style": [
+      "Semi-Dry Vermouth"
+    ],
     "abv": 18,
     "price": 11,
     "allocated": false,
@@ -4888,7 +5262,10 @@
     "type": "vermouth",
     "producer": "Poli",
     "name": "Bianco",
-    "detail": "Italy · 16% · Bianco Vermouth",
+    "origin": "Italy",
+    "style": [
+      "Bianco Vermouth"
+    ],
     "abv": 16,
     "price": 8,
     "allocated": false,
@@ -4924,7 +5301,10 @@
     "type": "vermouth",
     "producer": "Furlani",
     "name": "Bianco",
-    "detail": "Italy · 17% · Bianco Vermouth",
+    "origin": "Italy",
+    "style": [
+      "Bianco Vermouth"
+    ],
     "abv": 17,
     "price": 13,
     "allocated": false,
@@ -4959,7 +5339,10 @@
     "type": "vermouth",
     "producer": "Vittore",
     "name": "Blanc",
-    "detail": "Spain · 15% · Blanc Vermouth",
+    "origin": "Spain",
+    "style": [
+      "Blanc Vermouth"
+    ],
     "abv": 15,
     "price": 7,
     "allocated": false,
@@ -4995,7 +5378,10 @@
     "type": "vermouth",
     "producer": "Rockwell",
     "name": "Amber",
-    "detail": "USA · 18% · Amber Vermouth",
+    "origin": "USA",
+    "style": [
+      "Amber Vermouth"
+    ],
     "abv": 18,
     "price": 8,
     "allocated": false,
@@ -5030,7 +5416,10 @@
     "type": "vermouth",
     "producer": "Dolin",
     "name": "Rouge",
-    "detail": "France · 16% · Sweet Red Vermouth",
+    "origin": "France",
+    "style": [
+      "Sweet Red Vermouth"
+    ],
     "abv": 16,
     "price": 9,
     "allocated": false,
@@ -5067,7 +5456,10 @@
     "type": "vermouth",
     "producer": "Poli",
     "name": "Rosso",
-    "detail": "Italy · 16% · Sweet Red Vermouth",
+    "origin": "Italy",
+    "style": [
+      "Sweet Red Vermouth"
+    ],
     "abv": 16,
     "price": 8,
     "allocated": false,
@@ -5104,7 +5496,10 @@
     "type": "vermouth",
     "producer": "9diDante",
     "name": "Inferno Rosso",
-    "detail": "Italy · 18% · Sweet Red Vermouth",
+    "origin": "Italy",
+    "style": [
+      "Sweet Red Vermouth"
+    ],
     "abv": 18,
     "price": 9,
     "allocated": false,
@@ -5140,7 +5535,12 @@
     "type": "dessert_wine",
     "producer": "Monsieur Touton",
     "name": "Sauternes",
-    "detail": "Bordeaux, France · Sweet · Dessert Wine · Sémillon",
+    "origin": "Bordeaux, France",
+    "style": [
+      "Sweet",
+      "Dessert Wine",
+      "Sémillon"
+    ],
     "abv": 13,
     "price": 14,
     "allocated": false,
@@ -5168,7 +5568,8 @@
       "Its sweetness comes from Botrytis cinerea, noble rot, which shrivels the grapes and concentrates sugar and acid.",
       "Sémillon is the main grape of Sauternes, usually blended with Sauvignon Blanc, though this bottling is all Sémillon."
     ],
-    "file": "bar"
+    "file": "bar",
+    "_verify": "The card now shows the ABV of 13%, which was not on it before. Confirm it from the bottle."
   },
   {
     "id": "159",
@@ -5176,7 +5577,12 @@
     "type": "dessert_wine",
     "producer": "Doisy-Védrines",
     "name": "Sauternes",
-    "detail": "Gironde, France · Sweet · Dessert Wine · 2ème Grand Cru Classé",
+    "origin": "Gironde, France",
+    "style": [
+      "Sweet",
+      "Dessert Wine",
+      "2ème Grand Cru Classé"
+    ],
     "abv": 13,
     "price": 17,
     "allocated": false,
@@ -5205,7 +5611,8 @@
       "Château d'Yquem, the only Premier Cru Supérieur in the 1855 Sauternes classification, is considered the greatest dessert wine in the world, Doisy-Védrines as a Second Growth sits just below that pinnacle in the same classification.",
       "Sauternes with foie gras, both rich, both from south-west France, is one of the most celebrated food and wine combinations in French gastronomy, representing a regional marriage that makes geographical and flavor sense simultaneously."
     ],
-    "file": "bar"
+    "file": "bar",
+    "_verify": "The card now shows the ABV of 13%, which was not on it before. Confirm it from the bottle."
   },
   {
     "id": "160",
@@ -5213,7 +5620,10 @@
     "type": "port",
     "producer": "Graham's",
     "name": "10 Year Tawny Port",
-    "detail": "Douro, Portugal · 20% · Tawny Port",
+    "origin": "Douro, Portugal",
+    "style": [
+      "Tawny Port"
+    ],
     "abv": 20,
     "price": 12,
     "allocated": false,
@@ -5251,7 +5661,10 @@
     "type": "port",
     "producer": "Graham's",
     "name": "20 Year Tawny Port",
-    "detail": "Douro, Portugal · 20% · Tawny Port",
+    "origin": "Douro, Portugal",
+    "style": [
+      "Tawny Port"
+    ],
     "abv": 20,
     "price": 19,
     "allocated": false,
@@ -5290,7 +5703,10 @@
     "type": "port",
     "producer": "Graham's",
     "name": "30 Year Tawny Port",
-    "detail": "Douro, Portugal · 20% · Tawny Port",
+    "origin": "Douro, Portugal",
+    "style": [
+      "Tawny Port"
+    ],
     "abv": 20,
     "price": 42,
     "allocated": false,
@@ -5328,7 +5744,10 @@
     "type": "port",
     "producer": "Graham's",
     "name": "40 Year Tawny Port",
-    "detail": "Douro, Portugal · 20% · Tawny Port",
+    "origin": "Douro, Portugal",
+    "style": [
+      "Tawny Port"
+    ],
     "abv": 20,
     "price": 52,
     "allocated": false,
@@ -5366,7 +5785,10 @@
     "type": "brandy",
     "producer": "Hennessy",
     "name": "VS",
-    "detail": "Cognac, France · 40% · Cognac",
+    "origin": "Cognac, France",
+    "style": [
+      "Cognac"
+    ],
     "abv": 40,
     "price": 12,
     "allocated": false,
@@ -5402,7 +5824,10 @@
     "type": "brandy",
     "producer": "Hennessy",
     "name": "VSOP Privilege",
-    "detail": "Cognac, France · 40% · Cognac",
+    "origin": "Cognac, France",
+    "style": [
+      "Cognac"
+    ],
     "abv": 40,
     "price": 20,
     "allocated": false,
@@ -5440,7 +5865,10 @@
     "type": "brandy",
     "producer": "Hennessy",
     "name": "Paradis",
-    "detail": "Cognac, France · 40% · Cognac",
+    "origin": "Cognac, France",
+    "style": [
+      "Cognac"
+    ],
     "abv": 40,
     "price": 183,
     "allocated": false,
@@ -6521,7 +6949,10 @@
     "type": "lager",
     "producer": "Denizens Brewing Co.",
     "name": "Born Bohemian",
-    "detail": "Riverdale MD · 4.9% · Czech Pilsner",
+    "origin": "Riverdale MD",
+    "style": [
+      "Czech Pilsner"
+    ],
     "abv": 4.9,
     "price": 7,
     "allocated": false,
@@ -6556,7 +6987,10 @@
     "type": "ipa",
     "producer": "Ocelot Brewing Company",
     "name": "Wilderness of False Flowers",
-    "detail": "Dulles, VA · 6.8% · New England IPA",
+    "origin": "Dulles, VA",
+    "style": [
+      "New England IPA"
+    ],
     "abv": 6.8,
     "price": 10,
     "allocated": false,
@@ -6590,7 +7024,10 @@
     "type": "beer",
     "producer": "Aslin",
     "name": "Volcano Sauce",
-    "detail": "Alexandria, VA · 6% · Sour with Blueberry, Blackberry, Vanilla & Milk Sugar",
+    "origin": "Alexandria, VA",
+    "style": [
+      "Sour with Blueberry, Blackberry, Vanilla & Milk Sugar"
+    ],
     "abv": 6,
     "price": 7,
     "allocated": false,
@@ -6625,7 +7062,10 @@
     "type": "stout",
     "producer": "Solace Brewing",
     "name": "Air Gourd'n",
-    "detail": "Dulles, VA · 6.3% · Pumpkin Porter",
+    "origin": "Dulles, VA",
+    "style": [
+      "Pumpkin Porter"
+    ],
     "abv": 6.3,
     "price": 9,
     "allocated": false,
@@ -6660,7 +7100,11 @@
     "type": "beer",
     "producer": "Brasserie de Blaugies & Hill Farmstead",
     "name": "La Vermontoise",
-    "detail": "Blaugies, Belgium · 6% · Belgian Saison · 750mL",
+    "origin": "Blaugies, Belgium",
+    "style": [
+      "Belgian Saison",
+      "750mL"
+    ],
     "abv": 6,
     "price": 27,
     "allocated": false,
@@ -6696,7 +7140,11 @@
     "type": "wheat",
     "producer": "Weihenstephaner",
     "name": "Hefeweizen",
-    "detail": "Freising, Germany · 5.4% · Hefeweizen · 500mL",
+    "origin": "Freising, Germany",
+    "style": [
+      "Hefeweizen",
+      "500mL"
+    ],
     "abv": 5.4,
     "price": 12,
     "allocated": false,
@@ -6731,7 +7179,10 @@
     "type": "stout",
     "producer": "Bell's Brewery",
     "name": "Expedition Stout",
-    "detail": "Kalamazoo, MI · 10.5% · Russian Imperial Stout",
+    "origin": "Kalamazoo, MI",
+    "style": [
+      "Russian Imperial Stout"
+    ],
     "abv": 10.5,
     "price": 9,
     "allocated": false,
@@ -6765,7 +7216,10 @@
     "type": "ipa",
     "producer": "Solace Brewing",
     "name": "Suns Out Hops Out",
-    "detail": "Dulles, VA · 4.7% · Session IPA",
+    "origin": "Dulles, VA",
+    "style": [
+      "Session IPA"
+    ],
     "abv": 4.7,
     "price": 8,
     "allocated": false,
@@ -6801,7 +7255,10 @@
     "type": "lager",
     "producer": "Honor Brewing",
     "name": "Classic Lite",
-    "detail": "Sterling, VA · 4.3% · American Light Lager",
+    "origin": "Sterling, VA",
+    "style": [
+      "American Light Lager"
+    ],
     "abv": 4.3,
     "price": 8,
     "allocated": false,
@@ -6837,7 +7294,11 @@
     "type": "bourbon",
     "producer": "Rare Character",
     "name": "Ltd Release Batch #2",
-    "detail": "59.57% · Barrel Proof · Blended Straight Bourbon",
+    "origin": "",
+    "style": [
+      "Barrel Proof",
+      "Blended Straight Bourbon"
+    ],
     "abv": 59.57,
     "price": 40,
     "allocated": true,
@@ -6877,7 +7338,11 @@
     "type": "rye",
     "producer": "Rare Character",
     "name": "Ltd Release Batch #2",
-    "detail": "60.2% · Barrel Proof · Blended Straight Rye",
+    "origin": "",
+    "style": [
+      "Barrel Proof",
+      "Blended Straight Rye"
+    ],
     "abv": 60.2,
     "price": 40,
     "allocated": true,
@@ -6917,7 +7382,11 @@
     "type": "bourbon",
     "producer": "Pendleton",
     "name": "1910",
-    "detail": "40% · Canadian Rye Whisky · 12 Year",
+    "origin": "",
+    "style": [
+      "Canadian Rye Whisky",
+      "12 Year"
+    ],
     "abv": 40.0,
     "price": 20,
     "allocated": false,
@@ -6957,7 +7426,10 @@
     "type": "bourbon",
     "producer": "Pure Kentucky",
     "name": "XO",
-    "detail": "53.5% · Small Batch",
+    "origin": "",
+    "style": [
+      "Small Batch"
+    ],
     "abv": 53.5,
     "price": 18,
     "allocated": false,
@@ -6996,7 +7468,10 @@
     "type": "bourbon",
     "producer": "Wild Turkey",
     "name": "101",
-    "detail": "50.5% · 8 Year",
+    "origin": "",
+    "style": [
+      "8 Year"
+    ],
     "abv": 50.5,
     "price": 15,
     "allocated": true,
@@ -7036,7 +7511,10 @@
     "type": "bourbon",
     "producer": "Maker's Mark",
     "name": "Wood Finishing Series 2026 'The Steward's Release'",
-    "detail": "56.65% · Wood Finishing Series",
+    "origin": "",
+    "style": [
+      "Wood Finishing Series"
+    ],
     "abv": 56.65,
     "price": 23,
     "allocated": true,
@@ -7076,7 +7554,10 @@
     "type": "bourbon",
     "producer": "Filibuster",
     "name": "8 Year",
-    "detail": "57% · Single Barrel",
+    "origin": "",
+    "style": [
+      "Single Barrel"
+    ],
     "abv": 57.0,
     "price": 20,
     "allocated": false,
@@ -7115,7 +7596,12 @@
     "type": "bourbon",
     "producer": "Four Roses",
     "name": "OBSK 9 Year 1 Month",
-    "detail": "56.7% · Single Barrel · Barrel Proof · VA Select",
+    "origin": "",
+    "style": [
+      "Single Barrel",
+      "Barrel Proof",
+      "VA Select"
+    ],
     "abv": 56.7,
     "price": 33,
     "allocated": true,
@@ -7155,7 +7641,12 @@
     "type": "bourbon",
     "producer": "King of Kentucky",
     "name": "12 Year Small Batch, Batch 1",
-    "detail": "52.5% · 12 Year · Small Batch Collection 2026 · Batch 1",
+    "origin": "",
+    "style": [
+      "12 Year",
+      "Small Batch Collection 2026",
+      "Batch 1"
+    ],
     "abv": 52.5,
     "price": 80,
     "allocated": true,
@@ -7195,7 +7686,12 @@
     "type": "bourbon",
     "producer": "New Riff",
     "name": "6 Year",
-    "detail": "56.9% · Single Barrel · Barrel Proof · VA Select",
+    "origin": "",
+    "style": [
+      "Single Barrel",
+      "Barrel Proof",
+      "VA Select"
+    ],
     "abv": 56.9,
     "price": 20,
     "allocated": true,
@@ -7234,7 +7730,11 @@
     "type": "scotch",
     "producer": "Glenmorangie",
     "name": "The Original 12 Year",
-    "detail": "40% · Highlands · Ex-bourbon casks",
+    "origin": "",
+    "style": [
+      "Highlands",
+      "Ex-bourbon casks"
+    ],
     "abv": 40.0,
     "price": 14,
     "allocated": false,
@@ -7273,7 +7773,11 @@
     "type": "other",
     "producer": "Pendleton",
     "name": "Midnight",
-    "detail": "45% · American & Canadian blend · Brandy finish",
+    "origin": "",
+    "style": [
+      "American & Canadian blend",
+      "Brandy finish"
+    ],
     "abv": 45.0,
     "price": 11,
     "allocated": false,
@@ -7312,7 +7816,10 @@
     "type": "other",
     "producer": "Stranahan's",
     "name": "",
-    "detail": "47% · American Single Malt",
+    "origin": "",
+    "style": [
+      "American Single Malt"
+    ],
     "abv": 47.0,
     "price": 19,
     "allocated": false,
@@ -7351,7 +7858,11 @@
     "type": "other",
     "producer": "Stranahan's",
     "name": "Blue Peak",
-    "detail": "43% · American Single Malt · Solera finish",
+    "origin": "",
+    "style": [
+      "American Single Malt",
+      "Solera finish"
+    ],
     "abv": 43.0,
     "price": 14,
     "allocated": false,
@@ -7390,7 +7901,11 @@
     "type": "other",
     "producer": "Stranahan's",
     "name": "Sherry Cask",
-    "detail": "45% · American Single Malt · PX Sherry finish",
+    "origin": "",
+    "style": [
+      "American Single Malt",
+      "PX Sherry finish"
+    ],
     "abv": 45.0,
     "price": 24,
     "allocated": false,
@@ -7430,7 +7945,11 @@
     "type": "other",
     "producer": "Stranahan's",
     "name": "Diamond Peak",
-    "detail": "45% · American Single Malt · Extra Añejo tequila cask finish",
+    "origin": "",
+    "style": [
+      "American Single Malt",
+      "Extra Añejo tequila cask finish"
+    ],
     "abv": 45.0,
     "price": 27,
     "allocated": false,
@@ -7469,7 +7988,11 @@
     "type": "other",
     "producer": "Caribou Crossing",
     "name": "",
-    "detail": "40% · Canadian Whisky · Single Barrel",
+    "origin": "",
+    "style": [
+      "Canadian Whisky",
+      "Single Barrel"
+    ],
     "abv": 40.0,
     "price": 18,
     "allocated": false,
@@ -7507,7 +8030,10 @@
     "type": "bourbon",
     "producer": "Angel's Envy",
     "name": "",
-    "detail": "Kentucky · 43.3% · Ruby Port Finish",
+    "origin": "Kentucky",
+    "style": [
+      "Ruby Port Finish"
+    ],
     "abv": 43.3,
     "price": 17,
     "allocated": false,
@@ -7536,7 +8062,11 @@
     "type": "bourbon",
     "producer": "Clyde May's",
     "name": "7 Year",
-    "detail": "Alabama · 53.1% · Single Barrel · VA Select",
+    "origin": "Alabama",
+    "style": [
+      "Single Barrel",
+      "VA Select"
+    ],
     "abv": 53.1,
     "price": 18,
     "allocated": true,
@@ -7565,7 +8095,12 @@
     "type": "bourbon",
     "producer": "Frey Ranch",
     "name": "",
-    "detail": "Nevada · 63.21% · Single Barrel · Barrel Proof · VA Select",
+    "origin": "Nevada",
+    "style": [
+      "Single Barrel",
+      "Barrel Proof",
+      "VA Select"
+    ],
     "abv": 63.21,
     "price": 30,
     "allocated": true,
@@ -7594,7 +8129,10 @@
     "type": "bourbon",
     "producer": "Michter's",
     "name": "Bomberger's Declaration 2026",
-    "detail": "Kentucky · 54% · Legacy Series",
+    "origin": "Kentucky",
+    "style": [
+      "Legacy Series"
+    ],
     "abv": 54.0,
     "price": 35,
     "allocated": true,
@@ -7623,7 +8161,10 @@
     "type": "bourbon",
     "producer": "Michter's",
     "name": "Shenk's Homestead 2026",
-    "detail": "Kentucky · 45.6% · Legacy Series",
+    "origin": "Kentucky",
+    "style": [
+      "Legacy Series"
+    ],
     "abv": 45.6,
     "price": 40,
     "allocated": true,
@@ -7652,7 +8193,10 @@
     "type": "bourbon",
     "producer": "Penelope",
     "name": "Madagascar",
-    "detail": "49.5% · Cognac Finish",
+    "origin": "",
+    "style": [
+      "Cognac Finish"
+    ],
     "abv": 49.5,
     "price": 25,
     "allocated": true,
@@ -7680,7 +8224,10 @@
     "type": "bourbon",
     "producer": "Weller",
     "name": "Single Barrel",
-    "detail": "Kentucky · 48.5% · Single Barrel",
+    "origin": "Kentucky",
+    "style": [
+      "Single Barrel"
+    ],
     "abv": 48.5,
     "price": 30,
     "allocated": true,
@@ -7709,7 +8256,10 @@
     "type": "bourbon",
     "producer": "Weller",
     "name": "12 Year",
-    "detail": "Kentucky · 45% · 12 Year",
+    "origin": "Kentucky",
+    "style": [
+      "12 Year"
+    ],
     "abv": 45.0,
     "price": 35,
     "allocated": true,
@@ -7738,7 +8288,10 @@
     "type": "bourbon",
     "producer": "Woodford Reserve",
     "name": "22nd Master's Collection",
-    "detail": "Kentucky · 50.2% · Super Seasoned Oak",
+    "origin": "Kentucky",
+    "style": [
+      "Super Seasoned Oak"
+    ],
     "abv": 50.2,
     "price": 52,
     "allocated": true,
@@ -7767,7 +8320,10 @@
     "type": "rye",
     "producer": "George Dickel x Leopold Bros",
     "name": "Collaboration Blend",
-    "detail": "50% · Collaboration Blend",
+    "origin": "",
+    "style": [
+      "Collaboration Blend"
+    ],
     "abv": 50.0,
     "price": 29,
     "allocated": false,
@@ -7796,7 +8352,11 @@
     "type": "rye",
     "producer": "Knob Creek",
     "name": "Single Barrel",
-    "detail": "Kentucky · 57.5% · Single Barrel · VA Select",
+    "origin": "Kentucky",
+    "style": [
+      "Single Barrel",
+      "VA Select"
+    ],
     "abv": 57.5,
     "price": 20,
     "allocated": true,
@@ -7825,7 +8385,13 @@
     "type": "rye",
     "producer": "WhistlePig",
     "name": "PiggyBack 6 Year",
-    "detail": "Vermont · 53.3% · 6 Year · Single Barrel · Barrel Proof · VA Select",
+    "origin": "Vermont",
+    "style": [
+      "6 Year",
+      "Single Barrel",
+      "Barrel Proof",
+      "VA Select"
+    ],
     "abv": 53.3,
     "price": 20,
     "allocated": true,
@@ -7854,7 +8420,10 @@
     "type": "other",
     "producer": "George Dickel",
     "name": "9 Year",
-    "detail": "Tennessee · 42.3% · Single Barrel",
+    "origin": "Tennessee",
+    "style": [
+      "Single Barrel"
+    ],
     "abv": 42.3,
     "price": 15,
     "allocated": true,

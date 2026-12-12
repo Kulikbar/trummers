@@ -65,7 +65,7 @@
   </div>
 </div>
 
-<script src="shared.js?v=5"></script>
+<script src="shared.js?v=6"></script>
 <script>
 let AFTERS = [];
 let activeCat = 'All';
@@ -185,7 +185,7 @@ function render() {
     if (activeIcons.size > 0) { for (const ic of activeIcons) { if (!a.icons.includes(ic)) return false; } }
     if (q) {
       const blob = normalize([
-        a.producer, a.name, a.type, a.detail,
+        a.producer, a.name, a.type, barDetail(a),
         a.notes.join(' '), a.tableside, a.story,
         (a.trivia || []).join(' ')
       ].join(' '));
@@ -228,7 +228,7 @@ function render() {
         <div class="afters-card-top">
           <div class="afters-dot"></div>
           <div class="afters-main">
-            <div class="afters-detail">${esc(a.detail)}</div>
+            <div class="afters-detail">${esc(barDetail(a))}</div>
             <div class="afters-producer">${esc(fullName)}</div>
             <div class="afters-icons">
               </div>

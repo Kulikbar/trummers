@@ -84,7 +84,7 @@
   </div>
 </div>
 
-<script src="shared.js?v=5"></script>
+<script src="shared.js?v=6"></script>
 <script>
 // ── STATE ────────────────────────────────────────────────────────────────────
 let SPIRITS = [];
@@ -233,7 +233,7 @@ function render() {
     if (s.price < priceMin || s.price > priceMax) return false;
     if (q) {
       const blob = normalize([
-        s.producer, s.name, s.cat, s.detail
+        s.producer, s.name, s.cat, barDetail(s)
       ].join(' '));
       if (!blob.includes(q)) return false;
     }
@@ -275,7 +275,7 @@ function render() {
         <div class="spirit-card-top">
           <div class="spirit-dot"></div>
           <div class="spirit-main">
-            <div class="spirit-detail">${esc(s.detail)}</div>
+            <div class="spirit-detail">${esc(barDetail(s))}</div>
             <div class="spirit-producer">${esc(fullName)}</div>
             <div class="spirit-icons">
               ${s.allocated ? `<span class="allocated-badge">Allocated</span>` : ''}

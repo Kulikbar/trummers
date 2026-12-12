@@ -132,7 +132,7 @@
   </div>
 </main>
 
-<script src="shared.js?v=5"></script>
+<script src="shared.js?v=6"></script>
 <script>
 // Every count and search result on this page is read from the four data
 // files. Only the three quotations are typed into the markup.
@@ -194,10 +194,10 @@ function buildIndex() {
       section: 'bar',
       where: page.label + (b.cat ? ' · ' + b.cat : ''),
       name: [b.producer, b.name].filter(Boolean).join(' '),
-      detail: b.detail || (b.ingredients || []).join(', '),
+      detail: barDetail(b) || (b.ingredients || []).join(', '),
       price: b.price,
       url: page.url(b.id),
-      text: foldText([b.producer, b.name, b.cat, b.type, b.detail, (b.ingredients || []).join(' ')].join(' '))
+      text: foldText([b.producer, b.name, b.cat, b.type, barDetail(b), (b.ingredients || []).join(' ')].join(' '))
     });
   });
   FOOD.forEach(d => INDEX.push({

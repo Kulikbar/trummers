@@ -193,6 +193,7 @@
 
 </div>
 
+<script src="shared.js?v=6"></script>
 <script>
 let ALL_BAR = [];
 
@@ -296,7 +297,7 @@ function handleSearch() {
         <div class="result-producer">${fullName}</div>
         <div class="result-price">$${item.price}</div>
       </div>
-      <div class="result-name">${item.detail || ''}</div>
+      <div class="result-name">${esc(barDetail(item))}</div>
       <div class="result-meta">
         <span class="result-section">${sectionLabel}</span>
         ${item.allocated ? '<span class="result-tag" style="color:var(--cream);border-color:var(--border2);">Allocated</span>' : ''}
