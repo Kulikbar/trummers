@@ -290,47 +290,16 @@ function render() {
   for (const cat of CAT_ORDER) {
     const dishes = grouped[cat];
     if (!dishes || !dishes.length) continue;
-    const anchor = CAT_ANCHORS[cat] || '';
-    html += `${anchor ? `<span id="${anchor}" style="display:block;visibility:hidden;height:0;"></span>` : ''}<div class="section-head">
-      <span class="section-name">${esc(cat)}</span>
-      ${SECTION_INTROS[cat] ? `<div class="section-intro" onclick="this.classList.toggle('open')">${esc(SECTION_INTROS[cat])}</div>` : ''}
-    </div>`;
-
-    dishes.forEach(d => {
-      const isOpen = openId === d.id;
-      const isTonight = d.id === todayFeatureId;
-      const veg = getAllergenStatus(d,'vegetarian');
-      const vegan = getAllergenStatus(d,'vegan');
-
-      // Allergen dot display: show the key ones on closed card
-      const dotHtml = allergyDots(d.allergens, ['shellfish','dairy','nuts','gluten']);
-
-      const priceDisplay = d.price ? `$${d.price}` : 'MKT';
-      const priceNote = d.day ? d.day : (d.name === 'Joyce Farm Chicken' ? 'half · $58 whole' : '');
-
-      html += `<div class="dish-card${isOpen?' open':''}${isTonight?' tonight':''}" id="card-${esc(d.id)}" onclick="toggleCard('${esc(d.id)}')">
-        <div class="dish-card-top">
-          <div class="dish-dot"></div>
-          <div class="dish-main">
-            <div class="dish-cat-line">${esc(d.cat)}${esc(d.day ? ' · '+d.day : '')}</div>
-            <div class="dish-name">${esc(d.name)}</div>
-            <div class="dish-desc">${esc(d.description)}</div>
-            <div class="badge-row">
-              ${isTonight ? '<span class="tonight-badge">Tonight</span>' : ''}
-              ${veg==='yes'||veg==='modifiable' ? `<span class="veg-badge">${veg==='yes'?'Vegetarian':'Vegetarian on request'}</span>` : ''}
-              ${vegan==='yes'||vegan==='modifiable' ? `<span class="vegan-badge">${vegan==='yes'?'Vegan':'Vegan on request'}</span>` : ''}
-            </div>
-            <div class="allergen-dots">${dotHtml}</div>
-          </div>
-          <div class="dish-right">
-            <div class="dish-price">${priceDisplay}</div>
-            ${priceNote ? `<div class="dish-price-note">${esc(priceNote)}</div>` : ''}
-            <div class="chevron">▾</div>
-          </div>
-        </div>
-        ${isOpen ? buildExpand(d) : ''}
-      </div>`;
-    });
+    html += sectionHead(cat, CAT_ANCHORS[cat], SECTION_INTROS[cat], true);
+    html += dishes.map(d => dishCard(d, openId === d.id, {
+      catLine: d.cat + (d.day ? ' · ' + d.day : ''),
+      tonight: d.id === todayFeatureId,
+      dots: ['shellfish','dairy','nuts','gluten'],
+      price: d.price ? '$' + esc(d.price) : 'MKT',
+      priceNote: d.day ? d.day : (d.name === 'Joyce Farm Chicken' ? 'half · $58 whole' : ''),
+      ingredients: 'Ingredients',
+      wine: true
+    })).join('');
   }
 
   list.innerHTML = html;
@@ -338,79 +307,6 @@ function render() {
   // has room to collapse before the next scroll event fires.
   if (window.recheckControls) window.recheckControls();
   updateActiveSummary();
-}
-
-function buildExpand(d) {
-
-  const termsHtml = (d.key_terms||[]).map(t =>
-    `<div class="term-item"><div class="term-name">${esc(t.term)}</div><div class="term-def">${esc(t.definition)}</div></div>`
-  ).join('');
-
-  const sourcingHtml = (d.sourcing||[]).map(s =>
-    `<div class="sourcing-item"><div class="sourcing-name">${esc(s.name)}</div><div class="sourcing-desc">${esc(s.description)}</div></div>`
-  ).join('');
-
-  const afters = d.afters_pairings || [];
-  const aftersHtml = afters.length
-    ? `<div class="expand-section">
-        <div class="expand-section-title" onclick="toggleSec(event,'${esc(d.id)}-afters')">Bar &amp; Afters Pairings <span id="arr-${esc(d.id)}-afters">▾</span></div>
-        <div id="sec-${esc(d.id)}-afters">
-          <div class="pairing-cards">${afters.map(barPairing).join('')}</div>
-        </div>
-      </div>` : '';
-
-  const btgPairings = d.wine_pairings_btg || [];
-  const bottlePairings = d.wine_pairings_bottle || [];
-  const whiskyPairings = d.wine_pairings_whisky || [];
-
-  const winePairingsHtml = (btgPairings.length || bottlePairings.length || whiskyPairings.length) ? `
-    <div class="expand-section">
-      <div class="expand-section-title" onclick="toggleSec(event,'${esc(d.id)}-wine')">Wine &amp; Drink Pairings <span id="arr-${esc(d.id)}-wine">▾</span></div>
-      <div id="sec-${esc(d.id)}-wine">
-        ${btgPairings.length ? `
-          <div class="detail-label">By the Glass</div>
-          <div class="pairing-cards">${btgPairings.map(p => winePairing(p, true)).join('')}</div>` : ''}
-        ${bottlePairings.length ? `
-          <div class="detail-label">Bottle</div>
-          <div class="pairing-cards">${bottlePairings.map(p => winePairing(p, false)).join('')}</div>` : ''}
-        ${whiskyPairings.length ? `
-          <div class="detail-label">Whisky</div>
-          <div class="pairing-cards">${whiskyPairings.map(barPairing).join('')}</div>` : ''}
-      </div>
-    </div>` : '';
-
-  return `<div class="dish-expand">
-    <div class="tableside-line">${esc(d.tableside||'')}</div>
-
-    <div class="detail-label">Ingredients</div>
-    <div class="ingredient-tags">${(d.ingredients||[]).map(i=>`<span class="ingredient-tag">${esc(i)}</span>`).join('')}</div>
-
-    <div class="expand-section">
-      <div class="expand-section-title" onclick="toggleSec(event,'${esc(d.id)}-allergy')">Dietary &amp; Allergens <span id="arr-${esc(d.id)}-allergy">▾</span></div>
-      <div id="sec-${esc(d.id)}-allergy">${allergenList(d.allergens)}</div>
-    </div>
-
-    ${termsHtml ? `<div class="expand-section">
-      <div class="expand-section-title" onclick="toggleSec(event,'${esc(d.id)}-terms')">Key Terms <span id="arr-${esc(d.id)}-terms">▸</span></div>
-      <div class="expand-section-body" id="sec-${esc(d.id)}-terms" style="display:none">${termsHtml}</div>
-    </div>` : ''}
-
-    ${sourcingHtml ? `<div class="expand-section">
-      <div class="expand-section-title" onclick="toggleSec(event,'${esc(d.id)}-sourcing')">Sourcing &amp; Provenance <span id="arr-${esc(d.id)}-sourcing">▸</span></div>
-      <div id="sec-${esc(d.id)}-sourcing" style="display:none">${sourcingHtml}</div>
-    </div>` : ''}
-
-    ${d.chef_notes ? `<div class="expand-section">
-      <div class="expand-section-title" onclick="toggleSec(event,'${esc(d.id)}-chef')">Chef &amp; Service Notes <span id="arr-${esc(d.id)}-chef">▸</span></div>
-      <div id="sec-${esc(d.id)}-chef" style="display:none"><div class="chef-note">
-        <div class="chef-note-label">From the kitchen</div>
-        ${esc(d.chef_notes)}
-      </div></div>
-    </div>` : ''}
-
-    ${winePairingsHtml}
-    ${aftersHtml}
-  </div>`;
 }
 
 function toggleCard(id) {
@@ -424,15 +320,6 @@ function toggleCard(id) {
   });
 }
 
-function toggleSec(e, secId) {
-  e.stopPropagation();
-  const sec = document.getElementById('sec-'+secId);
-  const arr = document.getElementById('arr-'+secId);
-  if (!sec) return;
-  const hidden = sec.style.display === 'none';
-  sec.style.display = hidden ? '' : 'none';
-  if (arr) arr.textContent = hidden ? '▾' : '▸';
-}
 
 function toggleLegend() {
   const body = document.getElementById('legend-body');

@@ -330,9 +330,10 @@ A monthly change is a `tasting.json` edit only. The rail and flight render from 
 
 ## Shared code
 
-`shared.js` holds the code that is identical across the nine section pages: the filter panel handler, `scrollToEl()`, `applyScrollMargins()`, `esc()`, `foldText()`, `abvText()`, `binText()`, `styleLine()`, the allergen badges and list, the rotisserie rotation, the pairing lookups (`loadPairingSources()`, `winePairing()`, `barPairing()`), `barDetail()`, `loadWithSections()`, the section anchors (`PAGE_ANCHORS`) and the hub chip builder (`hubChips()`). Each section page, each hub and `allergies.html` loads it with `<script src="shared.js?v=8"></script>` before its own inline script.
+`shared.js` holds the code that is identical across the nine section pages: the filter panel handler, `scrollToEl()`, `applyScrollMargins()`, `esc()`, `foldText()`, `abvText()`, `binText()`, `styleLine()`, the allergen badges and list, the rotisserie rotation, the pairing lookups (`loadPairingSources()`, `winePairing()`, `barPairing()`), `barDetail()`, `loadWithSections()`, the section anchors (`PAGE_ANCHORS`) and the hub chip builder (`hubChips()`). Each section page, each hub and `allergies.html` loads it with `<script src="shared.js?v=9"></script>` before its own inline script.
 
-- Only identical code belongs there. `render`, `buildFilters`, `clearAll`, `normalize` and `toggleCard` differ per page and stay inline. If a change needs an `if (page === 'reds')` branch, the function does not belong in `shared.js`.
+- **Card kit.** Every card on the nine section pages is built from shared pieces: `sectionHead()`, `cardShell()`, `priceRight()`, `tablesideLine()`, `pills()`, `detailBlock()`, `fold()`, `triviaItems()` and `toggleSec()`. On top of those sit three complete cards: `wineCard()` (with `wineListHtml()` for the whole list), `barCard()` for whisky, afters and beer, and `dishCard()` for dinner and dessert. `cocktails.html` assembles its two card types from the pieces. A change to how a card looks is made in `shared.js` once. A page still owns its filters, its search and which records it shows.
+- Only identical code belongs there. `buildFilters`, `clearAll`, `normalize`, `toggleCard` and the filtering half of `render` differ per page and stay inline. If a change needs an `if (page === 'reds')` branch, the function does not belong in `shared.js`.
 - After editing `shared.js`, bump the `?v=` number on all fourteen script tags, or browsers serve the cached copy.
 - Every JSON value written into an `innerHTML` template goes through `esc()`, so a stray `<`, `&` or quote in the data shows as text. Do not use it for `textContent`, search or lookups. The hubs and `allergies.html` load `shared.js` for it. `tasting.html` and `validate.html` do not load `shared.js` and carry their own copy of `esc()`. Messages in `validate.html` go through `msg()`, which escapes everything and then allows `<code>` back in.
 - If `shared.js` fails to load, the section pages do not render, because their templates call `esc()`.
@@ -478,6 +479,7 @@ Found in the December 2026 review. Remove each line when it is fixed.
 ## Changelog
 
 **December 2026**
+- Cards on all nine section pages are now built from one shared card kit in `shared.js`. Nothing changed on screen: every card, closed and open, was compared before and after and produced the same HTML and the same pixels.
 - Hub pages redesigned to match the home page: one card per section page with live counts and a chip for every section, each linking straight to it. The Quick Access cards and footers are gone. Five hub quotations were replaced or re-attributed after checking sources.
 - Escaping finished: the wine and kitchen hubs, the allergy briefing, the tasting menu and `validate.html` now show every data value as text, like the section pages.
 - Small fixes: the price slider on the red and sparkling pages reads "All" only at the top of its range, em dashes removed from fixed page text and tab titles, and the validate check for the removed flight feature deleted.
