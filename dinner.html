@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Dinner · Staff Reference</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=4">
+<link rel="stylesheet" href="site.css?v=5">
 <style>
   
   
@@ -327,7 +327,7 @@ function render() {
 
       html += `<div class="dish-card${isOpen?' open':''}${isTonight?' tonight':''}" id="card-${esc(d.id)}" onclick="toggleCard('${esc(d.id)}')">
         <div class="dish-card-top">
-          <div class="dish-dot"${isTonight?' style="background:var(--cream);"':''}></div>
+          <div class="dish-dot"></div>
           <div class="dish-main">
             <div class="dish-cat-line">${esc(d.cat)}${esc(d.day ? ' · '+d.day : '')}</div>
             <div class="dish-name">${esc(d.name)}</div>

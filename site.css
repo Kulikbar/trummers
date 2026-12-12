@@ -4,7 +4,9 @@
    Colour: cream text on near-black with one accent, gold (--accent). Gold
    marks page titles, section names, prices, whatever is active, and the
    "Say at the table" label. Hairlines are a faint gold. The only other
-   colours on the site are the four allergen badges.
+   strong colours on the site are the four allergen badges. A few quiet cues
+   sit alongside: a category dot on each card, purple for Coravin, and green
+   for organic and vegetarian badges.
 
    Type: three sans sizes (--fs-label, --fs-small, --fs-body) and two serif
    sizes (--fs-title, --fs-page). Section names sit between the two at 26px. */
@@ -20,6 +22,10 @@
   --accent:#c9a96e;
   --accent-bg:#231e15;
   --on-accent:#100e0c;
+  /* Small cues carried over from the original design. */
+  --dot:#8a6e42;
+  --coravin:#b894e0;
+  --organic:#7ab87a;
   --fs-label:12px;
   --fs-small:14px;
   --fs-body:16px;
@@ -174,7 +180,8 @@ body{background:var(--bg);color:var(--cream);font-family:'Outfit',sans-serif;fon
 .wine-card,.spirit-card,.afters-card,.beer-card,.cocktail-card,.dish-card{border:1.5px solid transparent;border-radius:12px;margin-bottom:10px;background:var(--card);overflow:hidden;cursor:pointer}
 .wine-card.open,.spirit-card.open,.afters-card.open,.beer-card.open,.cocktail-card.open,.dish-card.open{border-color:var(--accent);background:var(--bg3)}
 .wine-card-top,.spirit-card-top,.afters-card-top,.beer-card-top,.cocktail-card-top,.dish-card-top{display:flex;align-items:flex-start;justify-content:space-between;padding:16px;gap:12px}
-.wine-dot,.spirit-dot,.afters-dot,.beer-dot,.cocktail-dot,.dish-dot{display:none}
+.wine-dot,.spirit-dot,.afters-dot,.beer-dot,.cocktail-dot,.dish-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0;margin-top:5px;background:var(--dot)}
+.cocktail-dot.gold,.dish-card.tonight .dish-dot{background:var(--accent)}
 .wine-main,.spirit-main,.afters-main,.beer-main,.cocktail-main,.dish-main{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
 .wine-producer,.spirit-detail,.afters-detail,.beer-detail,.cocktail-type,.dish-cat-line{font-size:var(--fs-label);letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);line-height:1.4}
 .wine-name-line,.spirit-producer,.afters-producer,.beer-producer,.cocktail-name,.dish-name{font-family:'Cormorant Garamond',serif;font-size:var(--fs-title);font-weight:600;line-height:1.15;color:var(--cream)}
@@ -182,12 +189,15 @@ body{background:var(--bg);color:var(--cream);font-family:'Outfit',sans-serif;fon
 .wine-icons,.spirit-icons,.afters-icons,.beer-icons,.cocktail-icons,.badge-row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
 .cert-badge,.btg-badge,.coravin-badge,.allocated-badge,.local-badge,.na-badge,.star-badge,.veg-badge,.vegan-badge,.tonight-badge{font-size:var(--fs-label);padding:3px 9px;margin-top:3px;border-radius:10px;border:1px solid var(--border2);color:var(--cream);white-space:nowrap}
 .btg-badge,.allocated-badge,.star-badge,.tonight-badge{border-color:var(--accent);color:var(--accent)}
+.cert-badge,.veg-badge,.vegan-badge{background:rgba(90,138,90,0.15);border-color:rgba(90,138,90,0.35);color:var(--organic)}
+.coravin-badge{background:rgba(160,120,200,0.15);border-color:rgba(160,120,200,0.4);color:var(--coravin)}
 .wine-right,.spirit-right,.afters-right,.beer-right,.cocktail-right,.dish-right{display:flex;flex-direction:column;align-items:flex-end;gap:4px;flex-shrink:0}
 .wine-price,.spirit-price,.afters-price,.beer-price,.cocktail-price,.dish-price{font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:600;line-height:1;color:var(--accent)}
 .wine-bin,.dish-price-note{font-size:var(--fs-label);color:var(--muted);white-space:nowrap}
 .wine-bin:empty{display:none}
 .price-unit{font-size:var(--fs-label);letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);text-align:right}
 .price-second{font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:600;color:var(--muted);text-align:right;margin-top:4px}
+.price-second.coravin{color:var(--coravin)}
 .chevron{color:var(--muted);font-size:var(--fs-small);transition:transform 0.25s}
 .wine-card.open .chevron,.spirit-card.open .chevron,.afters-card.open .chevron,.beer-card.open .chevron,.cocktail-card.open .chevron,.dish-card.open .chevron,.course-card.open .chevron{transform:rotate(180deg)}
 .dish-card.tonight{border-color:var(--accent)}

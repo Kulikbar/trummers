@@ -336,7 +336,7 @@ A monthly change is a `tasting.json` edit only. The rail and flight render from 
 
 ### Shared styles
 
-`site.css` holds every CSS rule that is identical across the pages that use it, plus the `:root` variables that have one value site-wide. Each page links it with `<link rel="stylesheet" href="site.css?v=4">` before its own inline `<style>`.
+`site.css` holds every CSS rule that is identical across the pages that use it, plus the `:root` variables that have one value site-wide. Each page links it with `<link rel="stylesheet" href="site.css?v=5">` before its own inline `<style>`.
 
 - A rule stays inline in a page only when it is unique to that page or differs from the shared version. An inline rule with the same selector as one in `site.css` is a deliberate override, so check it before deleting it.
 - Change a shared style in `site.css`, not in a page. After editing it, bump the `?v=` number on all 16 link tags.
@@ -362,7 +362,9 @@ The search box and the category chips are always on screen. Everything else in t
 
 `site.css` is the authority for colour, type and every shared component. A page's inline `<style>` holds only what is unique to that page.
 
-**Colour.** Cream text on near-black with one accent, gold (`--accent`, `#c9a96e`). Gold marks page titles, section names, prices, whatever is active (chip, open card border, filter button) and the "Say at the table" label. The only other colours on the site are the four allergen badges.
+**Colour.** Cream text on near-black with one accent, gold (`--accent`, `#c9a96e`). Gold marks page titles, section names, prices, whatever is active (chip, open card border, filter button) and the "Say at the table" label. The only other strong colours on the site are the four allergen badges.
+
+A few quiet cues from the original design sit alongside: a dot on each card (coloured by category on the wine pages, `dotColor()` in each page), purple for Coravin (`--coravin`), green for organic and vegetarian badges (`--organic`), and a red, gold and green line across the top of the three home cards.
 
 A per-section palette (rose for wine, amber for the bar, green for the kitchen) was tried in December 2026 and dropped as too loud on a phone in service. The `data-section` attribute is still on every page's `<html>` and does nothing now. To give a section its own accent again, add a `[data-section="wine"]{--accent:...}` rule to `site.css`.
 
@@ -458,7 +460,6 @@ Found in the December 2026 review. Remove each line when it is fixed.
 - **Em dashes in `wines.json`.** `bar.json` and `food.json` have none. `wines.json` still has well over a thousand.
 - **Leftover check.** `validate.html` still has a "Flight pours link to real wines" check, though the flight feature was removed.
 - **Hub cards not redesigned.** `wines.html`, `bar.html` and `food.html` have the new header and colours, but their browse cards still use the old layout and quotations.
-- **Dead code after the redesign.** The `dotColor()` maps and the `-dot` elements on cards are no longer shown. Remove them when the wine pages get one shared renderer.
 - **Wine names repeat the region and vintage,** which now also show on the line below the name.
 
 ## Waiting on someone
