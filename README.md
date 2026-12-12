@@ -336,7 +336,7 @@ A monthly change is a `tasting.json` edit only. The rail and flight render from 
 
 ### Shared styles
 
-`site.css` holds every CSS rule that is identical across the pages that use it, plus the `:root` variables that have one value site-wide. Each page links it with `<link rel="stylesheet" href="site.css?v=3">` before its own inline `<style>`.
+`site.css` holds every CSS rule that is identical across the pages that use it, plus the `:root` variables that have one value site-wide. Each page links it with `<link rel="stylesheet" href="site.css?v=4">` before its own inline `<style>`.
 
 - A rule stays inline in a page only when it is unique to that page or differs from the shared version. An inline rule with the same selector as one in `site.css` is a deliberate override, so check it before deleting it.
 - Change a shared style in `site.css`, not in a page. After editing it, bump the `?v=` number on all 16 link tags.
@@ -362,16 +362,9 @@ The search box and the category chips are always on screen. Everything else in t
 
 `site.css` is the authority for colour, type and every shared component. A page's inline `<style>` holds only what is unique to that page.
 
-**Colour.** The page is cream on near-black. Each section has one accent, set from `data-section` on `<html>` (or on any element, which is how the home page colours its three cards):
+**Colour.** Cream text on near-black with one accent, gold (`--accent`, `#c9a96e`). Gold marks page titles, section names, prices, whatever is active (chip, open card border, filter button) and the "Say at the table" label. The only other colours on the site are the four allergen badges.
 
-| `data-section` | `--accent` | `--accent-bg` | Pages |
-| --- | --- | --- | --- |
-| `wine` | `#f08c9b` | `#3d1722` | wines, sparkling, whites, reds |
-| `bar` | `#f2b23e` | `#3b2a08` | bar, whisky, cocktails, beer, afters |
-| `kitchen` | `#7fc9b4` | `#0f3029` | food, dinner, dessert, tasting, allergies |
-| none | `#d9bd85` | `#2b2416` | index, validate |
-
-The accent is used for the page title, section names, whatever is active (chip, open card border, filter button), and the "Say at the table" panel. Nothing else. Prices are cream.
+A per-section palette (rose for wine, amber for the bar, green for the kitchen) was tried in December 2026 and dropped as too loud on a phone in service. The `data-section` attribute is still on every page's `<html>` and does nothing now. To give a section its own accent again, add a `[data-section="wine"]{--accent:...}` rule to `site.css`.
 
 | Token | Value |
 | --- | --- |
@@ -379,10 +372,12 @@ The accent is used for the page title, section names, whatever is active (chip, 
 | `--bg2` | `#161310` |
 | `--bg3` | `#1e1a16` (open card) |
 | `--card` | `#1a1612` |
-| `--cream` | `#f0e8d8` (text, prices) |
+| `--cream` | `#f0e8d8` (text) |
 | `--muted` | `#b8ad9a` (secondary text, labels) |
-| `--border` | `rgba(240,232,216,0.12)` |
-| `--border2` | `rgba(240,232,216,0.22)` |
+| `--accent` | `#c9a96e` (gold) |
+| `--accent-bg` | `#231e15` (the "Say at the table" panel) |
+| `--border` | `rgba(201,169,110,0.15)` |
+| `--border2` | `rgba(201,169,110,0.3)` |
 | `--alg-contains`, `--alg-ask`, `--alg-adapt`, `--alg-safe` | `#f08a7a`, `#f0b952`, `#8fb8e8`, `#9ccfa8` (allergen badges only) |
 | `--green`, `--red`, `--yellow` | `#5a9a6a`, `#c94a4a`, `#c9a020` (older allergen colours, still used by the filter buttons and the allergy briefing) |
 
@@ -483,8 +478,10 @@ Found in the December 2026 review. Remove each line when it is fixed.
 ## Changelog
 
 **December 2026**
+- Colours went back to the single gold accent after the per-section palette proved too loud in use. The new layout stayed.
+- Search results on the home page and hubs reset when the Back button restores the page.
 - Phase 3 of the restructure, allergens: four distinct badges (Contains, Ask kitchen, Can adapt, Safe) on dinner, dessert and the tasting menu, and a sesame key on every dish and course.
-- Phase 2 of the restructure, the new look: one accent colour per section, cream prices, lighter secondary text and a five-step type scale. Home page rebuilt around search and tonight's menu. Section pages got a compact header, one chip row, folded filters and a redesigned card. Emoji labels replaced with words. Tonight's rotisserie dish is read from `food.json`.
+- Phase 2 of the restructure, the new look: lighter secondary text and a five-step type scale (the per-section colours it shipped with were later dropped). Home page rebuilt around search and tonight's menu. Section pages got a compact header, one chip row, folded filters and a redesigned card. Emoji labels replaced with words. Tonight's rotisserie dish is read from `food.json`.
 - Phase 1 of the restructure: shared styles moved into `site.css`, hub totals computed from the JSON, `esc()` added to `shared.js` and applied on the nine section pages. A stray CSS fragment in `sparkling.html` that dropped the list padding was removed.
 - Tasting menu rolled over to The Holidays From All Around. Allergens on every course wait on the kitchen.
 - Bottle checks applied to `wines.json`: fact-check flags answered, two 86'd wines removed, by the glass vintages and ABVs filled in.
