@@ -4788,7 +4788,7 @@
     "vintage": "2020",
     "abv": 13,
     "price": 49,
-    "cert": "",
+    "cert": "Co/b",
     "icons": [
       "☁️",
       "🌸",
@@ -4814,7 +4814,8 @@
       "There is another Domaine Berthet-Rayne in Châteauneuf-du-Pape. This one is in Cairanne.",
       "About a fifth of the estate's vineyards are planted to white grapes."
     ],
-    "file": "whites"
+    "file": "whites",
+    "_verify": "Organic/Bio badge added because the estate says it is certified organic. The year of certification was not found. Check that the 2020 label carries the organic logo."
   },
   {
     "id": "703",
