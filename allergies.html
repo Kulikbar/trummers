@@ -1,34 +1,27 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-section="kitchen">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Allergy Briefing — Staff Reference</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=1">
+<link rel="stylesheet" href="site.css?v=2">
 <style>
   
-  :root {
-    --muted: #8a7e6e;
-    }
-
-  .site-header { padding: 2.25rem 1.5rem 1.5rem; text-align: center; border-bottom: 1px solid var(--border); position: relative; overflow: hidden; }
   
-  .header-eyebrow { font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold-dim); margin-bottom: 0.7rem; }
-  .header-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.1rem, 9vw, 3.1rem); font-weight: 300; line-height: 1; margin-bottom: 0.4rem; }
 
   /* ── PICKER ── */
   .picker-wrap { position: sticky; top: 0; z-index: 20; background: rgba(14,12,10,0.97); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); padding: 0.85rem 1rem; }
-  .picker-label { font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold-dim); margin-bottom: 8px; }
+  .picker-label { font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
   .picker { display: flex; gap: 6px; flex-wrap: wrap; }
   .pick { font-size: 13px; padding: 5px 12px; border-radius: 20px; border: 1px solid var(--border); background: transparent; color: var(--muted); font-family: 'Outfit', sans-serif; font-weight: 300; cursor: pointer; -webkit-tap-highlight-color: transparent; transition: all 0.15s; }
-  .pick:hover { border-color: var(--border2); color: var(--gold-dim); }
-  .pick.on { background: var(--gold); border-color: var(--gold); color: var(--bg); font-weight: 500; }
+  .pick:hover { border-color: var(--border2); color: var(--muted); }
+  .pick.on { background: var(--cream); border-color: var(--cream); color: var(--bg); font-weight: 500; }
   .clear-pick { font-size: 13px; color: var(--muted); background: none; border: none; cursor: pointer; font-family: 'Outfit', sans-serif; text-decoration: underline; text-underline-offset: 2px; padding: 5px 4px; }
 
   /* ── EMPTY STATE ── */
   .empty-state { padding: 3.5rem 2rem; text-align: center; }
-  .empty-mark { font-family: 'Cormorant Garamond', serif; font-size: 2.5rem; color: var(--gold-dim); line-height: 1; margin-bottom: 0.75rem; }
+  .empty-mark { font-family: 'Cormorant Garamond', serif; font-size: 2.5rem; color: var(--muted); line-height: 1; margin-bottom: 0.75rem; }
   .empty-text { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.1rem; color: var(--muted); line-height: 1.6; }
 
   /* ── BRIEF ── */
@@ -41,7 +34,7 @@
   .tally-num { font-family: 'Cormorant Garamond', serif; font-size: 1.55rem; line-height: 1; }
   .tally-label { font-size: 11px; color: var(--muted); margin-top: 3px; line-height: 1.25; }
 
-  .menu-label { font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold-dim); margin: 1.75rem 0 0.6rem; padding-top: 1rem; border-top: 1px solid var(--border); }
+  .menu-label { font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--muted); margin: 1.75rem 0 0.6rem; padding-top: 1rem; border-top: 1px solid var(--border); }
   .menu-label:first-of-type { border-top: none; padding-top: 0; margin-top: 1.25rem; }
 
   .group-label { font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; margin: 14px 0 6px; }
@@ -50,17 +43,17 @@
   .row:first-child { border-top: none; }
   .row-name { font-size: 15px; color: var(--cream); line-height: 1.35; }
   .row-why { font-size: 13px; color: var(--muted); line-height: 1.45; margin-top: 2px; }
-  .row-why b { font-weight: 400; color: var(--gold-dim); }
+  .row-why b { font-weight: 400; color: var(--muted); }
   .row-link { color: inherit; text-decoration: none; display: block; }
-  .row-link:hover .row-name { color: var(--gold2); }
+  .row-link:hover .row-name { color: var(--cream); }
 
   .fine-note { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 15px; color: var(--muted); line-height: 1.6; padding: 10px 2px 0; }
-  .fine-note a { color: var(--gold); text-decoration: none; border-bottom: 1px solid var(--border2); }
+  .fine-note a { color: var(--cream); text-decoration: none; border-bottom: 1px solid var(--border2); }
 
   .verdict-line { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; font-size: 15px; }
   .verdict-line .k { color: var(--muted); font-size: 13px; }
 
-  .loading { text-align: center; padding: 4rem 2rem; font-family: 'Cormorant Garamond', serif; font-style: italic; color: var(--gold-dim); }
+  .loading { text-align: center; padding: 4rem 2rem; font-family: 'Cormorant Garamond', serif; font-style: italic; color: var(--muted); }
 </style>
 </head>
 <body>
@@ -99,15 +92,15 @@
 // ─────────────────────────────────────────────────────────────
 
 const ALLERGENS = [
-  ['gluten',     '🌾 Gluten'],
-  ['shellfish',  '🦐 Shellfish'],
-  ['dairy',      '🥛 Dairy'],
-  ['nuts',       '🌰 Nuts'],
-  ['peanuts',    '🥜 Peanuts'],
-  ['eggs',       '🥚 Eggs'],
-  ['soy',        '🫘 Soy'],
-  ['vegetarian', '🌿 Vegetarian'],
-  ['vegan',      '🌱 Vegan']
+  ['gluten',     'Gluten'],
+  ['shellfish',  'Shellfish'],
+  ['dairy',      'Dairy'],
+  ['nuts',       'Nuts'],
+  ['peanuts',    'Peanuts'],
+  ['eggs',       'Eggs'],
+  ['soy',        'Soy'],
+  ['vegetarian', 'Vegetarian'],
+  ['vegan',      'Vegan']
 ];
 const LABEL = Object.fromEntries(ALLERGENS);
 const DIETARY = ['vegetarian', 'vegan'];
@@ -250,7 +243,7 @@ function render() {
   html += `<div class="menu-label">Tasting menu</div>
     <div class="verdict-line">
       <div><div>${verdict}</div><div class="k">${detail}</div></div>
-      <a href="tasting.html?allergen=${selected[0]}" style="color:var(--gold);text-decoration:none;font-size:13px;white-space:nowrap;">Details →</a>
+      <a href="tasting.html?allergen=${selected[0]}" style="color:var(--cream);text-decoration:none;font-size:13px;white-space:nowrap;">Details →</a>
     </div>`;
 
   html += `</div>`;

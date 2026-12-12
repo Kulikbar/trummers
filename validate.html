@@ -5,17 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Data Check — Staff Reference</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=1">
+<link rel="stylesheet" href="site.css?v=2">
 <style>
   
-  :root {
-    --muted: #8a7e6e; }
-
-  .site-header { padding: 2.25rem 1.5rem 1.5rem; text-align: center; border-bottom: 1px solid var(--border); position: relative; overflow: hidden; }
-
-  .header-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.1rem, 9vw, 3.1rem); font-weight: 300; color: var(--cream); line-height: 1; margin-bottom: 0.4rem; }
-
-  .header-nav a:hover { border-color: var(--gold-dim); color: var(--gold); }
+  
 
   .verdict { margin: 1.25rem 1rem 0; padding: 1.5rem 1.25rem; border-radius: 12px; text-align: center; border: 1px solid var(--border); background: var(--bg2); }
   .verdict.pass { border-color: rgba(90,154,106,0.4); background: var(--green-dim); }
@@ -30,10 +23,10 @@
 
   .counts { display: flex; flex-wrap: wrap; gap: 8px; padding: 1rem 1rem 0; }
   .count-chip { flex: 1 1 auto; min-width: 90px; padding: 10px 12px; border-radius: 8px; background: var(--bg2); border: 1px solid var(--border); text-align: center; }
-  .count-num { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; color: var(--gold); line-height: 1; }
-  .count-label { font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold-dim); margin-top: 5px; }
+  .count-num { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; color: var(--cream); line-height: 1; }
+  .count-label { font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); margin-top: 5px; }
 
-  .section-label { font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold-dim); padding: 1.5rem 1.25rem 0.5rem; }
+  .section-label { font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--muted); padding: 1.5rem 1.25rem 0.5rem; }
 
   .check-list { padding: 0 1rem 4rem; display: flex; flex-direction: column; gap: 8px; }
   .check { border: 1px solid var(--border); border-radius: 10px; background: var(--card); overflow: hidden; }
@@ -47,19 +40,19 @@
   .check.error .check-result { color: var(--red); }
   .check.warning .check-result { color: var(--yellow); }
   .check.pass .check-result { color: var(--green); }
-  .check-chevron { color: var(--gold-dim); font-size: 13px; flex-shrink: 0; margin-top: 3px; transition: transform 0.25s; }
+  .check-chevron { color: var(--muted); font-size: 13px; flex-shrink: 0; margin-top: 3px; transition: transform 0.25s; }
   .check.open .check-chevron { transform: rotate(180deg); }
   .check-body { display: none; padding: 0 14px 14px; border-top: 1px solid var(--border); }
   .check.open .check-body { display: block; }
   .check-why { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 15px; color: var(--muted); line-height: 1.6; padding: 11px 0 4px; }
   .issue { background: var(--bg3); border: 1px solid var(--border); border-radius: 8px; padding: 9px 11px; margin-top: 7px; font-size: 13px; line-height: 1.5; }
-  .issue-where { font-family: 'Cormorant Garamond', serif; font-size: 15px; color: var(--gold2); margin-bottom: 2px; }
+  .issue-where { font-family: 'Cormorant Garamond', serif; font-size: 15px; color: var(--cream); margin-bottom: 2px; }
   .issue-what { color: var(--muted); }
   .issue-fix { color: var(--cream); margin-top: 5px; font-size: 13px; }
-  .issue-fix::before { content: 'Fix  '; color: var(--gold-dim); font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; }
-  code { font-family: ui-monospace, Menlo, monospace; font-size: 12px; background: rgba(201,169,110,0.08); padding: 1px 5px; border-radius: 4px; color: var(--gold2); }
+  .issue-fix::before { content: 'Fix  '; color: var(--muted); font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; }
+  code { font-family: ui-monospace, Menlo, monospace; font-size: 12px; background: rgba(240,232,216,0.08); padding: 1px 5px; border-radius: 4px; color: var(--cream); }
 
-  .loading { text-align: center; padding: 4rem 2rem; font-family: 'Cormorant Garamond', serif; font-style: italic; color: var(--gold-dim); font-size: 1.1rem; }
+  .loading { text-align: center; padding: 4rem 2rem; font-family: 'Cormorant Garamond', serif; font-style: italic; color: var(--muted); font-size: 1.1rem; }
   .footer { padding: 0 1.25rem 3rem; text-align: center; font-size: 13px; color: var(--muted); line-height: 1.7; }
 </style>
 </head>

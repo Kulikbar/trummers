@@ -1,65 +1,26 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-section="bar">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Afters — Staff Reference</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=1">
+<link rel="stylesheet" href="site.css?v=2">
 <style>
   
-  :root {
-    --muted: #8a7e6e; }
+  
 
-  .site-header::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 0%, rgba(139,100,32,0.08) 0%, transparent 70%); pointer-events: none; }
-  .header-eyebrow { font-size: 15px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold-dim); font-weight: 400; margin-bottom: 0.75rem; }
-  .header-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2rem, 8vw, 3.2rem); font-weight: 300; color: var(--cream); line-height: 1; letter-spacing: 0.02em; margin-bottom: 0.3rem; }
-
-  .header-nav a { font-size: 13px; padding: 4px 14px; border-radius: 20px; border: 1px solid rgba(201,169,110,0.3); color: #8a6e42; text-decoration: none; font-family: 'Outfit', sans-serif; transition: all 0.15s; }
-  .header-nav a:hover { border-color: var(--gold-dim); color: var(--gold); }
-
-  .toc-pill { flex-shrink: 0; padding: 4px 12px; border-radius: 20px; border: 1px solid var(--border); background: transparent; color: var(--muted); font-family: 'Outfit', sans-serif; font-size: 13px; cursor: pointer; text-decoration: none; transition: all 0.15s; white-space: nowrap; display: inline-block; margin-bottom: 0.75rem; }
-
-  .controls { padding: 0.75rem 1.25rem 0.75rem; position: sticky; top: 0; z-index: 100; background: var(--bg); border-bottom: 1px solid var(--border); }
   [id^='sec-'] { scroll-margin-top: 360px; }
   [id^='card-'] { scroll-margin-top: 360px; }
   .search-wrap { position: relative; margin-bottom: 0.75rem; }
-  
-  #search { width: 100%; background: var(--bg3); border: 1px solid var(--border); border-radius: 8px; padding: 10px 14px 10px 38px; color: var(--cream); font-family: 'Outfit', sans-serif; font-size: 15px; font-weight: 300; outline: none; transition: border-color 0.2s; }
-  #search::placeholder { color: var(--muted); }
-  #search:focus { border-color: var(--gold-dim); }
 
-  .serve-note { margin: 0.75rem 1.25rem 0; padding: 10px 14px; background: rgba(201,169,110,0.05); border-radius: 8px; border: 1px solid var(--border2); font-size: 15px; color: var(--muted); font-family: 'Cormorant Garamond', serif; font-style: italic; line-height: 1.6; }
-  .serve-note strong { color: var(--gold-dim); font-style: normal; font-size: 15px; letter-spacing: 0.15em; text-transform: uppercase; display: block; margin-bottom: 4px; }
+  .serve-note { margin: 0.75rem 1.25rem 0; padding: 10px 14px; background: rgba(240,232,216,0.05); border-radius: 8px; border: 1px solid var(--border2); font-size: 15px; color: var(--muted); font-family: 'Cormorant Garamond', serif; font-style: italic; line-height: 1.6; }
+  .serve-note strong { color: var(--muted); font-style: normal; font-size: 15px; letter-spacing: 0.15em; text-transform: uppercase; display: block; margin-bottom: 4px; }
 
   .afters-list { padding: 0 1rem 5rem; }
 
-  .afters-card { border: 1px solid var(--border); border-radius: 10px; margin-bottom: 8px; background: var(--card); overflow: hidden; cursor: pointer; transition: border-color 0.2s; }
-  .afters-card:hover { border-color: var(--border2); }
-  .afters-card.open { border-color: var(--gold-dim); }
-  .afters-card-top { display: flex; align-items: flex-start; padding: 14px 16px; gap: 12px; }
-  .afters-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--gold-dim); flex-shrink: 0; margin-top: 7px; }
-  .afters-main { flex: 1; min-width: 0; }
-  .afters-detail { font-size: 15px; letter-spacing: 0.12em; color: var(--gold-dim); margin-bottom: 2px; }
-  .afters-producer { font-family: 'Cormorant Garamond', serif; font-size: 18px; font-weight: 500; color: var(--cream); line-height: 1.2; }
-  .afters-icons { display: flex; gap: 3px; flex-wrap: wrap; margin-top: 6px; align-items: center; }
-  .afters-icon-badge { font-size: 15px; line-height: 1; }
-  .afters-right { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; flex-shrink: 0; }
-  .afters-price { font-family: 'Cormorant Garamond', serif; font-size: 18px; color: var(--gold); }
-  
-  .afters-card.open .chevron { transform: rotate(180deg); }
-
-  .afters-expand { display: none; padding: 0 16px 16px; border-top: 1px solid var(--border); animation: fadeIn 0.2s ease; }
-  .afters-card.open .afters-expand { display: block; }
-
-  .expand-section { border-top: 1px solid var(--border); padding-top: 12px; margin-top: 12px; }
-  .expand-section-title { font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold-dim); margin-bottom: 8px; display: flex; align-items: center; justify-content: space-between; cursor: pointer; }
-
   .loading { display: flex; align-items: center; justify-content: center; gap: 10px; padding: 4rem 2rem; }
-  .loading-spinner { width: 20px; height: 20px; border: 2px solid var(--border2); border-top-color: var(--gold); border-radius: 50%; animation: spin 0.8s linear infinite; flex-shrink: 0; }
-
-  .controls-collapsible { overflow: hidden; transition: max-height 0.3s ease, opacity 0.3s ease; max-height: 600px; opacity: 1; }
-  .controls.collapsed .controls-collapsible { max-height: 0; opacity: 0; }
+  .loading-spinner { width: 20px; height: 20px; border: 2px solid var(--border2); border-top-color: var(--cream); border-radius: 50%; animation: spin 0.8s linear infinite; flex-shrink: 0; }
 
 </style>
 </head>
@@ -76,23 +37,15 @@
   </div>
 </div>
 
-<nav class="toc-pills">
-  <a class="toc-pill" href="#sec-amaro">Amaro</a>
-  <a class="toc-pill" href="#sec-vermouth">Vermouth</a>
-  <a class="toc-pill" href="#sec-dessert">Dessert Wine</a>
-  <a class="toc-pill" href="#sec-port">Port</a>
-  <a class="toc-pill" href="#sec-brandy">Brandy</a>
-</nav>
-
-<div class="controls">
+<div class="controls collapsed">
   <div class="search-row-wrap"><div class="search-wrap" style="flex:1;">
     <span class="search-icon">⌕</span>
     <input id="search" type="search" placeholder="Search by name, origin, flavor…" autocomplete="off" oninput="render()">
   </div>
-  <button class="filters-toggle" onclick="toggleFilters()">Filters ↑</button>
+  <button class="filters-toggle" onclick="toggleFilters()" aria-expanded="false">Filters</button>
 </div>
+  <div class="filter-row chip-row" id="cat-filters"></div>
   <div class="controls-collapsible">
-  <div class="filter-row" id="cat-filters"></div>
   <div class="filter-row" id="icon-filters"></div>
   </div>
   <div class="active-summary" id="active-summary"></div>
@@ -103,21 +56,6 @@
   Amaro and vermouth are recommended on the rocks with a lemon twist. Port and brandy neat. Dessert wines chilled. When in doubt — ask the guest what they're in the mood for and let the tableside lines guide the conversation.
 </div>
 
-<div class="legend" style="margin:0.75rem 1.25rem 0;">
-  <div class="legend-title">Flavor Guide</div>
-  <div class="legend-grid">
-    <div class="legend-item">🌿 Herbal &amp; Amaro</div>
-    <div class="legend-item">🍊 Bitter</div>
-    <div class="legend-item">🍯 Sweet</div>
-    <div class="legend-item">🍷 Fortified &amp; Port</div>
-    <div class="legend-item">🥂 Dessert Wine</div>
-    <div class="legend-item">🥃 Neat</div>
-    <div class="legend-item">🌑 Dark &amp; Rich</div>
-    <div class="legend-item">🦴 Dry</div>
-    <div class="legend-item">🌸 Floral</div>
-    <div class="legend-item">🍎 Fruit</div>
-  </div>
-</div>
 
 <div class="result-count" id="result-count"></div>
 <div class="afters-list" id="afters-list">
@@ -127,7 +65,7 @@
   </div>
 </div>
 
-<script src="shared.js?v=2"></script>
+<script src="shared.js?v=3"></script>
 <script>
 let AFTERS = [];
 let activeCat = 'All';
@@ -189,7 +127,7 @@ function buildFilters() {
   iconEl.innerHTML = Object.entries(ICON_LABELS)
     .filter(([emoji]) => usedIcons.has(emoji))
     .map(([emoji, label]) =>
-      `<button class="icon-btn${activeIcons.has(emoji) ? ' active' : ''}" onclick="toggleIcon('${emoji}')">${emoji} ${esc(label)}</button>`
+      `<button class="icon-btn${activeIcons.has(emoji) ? ' active' : ''}" onclick="toggleIcon('${emoji}')">${esc(label)}</button>`
     ).join('');
 }
 
@@ -280,7 +218,7 @@ function render() {
     html += `<div class="section-head">
       ${anchor ? `<span id="${anchor}" style="display:block;position:relative;top:0;visibility:hidden;"></span>` : ''}
       <span class="section-name">${CAT_LABELS[cat]}</span>
-      ${SECTION_INTROS[cat] ? `<div class="section-intro">${SECTION_INTROS[cat]}</div>` : ''}
+      ${SECTION_INTROS[cat] ? `<div class="section-intro" onclick="this.classList.toggle('open')">${SECTION_INTROS[cat]}</div>` : ''}
     </div>`;
 
     items.forEach(a => {
@@ -293,8 +231,7 @@ function render() {
             <div class="afters-detail">${esc(a.detail)}</div>
             <div class="afters-producer">${esc(fullName)}</div>
             <div class="afters-icons">
-              ${a.icons.map(i => `<span class="afters-icon-badge">${esc(i)}</span>`).join('')}
-            </div>
+              </div>
           </div>
           <div class="afters-right">
             <div class="afters-price">$${esc(a.price)}</div>
@@ -303,6 +240,7 @@ function render() {
         </div>
         ${isOpen ? `<div class="afters-expand">
           <div class="tableside-line">${esc(a.tableside)}</div>
+          ${styleLine(a.icons, ICON_LABELS)}
           <div class="detail-grid">
             <div class="detail-block full">
               <div class="detail-label">Tasting Notes</div>
@@ -314,12 +252,12 @@ function render() {
             </div>
           </div>
           <div class="expand-section">
-            <div class="expand-section-title" onclick="toggleSec(event,'${esc(a.id)}-story')">The Story <span id="arr-${esc(a.id)}-story">▾</span></div>
-            <div class="expand-section-body" id="sec-${esc(a.id)}-story">${esc(a.story)}</div>
+            <div class="expand-section-title" onclick="toggleSec(event,'${esc(a.id)}-story')">The Story <span id="arr-${esc(a.id)}-story">▸</span></div>
+            <div class="expand-section-body" id="sec-${esc(a.id)}-story" style="display:none">${esc(a.story)}</div>
           </div>
           <div class="expand-section">
-            <div class="expand-section-title" onclick="toggleSec(event,'${esc(a.id)}-trivia')">Trivia &amp; Context <span id="arr-${esc(a.id)}-trivia">▾</span></div>
-            <div class="expand-section-body" id="sec-${esc(a.id)}-trivia">
+            <div class="expand-section-title" onclick="toggleSec(event,'${esc(a.id)}-trivia')">Trivia &amp; Context <span id="arr-${esc(a.id)}-trivia">▸</span></div>
+            <div class="expand-section-body" id="sec-${esc(a.id)}-trivia" style="display:none">
               ${(a.trivia || []).map(t => `<div class="trivia-item"><span class="trivia-bullet">◆</span><span>${esc(t)}</span></div>`).join('')}
             </div>
           </div>

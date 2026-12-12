@@ -1,43 +1,26 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-section="wine">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Wine Guide</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=1">
+<link rel="stylesheet" href="site.css?v=2">
 <style>
   
-  :root {
-    --muted: #7a6e5e; }
+  
   
   body { background: var(--bg); font-family: "Outfit", sans-serif; font-weight: 300;
     min-height: 100vh; -webkit-font-smoothing: antialiased; color: var(--cream); }
   .wrap { max-width: 420px; margin: 0 auto; min-height: 100vh; display: flex; flex-direction: column; padding-bottom: 3rem; }
 
   /* ── HEADER ── */
-  .header { padding: 3rem 1.5rem 2rem; text-align: center; position: relative; overflow: hidden; }
-  .header::before { content: ""; position: absolute; inset: 0;
-    background: radial-gradient(ellipse at 50% 0%, rgba(201,169,110,0.08), transparent 65%);
-    pointer-events: none; }
-  
-  .header-title { font-family: "Cormorant Garamond", serif;
-    font-size: clamp(2.4rem, 11vw, 3.8rem); font-weight: 300; color: var(--cream);
-    line-height: 1; letter-spacing: 0.02em; margin-bottom: 0.4rem; }
-  .header-subtitle { font-family: "Cormorant Garamond", serif; font-size: 1.05rem;
-    color: var(--gold-dim); font-style: italic; margin-bottom: 1rem; }
-  
-  .header-nav a { font-size: 13px; padding: 4px 14px; border-radius: 20px; border: 1px solid rgba(201,169,110,0.3); color: #8a6e42; text-decoration: none; font-family: 'Outfit', sans-serif; transition: all 0.15s; }
-  .header-nav a:hover { border-color: var(--gold-dim); color: var(--gold); }
-  .wine-count-badge { display: inline-flex; align-items: center; gap: 8px;
-    font-size: 15px; padding: 5px 14px; border-radius: 20px;
-    background: rgba(201,169,110,0.08); border: 1px solid var(--border2);
-    color: var(--gold); font-family: "Outfit", sans-serif; letter-spacing: 0.05em; }
+
 
   /* ── SEARCH ── */
 
   .search-icon { position: absolute; left: 14px; top: 50%; transform: translateY(-50%);
-    color: var(--gold-dim); font-size: 16px; pointer-events: none; }
+    color: var(--muted); font-size: 16px; pointer-events: none; }
   .search-input { width: 100%; background: var(--card); border: 1px solid var(--border2);
     border-radius: 12px; padding: 13px 16px 13px 40px; font-family: "Outfit", sans-serif;
     font-size: 15px; font-weight: 300; color: var(--cream); outline: none;
@@ -50,12 +33,12 @@
 
   .result-producer { font-family: "Cormorant Garamond", serif; font-size: 1.1rem;
     font-weight: 500; color: var(--cream); line-height: 1.2; }
-  .result-price { font-size: 15px; color: var(--gold); white-space: nowrap;
+  .result-price { font-size: 15px; color: var(--cream); white-space: nowrap;
     font-weight: 400; flex-shrink: 0; }
   .result-name { font-size: 15px; color: var(--muted); margin-top: 2px; line-height: 1.4; }
 
   .result-file { font-size: 15px; padding: 2px 8px; border-radius: 10px;
-    background: rgba(201,169,110,0.08); border: 1px solid var(--border2); color: var(--gold); }
+    background: rgba(240,232,216,0.08); border: 1px solid var(--border2); color: var(--cream); }
   .no-results { text-align: center; padding: 2rem 1rem; color: var(--muted);
     font-family: "Cormorant Garamond", serif; font-style: italic; font-size: 1rem; }
 
@@ -63,7 +46,7 @@
 
   .card-top { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 0.5rem; }
   .card-meta { font-size: 15px; letter-spacing: 0.12em; text-transform: uppercase;
-    color: var(--gold-dim); margin-bottom: 0.35rem; font-weight: 400; }
+    color: var(--muted); margin-bottom: 0.35rem; font-weight: 400; }
 
   .card-title { font-family: "Cormorant Garamond", serif; font-size: 1.5rem;
     font-weight: 400; color: var(--cream); line-height: 1.1; }
@@ -76,11 +59,8 @@
 
   /* ── FOOTER ── */
   .footer { padding: 2rem 1.5rem 1rem; text-align: center; margin-top: auto; }
-  .footer-text { font-size: 15px; color: var(--gold-dim); font-style: italic;
+  .footer-text { font-size: 15px; color: var(--muted); font-style: italic;
     font-family: "Cormorant Garamond", serif; line-height: 1.8; }
-  .icon-hint { display: flex; flex-wrap: wrap; justify-content: center;
-    gap: 8px; margin-top: 0.75rem; }
-  .icon-hint-item { font-size: 15px; color: var(--muted); }
 
   /* ── HIDE/SHOW ── */
   .browse-section { transition: opacity 0.2s; }
@@ -88,7 +68,7 @@
   .loading { display: flex; align-items: center; justify-content: center;
     gap: 10px; padding: 2rem; }
   .loading-spinner { width: 20px; height: 20px; border: 2px solid var(--border2);
-    border-top-color: var(--gold); border-radius: 50%;
+    border-top-color: var(--cream); border-radius: 50%;
     animation: spin 0.8s linear infinite; flex-shrink: 0; }
 
 </style>
@@ -96,14 +76,10 @@
 <body>
 <div class="wrap">
 
-  <div class="header">
-    <div class="header-eyebrow">Staff Reference Guide</div>
+  <div class="site-header">
+    <div class="header-nav"><a href="index.html">← Home</a></div>
     <div class="header-title">The Wine List</div>
-    <div class="header-subtitle">Search across all sections</div>
-    <div class="wine-count-badge" id="wine-count-badge">Loading…</div>
-    <div class="header-nav">
-      <a href="index.html">← Home</a>
-    </div>
+    <div class="header-chef" id="wine-count-badge">Loading…</div>
   </div>
 
   <div class="search-section">
@@ -136,7 +112,7 @@
           </div>
           <div class="card-arrow">›</div>
         </div>
-        <div class="card-desc" style="font-style:italic;font-family:'Cormorant Garamond',serif;font-size:15px;">&ldquo;In victory, you deserve Champagne. In defeat, you need it.&rdquo;<div style="font-style:normal;font-size:15px;letter-spacing:0.05em;color:var(--gold-dim);margin-top:4px;">— Napoleon Bonaparte</div></div>
+        <div class="card-desc" style="font-style:italic;font-family:'Cormorant Garamond',serif;font-size:15px;">&ldquo;In victory, you deserve Champagne. In defeat, you need it.&rdquo;<div style="font-style:normal;font-size:15px;letter-spacing:0.05em;color:var(--muted);margin-top:4px;">— Napoleon Bonaparte</div></div>
         <div class="card-pills">
           <span class="pill">Champagne</span>
           <span class="pill">Austrian Sekt</span>
@@ -151,7 +127,7 @@
         <div class="card-top">
           <div>
             <div class="dot-row">
-              <div class="dot" style="background:#c9a96e"></div>
+              <div class="dot" style="background:var(--cream)"></div>
               <div class="dot" style="background:#d4b88a"></div>
               <div class="dot" style="background:#5a8a5a"></div>
             </div>
@@ -159,7 +135,7 @@
           </div>
           <div class="card-arrow">›</div>
         </div>
-        <div class="card-desc" style="font-style:italic;font-family:'Cormorant Garamond',serif;font-size:15px;">&ldquo;Wine is a living thing, a piece of history, a reflection of the earth and the people who made it.&rdquo;<div style="font-style:normal;font-size:15px;letter-spacing:0.05em;color:var(--gold-dim);margin-top:4px;">— Karen MacNeil</div></div>
+        <div class="card-desc" style="font-style:italic;font-family:'Cormorant Garamond',serif;font-size:15px;">&ldquo;Wine is a living thing, a piece of history, a reflection of the earth and the people who made it.&rdquo;<div style="font-style:normal;font-size:15px;letter-spacing:0.05em;color:var(--muted);margin-top:4px;">— Karen MacNeil</div></div>
         <div class="card-pills">
           <span class="pill">Grüner Veltliner</span>
           <span class="pill">Riesling</span>
@@ -182,7 +158,7 @@
           </div>
           <div class="card-arrow">›</div>
         </div>
-        <div class="card-desc" style="font-style:italic;font-family:'Cormorant Garamond',serif;font-size:15px;">&ldquo;The vine makes the wine, but the soil makes the vine.&rdquo;<div style="font-style:normal;font-size:15px;letter-spacing:0.05em;color:var(--gold-dim);margin-top:4px;">— Burgundian proverb</div></div>
+        <div class="card-desc" style="font-style:italic;font-family:'Cormorant Garamond',serif;font-size:15px;">&ldquo;The vine makes the wine, but the soil makes the vine.&rdquo;<div style="font-style:normal;font-size:15px;letter-spacing:0.05em;color:var(--muted);margin-top:4px;">— Burgundian proverb</div></div>
         <div class="card-pills">
           <span class="pill">Pinot Noir</span>
           <span class="pill">Blaufränkisch</span>
@@ -219,15 +195,6 @@
       <div class="footer-text">
         Filters, icons, and price sliders available within each section.<br>
         Use the search above to find any wine across the full list.
-      </div>
-      <div class="icon-hint">
-        <span class="icon-hint-item">☕ Firm tannins</span>
-        <span class="icon-hint-item">🧈 Silky tannins</span>
-        <span class="icon-hint-item">🦴 Bone dry</span>
-        <span class="icon-hint-item">🧂 Mineral</span>
-        <span class="icon-hint-item">🍄 Earthy</span>
-        <span class="icon-hint-item">🏺 Large format</span>
-        <span class="icon-hint-item">🍷 By the glass</span>
       </div>
     </div>
 
@@ -306,7 +273,7 @@ function handleSearch() {
       </div>
       <div class="result-name">${w.name}</div>
       <div class="result-meta">
-        <span class="result-tag" style="color:var(--gold);border-color:var(--border2);">Bin ${w.id}</span>
+        <span class="result-tag" style="color:var(--cream);border-color:var(--border2);">Bin ${w.id}</span>
         <span class="result-tag">${w.cat}</span>
         <span class="result-tag">${w.vintage}</span>
         <span class="result-file">${FILE_LABELS[w.file]}</span>

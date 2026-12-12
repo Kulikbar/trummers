@@ -1,72 +1,27 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-section="bar">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Cocktails — Staff Reference</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=1">
+<link rel="stylesheet" href="site.css?v=2">
 <style>
   
-  :root {
-    --muted: #8a7e6e; }
-
-  .site-header::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 0%, rgba(139,100,32,0.08) 0%, transparent 70%); pointer-events: none; }
-  .header-eyebrow { font-size: 15px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold-dim); font-weight: 400; margin-bottom: 0.75rem; }
-  .header-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2rem, 8vw, 3.2rem); font-weight: 300; color: var(--cream); line-height: 1; letter-spacing: 0.02em; margin-bottom: 0.3rem; }
-
-  .header-nav a { font-size: 13px; padding: 4px 14px; border-radius: 20px; border: 1px solid rgba(201,169,110,0.3); color: #8a6e42; text-decoration: none; font-family: 'Outfit', sans-serif; transition: all 0.15s; }
-  .header-nav a:hover { border-color: var(--gold-dim); color: var(--gold); }
-
-  .toc-pill { flex-shrink: 0; padding: 4px 12px; border-radius: 20px; border: 1px solid var(--border); background: transparent; color: var(--muted); font-family: 'Outfit', sans-serif; font-size: 13px; text-decoration: none; transition: all 0.15s; white-space: nowrap; display: inline-block; margin-bottom: 0.75rem; }
   
-  .controls { padding: 0.75rem 1.25rem 0.75rem; position: sticky; top: 0; z-index: 100; background: var(--bg); border-bottom: 1px solid var(--border); }
+
   [id^='sec-'] { scroll-margin-top: 360px; }
   [id^='card-'] { scroll-margin-top: 360px; }
   .search-wrap { position: relative; margin-bottom: 0.75rem; }
-  
-  #search { width: 100%; background: var(--bg3); border: 1px solid var(--border); border-radius: 8px; padding: 10px 14px 10px 38px; color: var(--cream); font-family: 'Outfit', sans-serif; font-size: 15px; font-weight: 300; outline: none; transition: border-color 0.2s; }
-  #search::placeholder { color: var(--muted); }
-  #search:focus { border-color: var(--gold-dim); }
 
   .main-list { padding: 0 1rem 5rem; }
 
-  .cocktail-card { border: 1px solid var(--border); border-radius: 10px; margin-bottom: 8px; background: var(--card); overflow: hidden; cursor: pointer; transition: border-color 0.2s; }
-  .cocktail-card:hover { border-color: var(--border2); }
-  .cocktail-card.open { border-color: var(--gold-dim); }
-  .cocktail-card.star { border-color: rgba(201,169,110,0.35); }
-  .cocktail-card-top { display: flex; align-items: flex-start; padding: 14px 16px; gap: 12px; }
-  .cocktail-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--gold-dim); flex-shrink: 0; margin-top: 7px; }
-  .cocktail-dot.gold { background: var(--gold); }
-  .cocktail-main { flex: 1; min-width: 0; }
-  .cocktail-type { font-size: 15px; letter-spacing: 0.12em; color: var(--gold-dim); margin-bottom: 2px; }
-  .cocktail-name { font-family: 'Cormorant Garamond', serif; font-size: 18px; font-weight: 500; color: var(--cream); line-height: 1.2; }
-  .cocktail-ingredients { font-size: 15px; color: var(--muted); margin-top: 3px; line-height: 1.4; font-style: italic; }
-  .cocktail-icons { display: flex; gap: 3px; flex-wrap: wrap; margin-top: 6px; align-items: center; }
-  .cocktail-icon-badge { font-size: 15px; line-height: 1; }
-  .na-badge { font-size: 15px; padding: 2px 8px; border-radius: 10px; background: var(--green-dim); border: 1px solid rgba(90,154,106,0.3); color: var(--green); margin-left: 2px; font-weight: 500; }
-  .star-badge { font-size: 15px; padding: 2px 8px; border-radius: 10px; background: rgba(201,169,110,0.15); border: 1px solid rgba(201,169,110,0.4); color: var(--gold2); margin-left: 2px; font-weight: 500; }
-  .cocktail-right { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; flex-shrink: 0; }
-  .cocktail-price { font-family: 'Cormorant Garamond', serif; font-size: 18px; color: var(--gold); }
-  
-  .cocktail-card.open .chevron { transform: rotate(180deg); }
-  .cocktail-expand { display: none; padding: 0 16px 16px; border-top: 1px solid var(--border); animation: fadeIn 0.2s ease; }
-  .cocktail-card.open .cocktail-expand { display: block; }
-
-  .ingredient-pills { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 14px; }
-  .ingredient-pill { font-size: 15px; padding: 3px 10px; border-radius: 20px; border: 1px solid var(--border2); color: var(--gold); background: rgba(201,169,110,0.05); }
-  .expand-section { border-top: 1px solid var(--border); padding-top: 12px; margin-top: 12px; }
-  .expand-section-title { font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold-dim); margin-bottom: 8px; display: flex; align-items: center; justify-content: space-between; cursor: pointer; }
-
   .classic-recipe { background: var(--bg3); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; margin: 14px 0 4px; }
-  .classic-recipe-title { font-size: 15px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold-dim); margin-bottom: 8px; }
+  .classic-recipe-title { font-size: 15px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
   .classic-recipe-parts { font-family: 'Cormorant Garamond', serif; font-size: 15px; color: var(--cream); line-height: 1.8; }
   .classic-recipe-note { font-size: 15px; color: var(--muted); margin-top: 6px; font-style: italic; }
   .loading { display: flex; align-items: center; justify-content: center; gap: 10px; padding: 4rem 2rem; }
-  .loading-spinner { width: 20px; height: 20px; border: 2px solid var(--border2); border-top-color: var(--gold); border-radius: 50%; animation: spin 0.8s linear infinite; flex-shrink: 0; }
-
-  .controls-collapsible { overflow: hidden; transition: max-height 0.3s ease, opacity 0.3s ease; max-height: 600px; opacity: 1; }
-  .controls.collapsed .controls-collapsible { max-height: 0; opacity: 0; }
+  .loading-spinner { width: 20px; height: 20px; border: 2px solid var(--border2); border-top-color: var(--cream); border-radius: 50%; animation: spin 0.8s linear infinite; flex-shrink: 0; }
 
 </style>
 </head>
@@ -82,39 +37,18 @@
     <a href="afters.html">Afters →</a>
   </div>
 </div>
-<nav class="toc-pills">
-  <a class="toc-pill" href="#sec-house">House Cocktails</a>
-  <a class="toc-pill" href="#sec-na">Alcohol Free</a>
-  <a class="toc-pill" href="#sec-dessert">Dessert Cocktails</a>
-  <a class="toc-pill" href="#sec-classics">Classic Cocktails</a>
-</nav>
-<div class="controls">
+<div class="controls collapsed">
   <div class="search-row-wrap"><div class="search-wrap" style="flex:1;">
     <span class="search-icon">⌕</span>
     <input id="search" type="search" placeholder="Search cocktails, ingredients, flavors…" autocomplete="off" oninput="render()">
   </div>
-  <button class="filters-toggle" onclick="toggleFilters()">Filters ↑</button>
+  <button class="filters-toggle" onclick="toggleFilters()" aria-expanded="false">Filters</button>
 </div>
+  <div class="filter-row chip-row" id="cat-filters"></div>
   <div class="controls-collapsible">
-  <div class="filter-row" id="cat-filters"></div>
   <div class="filter-row" id="icon-filters"></div>
   </div>
   <div class="active-summary" id="active-summary"></div>
-</div>
-<div class="legend" style="margin:0.75rem 1.25rem 0;">
-  <div class="legend-title">Flavor Icons</div>
-  <div class="legend-grid">
-    <div class="legend-item">🍋 Citrus</div>
-    <div class="legend-item">🌸 Floral</div>
-    <div class="legend-item">🌶️ Spicy</div>
-    <div class="legend-item">🍓 Fruity</div>
-    <div class="legend-item">🏔️ Smoky</div>
-    <div class="legend-item">🥃 Spirit-Forward</div>
-    <div class="legend-item">🥚 Egg White</div>
-    <div class="legend-item">🍾 Large Format</div>
-    <div class="legend-item">☕ Rich &amp; Coffee</div>
-    <div class="legend-item">🍯 Honey &amp; Sweet</div>
-  </div>
 </div>
 <div class="result-count" id="result-count"></div>
 <div class="main-list" id="main-list">
@@ -123,7 +57,7 @@
     <div class="loading-text">Loading cocktails…</div>
   </div>
 </div>
-<script src="shared.js?v=2"></script>
+<script src="shared.js?v=3"></script>
 <script>
 let ALL_DATA = [];
 let activeCat = 'All', activeIcons = new Set(), openId = null;
@@ -144,7 +78,7 @@ function buildFilters() {
     `<button class="filter-btn${activeCat===c?' active':''}" onclick="setCat('${esc(c)}')">${esc(c)}</button>`
   ).join('');
   document.getElementById('icon-filters').innerHTML = Object.entries(ICON_LABELS).map(([e,l]) =>
-    `<button class="icon-btn${activeIcons.has(e)?' active':''}" onclick="toggleIcon('${e}')">${e} ${esc(l)}</button>`
+    `<button class="icon-btn${activeIcons.has(e)?' active':''}" onclick="toggleIcon('${e}')">${esc(l)}</button>`
   ).join('');
 }
 
@@ -193,7 +127,7 @@ function render() {
     if (!items.length) continue;
     total += sec !== 'Classic Cocktails' ? items.length : 0;
     const anchor = SECTION_ANCHORS[sec];
-    html += `${anchor ? `<span id="${anchor}" style="display:block;visibility:hidden;height:0;"></span>` : ''}<div class="section-head"><span class="section-name">${esc(sec)}</span><div class="section-intro">${SECTION_INTROS[sec]}</div></div>`;
+    html += `${anchor ? `<span id="${anchor}" style="display:block;visibility:hidden;height:0;"></span>` : ''}<div class="section-head"><span class="section-name">${esc(sec)}</span><div class="section-intro" onclick="this.classList.toggle('open')">${SECTION_INTROS[sec]}</div></div>`;
     items.forEach(c => { html += sec === 'Classic Cocktails' ? buildClassic(c) : buildCard(c); });
   }
 
@@ -218,10 +152,9 @@ function buildCard(c) {
         <div class="cocktail-name">${esc([c.producer, c.name].filter(Boolean).join(' '))}</div>
         <div class="cocktail-ingredients">${esc((c.ingredients||[]).join(', '))}</div>
         <div class="cocktail-icons">
-          ${(c.icons||[]).map(i=>`<span class="cocktail-icon-badge">${esc(i)}</span>`).join('')}
-          ${c.star?'<span class="star-badge">★ Signature</span>':''}
-          ${c.na&&c.type==='Mocktail'?'<span class="na-badge">🌿 Alcohol Free</span>':''}
-          ${c.type==='Non-Alcoholic Wine'?'<span class="na-badge">🍾 Non-Alcoholic Wine</span>':''}
+          ${c.star?'<span class="star-badge">Signature</span>':''}
+          ${c.na&&c.type==='Mocktail'?'<span class="na-badge">Alcohol free</span>':''}
+          ${c.type==='Non-Alcoholic Wine'?'<span class="na-badge">Non-alcoholic wine</span>':''}
         </div>
       </div>
       <div class="cocktail-right">
@@ -236,10 +169,11 @@ function buildCard(c) {
 function buildExpand(c) {
   return `<div class="cocktail-expand">
     ${c.tableside ? `<div class="tableside-line">${esc(c.tableside)}</div>` : ''}
+          ${styleLine(c.icons, ICON_LABELS)}
     <div class="detail-label">Ingredients</div>
     <div class="ingredient-pills">${(c.ingredients||[]).map(i=>`<span class="ingredient-pill">${esc(i)}</span>`).join('')}</div>
-    ${c.story ? `<div class="expand-section"><div class="expand-section-title" onclick="toggleSec(event,'${esc(c.id)}-story')">The Story <span id="arr-${esc(c.id)}-story">▾</span></div><div class="expand-section-body" id="sec-${esc(c.id)}-story">${esc(c.story)}</div></div>` : ''}
-    ${(c.trivia||[]).length ? `<div class="expand-section"><div class="expand-section-title" onclick="toggleSec(event,'${esc(c.id)}-trivia')">Trivia <span id="arr-${esc(c.id)}-trivia">▾</span></div><div class="expand-section-body" id="sec-${esc(c.id)}-trivia">${c.trivia.map(t=>`<div class="trivia-item"><span class="trivia-bullet">◆</span><span>${esc(t)}</span></div>`).join('')}</div></div>` : ''}
+    ${c.story ? `<div class="expand-section"><div class="expand-section-title" onclick="toggleSec(event,'${esc(c.id)}-story')">The Story <span id="arr-${esc(c.id)}-story">▸</span></div><div class="expand-section-body" id="sec-${esc(c.id)}-story" style="display:none">${esc(c.story)}</div></div>` : ''}
+    ${(c.trivia||[]).length ? `<div class="expand-section"><div class="expand-section-title" onclick="toggleSec(event,'${esc(c.id)}-trivia')">Trivia <span id="arr-${esc(c.id)}-trivia">▸</span></div><div class="expand-section-body" id="sec-${esc(c.id)}-trivia" style="display:none">${c.trivia.map(t=>`<div class="trivia-item"><span class="trivia-bullet">◆</span><span>${esc(t)}</span></div>`).join('')}</div></div>` : ''}
   </div>`;
 }
 
@@ -257,8 +191,9 @@ function buildClassic(c) {
     </div>
     ${isOpen ? `<div class="cocktail-expand">
       <div class="tableside-line">${esc(c.one_liner||'')}</div>
+          ${styleLine(c.icons, ICON_LABELS)}
       <div style="font-size:15px;color:var(--muted);line-height:1.7;margin-top:4px;">${esc(c.story||'')}</div>
-      ${(c.trivia||[]).length ? `<div class="expand-section"><div class="expand-section-title" onclick="toggleSec(event,'${esc(c.id)}-trivia')">Trivia <span id="arr-${esc(c.id)}-trivia">▾</span></div><div class="expand-section-body" id="sec-${esc(c.id)}-trivia">${c.trivia.map(t=>`<div class="trivia-item"><span class="trivia-bullet">◆</span><span>${esc(t)}</span></div>`).join('')}</div></div>` : ''}
+      ${(c.trivia||[]).length ? `<div class="expand-section"><div class="expand-section-title" onclick="toggleSec(event,'${esc(c.id)}-trivia')">Trivia <span id="arr-${esc(c.id)}-trivia">▸</span></div><div class="expand-section-body" id="sec-${esc(c.id)}-trivia" style="display:none">${c.trivia.map(t=>`<div class="trivia-item"><span class="trivia-bullet">◆</span><span>${esc(t)}</span></div>`).join('')}</div></div>` : ''}
     </div>` : ''}
   </div>`;
 }

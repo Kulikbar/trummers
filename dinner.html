@@ -1,71 +1,42 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-section="kitchen">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Dinner · Staff Reference</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=1">
+<link rel="stylesheet" href="site.css?v=2">
 <style>
   
-  :root {
-    --muted: #8a7e6e; }
+  
 
   /* ── HEADER ── */
 
-  .header-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2rem, 8vw, 3.2rem); font-weight: 300; color: var(--cream); line-height: 1; letter-spacing: 0.02em; margin-bottom: 0.3rem; }
-
-  .header-nav a { font-size: 13px; padding: 4px 14px; border-radius: 20px; border: 1px solid rgba(201,169,110,0.3); color: #8a6e42; text-decoration: none; transition: all 0.15s; }
-  .header-nav a:hover { border-color: var(--gold-dim); color: var(--gold); }
-
   /* ── TOC PILLS ── */
 
-  .toc-pill { flex-shrink: 0; padding: 4px 12px; border-radius: 20px; border: 1px solid var(--border); background: transparent; color: var(--muted); font-size: 13px; cursor: pointer; text-decoration: none; transition: all 0.15s; white-space: nowrap; display: inline-block; margin-bottom: 0.75rem; }
-
   /* ── CONTROLS ── */
-  .controls { padding: 0.75rem 1.25rem 0.5rem; position: sticky; top: 0; z-index: 100; background: var(--bg); border-bottom: 1px solid var(--border); }
+  
   [id^='sec-'] { scroll-margin-top: 360px; }
   [id^='card-'] { scroll-margin-top: 360px; }
   .search-wrap { position: relative; margin-bottom: 0.6rem; }
-  
-  #search { width: 100%; background: var(--bg3); border: 1px solid var(--border); border-radius: 8px; padding: 10px 14px 10px 38px; color: var(--cream); font-family: 'Outfit', sans-serif; font-size: 15px; font-weight: 300; outline: none; transition: border-color 0.2s; }
-  #search::placeholder { color: var(--muted); }
-  #search:focus { border-color: var(--gold-dim); }
 
   /* Allergen filter */
 
-  .active-summary { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; padding: 4px 0 2px; min-height: 1.6em; }
-  .active-tag { display: flex; align-items: center; gap: 4px; font-size: 13px; padding: 2px 8px; border-radius: 12px; background: rgba(201,169,110,0.1); border: 1px solid var(--border2); color: var(--gold); }
-  
-  .clear-all { font-size: 13px; color: var(--muted); background: none; border: none; cursor: pointer; padding: 2px 6px; font-family: 'Outfit', sans-serif; text-decoration: underline; text-underline-offset: 2px; }
-
-  /* ── TONIGHT BANNER ── */
-  .tonight-banner { margin: 0.75rem 1rem 0; padding: 12px 16px; background: rgba(201,169,110,0.06); border: 1px solid var(--border2); border-radius: 10px; display: flex; align-items: center; gap: 12px; }
 
   /* ── ALLERGEN LEGEND ── */
   
-  .legend-title { font-size: 15px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold-dim); margin-bottom: 6px; cursor: pointer; display: flex; align-items: center; justify-content: space-between; }
+  .legend-title { font-size: 15px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; cursor: pointer; display: flex; align-items: center; justify-content: space-between; }
   .legend-body { display: none; }
 
   /* ── DISH CARD ── */
 
-  .dish-card.tonight { border-color: rgba(201,169,110,0.35); }
-
-  .dish-cat-line { font-size: 15px; letter-spacing: 0.1em; color: var(--gold-dim); margin-bottom: 2px; }
-
-  .tonight-badge { font-size: 13px; padding: 2px 8px; border-radius: 10px; background: rgba(201,169,110,0.15); border: 1px solid rgba(201,169,110,0.4); color: var(--gold); font-weight: 500; }
-
   /* Allergen dots on closed card */
 
-  .dish-price-note { font-size: 15px; color: var(--muted); text-align: right; line-height: 1.3; }
-
   /* Expand sections */
-  .expand-section { border-top: 1px solid var(--border); padding-top: 12px; margin-top: 12px; }
-  .expand-section-title { font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold-dim); margin-bottom: 8px; display: flex; align-items: center; justify-content: space-between; cursor: pointer; }
 
   .sourcing-item { padding: 10px 12px; background: var(--bg3); border-radius: 8px; border: 1px solid var(--border); margin-bottom: 8px; }
 
-  .chef-note { padding: 10px 12px; background: rgba(201,169,110,0.05); border-radius: 8px; border: 1px solid var(--border2); font-size: 13px; color: var(--muted); line-height: 1.6; }
+  .chef-note { padding: 10px 12px; background: rgba(240,232,216,0.05); border-radius: 8px; border: 1px solid var(--border2); font-size: 13px; color: var(--muted); line-height: 1.6; }
   
   .afters-pairing-row { display: flex; flex-wrap: wrap; gap: 5px; }
   .pairing-cards { display: flex; flex-direction: column; gap: 6px; margin-bottom: 4px; }
@@ -73,14 +44,11 @@
   .pairing-item:hover { border-color: var(--border2); }
   .pairing-item-name { font-family: 'Cormorant Garamond', serif; font-size: 15px; color: var(--cream); margin-bottom: 3px; }
   .pairing-item-note { font-size: 15px; color: var(--muted); line-height: 1.5; }
-  .pairing-item-price { font-family: 'Cormorant Garamond', serif; font-size: 15px; color: var(--gold); flex-shrink: 0; margin-left: 12px; }
-  .afters-tag { font-size: 15px; padding: 3px 10px; border-radius: 6px; background: rgba(201,169,110,0.06); border: 1px solid var(--border2); color: var(--gold); }
+  .pairing-item-price { font-family: 'Cormorant Garamond', serif; font-size: 15px; color: var(--cream); flex-shrink: 0; margin-left: 12px; }
+  .afters-tag { font-size: 15px; padding: 3px 10px; border-radius: 6px; background: rgba(240,232,216,0.06); border: 1px solid var(--border2); color: var(--cream); }
 
   /* ── LOADING ── */
   .loading { display: flex; align-items: center; justify-content: center; gap: 10px; padding: 4rem 2rem; }
-
-  .controls-collapsible { overflow: hidden; transition: max-height 0.3s ease, opacity 0.3s ease; max-height: 600px; opacity: 1; }
-  .controls.collapsed .controls-collapsible { max-height: 0; opacity: 0; }
 
 </style>
 </head>
@@ -98,54 +66,42 @@
   </div>
 </div>
 
-<nav class="toc-pills">
-  <a class="toc-pill" href="#sec-apps">Appetizers</a>
-  <a class="toc-pill" href="#sec-bread">Bread</a>
-  <a class="toc-pill" href="#sec-spit">Spit Roasted</a>
-  <a class="toc-pill" href="#sec-daily">Daily Offerings</a>
-  <a class="toc-pill" href="#sec-sea">Sea</a>
-  <a class="toc-pill" href="#sec-land">Land</a>
-  <a class="toc-pill" href="#sec-pasta">Pasta &amp; Rice</a>
-  <a class="toc-pill" href="#sec-sides">To Accompany</a>
-</nav>
-
-<div class="controls">
+<div class="controls collapsed">
   <div class="search-row-wrap"><div class="search-wrap" style="flex:1;">
     <span class="search-icon">⌕</span>
     <input id="search" type="search" placeholder="Search dishes, ingredients, techniques…" autocomplete="off" oninput="render()">
   </div>
-  <button class="filters-toggle" onclick="toggleFilters()">Filters ↑</button>
+  <button class="filters-toggle" onclick="toggleFilters()" aria-expanded="false">Filters</button>
 </div>
+  <div class="filter-row chip-row" id="cat-filters"></div>
   <div class="controls-collapsible">
-  <div class="filter-row" id="cat-filters"></div>
   <div class="allergen-row" id="allergen-filters"></div>
+  <div class="allergen-legend">
+    <div class="legend-title" onclick="toggleLegend()">
+      <span>Filter Guide</span>
+      <span id="legend-arr">▸</span>
+    </div>
+    <div class="legend-body" id="legend-body">
+      <div style="height:8px;"></div>
+      <div class="legend-row">
+        <div class="legend-swatch strict">solid</div>
+        <span><strong style="color:var(--cream);">Strict</strong>: contains none. Safe for severe allergies. Tap once.</span>
+      </div>
+      <div class="legend-row">
+        <div class="legend-swatch mod">dashed</div>
+        <span><strong style="color:var(--cream);">Modifiable</strong>: can be made safe. Confirm with kitchen. Tap twice.</span>
+      </div>
+      <div class="legend-row" style="margin-bottom:0;">
+        <div class="legend-swatch" style="border:1px solid var(--border);color:var(--muted);font-size:15px;">off</div>
+        <span>Tap a third time to turn off.</span>
+      </div>
+    </div>
+  </div>
   </div>
   <div class="active-summary" id="active-summary"></div>
 </div>
 
 <div id="tonight-banner-wrap"></div>
-
-<div class="allergen-legend" style="margin:0.75rem 1.25rem 0;">
-  <div class="legend-title" onclick="toggleLegend()">
-    <span>Filter Guide</span>
-    <span id="legend-arr">▸</span>
-  </div>
-  <div class="legend-body" id="legend-body">
-    <div style="height:8px;"></div>
-    <div class="legend-row">
-      <div class="legend-swatch strict">solid</div>
-      <span><strong style="color:var(--cream);">Strict</strong>: contains none. Safe for severe allergies. Tap once.</span>
-    </div>
-    <div class="legend-row">
-      <div class="legend-swatch mod">dashed</div>
-      <span><strong style="color:var(--cream);">Modifiable</strong>: can be made safe. Confirm with kitchen. Tap twice.</span>
-    </div>
-    <div class="legend-row" style="margin-bottom:0;">
-      <div class="legend-swatch" style="border:1px solid var(--border);color:var(--muted);font-size:15px;">off</div>
-      <span>Tap a third time to turn off.</span>
-    </div>
-  </div>
-</div>
 
 <div class="result-count" id="result-count"></div>
 <div class="dish-list" id="dish-list">
@@ -163,15 +119,15 @@ let allergenStates = {};
 let openId = null;
 
 const ALLERGENS = [
-  { key: 'shellfish', label: '🦐 Shellfish-free' },
-  { key: 'dairy',     label: '🥛 Dairy-free' },
-  { key: 'nuts',      label: '🌰 Nut-free' },
-  { key: 'gluten',    label: '🌾 Gluten-free' },
-  { key: 'eggs',      label: '🥚 Egg-free' },
-  { key: 'soy',       label: '🫘 Soy-free' },
-  { key: 'peanuts',   label: '🥜 Peanut-free' },
-  { key: 'vegetarian',label: '🌿 Vegetarian' },
-  { key: 'vegan',     label: '🌱 Vegan' },
+  { key: 'shellfish', label: 'Shellfish-free' },
+  { key: 'dairy',     label: 'Dairy-free' },
+  { key: 'nuts',      label: 'Nut-free' },
+  { key: 'gluten',    label: 'Gluten-free' },
+  { key: 'eggs',      label: 'Egg-free' },
+  { key: 'soy',       label: 'Soy-free' },
+  { key: 'peanuts',   label: 'Peanut-free' },
+  { key: 'vegetarian',label: 'Vegetarian' },
+  { key: 'vegan',     label: 'Vegan' },
 ];
 
 const CAT_ORDER = ['Appetizers','Bread Service','Spit Roasted','Daily Offerings','Sea','Land','Pasta & Rice','To Accompany'];
@@ -193,24 +149,24 @@ const SECTION_INTROS = {
 };
 
 
-const ALLERGEN_LABELS = { shellfish:'🦐', dairy:'🥛', nuts:'🌰', gluten:'🌾', eggs:'🥚', soy:'🫘', peanuts:'🥜', vegetarian:'🌿', vegan:'🌱' };
+const ALLERGEN_LABELS = { shellfish:'Shellfish', dairy:'Dairy', nuts:'Nuts', gluten:'Gluten', eggs:'Eggs', soy:'Soy', peanuts:'Peanuts', vegetarian:'Vegetarian', vegan:'Vegan' };
 
 // ── TONIGHT BANNER ──────────────────────────────────────────────────────────
 function buildBanner() {
   const wrap = document.getElementById('tonight-banner-wrap');
   const feature = rotisserieTonight(DISHES);
   if (feature) {
-    wrap.innerHTML = `<div class="tonight-banner" style="margin:0.75rem 1rem 0;cursor:pointer;" onclick="toggleCard('${esc(feature.id)}')">
+    wrap.innerHTML = `<div class="tonight-banner" style="cursor:pointer;" onclick="toggleCard('${esc(feature.id)}')">
       <div class="tonight-dot"></div>
       <div>
         <div class="tonight-label">Tonight from the Rotisserie</div>
         <div class="tonight-name">${esc(feature.name)}</div>
         <div class="tonight-detail">${esc(feature.description)} · limited availability</div>
-        <div class="tonight-link" style="font-size:15px;color:var(--gold-dim);margin-top:3px;">View dish details →</div>
+        <div class="tonight-link">View dish details →</div>
       </div>
     </div>`;
   } else {
-    wrap.innerHTML = `<div class="tonight-banner" style="margin:0.75rem 1rem 0;">
+    wrap.innerHTML = `<div class="tonight-banner">
       <div class="tonight-dot" style="background:var(--muted);animation:none;"></div>
       <div>
         <div class="tonight-label">Rotisserie</div>
@@ -354,7 +310,7 @@ function render() {
     const anchor = CAT_ANCHORS[cat] || '';
     html += `${anchor ? `<span id="${anchor}" style="display:block;visibility:hidden;height:0;"></span>` : ''}<div class="section-head">
       <span class="section-name">${esc(cat)}</span>
-      ${SECTION_INTROS[cat] ? `<div class="section-intro">${SECTION_INTROS[cat]}</div>` : ''}
+      ${SECTION_INTROS[cat] ? `<div class="section-intro" onclick="this.classList.toggle('open')">${SECTION_INTROS[cat]}</div>` : ''}
     </div>`;
 
     dishes.forEach(d => {
@@ -368,9 +324,9 @@ function render() {
       const dotHtml = keyAllergens.map(key => {
         const status = getAllergenStatus(d, key);
         const emoji = ALLERGEN_LABELS[key];
-        if (status === 'contains') return `<span class="a-dot contains">${emoji} Contains</span>`;
-        if (status === 'modifiable' || status === 'check') return `<span class="a-dot modifiable">${emoji} Check</span>`;
-        return `<span class="a-dot safe">${emoji} Safe</span>`;
+        if (status === 'contains') return `<span class="a-dot contains">${emoji} · Contains</span>`;
+        if (status === 'modifiable' || status === 'check') return `<span class="a-dot modifiable">${emoji} · Check</span>`;
+        return `<span class="a-dot safe">${emoji} · Safe</span>`;
       }).join('');
 
       const priceDisplay = d.price ? `$${d.price}` : 'MKT';
@@ -378,15 +334,15 @@ function render() {
 
       html += `<div class="dish-card${isOpen?' open':''}${isTonight?' tonight':''}" id="card-${esc(d.id)}" onclick="toggleCard('${esc(d.id)}')">
         <div class="dish-card-top">
-          <div class="dish-dot"${isTonight?' style="background:var(--gold);"':''}></div>
+          <div class="dish-dot"${isTonight?' style="background:var(--cream);"':''}></div>
           <div class="dish-main">
             <div class="dish-cat-line">${esc(d.cat)}${esc(d.day ? ' · '+d.day : '')}</div>
             <div class="dish-name">${esc(d.name)}</div>
             <div class="dish-desc">${esc(d.description)}</div>
             <div class="badge-row">
-              ${isTonight ? '<span class="tonight-badge">⭐ Tonight</span>' : ''}
-              ${veg==='yes'||veg==='modifiable' ? `<span class="veg-badge">${veg==='yes'?'🌿 Veg':'🌿 Can modify'}</span>` : ''}
-              ${vegan==='yes'||vegan==='modifiable' ? `<span class="vegan-badge">${vegan==='yes'?'🌱 Vegan':'🌱 Can modify'}</span>` : ''}
+              ${isTonight ? '<span class="tonight-badge">Tonight</span>' : ''}
+              ${veg==='yes'||veg==='modifiable' ? `<span class="veg-badge">${veg==='yes'?'Vegetarian':'Vegetarian on request'}</span>` : ''}
+              ${vegan==='yes'||vegan==='modifiable' ? `<span class="vegan-badge">${vegan==='yes'?'Vegan':'Vegan on request'}</span>` : ''}
             </div>
             <div class="allergen-dots">${dotHtml}</div>
           </div>
@@ -411,9 +367,9 @@ function render() {
 function buildExpand(d) {
   const allKeys = ['shellfish','dairy','nuts','gluten','eggs','soy','peanuts','vegetarian','vegan'];
   const allergenLabels = {
-    shellfish:'🦐 Shellfish', dairy:'🥛 Dairy', nuts:'🌰 Nuts',
-    gluten:'🌾 Gluten', eggs:'🥚 Eggs', soy:'🫘 Soy', peanuts:'🥜 Peanuts',
-    vegetarian:'🌿 Vegetarian', vegan:'🌱 Vegan'
+    shellfish:'Shellfish', dairy:'Dairy', nuts:'Nuts',
+    gluten:'Gluten', eggs:'Eggs', soy:'Soy', peanuts:'Peanuts',
+    vegetarian:'Vegetarian', vegan:'Vegan'
   };
 
   const allergenItems = allKeys.map(key => {
@@ -470,7 +426,7 @@ function buildExpand(d) {
               </div>
               <div style="flex-shrink:0;margin-left:12px;text-align:right;">
                 ${p.price ? `<div class="pairing-item-price" style="color:${priceColor};">$${esc(p.price)}</div>` : ''}
-                ${wPage ? `<div style="font-size:15px;color:var(--gold-dim);margin-top:2px;">Wine →</div>` : ''}
+                ${wPage ? `<div style="font-size:15px;color:var(--muted);margin-top:2px;">Wine →</div>` : ''}
               </div>
             </${tag}>`;
           }).join('')}</div>` : ''}
@@ -488,7 +444,7 @@ function buildExpand(d) {
               </div>
               <div style="flex-shrink:0;margin-left:12px;text-align:right;">
                 ${p.price ? `<div class="pairing-item-price">$${esc(p.price)}</div>` : ''}
-                ${wPage ? `<div style="font-size:15px;color:var(--gold-dim);margin-top:2px;">Wine →</div>` : ''}
+                ${wPage ? `<div style="font-size:15px;color:var(--muted);margin-top:2px;">Wine →</div>` : ''}
               </div>
             </${tag}>`;
           }).join('')}</div>` : ''}
@@ -504,7 +460,7 @@ function buildExpand(d) {
               </div>
               <div style="flex-shrink:0;margin-left:12px;text-align:right;">
                 ${p.price ? `<div class="pairing-item-price">$${esc(p.price)}</div>` : ''}
-                ${p.whisky_id ? `<div style="font-size:15px;color:var(--gold-dim);margin-top:2px;">Whisky →</div>` : ''}
+                ${p.whisky_id ? `<div style="font-size:15px;color:var(--muted);margin-top:2px;">Whisky →</div>` : ''}
               </div>
             </${tag}>`;
           }).join('')}</div>` : ''}
@@ -523,18 +479,18 @@ function buildExpand(d) {
     </div>
 
     ${termsHtml ? `<div class="expand-section">
-      <div class="expand-section-title" onclick="toggleSec(event,'${esc(d.id)}-terms')">Key Terms <span id="arr-${esc(d.id)}-terms">▾</span></div>
-      <div class="expand-section-body" id="sec-${esc(d.id)}-terms">${termsHtml}</div>
+      <div class="expand-section-title" onclick="toggleSec(event,'${esc(d.id)}-terms')">Key Terms <span id="arr-${esc(d.id)}-terms">▸</span></div>
+      <div class="expand-section-body" id="sec-${esc(d.id)}-terms" style="display:none">${termsHtml}</div>
     </div>` : ''}
 
     ${sourcingHtml ? `<div class="expand-section">
-      <div class="expand-section-title" onclick="toggleSec(event,'${esc(d.id)}-sourcing')">Sourcing &amp; Provenance <span id="arr-${esc(d.id)}-sourcing">▾</span></div>
-      <div id="sec-${esc(d.id)}-sourcing">${sourcingHtml}</div>
+      <div class="expand-section-title" onclick="toggleSec(event,'${esc(d.id)}-sourcing')">Sourcing &amp; Provenance <span id="arr-${esc(d.id)}-sourcing">▸</span></div>
+      <div id="sec-${esc(d.id)}-sourcing" style="display:none">${sourcingHtml}</div>
     </div>` : ''}
 
     ${d.chef_notes ? `<div class="expand-section">
-      <div class="expand-section-title" onclick="toggleSec(event,'${esc(d.id)}-chef')">Chef &amp; Service Notes <span id="arr-${esc(d.id)}-chef">▾</span></div>
-      <div id="sec-${esc(d.id)}-chef"><div class="chef-note">
+      <div class="expand-section-title" onclick="toggleSec(event,'${esc(d.id)}-chef')">Chef &amp; Service Notes <span id="arr-${esc(d.id)}-chef">▸</span></div>
+      <div id="sec-${esc(d.id)}-chef" style="display:none"><div class="chef-note">
         <div class="chef-note-label">From the kitchen</div>
         ${esc(d.chef_notes)}
       </div></div>

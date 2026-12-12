@@ -1,77 +1,37 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-section="bar">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Whisky — Staff Reference</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=1">
+<link rel="stylesheet" href="site.css?v=2">
 <style>
   
-  :root {
-    --muted: #8a7e6e; }
+  
 
   /* ── HEADER ── */
-  
-  .site-header::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 0%, rgba(139,100,32,0.08) 0%, transparent 70%); pointer-events: none; }
-  .header-eyebrow { font-size: 15px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold-dim); font-weight: 400; margin-bottom: 0.75rem; }
-  .header-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2rem, 8vw, 3.2rem); font-weight: 300; color: var(--cream); line-height: 1; letter-spacing: 0.02em; margin-bottom: 0.3rem; }
-
-  .header-nav a { font-size: 13px; padding: 4px 14px; border-radius: 20px; border: 1px solid rgba(201,169,110,0.3); color: #8a6e42; text-decoration: none; font-family: 'Outfit', sans-serif; transition: all 0.15s; }
-  .header-nav a:hover { border-color: var(--gold-dim); color: var(--gold); }
 
   /* ── TOC PILLS ── */
 
-  .toc-pill { flex-shrink: 0; padding: 4px 12px; border-radius: 20px; border: 1px solid var(--border); background: transparent; color: var(--muted); font-family: 'Outfit', sans-serif; font-size: 13px; cursor: pointer; text-decoration: none; transition: all 0.15s; white-space: nowrap; display: inline-block; margin-bottom: 0.75rem; }
-
   /* ── CONTROLS ── */
-  .controls { padding: 0.75rem 1.25rem 0.75rem; position: sticky; top: 0; z-index: 100; background: var(--bg); border-bottom: 1px solid var(--border); }
+  
   [id^='sec-'] { scroll-margin-top: 360px; }
   [id^='card-'] { scroll-margin-top: 360px; }
   .search-wrap { position: relative; margin-bottom: 0.75rem; }
-  
-  #search { width: 100%; background: var(--bg3); border: 1px solid var(--border); border-radius: 8px; padding: 10px 14px 10px 38px; color: var(--cream); font-family: 'Outfit', sans-serif; font-size: 15px; font-weight: 300; outline: none; transition: border-color 0.2s; }
-  #search::placeholder { color: var(--muted); }
-  #search:focus { border-color: var(--gold-dim); }
 
   /* ── PRICE ── */
-
-  .price-presets { display: flex; gap: 5px; margin-bottom: 4px; }
 
   /* ── SPIRIT LIST ── */
   .spirit-list { padding: 0 1rem 5rem; }
 
   /* ── SPIRIT CARD ── */
-  .spirit-card { border: 1px solid var(--border); border-radius: 10px; margin-bottom: 8px; background: var(--card); overflow: hidden; cursor: pointer; transition: border-color 0.2s; }
-  .spirit-card:hover { border-color: var(--border2); }
-  .spirit-card.open { border-color: var(--gold-dim); }
-  .spirit-card-top { display: flex; align-items: flex-start; padding: 14px 16px; gap: 12px; }
-  .spirit-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--gold-dim); flex-shrink: 0; margin-top: 7px; }
-  .spirit-main { flex: 1; min-width: 0; }
-  .spirit-detail { font-size: 15px; letter-spacing: 0.12em; color: var(--gold-dim); margin-bottom: 2px; }
-  .spirit-producer { font-family: 'Cormorant Garamond', serif; font-size: 18px; font-weight: 500; color: var(--cream); line-height: 1.2; }
-  .spirit-name-line { font-size: 15px; color: var(--muted); margin-top: 2px; line-height: 1.4; }
-  .spirit-icons { display: flex; gap: 3px; flex-wrap: wrap; margin-top: 6px; align-items: center; }
-  .spirit-icon-badge { font-size: 15px; line-height: 1; }
-  .allocated-badge { font-size: 15px; padding: 2px 8px; border-radius: 10px; background: rgba(201,169,110,0.15); border: 1px solid rgba(201,169,110,0.4); color: #c9a96e; margin-left: 2px; font-weight: 500; letter-spacing: 0.05em; }
-  .spirit-right { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; flex-shrink: 0; }
-  .spirit-price { font-family: 'Cormorant Garamond', serif; font-size: 18px; color: var(--gold); }
-  
-  .spirit-card.open .chevron { transform: rotate(180deg); }
 
   /* ── EXPAND ── */
-  .spirit-expand { display: none; padding: 0 16px 16px; border-top: 1px solid var(--border); animation: fadeIn 0.2s ease; }
-  .spirit-card.open .spirit-expand { display: block; }
-
-  .expand-section { border-top: 1px solid var(--border); padding-top: 12px; margin-top: 12px; }
-  .expand-section-title { font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold-dim); margin-bottom: 8px; display: flex; align-items: center; justify-content: space-between; cursor: pointer; }
 
   /* ── LOADING ── */
   .loading { display: flex; align-items: center; justify-content: center; gap: 10px; padding: 4rem 2rem; }
-  .loading-spinner { width: 20px; height: 20px; border: 2px solid var(--border2); border-top-color: var(--gold); border-radius: 50%; animation: spin 0.8s linear infinite; flex-shrink: 0; }
-
-  .controls-collapsible { overflow: hidden; transition: max-height 0.3s ease, opacity 0.3s ease; max-height: 600px; opacity: 1; }
-  .controls.collapsed .controls-collapsible { max-height: 0; opacity: 0; }
+  .loading-spinner { width: 20px; height: 20px; border: 2px solid var(--border2); border-top-color: var(--cream); border-radius: 50%; animation: spin 0.8s linear infinite; flex-shrink: 0; }
 
 </style>
 </head>
@@ -89,24 +49,15 @@
   </div>
 </div>
 
-<nav class="toc-pills">
-  <a class="toc-pill" href="#sec-bourbon">Bourbon</a>
-  <a class="toc-pill" href="#sec-sbp">Single Barrel &amp; Barrel Proof</a>
-  <a class="toc-pill" href="#sec-rye">Rye</a>
-  <a class="toc-pill" href="#sec-scotch">Single Malt Scotch</a>
-  <a class="toc-pill" href="#sec-irish">Irish</a>
-  <a class="toc-pill" href="#sec-other">Other</a>
-</nav>
-
-<div class="controls">
+<div class="controls collapsed">
   <div class="search-row-wrap"><div class="search-wrap" style="flex:1;">
     <span class="search-icon">⌕</span>
     <input id="search" type="search" placeholder="Search by name, distillery, style, flavor…" autocomplete="off" oninput="render()">
   </div>
-  <button class="filters-toggle" onclick="toggleFilters()">Filters ↑</button>
+  <button class="filters-toggle" onclick="toggleFilters()" aria-expanded="false">Filters</button>
 </div>
+  <div class="filter-row chip-row" id="cat-filters"></div>
   <div class="controls-collapsible">
-  <div class="filter-row" id="cat-filters"></div>
   <div class="filter-row" id="icon-filters"></div>
   <div class="price-section">
     <div class="price-header">
@@ -124,21 +75,6 @@
   <div class="active-summary" id="active-summary"></div>
 </div>
 
-<div class="legend" style="margin:0.75rem 1.25rem 0;">
-  <div class="legend-title">Icon Guide</div>
-  <div class="legend-grid">
-    <div class="legend-item">🌶️ Spice</div>
-    <div class="legend-item">🔥 High Proof</div>
-    <div class="legend-item">🏔️ Smoky</div>
-    <div class="legend-item">🍞 Malty</div>
-    <div class="legend-item">🍯 Sweet</div>
-    <div class="legend-item">🍎 Fruit</div>
-    <div class="legend-item">🍫 Dark &amp; Rich</div>
-    <div class="legend-item">🪵 Oak</div>
-    <div class="legend-item">🛢️ Cask Finish</div>
-    <div class="legend-item">⭐ Allocated</div>
-  </div>
-</div>
 
 <div class="result-count" id="result-count"></div>
 <div class="spirit-list" id="spirit-list">
@@ -148,7 +84,7 @@
   </div>
 </div>
 
-<script src="shared.js?v=2"></script>
+<script src="shared.js?v=3"></script>
 <script>
 // ── STATE ────────────────────────────────────────────────────────────────────
 let SPIRITS = [];
@@ -205,9 +141,9 @@ function buildFilters() {
   const iconEl = document.getElementById('icon-filters');
   const icons = Object.entries(ICON_LABELS);
   iconEl.innerHTML = icons.map(([emoji, label]) =>
-    `<button class="icon-btn${activeIcons.has(emoji) ? ' active' : ''}" onclick="toggleIcon('${emoji}')">${emoji} ${esc(label)}</button>`
+    `<button class="icon-btn${activeIcons.has(emoji) ? ' active' : ''}" onclick="toggleIcon('${emoji}')">${esc(label)}</button>`
   ).join('') +
-  `<button class="icon-btn${allocatedOnly ? ' active' : ''}" onclick="toggleAllocated()">⭐ Allocated</button>`;
+  `<button class="icon-btn${allocatedOnly ? ' active' : ''}" onclick="toggleAllocated()">Allocated</button>`;
 }
 
 
@@ -268,7 +204,7 @@ function updateActiveSummary() {
   const tags = [];
   if (activeCat !== 'All') tags.push({ label: activeCat, clear: () => { activeCat = 'All'; buildFilters(); render(); } });
   for (const ic of activeIcons) tags.push({ label: `${ic} ${ICON_LABELS[ic]}`, clear: () => { activeIcons.delete(ic); buildFilters(); render(); } });
-  if (allocatedOnly) tags.push({ label: '⭐ Allocated', clear: () => { allocatedOnly = false; buildFilters(); render(); } });
+  if (allocatedOnly) tags.push({ label: 'Allocated', clear: () => { allocatedOnly = false; buildFilters(); render(); } });
   if (priceMax < 9999 || priceMin > 0) {
     const label = priceMin === 0 ? `Under $${priceMax}` : priceMax === 9999 ? `$${priceMin}+` : `$${priceMin}–$${priceMax}`;
     tags.push({ label, clear: () => { priceMin = 0; priceMax = 9999; document.querySelectorAll('.preset-btn').forEach(b => b.classList.remove('active')); document.querySelector('.preset-btn[data-min="0"][data-max="9999"]').classList.add('active'); render(); } });
@@ -329,7 +265,7 @@ function render() {
     html += `<div class="section-head">
       ${anchor ? `<span id="${anchor}" style="display:block;position:relative;top:0;visibility:hidden;"></span>` : ''}
       <span class="section-name">${esc(cat)}</span>
-      ${SECTION_INTROS[cat] ? `<div class="section-intro">${SECTION_INTROS[cat]}</div>` : ''}
+      ${SECTION_INTROS[cat] ? `<div class="section-intro" onclick="this.classList.toggle('open')">${SECTION_INTROS[cat]}</div>` : ''}
     </div>`;
 
     spirits.forEach(s => {
@@ -342,8 +278,7 @@ function render() {
             <div class="spirit-detail">${esc(s.detail)}</div>
             <div class="spirit-producer">${esc(fullName)}</div>
             <div class="spirit-icons">
-              ${s.icons.map(i => `<span class="spirit-icon-badge">${esc(i)}</span>`).join('')}
-              ${s.allocated ? `<span class="allocated-badge">⭐ Allocated</span>` : ''}
+              ${s.allocated ? `<span class="allocated-badge">Allocated</span>` : ''}
             </div>
           </div>
           <div class="spirit-right">
@@ -353,6 +288,7 @@ function render() {
         </div>
         ${isOpen ? `<div class="spirit-expand">
           <div class="tableside-line">${esc(s.tableside)}</div>
+          ${styleLine(s.icons, ICON_LABELS)}
           <div class="detail-grid">
             <div class="detail-block full">
               <div class="detail-label">Tasting Notes</div>
@@ -372,12 +308,12 @@ function render() {
             </div>
           </div>
           <div class="expand-section">
-            <div class="expand-section-title" onclick="toggleSec(event,'${esc(s.id)}-story')">The Story <span id="arr-${esc(s.id)}-story">▾</span></div>
-            <div class="expand-section-body" id="sec-${esc(s.id)}-story">${esc(s.story)}</div>
+            <div class="expand-section-title" onclick="toggleSec(event,'${esc(s.id)}-story')">The Story <span id="arr-${esc(s.id)}-story">▸</span></div>
+            <div class="expand-section-body" id="sec-${esc(s.id)}-story" style="display:none">${esc(s.story)}</div>
           </div>
           <div class="expand-section">
-            <div class="expand-section-title" onclick="toggleSec(event,'${esc(s.id)}-trivia')">Trivia &amp; Context <span id="arr-${esc(s.id)}-trivia">▾</span></div>
-            <div class="expand-section-body" id="sec-${esc(s.id)}-trivia">
+            <div class="expand-section-title" onclick="toggleSec(event,'${esc(s.id)}-trivia')">Trivia &amp; Context <span id="arr-${esc(s.id)}-trivia">▸</span></div>
+            <div class="expand-section-body" id="sec-${esc(s.id)}-trivia" style="display:none">
               ${(s.trivia || []).map(t => `<div class="trivia-item"><span class="trivia-bullet">◆</span><span>${esc(t)}</span></div>`).join('')}
             </div>
           </div>

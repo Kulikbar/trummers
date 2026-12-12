@@ -1,8 +1,8 @@
 // ─────────────────────────────────────────────────────────────
 // Trummer's Staff Reference — shared page chrome
 //
-// Loaded by every section page: sparkling, whites, reds, whisky, cocktails,
-// beer, afters, dinner, dessert.
+// Loaded by every section page (sparkling, whites, reds, whisky, cocktails,
+// beer, afters, dinner, dessert) and by the home page.
 //
 // Only code that is genuinely identical across all nine belongs here. Anything
 // a page does differently (render, buildFilters, toggleCard) stays inline in
@@ -97,66 +97,30 @@ function applyScrollMargins() {
   }
 }
 
-// ── CONTROLS COLLAPSE ─────────────────────────────────────────
-// The controls bar sits in normal flow, so collapsing it removes its height
-// from the document. On a short list (a filter that returns two or three
-// wines) that shrink can drop scrollY back under the collapse threshold, which
-// re-expands the bar, which restores the height, which lets the page scroll
-// past the threshold again. That loop runs every frame and reads as a stutter
-// that bounces you off the last card. Two guards below: separate collapse and
-// expand thresholds so a small clamp cannot flip the state, and a runway check
-// so the bar never collapses when there is not enough page left to absorb it.
+// ── FILTER PANEL ─────────────────────────────────────────────
+// The search box and the category chips are always on screen. Everything else
+// in the controls bar (style filters, price, allergens) sits in
+// .controls-collapsible, which starts folded so the first card is visible when
+// a page opens. The Filters button opens and closes it. Once open, it folds
+// itself again when the guest scrolls more than a short distance away, so it
+// never rides down the page covering the list.
 
 (function() {
-  const COLLAPSE_AT = 60;
-  const EXPAND_AT = 24;
-  const RUNWAY = 80;
-
-  let manualExpandAt = -1;
+  const CLOSE_AFTER = 120;   // px of scrolling, in either direction
+  let openedAt = 0;
   let ticking = false;
 
-  function collapsibleHeight(controls) {
-    const el = controls.querySelector('.controls-collapsible');
-    return el ? el.scrollHeight : 0;
-  }
-
-  // Would the page still be scrollable past COLLAPSE_AT once the bar collapses?
-  // If not, collapsing guarantees a clamp back into expand territory.
-  function hasRunway(controls) {
-    const shrink = collapsibleHeight(controls);
-    if (!shrink) return true;
-    const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
-    const expandedMax = controls.classList.contains('collapsed') ? maxScroll + shrink : maxScroll;
-    return (expandedMax - shrink) > COLLAPSE_AT + RUNWAY;
+  function setOpen(controls, open) {
+    controls.classList.toggle('collapsed', !open);
+    const btn = controls.querySelector('.filters-toggle');
+    if (btn) btn.setAttribute('aria-expanded', open ? 'true' : 'false');
   }
 
   function update() {
     ticking = false;
     const controls = document.querySelector('.controls');
-    if (!controls) return;
-    const y = window.scrollY;
-
-    if (y <= EXPAND_AT) {
-      controls.classList.remove('collapsed');
-      manualExpandAt = -1;
-      return;
-    }
-
-    if (!hasRunway(controls)) {
-      controls.classList.remove('collapsed');
-      return;
-    }
-
-    if (y <= COLLAPSE_AT) return;
-
-    if (manualExpandAt >= 0) {
-      if (y > manualExpandAt + 80) {
-        controls.classList.add('collapsed');
-        manualExpandAt = -1;
-      }
-    } else {
-      controls.classList.add('collapsed');
-    }
+    if (!controls || controls.classList.contains('collapsed')) return;
+    if (Math.abs(window.scrollY - openedAt) > CLOSE_AFTER) setOpen(controls, false);
   }
 
   function schedule() {
@@ -167,20 +131,37 @@ function applyScrollMargins() {
 
   window.addEventListener('scroll', schedule, { passive: true });
 
-  // A filter change alters list length, so re-check the runway rather than
-  // waiting for the next scroll event to notice the page got shorter.
-  window.addEventListener('resize', schedule, { passive: true });
-
-  // Pages call this at the end of render().
-  window.recheckControls = schedule;
+  // Pages call this at the end of render(). A filter change can shorten the
+  // list and move the page, so the panel's anchor point is reset here.
+  window.recheckControls = function() { openedAt = window.scrollY; };
 
   window.toggleFilters = function() {
     const controls = document.querySelector('.controls');
     if (!controls) return;
-    manualExpandAt = window.scrollY;
-    controls.classList.remove('collapsed');
+    openedAt = window.scrollY;
+    setOpen(controls, controls.classList.contains('collapsed'));
   };
 })();
+
+// ── SMALL RENDER HELPERS ─────────────────────────────────────
+// Lower-case and strip accents, so "bründlmayer" and "brundlmayer" both match.
+function foldText(str) {
+  return String(str || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss').toLowerCase();
+}
+
+// ABV is stored as "13%" on some records and 13.5 on others.
+function abvText(v) {
+  if (v === null || v === undefined || v === '') return '';
+  return typeof v === 'number' ? v + '%' : String(v);
+}
+
+// The style line on an open card: the record's icon keys shown as words.
+// `labels` is the page's ICON_LABELS map. `lead` is an optional first item,
+// such as the ABV.
+function styleLine(icons, labels, lead) {
+  const words = [lead].concat((icons || []).map(i => labels[i])).filter(Boolean);
+  return words.length ? `<div class="style-line">${esc(words.join(' · '))}</div>` : '';
+}
 
 // ── TONIGHT'S ROTISSERIE ─────────────────────────────────────
 // Which dish comes off the rotisserie on which night, keyed on getDay()

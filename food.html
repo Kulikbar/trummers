@@ -1,48 +1,35 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-section="kitchen">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Kitchen — Staff Reference</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=1">
+<link rel="stylesheet" href="site.css?v=2">
 <style>
   
-  :root {
-    --muted: #7a6e5e; }
+  
   
   body { background: var(--bg); font-family: 'Outfit', sans-serif; font-weight: 300; min-height: 100vh; -webkit-font-smoothing: antialiased; color: var(--cream); }
   .wrap { max-width: 420px; margin: 0 auto; min-height: 100vh; display: flex; flex-direction: column; padding-bottom: 3rem; }
 
   /* ── HEADER ── */
-  .header { padding: 3rem 1.5rem 2rem; text-align: center; position: relative; overflow: hidden; }
-  .header::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 0%, rgba(201,169,110,0.07), transparent 65%); pointer-events: none; }
 
-  .subtitle { font-family: 'Cormorant Garamond', serif; font-size: 1.05rem; color: var(--gold-dim); font-style: italic; margin-bottom: 0.5rem; }
-  .chefs { font-size: 15px; color: var(--muted); letter-spacing: 0.05em; margin-bottom: 1rem; }
-  .count-badge { display: inline-flex; align-items: center; gap: 8px; font-size: 15px; padding: 5px 14px; border-radius: 20px; background: rgba(201,169,110,0.08); border: 1px solid var(--border2); color: var(--gold); letter-spacing: 0.05em; }
-  
-  .header-nav a { font-size: 13px; padding: 4px 14px; border-radius: 20px; border: 1px solid rgba(201,169,110,0.3); color: #8a6e42; text-decoration: none; transition: all 0.15s; }
-  .header-nav a:hover { border-color: var(--gold-dim); color: var(--gold); }
 
-  /* ── TONIGHT BANNER ── */
-  .tonight-banner { margin: 0 1rem; padding: 12px 16px; background: rgba(201,169,110,0.06); border: 1px solid var(--border2); border-radius: 10px; display: flex; align-items: center; gap: 12px; }
 
-  .tonight-link { font-size: 15px; color: var(--gold-dim); text-decoration: none; margin-top: 3px; display: inline-block; }
-  .tonight-link:hover { color: var(--gold); }
 
   /* ── SEARCH ── */
 
-  .search-icon { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: var(--gold-dim); font-size: 16px; pointer-events: none; }
+  .search-icon { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: var(--muted); font-size: 16px; pointer-events: none; }
 
   /* ── SEARCH RESULTS ── */
 
   .result-name { font-family: 'Cormorant Garamond', serif; font-size: 1.1rem; font-weight: 500; color: var(--cream); line-height: 1.2; }
-  .result-price { font-size: 15px; color: var(--gold); white-space: nowrap; flex-shrink: 0; }
+  .result-price { font-size: 15px; color: var(--cream); white-space: nowrap; flex-shrink: 0; }
   .result-desc { font-size: 15px; color: var(--muted); margin-top: 2px; line-height: 1.4; }
   .result-meta { display: flex; gap: 5px; margin-top: 6px; flex-wrap: wrap; align-items: center; }
   
-  .result-cat { font-size: 15px; padding: 2px 8px; border-radius: 10px; border: 1px solid var(--border); color: var(--gold-dim); }
+  .result-cat { font-size: 15px; padding: 2px 8px; border-radius: 10px; border: 1px solid var(--border); color: var(--muted); }
   .result-veg { font-size: 15px; padding: 2px 8px; border-radius: 10px; background: var(--green-dim); border: 1px solid rgba(90,154,106,0.3); color: var(--green); }
 
   /* ── SECTION CARDS ── */
@@ -50,11 +37,10 @@
   .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem 1.5rem; text-decoration: none; display: block; color: inherit; transition: border-color 0.2s; }
   
   .card-top { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 0.5rem; }
-  .card-meta { font-size: 15px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold-dim); margin-bottom: 0.35rem; }
+  .card-meta { font-size: 15px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin-bottom: 0.35rem; }
 
   .card-desc { font-family: 'Cormorant Garamond', serif; font-size: 15px; font-style: italic; color: var(--muted); line-height: 1.6; margin-bottom: 0.75rem; }
 
-  .pill-tonight { background: rgba(201,169,110,0.12); border-color: rgba(201,169,110,0.4); color: var(--gold2); }
 
   /* ── FOOTER ── */
   .footer { padding: 2rem 1.5rem 1rem; text-align: center; margin-top: auto; }
@@ -68,15 +54,11 @@
 <body>
 <div class="wrap">
 
-  <div class="header">
-    <div class="eyebrow">Staff Reference</div>
-    <div class="title">The Kitchen</div>
-    <div class="subtitle">Dinner · Brunch · Dessert</div>
-    <div class="chefs">Executive Chef: Zack Ridenhour &nbsp;·&nbsp; Pastry Chef: Amanda Siever</div>
-    <div class="count-badge" id="count-badge">Loading…</div>
-    <div class="header-nav">
-      <a href="index.html">← Home</a>
-    </div>
+  <div class="site-header">
+    <div class="header-nav"><a href="index.html">← Home</a></div>
+    <div class="header-title">The Kitchen</div>
+    <div class="header-chef">Executive Chef: Zack Ridenhour · Pastry Chef: Amanda Siever</div>
+    <div class="header-chef" id="count-badge">Loading…</div>
   </div>
 
   <div id="tasting-wrap"></div>
@@ -102,15 +84,15 @@
         <div class="card-top">
           <div>
             <div class="dot-row">
-              <div class="dot" style="background:#c9a96e;"></div>
-              <div class="dot" style="background:#8a6e42;"></div>
-              <div class="dot" style="background:#e8c98a;"></div>
+              <div class="dot" style="background:var(--cream);"></div>
+              <div class="dot" style="background:var(--muted);"></div>
+              <div class="dot" style="background:var(--cream);"></div>
             </div>
             <div class="card-title">Dinner</div>
           </div>
           <div class="card-arrow">›</div>
         </div>
-        <div class="card-desc">"Food had power. It could inspire, astonish, shock, excite, delight and impress." <span style="font-style:normal;font-size:15px;letter-spacing:0.05em;color:var(--gold-dim);">— Anthony Bourdain, Kitchen Confidential</span></div>
+        <div class="card-desc">"Food had power. It could inspire, astonish, shock, excite, delight and impress." <span style="font-style:normal;font-size:15px;letter-spacing:0.05em;color:var(--muted);">— Anthony Bourdain, Kitchen Confidential</span></div>
         <div class="card-pills" id="dinner-pills">
           <span class="pill">Spit Roasted</span>
           <span class="pill">Sea & Land</span>
@@ -132,7 +114,7 @@
           </div>
           <div class="card-arrow">›</div>
         </div>
-        <div class="card-desc">"My policy on cake is pro having it and pro eating it." <span style="font-style:normal;font-size:15px;letter-spacing:0.05em;color:var(--gold-dim);">— Boris Johnson</span></div>
+        <div class="card-desc">"My policy on cake is pro having it and pro eating it." <span style="font-style:normal;font-size:15px;letter-spacing:0.05em;color:var(--muted);">— Boris Johnson</span></div>
         <div class="card-pills">
           <span class="pill">Cheese Board</span>
           <span class="pill">Sorbets</span>
@@ -234,7 +216,7 @@ function buildTastingCard(data) {
         </div>
         <div class="card-arrow">›</div>
       </div>
-      <div class="card-desc">${data.theme} <span style="font-style:normal;font-size:15px;letter-spacing:0.05em;color:var(--gold-dim);">— ${data.date}</span></div>
+      <div class="card-desc">${data.theme} <span style="font-style:normal;font-size:15px;letter-spacing:0.05em;color:var(--muted);">— ${data.date}</span></div>
       <div class="card-pills">
         <span class="pill">$${data.price} per person</span>
         <span class="pill">${pours} wine pours</span>
@@ -328,8 +310,8 @@ function handleSearch() {
       <div class="result-meta">
         <span class="result-section">${menuLabel}</span>
         <span class="result-cat">${item.cat}</span>
-        ${veg==='yes'?'<span class="result-veg">🌿 Vegetarian</span>':''}
-        ${vegan==='yes'?'<span class="result-veg">🌱 Vegan</span>':''}
+        ${veg==='yes'?'<span class="result-veg">Vegetarian</span>':''}
+        ${vegan==='yes'?'<span class="result-veg">Vegan</span>':''}
       </div>
     </a>`;
   }).join('');

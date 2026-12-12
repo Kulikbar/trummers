@@ -1,70 +1,49 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-section="kitchen">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Dessert — Staff Reference</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=1">
+<link rel="stylesheet" href="site.css?v=2">
 <style>
   
-  :root {
-    --muted: #8a7e6e; }
+  
 
   /* ── HEADER ── */
 
-  .header-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2rem, 8vw, 3.2rem); font-weight: 300; color: var(--cream); line-height: 1; letter-spacing: 0.02em; margin-bottom: 0.3rem; }
-
-  .header-nav a { font-size: 13px; padding: 4px 14px; border-radius: 20px; border: 1px solid rgba(201,169,110,0.3); color: #8a6e42; text-decoration: none; transition: all 0.15s; }
-  .header-nav a:hover { border-color: var(--gold-dim); color: var(--gold); }
-
   /* ── CONTROLS ── */
-  .controls { padding: 0.75rem 1.25rem 0.5rem; position: sticky; top: 0; z-index: 100; background: var(--bg); border-bottom: 1px solid var(--border); }
+  
   [id^='sec-'] { scroll-margin-top: 360px; }
   [id^='card-'] { scroll-margin-top: 360px; }
   .search-wrap { position: relative; margin-bottom: 0.6rem; }
-  
-  #search { width: 100%; background: var(--bg3); border: 1px solid var(--border); border-radius: 8px; padding: 10px 14px 10px 38px; color: var(--cream); font-family: 'Outfit', sans-serif; font-size: 15px; font-weight: 300; outline: none; transition: border-color 0.2s; }
-  #search::placeholder { color: var(--muted); }
-  #search:focus { border-color: var(--gold-dim); }
-
-  .active-summary { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; padding: 4px 0 2px; min-height: 1.6em; }
-  .active-tag { display: flex; align-items: center; gap: 4px; font-size: 13px; padding: 2px 8px; border-radius: 12px; background: rgba(201,169,110,0.1); border: 1px solid var(--border2); color: var(--gold); }
-  
-  .clear-all { font-size: 13px; color: var(--muted); background: none; border: none; cursor: pointer; padding: 2px 6px; font-family: 'Outfit', sans-serif; text-decoration: underline; text-underline-offset: 2px; }
 
   /* ── PAIRING CALLOUT ── */
-  .pairing-callout { margin: 0.75rem 1rem 0; padding: 12px 16px; background: rgba(201,169,110,0.05); border: 1px solid var(--border2); border-radius: 10px; }
-  .pairing-callout-title { font-size: 15px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold-dim); margin-bottom: 6px; }
+  .pairing-callout { margin: 0.75rem 1rem 0; padding: 12px 16px; background: rgba(240,232,216,0.05); border: 1px solid var(--border2); border-radius: 10px; }
+  .pairing-callout-title { font-size: 15px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
   .pairing-callout-text { font-family: 'Cormorant Garamond', serif; font-size: 15px; font-style: italic; color: var(--muted); line-height: 1.6; }
-  .pairing-callout-text strong { color: var(--gold); font-style: normal; }
+  .pairing-callout-text strong { color: var(--cream); font-style: normal; }
 
   /* ── ALLERGEN LEGEND ── */
   
-  .legend-title { font-size: 15px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold-dim); margin-bottom: 0; cursor: pointer; display: flex; align-items: center; justify-content: space-between; }
+  .legend-title { font-size: 15px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted); margin-bottom: 0; cursor: pointer; display: flex; align-items: center; justify-content: space-between; }
   .legend-body { display: none; padding-top: 8px; }
 
   /* ── EXPAND ── */
 
-  .expand-section { border-top: 1px solid var(--border); padding-top: 12px; margin-top: 12px; }
-  .expand-section-title { font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold-dim); margin-bottom: 8px; display: flex; align-items: center; justify-content: space-between; cursor: pointer; }
-
   .sourcing-item { padding: 10px 12px; background: var(--bg3); border-radius: 8px; border: 1px solid var(--border); margin-bottom: 8px; }
 
-  .chef-note { padding: 10px 12px; background: rgba(201,169,110,0.05); border-radius: 8px; border: 1px solid var(--border2); font-size: 13px; color: var(--muted); line-height: 1.6; }
+  .chef-note { padding: 10px 12px; background: rgba(240,232,216,0.05); border-radius: 8px; border: 1px solid var(--border2); font-size: 13px; color: var(--muted); line-height: 1.6; }
 
   /* ── AFTERS PAIRINGS ── */
   .afters-pairing-cards { display: flex; flex-direction: column; gap: 6px; }
   .afters-pairing-card { display: flex; align-items: center; justify-content: space-between; padding: 10px 12px; background: var(--bg3); border-radius: 8px; border: 1px solid var(--border); text-decoration: none; color: inherit; transition: border-color 0.15s; cursor: pointer; }
   .afters-pairing-card:hover { border-color: var(--border2); }
   .afters-pairing-name { font-family: 'Cormorant Garamond', serif; font-size: 13px; color: var(--cream); }
-  .afters-pairing-arrow { color: var(--gold-dim); font-size: 15px; }
+  .afters-pairing-arrow { color: var(--muted); font-size: 15px; }
 
   /* ── LOADING ── */
   .loading { display: flex; align-items: center; justify-content: center; gap: 10px; padding: 4rem 2rem; }
-
-  .controls-collapsible { overflow: hidden; transition: max-height 0.3s ease, opacity 0.3s ease; max-height: 600px; opacity: 1; }
-  .controls.collapsed .controls-collapsible { max-height: 0; opacity: 0; }
 
 </style>
 </head>
@@ -82,15 +61,31 @@
   </div>
 </div>
 
-<div class="controls">
+<div class="controls collapsed">
   <div class="search-row-wrap"><div class="search-wrap" style="flex:1;">
     <span class="search-icon">⌕</span>
     <input id="search" type="search" placeholder="Search desserts, ingredients, techniques…" autocomplete="off" oninput="render()">
   </div>
-  <button class="filters-toggle" onclick="toggleFilters()">Filters ↑</button>
+  <button class="filters-toggle" onclick="toggleFilters()" aria-expanded="false">Filters</button>
 </div>
   <div class="controls-collapsible">
   <div class="allergen-row" id="allergen-filters"></div>
+  <div class="allergen-legend">
+    <div class="legend-title" onclick="toggleLegend()">
+      <span>Filter Guide</span>
+      <span id="legend-arr">▸</span>
+    </div>
+    <div class="legend-body" id="legend-body">
+      <div class="legend-row">
+        <div class="legend-swatch strict">solid</div>
+        <span><strong style="color:var(--cream);">Strict</strong> — contains none. Safe for severe allergies.</span>
+      </div>
+      <div class="legend-row" style="margin-bottom:0;">
+        <div class="legend-swatch mod">dashed</div>
+        <span><strong style="color:var(--cream);">Modifiable</strong> — can be made safe. Confirm with kitchen.</span>
+      </div>
+    </div>
+  </div>
   </div>
   <div class="active-summary" id="active-summary"></div>
 </div>
@@ -98,23 +93,6 @@
 <div class="pairing-callout" style="margin:0.75rem 1rem 0;">
   <div class="pairing-callout-title">Pairing Moment</div>
   <div class="pairing-callout-text">The dessert course is your best opening to sell after dinner drinks. Most tables won't ask on their own, so you have to bring it up. The Cheese Board with Sauternes is one of the great classic pairings on the menu. The Graham's Tawny Port is a natural with anything chocolate.</div>
-</div>
-
-<div class="allergen-legend" style="margin:0.75rem 1.25rem 0;">
-  <div class="legend-title" onclick="toggleLegend()">
-    <span>Filter Guide</span>
-    <span id="legend-arr">▸</span>
-  </div>
-  <div class="legend-body" id="legend-body">
-    <div class="legend-row">
-      <div class="legend-swatch strict">solid</div>
-      <span><strong style="color:var(--cream);">Strict</strong> — contains none. Safe for severe allergies.</span>
-    </div>
-    <div class="legend-row" style="margin-bottom:0;">
-      <div class="legend-swatch mod">dashed</div>
-      <span><strong style="color:var(--cream);">Modifiable</strong> — can be made safe. Confirm with kitchen.</span>
-    </div>
-  </div>
 </div>
 
 <div class="result-count" id="result-count"></div>
@@ -125,27 +103,27 @@
   </div>
 </div>
 
-<script src="shared.js?v=2"></script>
+<script src="shared.js?v=3"></script>
 <script>
 let DISHES = [];
 let allergenStates = {};
 let openId = null;
 
 const ALLERGENS = [
-  { key: 'dairy',     label: '🥛 Dairy-free' },
-  { key: 'nuts',      label: '🌰 Nut-free' },
-  { key: 'gluten',    label: '🌾 Gluten-free' },
-  { key: 'eggs',      label: '🥚 Egg-free' },
-  { key: 'soy',       label: '🫘 Soy-free' },
-  { key: 'peanuts',   label: '🥜 Peanut-free' },
-  { key: 'vegetarian',label: '🌿 Vegetarian' },
-  { key: 'vegan',     label: '🌱 Vegan' },
+  { key: 'dairy',     label: 'Dairy-free' },
+  { key: 'nuts',      label: 'Nut-free' },
+  { key: 'gluten',    label: 'Gluten-free' },
+  { key: 'eggs',      label: 'Egg-free' },
+  { key: 'soy',       label: 'Soy-free' },
+  { key: 'peanuts',   label: 'Peanut-free' },
+  { key: 'vegetarian',label: 'Vegetarian' },
+  { key: 'vegan',     label: 'Vegan' },
 ];
 
 const ALLERGEN_LABELS = {
-  dairy:'🥛 Dairy', nuts:'🌰 Nuts',
-  gluten:'🌾 Gluten', eggs:'🥚 Eggs', soy:'🫘 Soy',
-  peanuts:'🥜 Peanuts', vegetarian:'🌿 Vegetarian', vegan:'🌱 Vegan'
+  dairy:'Dairy', nuts:'Nuts',
+  gluten:'Gluten', eggs:'Eggs', soy:'Soy',
+  peanuts:'Peanuts', vegetarian:'Vegetarian', vegan:'Vegan'
 };
 
 const KEY_ALLERGENS = ['dairy','nuts','gluten'];
@@ -246,7 +224,7 @@ function render() {
 
   let html = `<div class="section-head">
     <span class="section-name">Dessert</span>
-    <div class="section-intro">${SECTION_INTRO}</div>
+    <div class="section-intro" onclick="this.classList.toggle('open')">${SECTION_INTRO}</div>
   </div>`;
 
   filtered.forEach(d => {
@@ -256,10 +234,10 @@ function render() {
 
     const dotHtml = KEY_ALLERGENS.map(key => {
       const status = d.allergens?.[key]?.status || 'safe';
-      const emoji = { dairy:'🥛', nuts:'🌰', gluten:'🌾' }[key];
-      if (['contains','no'].includes(status)) return `<span class="a-dot contains">${emoji} Contains</span>`;
-      if (['modifiable','check'].includes(status)) return `<span class="a-dot modifiable">${emoji} Check</span>`;
-      return `<span class="a-dot safe">${emoji} Safe</span>`;
+      const emoji = { dairy:'Dairy', nuts:'Nuts', gluten:'Gluten' }[key];
+      if (['contains','no'].includes(status)) return `<span class="a-dot contains">${emoji} · Contains</span>`;
+      if (['modifiable','check'].includes(status)) return `<span class="a-dot modifiable">${emoji} · Check</span>`;
+      return `<span class="a-dot safe">${emoji} · Safe</span>`;
     }).join('');
 
     html += `<div class="dish-card${isOpen?' open':''}" id="card-${esc(d.id)}" onclick="toggleCard('${esc(d.id)}')">
@@ -269,8 +247,8 @@ function render() {
           <div class="dish-name">${esc(d.name)}</div>
           <div class="dish-desc">${esc(d.description)}</div>
           <div class="badge-row">
-            ${veg==='yes'||veg==='modifiable' ? `<span class="veg-badge">${veg==='yes'?'🌿 Vegetarian':'🌿 Can modify'}</span>` : ''}
-            ${vegan==='yes'||vegan==='modifiable' ? `<span class="vegan-badge">${vegan==='yes'?'🌱 Vegan':'🌱 Can modify'}</span>` : ''}
+            ${veg==='yes'||veg==='modifiable' ? `<span class="veg-badge">${veg==='yes'?'Vegetarian':'Vegetarian on request'}</span>` : ''}
+            ${vegan==='yes'||vegan==='modifiable' ? `<span class="vegan-badge">${vegan==='yes'?'Vegan':'Vegan on request'}</span>` : ''}
           </div>
           <div class="allergen-dots">${dotHtml}</div>
         </div>
@@ -327,14 +305,14 @@ function buildExpand(d) {
                 ${p.why ? `<div style="font-size:15px;color:var(--muted);margin-top:3px;line-height:1.5;">${esc(p.why)}</div>` : ''}
               </div>
               <div style="flex-shrink:0;margin-left:12px;text-align:right;">
-                ${p.price ? `<div style="font-family:'Cormorant Garamond',serif;font-size:15px;color:var(--gold);">$${esc(p.price)}</div>` : ''}
-                ${p.afters_id ? `<div style="font-size:15px;color:var(--gold-dim);margin-top:2px;">${page === 'whisky.html' ? 'Whisky →' : page === 'cocktails.html' ? 'Cocktails →' : 'Afters →'}</div>` : ''}
+                ${p.price ? `<div style="font-family:'Cormorant Garamond',serif;font-size:15px;color:var(--cream);">$${esc(p.price)}</div>` : ''}
+                ${p.afters_id ? `<div style="font-size:15px;color:var(--muted);margin-top:2px;">${page === 'whisky.html' ? 'Whisky →' : page === 'cocktails.html' ? 'Cocktails →' : 'Afters →'}</div>` : ''}
               </div>
             </${tag}>`;
           }).join('')}
         </div>
         <div style="font-size:15px;color:var(--muted);margin-top:8px;font-style:italic;font-family:'Cormorant Garamond',serif;">
-          Find these on the <a href="afters.html" style="color:var(--gold);text-decoration:none;" onclick="event.stopPropagation()">Afters page →</a>
+          Find these on the <a href="afters.html" style="color:var(--cream);text-decoration:none;" onclick="event.stopPropagation()">Afters page →</a>
         </div>
       </div>
     </div>` : '';
@@ -351,18 +329,18 @@ function buildExpand(d) {
     </div>
 
     ${termsHtml ? `<div class="expand-section">
-      <div class="expand-section-title" onclick="toggleSec(event,'${esc(d.id)}-terms')">Key Terms <span id="arr-${esc(d.id)}-terms">▾</span></div>
-      <div class="expand-section-body" id="sec-${esc(d.id)}-terms">${termsHtml}</div>
+      <div class="expand-section-title" onclick="toggleSec(event,'${esc(d.id)}-terms')">Key Terms <span id="arr-${esc(d.id)}-terms">▸</span></div>
+      <div class="expand-section-body" id="sec-${esc(d.id)}-terms" style="display:none">${termsHtml}</div>
     </div>` : ''}
 
     ${sourcingHtml ? `<div class="expand-section">
-      <div class="expand-section-title" onclick="toggleSec(event,'${esc(d.id)}-sourcing')">Sourcing &amp; Provenance <span id="arr-${esc(d.id)}-sourcing">▾</span></div>
-      <div id="sec-${esc(d.id)}-sourcing">${sourcingHtml}</div>
+      <div class="expand-section-title" onclick="toggleSec(event,'${esc(d.id)}-sourcing')">Sourcing &amp; Provenance <span id="arr-${esc(d.id)}-sourcing">▸</span></div>
+      <div id="sec-${esc(d.id)}-sourcing" style="display:none">${sourcingHtml}</div>
     </div>` : ''}
 
     ${d.chef_notes ? `<div class="expand-section">
-      <div class="expand-section-title" onclick="toggleSec(event,'${esc(d.id)}-chef')">Chef &amp; Service Notes <span id="arr-${esc(d.id)}-chef">▾</span></div>
-      <div id="sec-${esc(d.id)}-chef"><div class="chef-note">
+      <div class="expand-section-title" onclick="toggleSec(event,'${esc(d.id)}-chef')">Chef &amp; Service Notes <span id="arr-${esc(d.id)}-chef">▸</span></div>
+      <div id="sec-${esc(d.id)}-chef" style="display:none"><div class="chef-note">
         <div class="chef-note-label">From the kitchen</div>
         ${esc(d.chef_notes)}
       </div></div>
