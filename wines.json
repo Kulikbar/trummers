@@ -6355,18 +6355,18 @@
       "Dried herbs",
       "Light tannins"
     ],
-    "tableside": "Entry-level Zweigelt from Burgenland: juicy red fruit, easy tannins, good acidity. The kind of wine that works with almost everything. A safe recommendation for guests who want to try Austrian red without committing to something heavier.",
+    "tableside": "Zweigelt Reserve from Erich Sattler in Burgenland. This is his oak-aged Reserve, so it has more depth than a simple Zweigelt: dark cherry, a little spice, soft tannins. An easy recommendation for guests who want to try Austrian red.",
     "pairings": [
       "Roast chicken",
       "Pork dishes",
       "Charcuterie",
       "Grilled vegetables"
     ],
-    "story": "Erich Sattler farms in Tadten, in the Neusiedlersee region of northern Burgenland, one of Austria's most important red wine regions. The Reserve designation means extra aging and fruit selection, giving the wine more concentration than the standard bottling. Zweigelt is Austria's most widely planted red variety, a crossing of Blaufränkisch and St. Laurent developed in the early 20th century.",
+    "story": "Erich Sattler's winery is in Tadten, in the Neusiedlersee region of northern Burgenland. He is best known for two red grapes, St. Laurent and Zweigelt, and his Reserve wines are raised in small oak barrels. Zweigelt is Austria's most planted red grape.",
     "trivia": [
-      "Zweigelt was bred in 1922 by Dr. Fritz Zweigelt at the Klosterneuburg Agricultural Institute, a cross of Blaufränkisch and Sankt Laurent that became Austria's most planted red variety, and one of the few grapes named after its creator.",
-      "Burgenland's warm Pannonian climate makes it Austria's warmest and driest wine region, ideal for red varieties.",
-      "Austria was considered a white-wine country by most drinkers until the 1990s, when Burgenland producers began proving the region could make serious reds."
+      "Zweigelt was bred in 1922 by Friedrich Zweigelt at the wine school in Klosterneuburg, by crossing St. Laurent with Blaufränkisch.",
+      "The grape was first called Rotburger. It was renamed after its breeder decades later.",
+      "The critic's guide Falstaff has scored Sattler's Zweigelt Reserve as high as 94 points."
     ],
     "file": "reds",
     "coravin": true,
@@ -6396,18 +6396,18 @@
       "Iron",
       "Juicy finish"
     ],
-    "tableside": "Heidi Schröck is one of Burgenland's most respected producers, better known for her whites and natural wines, but her Blaufränkisch is equally serious. The Ried Kulm site gives this wine more structure and mineral depth than a straightforward entry-level Burgenland red. For guests curious about Austrian red who want something with genuine complexity.",
+    "tableside": "Heidi Schröck is one of the best-known growers in Rust, on Lake Neusiedl. She is famous for sweet wine, but this Blaufränkisch comes from the oldest vineyard she owns. For guests curious about Austrian red who want something with some depth.",
     "pairings": [
       "Duck",
       "Braised pork",
       "Mushroom dishes",
       "Hard cheeses"
     ],
-    "story": "Schröck is based in Rust: the famous village on the western shore of Lake Neusiedl, known for both its red wines and its legendary Ausbruch dessert wines. She was among the first generation of producers who elevated Burgenland's reputation internationally. The Ried Kulm is a single-vineyard expression from a site with particularly mineral-rich soils.",
+    "story": "Schröck is based in Rust, the small town on the western shore of Lake Neusiedl known for its sweet Ruster Ausbruch. She took over her family's estate in 1983. Kulm is the oldest of her sites, planted by three of her great-aunts in 1955 on sand over clay. Her twin sons Johannes and Georg now work with her.",
     "trivia": [
-      "Rust is famous for its storks. Hundreds nest on chimney tops every summer, giving the village an almost mythological character that belies its serious wine credentials.",
-      "Lake Neusiedl is one of Europe's largest shallow lakes, never deeper than about 1.8 meters, and its microclimate moderates temperatures in ways that affect every vineyard on its shores.",
-      "Heidi Schröck was one of the first female producers in Austria to achieve international recognition. Her natural wines drew attention to Burgenland before the region's reds became fashionable."
+      "Rust became a royal free city in 1681.",
+      "Rust's growers have had the right to brand a crowned R on their barrels since 1524.",
+      "Schröck's Weissburgunder and her amphora wine are on the white list."
     ],
     "file": "reds"
   },
@@ -6439,18 +6439,18 @@
       "Graphite",
       "Firm long finish"
     ],
-    "tableside": "Eisenberg is the southernmost Blaufränkisch appellation in Burgenland, and the wines tend to be darker and more mineral than those from the lake regions to the north. This Jalits Reserve is structured and serious, a cellar wine in the best sense. For guests who know Barolo, this is the conversation to have.",
+    "tableside": "Eisenberg is the Blaufränkisch appellation at the southern end of Burgenland, and the wines tend to be darker and more mineral than those from around the lake. This Jalits Reserve is structured and oak-aged. For guests who like a firm, savory red.",
     "pairings": [
       "Beef short rib",
       "Game meats",
       "Duck confit",
       "Hard aged cheeses"
     ],
-    "story": "The Eisenberg DAC appellation was created to protect the reputation of Blaufränkisch from this compact hill at the southern end of Burgenland. The iron-rich schist and slate soils produce wines with a distinct metallic mineral character quite different from the more fruit-forward lake-region examples. Jalits is a small family producer making wines that punch well above their price.",
+    "story": "Jalits is a family winery in Badersdorf, in the Eisenberg region of southern Burgenland. The Reserve is aged in used small oak barrels. Eisenberg DAC, the appellation, covers only Blaufränkisch and dates from the 2008 and 2009 vintages.",
     "trivia": [
-      "Eisenberg translates directly as 'iron mountain'. The soils are iron-rich schist and slate, and you can often taste it as a distinct metallic or blood-orange note.",
-      "The Eisenberg DAC was established in the late 2000s, one of Austria's more recent appellations, created to give legal identity to wines that a small group of producers were already making with conviction.",
-      "Blaufränkisch from Eisenberg is aged longer than most Austrian reds. The structure requires time to integrate, and the best bottles improve for 15-20 years."
+      "Eisenberg means 'iron mountain'. The name comes from the iron-rich loam in its soils.",
+      "The hillsides themselves are slate.",
+      "Jalits's top Blaufränkisch bottlings are called Diabas, Szapary and Reihburg."
     ],
     "file": "reds"
   },
@@ -6487,11 +6487,14 @@
       "Roast lamb",
       "Washed-rind cheeses"
     ],
-    "story": "The front label reads Clemens, Blaufränkisch, 2016. The back label names the bottler as Krutzler in Deutsch-Schützen and classes the wine as Österreichischer Landwein from Weinland, so it is not an Eisenberg DAC bottling. Clemens Krutzler is the fifth generation of the family.",
+    "story": "The front label reads Clemens, Blaufränkisch, 2016. The back label names the bottler as Krutzler in Deutsch-Schützen and classes the wine as Österreichischer Landwein from Weinland, so it is not an Eisenberg DAC bottling. The Krutzlers are a fifth-generation family estate with about 12 hectares, best known for a Blaufränkisch called Perwolff. Clemens Krutzler is the son of Reinhold Krutzler, who runs it.",
     "trivia": [
-      "Blaufränkisch is the same grape as Lemberger (Germany and Washington State) and Kékfrankos (Hungary). All different names for a variety producing some of Central Europe's most age-worthy reds."
+      "Blaufränkisch is the same grape as Lemberger, and as Kékfrankos in Hungary.",
+      "Perwolff, the Krutzlers' flagship, is named after the old name of their village. It was first made in 1992.",
+      "The family bottled its first quality wines in 1966."
     ],
-    "file": "reds"
+    "file": "reds",
+    "_verify": "Front label reads Clemens 2016. Clemens Krutzler's own line of wines is described as starting in 2020, so it is not clear what this bottling is. Ask the importer."
   },
   {
     "id": "7002",
@@ -6520,17 +6523,18 @@
       "Dark fruit",
       "Long mineral finish"
     ],
-    "tableside": "The Grand Cru equivalent of Prieler's Blaufränkisch lineup: single vineyard, old vines, mica schist soils. This is Blaufränkisch at its most aristocratic. For the guest who thinks Austrian red is just a curiosity, this bottle changes the conversation completely.",
+    "tableside": "The top of Prieler's Blaufränkisch range: a single vineyard on mica schist. Blaufränkisch at its most refined. For the guest who thinks Austrian red is just a curiosity, this is the bottle that changes the conversation.",
     "pairings": [
       "Venison",
       "Beef Wellington",
       "Duck confit",
       "Comté"
     ],
-    "story": "Prieler is based in Schützen am Gebirge on the western edge of Lake Neusiedl, where soils transition from lake alluvium to the limestone and schist of the Leitha Mountains. The Goldberg is their most prestigious single vineyard: steep slopes, naturally low yields, mica schist bedrock. Georg Prieler has run the estate alone since 2011.",
+    "story": "The Prieler family has farmed in Schützen am Gebirge, on the western side of Lake Neusiedl, for more than 150 years. Georg Prieler makes the wines. Goldberg is their top site, a single vineyard on poor mica schist.",
     "trivia": [
-      "The Ried Goldberg has been planted with Blaufränkisch for at least 80 years: old enough that the vine roots reach deep into the mica schist.",
-      "Prieler is one of the few Austrian estates explicitly documenting single-vineyard terroir differences through annual comparison bottlings, essentially the Burgundy cru approach."
+      "Goldberg is the Prielers' top vineyard.",
+      "A Leithaberg DAC red has to be at least 85% Blaufränkisch.",
+      "We also list three vintages of the Prielers' other single vineyard, Pratschweingarten."
     ],
     "file": "reds"
   },
@@ -6559,18 +6563,18 @@
       "Dried flowers",
       "Medium tannins"
     ],
-    "tableside": "The younger-sibling bottling to the Goldberg, same producer, same philosophy, slightly more clay in the soil and a bit more accessibility in its youth. A great entry point into serious Prieler Blaufränkisch without the patience requirement.",
+    "tableside": "Prieler's second single-vineyard Blaufränkisch, from the same grower as the Goldberg. It grows on limestone and mica schist, and it is a little easier to approach. A good way into serious Prieler Blaufränkisch.",
     "pairings": [
       "Roast pork",
       "Veal",
       "Mushroom risotto",
       "Semi-hard cheeses"
     ],
-    "story": "The Pratschweingarten is a lower-altitude vineyard than the Goldberg, with more clay in the soil and slightly warmer exposition. The wine opens up faster and offers more immediate red fruit, still mineral and structured, but approachable within a few years. The 2018 vintage was warm and dry, producing ripe, concentrated wines across the region.",
+    "story": "Pratschweingarten, which the family calls Pratsche, is one of Georg Prieler's single vineyards in Schützen am Gebirge, on limestone and mica schist. It is bottled as Leithaberg DAC, the appellation for the slopes between the Leitha hills and Lake Neusiedl. We have three vintages on the list.",
     "trivia": [
-      "Pratschweingarten and Goldberg sit less than half a kilometer apart, yet the wines are noticeably different, a textbook example of how small soil variations translate into the glass.",
-      "The 2018 vintage in Burgenland was one of the driest in decades, with some producers reporting yields down by a third.",
-      "The name 'Pratschweingarten' is an old Burgenland dialect term referring to a specific soil type: the kind of hyper-local vineyard naming that echoes Burgundy's climat system."
+      "The growers' short name for the site is Pratsche.",
+      "The soils of the Leithaberg are mica schist and Leithakalk, a limestone made of fossil sea creatures.",
+      "The Prielers farm organically."
     ],
     "file": "reds"
   },
@@ -6598,18 +6602,18 @@
       "Mineral",
       "Elegant tannins"
     ],
-    "tableside": "The 2019 Pratschweingarten, a notch cooler than the 2018, with more red fruit and aromatic lift. More Burgundian in style. For guests who want structure without weight, this vintage is the better choice.",
+    "tableside": "The 2019 Pratschweingarten. We have the 2018, 2019 and 2020 of this one vineyard, so a table can compare vintages. For guests who want structure without weight.",
     "pairings": [
       "Duck breast",
       "Salmon",
       "Mushroom dishes",
       "Soft cheeses"
     ],
-    "story": "The 2019 vintage was cooler and later than 2018, producing wines with better acid retention and more aromatic precision. Having both the 2018 and 2019 on the list gives servers the opportunity to discuss vintage character with interested guests, same vineyard, different weather.",
+    "story": "Three vintages of one vineyard from one grower lets a guest see what the year does: same site, same grape, different weather. Pratschweingarten is on limestone and mica schist in Schützen am Gebirge, and Georg Prieler makes the wine.",
     "trivia": [
-      "The 2019 Pratschweingarten is a perfect staff exercise in vintage character: broader and riper in 2018, more precise and lifted in 2019.",
-      "Leithaberg DAC requires minimum aging before release: 18 months standard, 30 months for Reserve designations.",
-      "The word 'Blaufränkisch' translates roughly as 'Blue Frankish'. The 'Frankish' part is thought to reference historical French grape varieties as markers of quality."
+      "Leithaberg DAC reds have been made since the 2008 vintage.",
+      "The appellation allows up to 15% of Zweigelt, St. Laurent or Pinot Noir alongside the Blaufränkisch.",
+      "The Prieler family has farmed in Schützen for more than 150 years."
     ],
     "file": "reds"
   },
@@ -6636,18 +6640,18 @@
       "Pepper",
       "Mineral"
     ],
-    "tableside": "Three vintages of the same vineyard on one list is unusual. Use it. The 2020 sits between the richness of 2018 and the precision of 2019: a balanced vintage that's approachable now and will age gracefully. A good choice for guests who want to enjoy it tonight.",
+    "tableside": "Three vintages of the same vineyard on one list is unusual. The 2020 is the youngest of the three Pratschweingarten vintages we carry. A good choice for a table that wants to compare it with the 2018 or 2019.",
     "pairings": [
       "Roast duck",
       "Pork tenderloin",
       "Beet dishes",
       "Aged gouda"
     ],
-    "story": "Having three consecutive vintages of the Pratschweingarten allows a real conversation about how terroir expresses itself across different growing seasons. Essentially a mini-vertical from a single producer at a single price. The 2020 was a mixed vintage across Austria but quite good in the Leitha Mountains, where cooler nights preserved acidity.",
+    "story": "Having three consecutive vintages of the Pratschweingarten makes a small vertical from a single grower. The site is on limestone and mica schist in Schützen am Gebirge, on the western side of Lake Neusiedl, and Georg Prieler makes the wine.",
     "trivia": [
-      "Three vintages of one vineyard from one producer is effectively a micro-vertical, a tasting format usually requiring advance planning at high-end wine events.",
-      "The Leitha Mountains form the natural boundary between Burgenland and Lower Austria. The eastern slopes face the warming Pannonian influence; the western slopes are cooler and more mineral.",
-      "Prieler has planted cover crops between vine rows for decades, a practice that reduces erosion, adds organic matter, and encourages biodiversity."
+      "Three vintages of one vineyard from one producer is a small vertical tasting.",
+      "The Leithaberg soils are mica schist and limestone.",
+      "The Prielers farm organically."
     ],
     "file": "reds"
   },
@@ -6674,18 +6678,18 @@
       "Easy tannins",
       "Juicy finish"
     ],
-    "tableside": "Certified organic Blaufränkisch from Carnuntum: lighter-bodied than the Burgenland examples, with more freshness and crunch. Glatzer is one of the benchmark producers for the appellation. For tables wanting to explore Austrian red without committing to something more structured.",
+    "tableside": "Organic Blaufränkisch from Carnuntum, just east of Vienna. Lighter and fresher than the Burgenland examples. Glatzer is one of the best-known names in the region. For tables that want an Austrian red that is not too heavy.",
     "pairings": [
       "Charcuterie",
       "Grilled vegetables",
       "Light pasta",
       "Soft cheeses"
     ],
-    "story": "Walter Glatzer runs his family estate in Göttlesbrunn, one of the villages defining the Carnuntum wine region in Lower Austria. Carnuntum is a Roman name, a major garrison town on the Danube frontier, and its gravel, loess, and clay soils give the wines a different, lighter character from Burgenland Blaufränkisch.",
+    "story": "Walter Glatzer runs his family estate in Göttlesbrunn, in the Carnuntum region of Lower Austria. His vineyards lie around the village, mostly facing south, on loess soils that were already planted to vines in Roman times. The estate is farmed organically. The Blaufränkisch ferments in stainless steel and ages in small oak barrels.",
     "trivia": [
-      "Carnuntum was once one of the most important Roman cities in the western empire: home to up to 50,000 people, with amphitheaters and palaces whose remains still define the landscape.",
-      "The Carnuntum DAC appellation was established in 2019, recognizing the distinct terroir between Vienna and the Slovak border.",
-      "Certified biodynamic viticulture (Co/b) requires moon-based planting calendars, horn manure preparations, and documented organic farming practices verified by an independent body."
+      "The loess soils around Göttlesbrunn were already planted to vines in Roman times.",
+      "Just over half of Carnuntum's vineyards are planted to red grapes.",
+      "Walter Glatzer's daughter Hanna makes her own range of natural wines. Her Pinot Noir is in our natural reds."
     ],
     "file": "reds",
     "coravin": true,
@@ -6714,19 +6718,21 @@
       "Light herbs",
       "Bright clean finish"
     ],
-    "tableside": "The 2021 Dornenvogel: a light, food-friendly Zweigelt with a cooler-vintage brightness.",
+    "tableside": "Dornenvogel means 'thorn bird'. It is Glatzer's best Zweigelt, named for the birds that go after the ripest grapes in his best sites. Juicy cherry fruit with a little oak. A food-friendly red.",
     "pairings": [
       "Grilled fish",
       "Charcuterie",
       "Bruschetta",
       "Light pasta"
     ],
-    "story": "The 2021 vintage in Carnuntum was cooler than 2020, retaining better natural acidity.",
+    "story": "Dornenvogel comes from Walter Glatzer's best Zweigelt sites around Göttlesbrunn in Carnuntum, on loess. He says the thorn birds pick out those vineyards because they know where the best grapes are. The wine ferments in stainless steel and ages in used oak barrels. The estate is farmed organically.",
     "trivia": [
-      "Carnuntum is only about 30 kilometers east of Vienna, one of Europe's few major wine regions within commuting distance of a capital city.",
-      "Glatzer's biodynamic certification requires detailed record-keeping including documentation of lunar cycles, weather events, and every input applied to the land."
+      "The name is a nod to the birds that raid the vineyard at harvest.",
+      "Zweigelt is the most planted grape in Carnuntum, at more than a quarter of the vineyards.",
+      "Rubin Carnuntum, the region's best-known red, has to be pure Zweigelt."
     ],
-    "file": "reds"
+    "file": "reds",
+    "_verify": "Card says 12.5% ABV. The 2020 Dornenvogel is listed at 13.5%. Check the label of the 2021."
   },
   {
     "id": "7005",
@@ -6752,18 +6758,18 @@
       "Spice",
       "Firm oak"
     ],
-    "tableside": "A serious Austrian red blend from one of Carnuntum's best producers. Zweigelt gives the cherry fruit, Merlot adds body and roundness, Cab Sauvignon provides the structure and aging potential. Oaked and full-bodied, a crowd-pleasing style for guests who like California red but want something more interesting.",
+    "tableside": "A serious Austrian red blend from one of Carnuntum's best-known families. Mostly Zweigelt for cherry fruit, with Merlot for roundness and Cabernet Sauvignon for structure. Oak-aged and full-bodied. A good choice for guests who like California reds.",
     "pairings": [
       "Beef tenderloin",
       "Short rib",
       "Hard aged cheeses",
       "Dark chocolate"
     ],
-    "story": "The Netzl family farms some of Göttlesbrunn's best sites, including several classified as 1ÖTW: the country's top vineyard classification. Anna-Christina is named for a family member and is the estate's flagship red: an international blend that uses Carnuntum fruit to compete with Napa and Bordeaux on familiar terms.",
+    "story": "The Netzl family has grown wine in Göttlesbrunn since 1820. Franz Netzl runs the estate with his daughter Christina. Anna-Christina is their top blend, dedicated to the daughters Annemarie and Christina. It comes from Ried Bärnreiser, a south-facing site on gravelly loess that is one of the warmest in the village, and it ages about 18 months in small oak barrels.",
     "trivia": [
-      "The 1ÖTW classification, roughly equivalent to Burgundy's Premier and Grand Cru, is administered by the Österreichische Traditionsweingüter, an association of top Austrian estates that has been classifying vineyard sites since the early 1990s.",
-      "Netzl's vineyards in Göttlesbrunn are planted on ancient gravel terraces, remnants of the prehistoric Danube delta, that drain quickly and force vines to root deeply.",
-      "Cabernet Sauvignon rarely headlines in Austria, but Carnuntum's warm continental climate is actually well-suited to it."
+      "The wine is named for two of the Netzl daughters.",
+      "Bärnreiser is classified 1ÖTW, the mark of a top site in the Austrian growers' own vineyard classification.",
+      "In the 2018 vintage the blend was about 70% Zweigelt, 20% Merlot and 10% Cabernet Sauvignon."
     ],
     "file": "reds"
   },
@@ -6870,20 +6876,21 @@
       "Spice",
       "Forest floor"
     ],
-    "tableside": "Ried Holzspur is the name of the vineyard. This is Austrian Pinot Noir at its most ambitious: rich, structured, and built for the cellar. For guests who love serious Pinot and are open to something between Burgundy and Napa.",
+    "tableside": "Holzspur is the vineyard, not a reference to oak. This is the Reinisch family's flagship Pinot Noir, from the region south of Vienna that is Austria's home ground for the grape. Structured and built for the cellar. For guests who love serious Pinot and are open to something new.",
     "pairings": [
       "Beef tenderloin",
       "Venison",
       "Duck confit",
       "Truffle dishes"
     ],
-    "story": "Johanneshof Reinisch is based in Tattendorf in the Thermenregion, a wine region south of Vienna historically famous for its Pinot Noir. The Thermenregion's clay-limestone soils and warm, dry climate produce bigger, more structured Pinot than the cooler regions to the north. Holzspur is fermented and aged in a combination of large and small French oak.",
+    "story": "Johanneshof Reinisch has been in Tattendorf, in the Thermenregion, since 1923 and is run by three brothers of the fourth generation. They converted to organic farming in 2004 and were certified in 2010. Holzspur is a gravelly site on alluvial soil with a lot of limestone, and its oldest Pinot vines date from 1975. The 2018 was aged entirely in small French oak barrels, less than a fifth of them new.",
     "trivia": [
-      "The Thermenregion takes its name from the famous thermal springs at Baden bei Wien, a spa town and favorite retreat of the Viennese aristocracy in the 19th century.",
-      "Holzspur is the vineyard's name, not a reference to oak. The wine sees under 20% new oak.",
-      "Reinisch is certified organic. Their vineyard practices emphasize minimal chemical intervention and soil health."
+      "Holzspur is the vineyard's name. The wine sees under 20% new oak.",
+      "The Thermenregion is still Austria's centre for Pinot Noir.",
+      "The family farms 40 hectares."
     ],
-    "file": "reds"
+    "file": "reds",
+    "_verify": "The card has no Organic badge, but the estate has been certified organic since 2010. Check the 2018 label for the organic mark."
   },
   {
     "id": "955",
@@ -11058,7 +11065,7 @@
       "Barely-there tannins",
       "Bright finish"
     ],
-    "tableside": "Arianna Occhipinti's SP68 red is one of natural wine's most famous bottles: light, fresh, and made from two ancient Sicilian varieties that most of the world had never heard of before she started making this wine. Frappato gives the floral lift, Nero d'Avola gives the dark fruit spine. It's effortless and it's delicious. The same label as the white SP68 on the list.",
+    "tableside": "Arianna Occhipinti's SP68 red is one of the best-known bottles in natural wine: light, fresh and made from two Sicilian grapes. Frappato gives the floral lift and Nero d'Avola the darker fruit. It is the red partner of the SP68 white on our list.",
     "pairings": [
       "Charcuterie",
       "Grilled fish",
@@ -11066,11 +11073,11 @@
       "Pizza",
       "Soft cheeses"
     ],
-    "story": "Arianna Occhipinti returned to her family's land in Vittoria, Sicily in 2004 at age 22, having trained in enology in Milan. She started making wine with a clarity of purpose that was unusual for the time: organic farming, indigenous varieties, minimal intervention, and total honesty about what the land produced. SP68 (named for the provincial road that runs through her vineyards) became one of the emblematic bottles of the natural wine movement, and one of the most widely copied labels in the world.",
+    "story": "Arianna Occhipinti founded her estate in Vittoria, in southeastern Sicily, in 2004, when she was 22. The vineyards are certified organic. SP68 is the provincial road that her winery and home vineyard lie on. The red is about 70% Frappato and 30% Nero d'Avola, fermented with wild yeast in concrete with about two weeks on the skins, aged six months in concrete and bottled unfiltered.",
     "trivia": [
-      "Frappato is one of Sicily's most ancient indigenous varieties: light, aromatic, and often described as the Sicilian Pinot Noir for its delicacy and floral character. It was nearly forgotten before producers like Occhipinti championed it.",
-      "The SP68 white and red are made from different grapes but the same philosophy. Both are certified organic, made with ambient yeast, and aged without new oak. The matching labels make them a natural pairing conversation for guests.",
-      "Arianna Occhipinti's uncle is Giusto Occhipinti of COS, one of Sicily's most celebrated natural wine producers. She trained partly under him before starting her own project, a remarkable family lineage in Sicilian wine."
+      "Frappato and Nero d'Avola are also the two grapes of Cerasuolo di Vittoria, the traditional red of this corner of Sicily.",
+      "Her uncle is Giusto Occhipinti, a co-founder of the COS winery nearby.",
+      "The vines grow at about 280 metres on sandy, chalky soils."
     ],
     "file": "reds"
   },
@@ -11099,7 +11106,7 @@
       "Light structure",
       "Pure finish"
     ],
-    "tableside": "Hanna Glatzer's Pinot Noir is the natural wine counterpart to the Bründlmayer Kamptal Pinots in the main list, same country, same grape, completely different philosophy. Certified biodynamic, made with ambient yeasts, unfiltered. Lighter and more transparent than most Austrian Pinot. For guests who want natural wine and love Pinot.",
+    "tableside": "Hanna Glatzer's Pinot Noir is the natural counterpart to the Bründlmayer Pinots on the main list: same country, same grape, a different approach. Organically farmed, fermented as whole bunches and bottled unfiltered. Light and transparent. For guests who want natural wine and love Pinot.",
     "pairings": [
       "Salmon",
       "Duck",
@@ -11107,11 +11114,11 @@
       "Soft cheeses",
       "Charcuterie"
     ],
-    "story": "Hanna Glatzer farms in Carnuntum: the same Roman-era wine region as Walter Glatzer (same family, different generation). Her project is explicitly natural: biodynamic certification, native yeasts, no added sulfur until bottling, and minimal cellar intervention. The Pinot Noir reflects this approach. Nothing is forced or smoothed out, and the result is a wine of genuine delicacy and terroir expression.",
+    "story": "Hanna Glatzer is the daughter of Walter Glatzer, whose Blaufränkisch and Zweigelt are in our Austrian reds. She makes her own unfiltered wines from the family's certified organic vineyards in Carnuntum. The 2021 Pinot Noir was fermented entirely as whole bunches, with two weeks on the skins in stainless steel, then aged in very old French oak. It got a small dose of sulfur just before bottling.",
     "trivia": [
-      "Hanna Glatzer represents a generational shift in Austrian wine, a younger producer taking the family's biodynamic farming philosophy and applying it with even stricter natural winemaking principles in the cellar.",
-      "Carnuntum's proximity to Vienna makes it one of the world's few major wine regions within easy cycling distance of a major capital city: the local wine scene benefits from an educated, curious urban consumer base.",
-      "The same Hanna Glatzer Weiss Traminer appears in the Natural Whites section of the white wine list. Having both the white and red from the same producer is an unusual opportunity to compare how the same natural winemaking approach expresses itself across two completely different varieties."
+      "The Hanna Glatzer Weiss Traminer is in the natural section of the white list.",
+      "One retailer says the wine was raised in large old barrels for eight months.",
+      "Her father's estate is one of the best known in Carnuntum."
     ],
     "file": "reds"
   },
@@ -11142,18 +11149,18 @@
       "Medium structure",
       "Long savory finish"
     ],
-    "tableside": "A 2013 natural Zweigelt from Muster. The Musters make several of the most celebrated natural whites on the list; this is their red, and the same philosophy applies: certified biodynamic, minimal intervention, aged without new oak. The age on this bottle has produced something complex and tertiary.",
+    "tableside": "A 2013 Zweigelt from Maria and Sepp Muster in southern Styria. The Musters make several of the natural whites on our list, and this is their red. Biodynamic, and mature.",
     "pairings": [
       "Game meats",
       "Duck confit",
       "Mushroom dishes",
       "Aged hard cheeses"
     ],
-    "story": "Maria and Sepp Muster farm in Schlossberg in the Südsteiermark, producing some of the most sought-after natural wines in Austria. Their approach is consistent across all their wines: biodynamic viticulture, spontaneous fermentation, extended aging in large old oak vessels, and bottling without fining or filtration. The 2013 Zweigelt has had a decade to develop complexity that young natural reds rarely show.",
+    "story": "Maria and Sepp Muster farm about ten hectares on the Schlossberg above Leutschach, in southern Styria near the Slovenian border. They have been members of Demeter, the biodynamic association, since 2003. Their soil is Opok, a stony clay and silt over chalky marl.",
     "trivia": [
-      "The Muster estate in Schlossberg is one of the most intensely followed natural wine addresses in Austria. Their whites (Morillon, Sauvignon Blanc, 'Erde', 'Sgaminegg') appear in the natural whites section of the wine list, making this one of the most extensively represented natural wine producers across the full list.",
-      "This is one of the oldest natural red wines on the list. Natural wines, made without significant sulfur additions, can age differently from conventional wines, developing complex tertiary character that surprises guests who assume natural means fragile.",
-      "Zweigelt in Styria grows in quite different conditions from Burgenland or Carnuntum. The cooler, hillier Styrian climate gives the grape more freshness and herbal character than the warmer lake-region expressions."
+      "The Musters' Morillon, Sauvignon Blanc, Erde and Sgaminegg are in the natural section of the white list.",
+      "The estate above Leutschach is on record from 1727.",
+      "Sepp Muster took over from his parents in 2000."
     ],
     "file": "reds"
   },
@@ -11183,7 +11190,7 @@
       "Light mineral",
       "Energetic finish"
     ],
-    "tableside": "Franz Strohmeier is one of the most uncompromising natural wine producers in Austria, a genuine original who has been farming biodynamically since before it was fashionable. Rot No. 9 is his flagship red: Zweigelt made with total conviction. Lighter and more aromatic than conventional Austrian red, with a vibrancy that makes it unlike anything else on the list.",
+    "tableside": "Franz Strohmeier is a natural grower in western Styria who has worked with biodynamic methods since 2003. Rot No. 9 is his Zweigelt. Lighter and more aromatic than most Austrian reds.",
     "pairings": [
       "Grilled fish",
       "Light meats",
@@ -11191,11 +11198,11 @@
       "Charcuterie",
       "Soft cheeses"
     ],
-    "story": "Franz Strohmeier farms steep slate vineyards in the West Styrian hills near Deutschlandsberg, making wines that consistently divide opinion and consistently reward the open-minded. His approach is extreme even by natural wine standards: no added sulfur at any stage, native yeasts, extended maceration for the reds, and aging in old large-format vessels. The Rot No. 9 designation refers to his internal barrel-numbering system. Each wine is numbered rather than named by conventional variety or vineyard.",
+    "story": "Franz and Christine Strohmeier farm eight hectares in western Styria, on soils of gneiss and Opok, a chalky marl. They use biodynamic methods but have not joined a biodynamic certifying body. Their wines carry a colour and a number where others would put a grape name.",
     "trivia": [
-      "Franz Strohmeier's wines appear on both the natural whites and natural reds sections of this list, the 'Weiss No. 11' and 'Cat-Silver No. 2' are in whites, the 'Rot No. 9' is here. His numbering system rather than conventional naming is a statement of philosophy: the wine is more important than the label.",
-      "West Styria (Weststeiermark) is best known for Schilcher, a bracingly acidic rosé made from the indigenous Blauer Wildbacher grape. Strohmeier's work with Zweigelt in the same region is unconventional by local standards.",
-      "The slate soils of Strohmeier's vineyards give his wines a mineral, almost electric quality: the same geological formation that produces some of the great Rieslings of the Mosel and the Wachau."
+      "Strohmeier's Weiss No. 11 and Cat-Silver No. 2 are in the natural section of the white list.",
+      "Western Styria is best known for Schilcher, a sharp rosé made from the local Blauer Wildbacher grape.",
+      "Rot is simply the German word for red."
     ],
     "file": "reds"
   },
@@ -11940,18 +11947,18 @@
       "Dried herbs",
       "Profound complex finish"
     ],
-    "tableside": "A 2001 Dominus in magnum, one of the most remarkable bottles on the list. Dominus is the Napa project of Christian Moueix, who is long associated with Pétrus in Bordeaux. The 2001 is a great vintage and this is now in its full mature expression: primary fruit long gone, complex secondary characters of cedar, tobacco, and earth fully developed. For a table marking a very special occasion.",
+    "tableside": "A 2001 Dominus in magnum, one of the most remarkable bottles on the list. Dominus is the Napa estate of Christian Moueix, the man who ran Pétrus in Bordeaux for decades. For a table marking a very special occasion.",
     "pairings": [
       "Beef tenderloin",
       "Venison",
       "Game meats",
       "Aged hard cheeses"
     ],
-    "story": "Christian Moueix of Pétrus fame created Dominus in the Yountville appellation of Napa Valley in the 1980s, bringing Bordeaux philosophy to California terroir. The estate is farmed sustainably and the wines are made with the same precision and restraint that defines Moueix's Bordeaux approach. The 2001 vintage was one of Napa's finest of the decade, and in magnum, over twenty years of slow development has produced something exceptional.",
+    "story": "Christian Moueix established Dominus in 1983 on the Napanook vineyard in Yountville, in partnership with the two daughters of the vineyard's former owner, and became sole owner in 1995. The vineyard is farmed without irrigation. Moueix has called 2001 a very hot year that gave potentially the best fruit the estate ever had.",
     "trivia": [
-      "Christian Moueix managed Pétrus in Pomerol for decades and is long associated with it, though he no longer runs it.",
-      "The 2001 Napa vintage came just after September 11, 2001, a year in which many in the wine industry feared that the restaurant and luxury goods markets would collapse. The wines that were made that year have aged with remarkable grace.",
-      "A 2001 Napa Cabernet in magnum is approaching the age at which even the most structured Cabernet blends begin to show true tertiary complexity. This is a historic bottle."
+      "Christian Moueix managed Pétrus in Pomerol for decades.",
+      "George Yount, for whom Yountville is named, planted the first vines on this site in 1838.",
+      "Dominus means 'lord of the estate' in Latin."
     ],
     "file": "reds"
   },
@@ -11983,18 +11990,18 @@
       "Espresso",
       "Extraordinary length"
     ],
-    "tableside": "Cask 23 is the flagship of the estate that won the 1976 Paris Tasting, where its 1973 Cabernet beat the First Growths alongside Montelena's Chardonnay. This 2008 is in magnum and at full development. The most historically significant bottle on the list. For a table that knows its wine history.",
+    "tableside": "Cask 23 is the flagship of the estate that won the 1976 Paris Tasting, where its 1973 Cabernet placed first among the reds. This 2008 is in magnum. The most expensive red on the list, and the one with the most history. For a table that knows its wine.",
     "pairings": [
       "Prime rib",
       "Beef Wellington",
       "Venison",
       "Aged hard cheeses"
     ],
-    "story": "Warren Winiarski's Stag's Leap Wine Cellars 1973 Cabernet Sauvignon won the red wine category at the 1976 Paris Tasting: the moment that put California wine on the world map. Cask 23 is the estate's prestige expression, made from the best lots of their Stags Leap District estate. The 2008 vintage was excellent in Napa, and in magnum, slow aging has produced a wine of extraordinary complexity.",
+    "story": "Warren Winiarski founded Stag's Leap Wine Cellars in 1970. His 1973 S.L.V. Cabernet Sauvignon, from three-year-old vines, placed first among the reds at the 1976 Paris Tasting. Cask 23 is the estate's flagship, a blend of the best lots from its two vineyards, S.L.V. and FAY. Winiarski sold the winery in 2007, and the Antinori family of Tuscany has been its sole owner since 2023.",
     "trivia": [
-      "Stag's Leap Wine Cellars' 1973 Cabernet winning the 1976 Paris Tasting is one of the most consequential moments in wine history. It proved definitively that California could produce wines that competed with the greatest in the world. Warren Winiarski later sold the winery to Ste. Michelle Wine Estates and Antinori for $185 million in 2007.",
-      "Cask 23 takes its name from the specific cask number, 23, that Warren Winiarski identified as producing the finest wine in the cellar in the early years. The name has been retained as the prestige label ever since.",
-      "At $855, this is the most expensive wine on the reds list. It reflects the historical significance of the estate, the magnum format, and long cellar aging."
+      "Cask 23 is named for the cask, number 23, that held the best lot of the 1974 vintage.",
+      "The reported price when Winiarski sold in 2007 was $185 million.",
+      "The famous consultant André Tchelistcheff helped pick out that first Cask 23."
     ],
     "file": "reds"
   },
@@ -12026,18 +12033,18 @@
       "Iron",
       "Monumental length"
     ],
-    "tableside": "René Barbier's flagship Priorat in magnum: the wine that helped reinvent a forgotten wine region in the late 1980s. The 2014 is now drinking magnificently. In magnum, the slow aging has amplified the wine's complexity. One of Spain's great bottles in its most impressive format.",
+    "tableside": "René Barbier's Priorat in magnum, the wine that helped revive a forgotten region. Garnacha and Cariñena from slate hillsides, with some Syrah and Cabernet. One of Spain's famous bottles, in a format for a big table.",
     "pairings": [
       "Roast lamb",
       "Venison",
       "Game meats",
       "Aged hard cheeses"
     ],
-    "story": "Clos Mogador is the flagship wine of René Barbier's estate: the producer who, along with four others in 1989, essentially relaunched the Priorat wine region from scratch. Made from old-vine Grenache and Carignan planted on the llicorella slate-and-quartz soils that define Priorat, with Syrah and Cabernet adding complexity to the blend. In magnum, the 2014 has had a decade to develop the mineral depth and secondary complexity that make Priorat's best wines comparable to the great wines of Burgundy and Bordeaux.",
+    "story": "René Barbier bought his first plot in Gratallops, in Priorat, in 1979. In 1989 he and four other growers made the region's first modern wines together, sharing one cellar and releasing the wine under five labels. They became known as the Gang of Five. Clos Mogador is his estate's flagship, grown on llicorella, the crumbling slate of Priorat.",
     "trivia": [
-      "René Barbier's role in relaunching Priorat in 1989 is one of wine history's great entrepreneurial stories. He convinced four friends to invest in a forgotten mountain region with ancient vines and impossible-to-farm slopes, and produced wines that shocked the wine world with their quality.",
-      "The 2014 Priorat vintage was considered excellent. Cool temperatures that year preserved freshness in a region that can sometimes overheat, producing wines of unusual elegance alongside the expected power.",
-      "Priorat and Rioja are the only two wine regions in Spain with DOCa (Denominación de Origen Calificada) status: the highest classification in Spanish wine law, equivalent to Bordeaux's Grand Cru in terms of regulatory prestige."
+      "Clos Mogador was the first wine in Catalonia to earn the Vi de Finca Qualificada seal for single-estate wines, in 2006.",
+      "The name comes from a French family saga, Les Gens de Mogador.",
+      "For the first three vintages, the five growers made one wine and sold it under five names."
     ],
     "file": "reds"
   },
@@ -12068,17 +12075,18 @@
       "Leather",
       "Profound classic finish"
     ],
-    "tableside": "A 2010 Cune Gran Reserva at its absolute peak. It has fully evolved into the classic aged Rioja profile: dried fruit, tobacco, leather, and vanilla from American oak. A great bottle.",
+    "tableside": "A 2010 Cune Gran Reserva in large format. Traditional aged Rioja: leather, sweet spice and a little tar from the oak. A great bottle for a table.",
     "pairings": [
       "Roast lamb",
       "Beef",
       "Game meats",
       "Aged Manchego"
     ],
-    "story": "The 2010 Rioja vintage is considered among the best in recent memory: cool and consistent, producing wines of exceptional structure and longevity. Cune Gran Reserva from 2010 is now showing what traditional aged Rioja becomes at peak: the primary Tempranillo fruit has given way to a complex interplay of dried fruit, tobacco, and the distinctive vanilla and dill character from decades of American oak aging. In the large format bottle, this development has happened more slowly, producing even greater complexity.",
+    "story": "CVNE, written Cune on the label, was founded in Haro in 1879 by two brothers, and their family still controls it. The 2010 Gran Reserva is 85% Tempranillo with Graciano and Mazuelo. It spent two years in barrel and three more in bottle before release.",
     "trivia": [
-      "The 2010 Rioja vintage is widely considered the finest since 1994. A cool growing season produced wines of exceptional balance, concentration, and longevity. Gran Reservas from this year are now at their peak.",
-      "Gran Reserva Rioja must age for a minimum of five years before release. This 2010 was likely released around 2016 and has then continued to develop in the cellar."
+      "Wine Spectator ranked the 2010 Cune Gran Reserva number 22 in its Top 100 of 2016.",
+      "CVNE stands for Compañía Vinícola del Norte de España.",
+      "The same company makes Imperial, Viña Real and Contino."
     ],
     "file": "reds"
   },
@@ -12109,18 +12117,18 @@
       "Silky tannins",
       "Long elegant finish"
     ],
-    "tableside": "A 5-liter Jeroboam of Ken Wright's Abbott Claim Pinot Noir: the largest format bottle on the list and a spectacular table piece. Ken Wright is one of Oregon's most meticulous Pinot Noir producers, known for making single-vineyard wines that demonstrate place over winemaker. In this format, it's the ultimate celebration bottle for a large table.",
+    "tableside": "A 5-liter bottle of Ken Wright's Abbott Claim Pinot Noir, the largest bottle on the list and a showpiece for a big table. Ken Wright is known for single-vineyard Oregon Pinot that shows the place it comes from.",
     "pairings": [
       "Duck confit",
       "Salmon",
       "Roast chicken",
       "Mushroom preparations"
     ],
-    "story": "Ken Wright Cellars is among Oregon's most celebrated Pinot Noir producers. Ken Wright was one of the pioneers who demonstrated that individual vineyard sites in the Willamette Valley produce distinctly different wines, and his single-vineyard lineup remains one of the most compelling in Oregon. Abbott Claim is a specific vineyard in Yamhill-Carlton whose combination of marine sedimentary soils and ideal exposition produces Pinot of exceptional elegance. In a 5-liter format, it's one of the most impressive celebration bottles in the Pacific Northwest.",
+    "story": "Ken Wright founded his winery in Carlton, Oregon, in 1994 and makes single-vineyard Pinot Noir from 13 sites across the northern Willamette Valley. He cleared and planted Abbott Claim himself in 2001, on part of an old pioneer land claim in Yamhill-Carlton. Its soils are marine sediment.",
     "trivia": [
-      "A 5-liter bottle (also called a Jeroboam in the still wine world, though the term is used differently for Champagne) ages even more slowly than a magnum or double magnum. The ratio of wine to oxygen is at its lowest, producing the most gradual and complex development possible.",
-      "Ken Wright makes single-vineyard Pinot from over a dozen different Oregon sites, a research-focused approach that has produced some of the most detailed terroir mapping in American wine.",
-      "The 2018 Oregon vintage was warm and produced wines of excellent concentration. The Abbott Claim is showing beautiful development. The primary cherry fruit has softened and the site's characteristic mineral depth is emerging."
+      "Wine Enthusiast named the 2012 Abbott Claim its number one wine of 2014.",
+      "Ken Wright wrote the application that made Yamhill-Carlton its own appellation.",
+      "The vineyard is named for John F. Abbott, who held the original land claim."
     ],
     "file": "reds"
   },
@@ -12151,18 +12159,18 @@
       "Vanilla",
       "Dense texture"
     ],
-    "tableside": "Sea Smoke Southing in magnum: the most recent vintage of one of California's iconic Pinot Noirs, in a format built for a special table. The 2023 is a younger vintage of the 750ml Southing in the Pinot Noir section, but the magnum will develop more slowly and more gracefully. For a table that wants to mark an occasion with something impressive.",
+    "tableside": "Sea Smoke Southing in magnum, one of California's best-known Pinot Noirs. We also have the 2021 Southing in a regular bottle in the Pinot Noir section. For a table that wants to mark an occasion.",
     "pairings": [
       "Duck confit",
       "Beef tenderloin",
       "Lamb",
       "Dark chocolate"
     ],
-    "story": "Sea Smoke's Southing is one of California's most sought-after Pinot Noirs, made from estate vineyards at the bend in the Sta. Rita Hills valley where the Pacific fog is most intense, it consistently delivers the richness and concentration that define the estate's style. In magnum, the 2023 will develop more slowly than the standard bottle, rewarding cellaring or making a spectacular impression at a large dinner.",
+    "story": "Bob Davids started Sea Smoke in 1999 on south-facing hillsides above the Santa Ynez River, in what became the Sta. Rita Hills, and the first vintage was 2001. Every wine comes from the estate vineyard, which is farmed biodynamically. The name is the fog that rolls up the valley from the ocean.",
     "trivia": [
-      "Sea Smoke holds wines back before release and sells primarily through a mailing list. Getting a magnum of current-vintage Southing into a restaurant is unusual.",
-      "Magnums of California Pinot Noir are rarely produced. Most producers focus on 750ml for practical and commercial reasons. Sea Smoke's commitment to magnum production reflects the estate's confidence in their wine's aging potential.",
-      "The 2023 Santa Barbara vintage was characterized by consistent, moderate temperatures, producing wines with natural freshness and excellent structure that will age gracefully in any format."
+      "Every Sea Smoke wine comes from the one estate vineyard.",
+      "The vineyard grows ten different clones of Pinot Noir.",
+      "The estate covers about 1,100 acres, of which only 170 are planted to vines."
     ],
     "file": "reds"
   },
@@ -12824,11 +12832,11 @@
       "Pasta",
       "Charcuterie"
     ],
-    "story": "Leo Hillinger runs one of Burgenland's most modern estates near Lake Neusiedl, with a striking contemporary winery at Jois. Small Hill is the entry line of the range, built to be soft and approachable, with Merlot for flesh and Pinot Noir and St. Laurent for bright red fruit.",
+    "story": "Leo Hillinger's winery is in Jois, at the northern end of Lake Neusiedl in Burgenland. The building, finished in 2004, is dug into the hillside. The estate farms organically. Small Hill Red is 50% Merlot, 25% Pinot Noir and 25% St. Laurent.",
     "trivia": [
-      "St. Laurent is one of the two parents of Zweigelt, Austria's most widely planted red grape. The other is Blaufränkisch.",
-      "St. Laurent is closely related to Pinot Noir and shares its soft, cherry-led style.",
-      "Lake Neusiedl, a large shallow steppe lake on the Hungarian border, moderates the climate of the Burgenland vineyards around it."
+      "St. Laurent is one of the two parents of Zweigelt, Austria's most planted red grape. The other is Blaufränkisch.",
+      "St. Laurent is counted as a member of the Pinot family.",
+      "Hillinger's sparkling wines are on the list too."
     ],
     "bottle_price": 47
   },
@@ -13947,11 +13955,11 @@
       "Charcuterie",
       "Mushroom dishes"
     ],
-    "story": "Steindorfer farms in Burgenland near the Neusiedlersee, the shallow steppe lake that moderates temperature across the region. Blaufränkisch here retains acidity and pepper rather than turning jammy, which is the marker of the variety at its best.",
+    "story": "The Steindorfer family has made wine in Apetlon for four generations, since 1896. The village is in the Seewinkel, the flat country on the eastern side of Lake Neusiedl. Ernst Steindorfer and his son Roland run it today, on about 25 acres, and farm sustainably.",
     "trivia": [
-      "Blaufränkisch is the same grape as Lemberger in Germany and Kékfrankos in Hungary, where it is the base of Bull's Blood.",
+      "Blaufränkisch is the same grape as Lemberger, and as Kékfrankos in Hungary.",
       "It is a parent of Zweigelt, which means the two most important Austrian reds are directly related.",
-      "The Neusiedlersee averages barely a metre deep across its whole surface, yet it is large enough to drive the region's climate."
+      "The Steindorfers have made wine in Apetlon since 1896."
     ],
     "file": "reds",
     "bottle_price": 68
