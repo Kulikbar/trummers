@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Dessert — Staff Reference</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=5">
+<link rel="stylesheet" href="site.css?v=6">
 <style>
   
   
@@ -36,11 +36,6 @@
   .chef-note { padding: 10px 12px; background: rgba(240,232,216,0.05); border-radius: 8px; border: 1px solid var(--border2); font-size: 13px; color: var(--muted); line-height: 1.6; }
 
   /* ── AFTERS PAIRINGS ── */
-  .afters-pairing-cards { display: flex; flex-direction: column; gap: 6px; }
-  .afters-pairing-card { display: flex; align-items: center; justify-content: space-between; padding: 10px 12px; background: var(--bg3); border-radius: 8px; border: 1px solid var(--border); text-decoration: none; color: inherit; transition: border-color 0.15s; cursor: pointer; }
-  .afters-pairing-card:hover { border-color: var(--border2); }
-  .afters-pairing-name { font-family: 'Cormorant Garamond', serif; font-size: 13px; color: var(--cream); }
-  .afters-pairing-arrow { color: var(--muted); font-size: 15px; }
 
   /* ── LOADING ── */
   .loading { display: flex; align-items: center; justify-content: center; gap: 10px; padding: 4rem 2rem; }
@@ -103,7 +98,7 @@
   </div>
 </div>
 
-<script src="shared.js?v=4"></script>
+<script src="shared.js?v=5"></script>
 <script>
 let DISHES = [];
 let allergenStates = {};
@@ -199,7 +194,7 @@ function render() {
         d.tableside||'', d.chef_notes||'',
         (d.key_terms||[]).map(t=>t.term+' '+t.definition).join(' '),
         (d.sourcing||[]).map(s=>s.name+' '+s.description).join(' '),
-        (d.afters_pairings||[]).join(' ')
+        (d.afters_pairings||[]).map(p => p.note).join(' ')
       ].join(' '));
       if (!blob.includes(q)) return false;
     }
@@ -268,30 +263,12 @@ function buildExpand(d) {
     `<div class="sourcing-item"><div class="sourcing-name">${esc(s.name)}</div><div class="sourcing-desc">${esc(s.description)}</div></div>`
   ).join('');
 
-  const aftersHtml = (d.afters_pairings||[]).length ? `
+  const afters = d.afters_pairings || [];
+  const aftersHtml = afters.length ? `
     <div class="expand-section">
       <div class="expand-section-title" onclick="toggleSec(event,'${esc(d.id)}-afters')">Bar &amp; Afters Pairings <span id="arr-${esc(d.id)}-afters">▾</span></div>
       <div id="sec-${esc(d.id)}-afters">
-        <div class="afters-pairing-cards">
-          ${(d.afters_pairings||[]).map(p => {
-            const tag = p.afters_id ? 'a' : 'div';
-            const page = p.afters_page || 'afters.html';
-            const href = p.afters_id ? `href="${page}${page === 'cocktails.html' ? '?open=' : '#card-'}${p.afters_id}"` : '';
-            return `<${tag} class="afters-pairing-card" ${href} onclick="event.stopPropagation()" style="${p.afters_id ? 'text-decoration:none;' : ''}">
-              <div style="flex:1;min-width:0;">
-                <div class="afters-pairing-name">${esc(p.name || p)}</div>
-                ${p.why ? `<div style="font-size:15px;color:var(--muted);margin-top:3px;line-height:1.5;">${esc(p.why)}</div>` : ''}
-              </div>
-              <div style="flex-shrink:0;margin-left:12px;text-align:right;">
-                ${p.price ? `<div style="font-family:'Cormorant Garamond',serif;font-size:15px;color:var(--cream);">$${esc(p.price)}</div>` : ''}
-                ${p.afters_id ? `<div style="font-size:15px;color:var(--muted);margin-top:2px;">${page === 'whisky.html' ? 'Whisky →' : page === 'cocktails.html' ? 'Cocktails →' : 'Afters →'}</div>` : ''}
-              </div>
-            </${tag}>`;
-          }).join('')}
-        </div>
-        <div style="font-size:15px;color:var(--muted);margin-top:8px;font-style:italic;font-family:'Cormorant Garamond',serif;">
-          Find these on the <a href="afters.html" style="color:var(--cream);text-decoration:none;" onclick="event.stopPropagation()">Afters page →</a>
-        </div>
+        <div class="pairing-cards">${afters.map(barPairing).join('')}</div>
       </div>
     </div>` : '';
 
@@ -363,6 +340,9 @@ fetch('food.json')
     DISHES = data.filter(d => d.menu === 'dessert');
     buildFilters();
     render();
+    // Pairing names and prices come from the bar file. Draw again once it
+    // arrives, in case a card is already open.
+    loadPairingSources(() => { if (openId) render(); });
     requestAnimationFrame(() => {
       applyScrollMargins();
       const params = new URLSearchParams(window.location.search);

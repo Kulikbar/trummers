@@ -250,3 +250,83 @@ function allergenList(allergens) {
   return `<div class="alg-list">${rows(ALLERGY_KEYS, ALLERGY_TIER_LABELS, false)}</div>
     <div class="alg-list diet">${rows(DIET_KEYS, DIET_TIER_LABELS, true)}</div>`;
 }
+
+// ── PAIRINGS ─────────────────────────────────────────────────
+// A pairing in food.json is { id, note }, plus coravin: true when it is a
+// Coravin glass pour. The name, the price and the page it links to are read
+// from the wine or bar record at render time, so a price is only ever typed
+// in one place. Dinner and dessert call loadPairingSources() once; until it
+// has answered, pairings show their note with the name still loading.
+let PAIRING_WINES = null, PAIRING_BAR = null;
+
+function loadPairingSources(onReady) {
+  const index = list => {
+    const out = {};
+    (list || []).forEach(x => { out[String(x.id)] = x; });
+    return out;
+  };
+  const get = file => fetch(file).then(r => r.json()).catch(() => []);
+  Promise.all([get('wines.json'), get('bar.json')]).then(([wines, bar]) => {
+    PAIRING_WINES = index(wines);
+    PAIRING_BAR = index(bar);
+    if (onReady) onReady();
+  });
+}
+
+// Keys are the `file` values in bar.json.
+const PAIRING_BAR_PAGES = {
+  spirits:   { url: 'whisky.html#card-',    label: 'Whisky' },
+  bar:       { url: 'afters.html#card-',    label: 'Afters' },
+  cocktails: { url: 'cocktails.html?open=', label: 'Cocktails' },
+  beer:      { url: 'beer.html?open=',      label: 'Beer' }
+};
+
+function pairingItem(o) {
+  const tag = o.href ? 'a' : 'div';
+  return `<${tag} class="pairing-item"${o.href ? ` href="${esc(o.href)}"` : ''} onclick="event.stopPropagation()">
+    <div class="pairing-item-main">
+      <div class="pairing-item-name">${esc(o.name)}</div>
+      ${o.meta ? `<div class="pairing-item-meta">${esc(o.meta)}</div>` : ''}
+      ${o.note ? `<div class="pairing-item-note">${esc(o.note)}</div>` : ''}
+    </div>
+    <div class="pairing-item-side">
+      ${o.price ? `<div class="pairing-item-price${o.coravin ? ' coravin' : ''}">$${esc(o.price)}</div>` : ''}
+      ${o.link ? `<div class="pairing-item-link">${esc(o.link)} →</div>` : ''}
+    </div>
+  </${tag}>`;
+}
+
+// glass is true for the by-the-glass list, false for the bottle list.
+function winePairing(p, glass) {
+  if (!PAIRING_WINES) return pairingItem({ name: 'Loading…', note: p.note });
+  const w = PAIRING_WINES[String(p.id)];
+  if (!w) return pairingItem({ name: 'No longer on the list (' + p.id + ')', note: p.note });
+  const name = [w.producer, w.name].filter(Boolean).join(' ');
+  const has = text => text && name.toLowerCase().includes(String(text).toLowerCase());
+  const price = glass
+    ? (p.coravin ? w.coravin_price : (w.btg_price || w.price))
+    : (w.btg && w.bottle_price ? w.bottle_price : w.price);
+  return pairingItem({
+    name,
+    meta: [has(w.cat) ? '' : w.cat, has(w.vintage) ? '' : w.vintage].filter(Boolean).join(' · '),
+    note: p.note,
+    price,
+    coravin: glass && p.coravin,
+    href: w.file + '.html?open=' + encodeURIComponent(w.id),
+    link: 'Wine'
+  });
+}
+
+function barPairing(p) {
+  if (!PAIRING_BAR) return pairingItem({ name: 'Loading…', note: p.note });
+  const b = PAIRING_BAR[String(p.id)];
+  if (!b) return pairingItem({ name: 'No longer on the list (' + p.id + ')', note: p.note });
+  const page = PAIRING_BAR_PAGES[b.file];
+  return pairingItem({
+    name: [b.producer, b.name].filter(Boolean).join(' '),
+    note: p.note,
+    price: b.price,
+    href: page ? page.url + encodeURIComponent(b.id) : '',
+    link: page ? page.label : ''
+  });
+}

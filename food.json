@@ -72,26 +72,17 @@
     "wine_pairings_btg": [
       {
         "id": "BTG-005",
-        "name": "Steininger Grüner Veltliner, Ried Loisium, Kamptal",
-        "note": "Grüner's white pepper and green edge runs with the kale, and the acidity handles the feta.",
-        "price": 16,
-        "file": "whites"
+        "note": "Grüner's white pepper and green edge runs with the kale, and the acidity handles the feta."
       },
       {
         "id": "BTG-020",
-        "name": "Strauss Sauvignon Blanc, Ried Gamlitzberg, Südsteiermark",
-        "note": "Styrian Sauvignon's green edge runs with the kale, and its acidity cuts the roasted squash and feta.",
-        "price": 15,
-        "file": "whites"
+        "note": "Styrian Sauvignon's green edge runs with the kale, and its acidity cuts the roasted squash and feta."
       }
     ],
     "wine_pairings_bottle": [
       {
         "id": "547",
-        "name": "Tement Morillon 'Muschelkalk,' Styria 2019",
-        "note": "Styrian Chardonnay with enough weight for roasted squash and the acidity to keep pear and feta fresh.",
-        "price": 59,
-        "file": "whites"
+        "note": "Styrian Chardonnay with enough weight for roasted squash and the acidity to keep pear and feta fresh."
       }
     ],
     "file": "dinner"
@@ -176,26 +167,17 @@
     "wine_pairings_btg": [
       {
         "id": "BTG-005",
-        "name": "Steininger Grüner Veltliner, Ried Loisium, Kamptal",
-        "note": "Grüner's pepper meets the chipotle head on and the acidity cuts a butter this rich.",
-        "price": 16,
-        "file": "whites"
+        "note": "Grüner's pepper meets the chipotle head on and the acidity cuts a butter this rich."
       },
       {
         "id": "BTG-007",
-        "name": "Maison de la Villette Pinot Noir, Loire Valley",
-        "note": "Light Loire Pinot is the Burgundian answer, and it has enough fruit to sit against the smoke.",
-        "price": 15,
-        "file": "reds"
+        "note": "Light Loire Pinot is the Burgundian answer, and it has enough fruit to sit against the smoke."
       }
     ],
     "wine_pairings_bottle": [
       {
         "id": "929",
-        "name": "The Vice Pinot Noir, Torie's Vineyard, Los Carneros 2024",
-        "note": "More fruit weight than the glass pour, which absorbs the chipotle heat instead of fighting it.",
-        "price": 72,
-        "file": "reds"
+        "note": "More fruit weight than the glass pour, which absorbs the chipotle heat instead of fighting it."
       }
     ],
     "file": "dinner"
@@ -277,26 +259,17 @@
     "wine_pairings_btg": [
       {
         "id": "BTG-004",
-        "name": "The Vice Chardonnay, Napa Valley",
-        "note": "Napa Chardonnay has the weight for the cream and enough acid to keep the grits from sitting heavy.",
-        "price": 18,
-        "file": "whites"
+        "note": "Napa Chardonnay has the weight for the cream and enough acid to keep the grits from sitting heavy."
       },
       {
         "id": "BTG-016",
-        "name": "Mittelbach Rosé of Zweigelt, Kremstal",
-        "note": "Zweigelt rosé handles the aleppo heat better than a white and stays clean against the shrimp.",
-        "price": 14,
-        "file": "sparkling"
+        "note": "Zweigelt rosé handles the aleppo heat better than a white and stays clean against the shrimp."
       }
     ],
     "wine_pairings_bottle": [
       {
         "id": "435",
-        "name": "The Calling Chardonnay, Sonoma Coast 2019",
-        "note": "Oak and body meet the whiskey cream at the bottle level without burying the shrimp.",
-        "price": 72,
-        "file": "whites"
+        "note": "Oak and body meet the whiskey cream at the bottle level without burying the shrimp."
       }
     ],
     "file": "dinner",
@@ -373,19 +346,13 @@
     "wine_pairings_btg": [
       {
         "id": "BTG-017",
-        "name": "Château O'Brien Viognier, Markham",
-        "note": "Viognier's apricot and peach match the sweetness of the squash, and its soft acidity doesn't fight the chipotle heat.",
-        "price": 13,
-        "file": "whites"
+        "note": "Viognier's apricot and peach match the sweetness of the squash, and its soft acidity doesn't fight the chipotle heat."
       }
     ],
     "wine_pairings_bottle": [
       {
         "id": "063",
-        "name": "Paradise Springs Petit Manseng, Clifton 2023",
-        "note": "Petit Manseng's high acidity cuts the crema, and its tropical fruit holds up to the smoke in the chipotle. Grown in Clifton.",
-        "price": 55,
-        "file": "whites"
+        "note": "Petit Manseng's high acidity cuts the crema, and its tropical fruit holds up to the smoke in the chipotle. Grown in Clifton."
       }
     ],
     "wine_pairings_whisky": [],
@@ -480,26 +447,17 @@
     "wine_pairings_btg": [
       {
         "id": "BTG-011",
-        "name": "Hillinger Secco, Burgenland NV",
-        "note": "Bubbles and chill against a hot, rich, salty dip.",
-        "price": 15,
-        "file": "sparkling"
+        "note": "Bubbles and chill against a hot, rich, salty dip."
       },
       {
         "id": "BTG-013",
-        "name": "St. Michael-Eppan Pinot Grigio, Alto Adige",
-        "note": "Pinot Grigio is neutral enough not to fight the buffalo heat and cold enough to reset.",
-        "price": 15,
-        "file": "whites"
+        "note": "Pinot Grigio is neutral enough not to fight the buffalo heat and cold enough to reset."
       }
     ],
     "wine_pairings_bottle": [
       {
         "id": "607",
-        "name": "Anton Bauer Riesling, Feuersbrunn 2021",
-        "note": "A trace of Riesling sweetness takes the edge off buffalo heat in a way a dry white cannot.",
-        "price": 50,
-        "file": "whites"
+        "note": "A trace of Riesling sweetness takes the edge off buffalo heat in a way a dry white cannot."
       }
     ],
     "file": "dinner"
@@ -575,26 +533,17 @@
     "wine_pairings_btg": [
       {
         "id": "BTG-011",
-        "name": "Hillinger Secco, Burgenland NV",
-        "note": "Bubbles against melted cheese, and the Secco has enough fruit to meet the cherry jam.",
-        "price": 15,
-        "file": "sparkling"
+        "note": "Bubbles against melted cheese, and the Secco has enough fruit to meet the cherry jam."
       },
       {
         "id": "BTG-007",
-        "name": "Maison de la Villette Pinot Noir, Loire Valley",
-        "note": "Loire Pinot picks up the cherry directly and stays light enough not to bury the brie.",
-        "price": 15,
-        "file": "reds"
+        "note": "Loire Pinot picks up the cherry directly and stays light enough not to bury the brie."
       }
     ],
     "wine_pairings_bottle": [
       {
         "id": "7013",
-        "name": "Hillinger 'Small Hill,' Burgenland 2022",
-        "note": "Merlot-led Austrian blend with dark cherry fruit that runs straight at the cherry jam and soft enough tannin for a soft cheese.",
-        "price": 47,
-        "file": "reds"
+        "note": "Merlot-led Austrian blend with dark cherry fruit that runs straight at the cherry jam and soft enough tannin for a soft cheese."
       }
     ],
     "file": "dinner"
@@ -671,34 +620,23 @@
     "wine_pairings_btg": [
       {
         "id": "BTG-015",
-        "name": "Steindorfer Blaufränkisch, Burgenland",
-        "note": "Blaufränkisch brings peppery acidity that cuts marrow fat without adding weight.",
-        "price": 17,
-        "file": "reds"
+        "note": "Blaufränkisch brings peppery acidity that cuts marrow fat without adding weight."
       },
       {
         "id": "BTG-009",
-        "name": "Ontañon Tempranillo/Garnacha, Crianza, Rioja",
-        "note": "Rioja's savory edge and firm structure keep the richness moving.",
-        "price": 16,
-        "file": "reds"
+        "note": "Rioja's savory edge and firm structure keep the richness moving."
       }
     ],
     "wine_pairings_bottle": [
       {
         "id": "7037",
-        "name": "Glatzer Blaufränkisch, Göttlesbrunn DAC 2020",
-        "note": "More concentrated than the glass pour, with the tannin structure to reset the palate against pure fat.",
-        "price": 75,
-        "file": "reds"
+        "note": "More concentrated than the glass pour, with the tannin structure to reset the palate against pure fat."
       }
     ],
     "wine_pairings_whisky": [
       {
-        "name": "Weller Antique 107",
-        "note": "Wheated bourbon at 107 proof. The proof cuts marrow fat and the wheat keeps it from turning harsh against the apricot.",
-        "price": 35,
-        "whisky_id": "35"
+        "id": "35",
+        "note": "Wheated bourbon at 107 proof. The proof cuts marrow fat and the wheat keeps it from turning harsh against the apricot."
       }
     ],
     "file": "dinner"
@@ -780,26 +718,17 @@
     "wine_pairings_btg": [
       {
         "id": "BTG-005",
-        "name": "Steininger Grüner Veltliner, Ried Loisium, Kamptal",
-        "note": "Grüner's acidity and pepper cut the belly fat and pick up the mustard seed.",
-        "price": 16,
-        "file": "whites"
+        "note": "Grüner's acidity and pepper cut the belly fat and pick up the mustard seed."
       },
       {
         "id": "BTG-016",
-        "name": "Mittelbach Rosé of Zweigelt, Kremstal",
-        "note": "Zweigelt rosé has the weight for an oily fish and enough acid for the vinegar.",
-        "price": 14,
-        "file": "sparkling"
+        "note": "Zweigelt rosé has the weight for an oily fish and enough acid for the vinegar."
       }
     ],
     "wine_pairings_bottle": [
       {
         "id": "6025",
-        "name": "Hanna Glatzer Weiss Traminer, Carnuntum 2021",
-        "note": "Skin contact texture matches the fat on the belly, and the aromatics ride with the mustard seed.",
-        "price": 76,
-        "file": "whites"
+        "note": "Skin contact texture matches the fat on the belly, and the aromatics ride with the mustard seed."
       }
     ],
     "file": "dinner"
@@ -877,26 +806,17 @@
     "wine_pairings_btg": [
       {
         "id": "BTG-020",
-        "name": "Strauss Sauvignon Blanc, Ried Gamlitzberg, Südsteiermark",
-        "note": "Sauvignon Blanc's acidity cuts the goat cheese and keeps up with the rhubarb.",
-        "price": 15,
-        "file": "whites"
+        "note": "Sauvignon Blanc's acidity cuts the goat cheese and keeps up with the rhubarb."
       },
       {
         "id": "BTG-016",
-        "name": "Mittelbach Rosé of Zweigelt, Kremstal",
-        "note": "Red fruit in the rosé meets the pomegranate, and it is dry enough for the honey mustard.",
-        "price": 14,
-        "file": "sparkling"
+        "note": "Red fruit in the rosé meets the pomegranate, and it is dry enough for the honey mustard."
       }
     ],
     "wine_pairings_bottle": [
       {
         "id": "715",
-        "name": "Tement Gelber Muskateller 'Sand & Schiefer,' Styria 2020",
-        "note": "Aromatic and dry, with the lift to handle tart fruit and a sweet dressing together.",
-        "price": 59,
-        "file": "whites"
+        "note": "Aromatic and dry, with the lift to handle tart fruit and a sweet dressing together."
       }
     ],
     "file": "dinner"
@@ -974,19 +894,13 @@
     "wine_pairings_btg": [
       {
         "id": "BTG-005",
-        "name": "Steininger Grüner Veltliner, Ried Loisium, Kamptal",
-        "note": "Grüner's white pepper and acidity cut the sausage fat and line up with the sour of the kraut.",
-        "price": 16,
-        "file": "whites"
+        "note": "Grüner's white pepper and acidity cut the sausage fat and line up with the sour of the kraut."
       }
     ],
     "wine_pairings_bottle": [
       {
         "id": "607",
-        "name": "Anton Bauer Riesling, Feuersbrunn 2021",
-        "note": "Dry Austrian Riesling's acidity matches the sauerkraut, and its fruit softens the mustard heat.",
-        "price": 50,
-        "file": "whites"
+        "note": "Dry Austrian Riesling's acidity matches the sauerkraut, and its fruit softens the mustard heat."
       }
     ],
     "wine_pairings_whisky": [],
@@ -1072,26 +986,17 @@
     "wine_pairings_btg": [
       {
         "id": "BTG-002",
-        "name": "Laurent-Perrier La Cuvée Brut, Champagne",
-        "note": "Champagne's acidity and bubbles cut through the caviar's fat and the fried brandade.",
-        "price": 49,
-        "file": "sparkling"
+        "note": "Champagne's acidity and bubbles cut through the caviar's fat and the fried brandade."
       },
       {
         "id": "BTG-001",
-        "name": "Szigeti Blanc de Blancs, Burgenland",
-        "note": "All Chardonnay sparkling, clean enough not to cover the caviar.",
-        "price": 16,
-        "file": "sparkling"
+        "note": "All Chardonnay sparkling, clean enough not to cover the caviar."
       }
     ],
     "wine_pairings_bottle": [
       {
         "id": "211",
-        "name": "Veuve A. Devaux Grand Reserve, Champagne NV",
-        "note": "Toasty Champagne with the weight for fried brandade and the acidity for caviar.",
-        "price": 94,
-        "file": "sparkling"
+        "note": "Toasty Champagne with the weight for fried brandade and the acidity for caviar."
       }
     ],
     "file": "dinner"
@@ -1307,26 +1212,17 @@
     "wine_pairings_btg": [
       {
         "id": "BTG-016",
-        "name": "Mittelbach Rosé of Zweigelt, Kremstal",
-        "note": "Zweigelt rosé handles both the smoke on the meat and the acidity of the vinaigrette.",
-        "price": 14,
-        "file": "sparkling"
+        "note": "Zweigelt rosé handles both the smoke on the meat and the acidity of the vinaigrette."
       },
       {
         "id": "BTG-015",
-        "name": "Steindorfer Blaufränkisch, Burgenland",
-        "note": "Blaufränkisch has the pepper for the rotisserie char without tannin that would flatten a salad.",
-        "price": 17,
-        "file": "reds"
+        "note": "Blaufränkisch has the pepper for the rotisserie char without tannin that would flatten a salad."
       }
     ],
     "wine_pairings_bottle": [
       {
         "id": "7001",
-        "name": "Glatzer Zweigelt 'Dornenvogel,' Göttlesbrunn DAC 2021",
-        "note": "Enough fruit for the smoke, light enough tannin to sit against raw tomato and cucumber.",
-        "price": 75,
-        "file": "reds"
+        "note": "Enough fruit for the smoke, light enough tannin to sit against raw tomato and cucumber."
       }
     ],
     "file": "dinner"
@@ -1411,26 +1307,17 @@
     "wine_pairings_btg": [
       {
         "id": "BTG-004",
-        "name": "The Vice Chardonnay, Napa Valley",
-        "note": "Napa Chardonnay has the body for rotisserie chicken and enough weight for the tahini.",
-        "price": 18,
-        "file": "whites"
+        "note": "Napa Chardonnay has the body for rotisserie chicken and enough weight for the tahini."
       },
       {
         "id": "BTG-005",
-        "name": "Steininger Grüner Veltliner, Ried Loisium, Kamptal",
-        "note": "Grüner's citrus and pepper cut the tahini richness and keep the root vegetables from reading heavy.",
-        "price": 16,
-        "file": "whites"
+        "note": "Grüner's citrus and pepper cut the tahini richness and keep the root vegetables from reading heavy."
       }
     ],
     "wine_pairings_bottle": [
       {
         "id": "553",
-        "name": "Prieler Chardonnay, Schützen Ried Sinner, Leithaberg 2024",
-        "note": "Austrian Chardonnay with more mineral drive than Napa, which keeps the sesame from coating the palate.",
-        "price": 77,
-        "file": "whites"
+        "note": "Austrian Chardonnay with more mineral drive than Napa, which keeps the sesame from coating the palate."
       }
     ],
     "file": "dinner"
@@ -1516,26 +1403,17 @@
     "wine_pairings_btg": [
       {
         "id": "BTG-013",
-        "name": "St. Michael-Eppan Pinot Grigio, Alto Adige",
-        "note": "Pinot Grigio stays out of the way of a peanut curry and the chill resets against the coconut fat.",
-        "price": 15,
-        "file": "whites"
+        "note": "Pinot Grigio stays out of the way of a peanut curry and the chill resets against the coconut fat."
       },
       {
         "id": "BTG-016",
-        "name": "Mittelbach Rosé of Zweigelt, Kremstal",
-        "note": "Zweigelt rosé has the fruit to meet the ginger and red pepper without adding tannin.",
-        "price": 14,
-        "file": "sparkling"
+        "note": "Zweigelt rosé has the fruit to meet the ginger and red pepper without adding tannin."
       }
     ],
     "wine_pairings_bottle": [
       {
         "id": "725",
-        "name": "Mosbach Gewürztraminer, Alsace NV",
-        "note": "Aromatic and slightly off dry, so the touch of sweetness cools the ginger and chili heat in a coconut base.",
-        "price": 42,
-        "file": "whites"
+        "note": "Aromatic and slightly off dry, so the touch of sweetness cools the ginger and chili heat in a coconut base."
       }
     ],
     "file": "dinner",
@@ -1620,26 +1498,17 @@
     "wine_pairings_btg": [
       {
         "id": "BTG-007",
-        "name": "Maison de la Villette Pinot Noir, Loire Valley",
-        "note": "Loire Pinot is the standard against duck, light enough not to bury a lean breast.",
-        "price": 15,
-        "file": "reds"
+        "note": "Loire Pinot is the standard against duck, light enough not to bury a lean breast."
       },
       {
         "id": "BTG-015",
-        "name": "Steindorfer Blaufränkisch, Burgenland",
-        "note": "Blaufränkisch has pepper that meets the aleppo directly and acidity for the duck fat.",
-        "price": 17,
-        "file": "reds"
+        "note": "Blaufränkisch has pepper that meets the aleppo directly and acidity for the duck fat."
       }
     ],
     "wine_pairings_bottle": [
       {
         "id": "1511",
-        "name": "Joseph Drouhin Roserock Pinot Noir, Eola-Amity Hills 2021",
-        "note": "Oregon Pinot with more density than the glass pour and the earth to sit under the chili crisp.",
-        "price": 100,
-        "file": "reds"
+        "note": "Oregon Pinot with more density than the glass pour and the earth to sit under the chili crisp."
       }
     ],
     "file": "dinner"
@@ -1718,34 +1587,23 @@
     "wine_pairings_btg": [
       {
         "id": "BTG-015",
-        "name": "Steindorfer Blaufränkisch, Burgenland",
-        "note": "Blaufränkisch pepper and acid meet the arugula in the pesto and cut lamb fat.",
-        "price": 17,
-        "file": "reds"
+        "note": "Blaufränkisch pepper and acid meet the arugula in the pesto and cut lamb fat."
       },
       {
         "id": "BTG-019",
-        "name": "Two Mountain Cabernet Sauvignon, Yakima Valley",
-        "note": "Cabernet tannin handles lamb richness, and the herbal edge in the wine runs with the basil.",
-        "price": 16,
-        "file": "reds"
+        "note": "Cabernet tannin handles lamb richness, and the herbal edge in the wine runs with the basil."
       }
     ],
     "wine_pairings_bottle": [
       {
         "id": "7039",
-        "name": "Heidi Schröck Blaufränkisch, Ried Kulm 2023",
-        "note": "Burgenland Blaufränkisch with more structure than the glass pour, still peppery enough to track the pesto.",
-        "price": 77,
-        "file": "reds"
+        "note": "Burgenland Blaufränkisch with more structure than the glass pour, still peppery enough to track the pesto."
       }
     ],
     "wine_pairings_whisky": [
       {
-        "name": "Russell's Reserve 13 Year",
-        "note": "Barrel proof bourbon with oak depth that meets roasted lamb fat, and enough sweetness to sit against a herbal pesto.",
-        "price": 50,
-        "whisky_id": "68"
+        "id": "68",
+        "note": "Barrel proof bourbon with oak depth that meets roasted lamb fat, and enough sweetness to sit against a herbal pesto."
       }
     ],
     "file": "dinner"
@@ -1820,34 +1678,23 @@
     "wine_pairings_btg": [
       {
         "id": "BTG-019",
-        "name": "Two Mountain Cabernet Sauvignon, Yakima Valley",
-        "note": "Cabernet tannin against ribeye fat is the most direct pairing on the menu.",
-        "price": 16,
-        "file": "reds"
+        "note": "Cabernet tannin against ribeye fat is the most direct pairing on the menu."
       },
       {
         "id": "BTG-009",
-        "name": "Ontañon Tempranillo/Garnacha, Crianza, Rioja",
-        "note": "Rioja's savory oak and acidity handle the char and cut through the fat.",
-        "price": 16,
-        "file": "reds"
+        "note": "Rioja's savory oak and acidity handle the char and cut through the fat."
       },
       {
         "id": "2005",
-        "name": "Acumen 'Mountainside' Cabernet, Atlas Peak, Napa Valley",
         "note": "Mountain fruit Cabernet with firm tannin built for a fatty cut, available by the glass through Coravin.",
-        "price": 43,
-        "coravin": true,
-        "file": "reds"
+        "coravin": true
       }
     ],
     "wine_pairings_bottle": [],
     "wine_pairings_whisky": [
       {
-        "name": "Stagg Batch 26A",
-        "note": "Barrel proof at 64.65 percent. The proof stands up to a heavily charred fatty cut instead of disappearing under it.",
-        "price": 28,
-        "whisky_id": "69"
+        "id": "69",
+        "note": "Barrel proof at 64.65 percent. The proof stands up to a heavily charred fatty cut instead of disappearing under it."
       }
     ],
     "file": "dinner"
@@ -1922,34 +1769,23 @@
     "wine_pairings_btg": [
       {
         "id": "BTG-019",
-        "name": "Two Mountain Cabernet Sauvignon, Yakima Valley",
-        "note": "Cabernet is the default against prime rib, with tannin for the fat and fruit for the crust.",
-        "price": 16,
-        "file": "reds"
+        "note": "Cabernet is the default against prime rib, with tannin for the fat and fruit for the crust."
       },
       {
         "id": "BTG-009",
-        "name": "Ontañon Tempranillo/Garnacha, Crianza, Rioja",
-        "note": "Rioja's savory character and acidity keep a heavy cut from sitting flat.",
-        "price": 16,
-        "file": "reds"
+        "note": "Rioja's savory character and acidity keep a heavy cut from sitting flat."
       }
     ],
     "wine_pairings_bottle": [
       {
         "id": "2041",
-        "name": "Joseph Carr 'Revelist' Cabernet, Napa Valley 2019",
-        "note": "Napa Cabernet with the concentration to meet a large format roast at the bottle level.",
-        "price": 130,
-        "file": "reds"
+        "note": "Napa Cabernet with the concentration to meet a large format roast at the bottle level."
       }
     ],
     "wine_pairings_whisky": [
       {
-        "name": "Eagle Rare 10 Year",
-        "note": "Ten year bourbon with oak and caramel depth that runs alongside the roasted crust without overwhelming the beef.",
-        "price": 20,
-        "whisky_id": "10"
+        "id": "10",
+        "note": "Ten year bourbon with oak and caramel depth that runs alongside the roasted crust without overwhelming the beef."
       }
     ],
     "file": "dinner"
@@ -2033,26 +1869,17 @@
     "wine_pairings_btg": [
       {
         "id": "BTG-020",
-        "name": "Strauss Sauvignon Blanc, Ried Gamlitzberg, Südsteiermark",
-        "note": "Sauvignon's acidity and green herb edge line up with the parsley and vinegar in the chimichurri.",
-        "price": 15,
-        "file": "whites"
+        "note": "Sauvignon's acidity and green herb edge line up with the parsley and vinegar in the chimichurri."
       },
       {
         "id": "BTG-017",
-        "name": "Château O'Brien Viognier, Markham",
-        "note": "Viognier's stone fruit and round texture sit with the sweet squash mousse.",
-        "price": 13,
-        "file": "whites"
+        "note": "Viognier's stone fruit and round texture sit with the sweet squash mousse."
       }
     ],
     "wine_pairings_bottle": [
       {
         "id": "459",
-        "name": "Bergström Chardonnay 'Old Stones,' Willamette Valley 2020",
-        "note": "Oregon Chardonnay with the weight for a meaty fish and enough acidity for the pomegranate.",
-        "price": 126,
-        "file": "whites"
+        "note": "Oregon Chardonnay with the weight for a meaty fish and enough acidity for the pomegranate."
       }
     ],
     "wine_pairings_whisky": [],
@@ -2137,25 +1964,16 @@
     "wine_pairings_btg": [
       {
         "id": "BTG-004",
-        "name": "The Vice Chardonnay, Napa Valley",
-        "note": "Chardonnay's weight matches a seared scallop, and its roundness softens the sour edge of the rhubarb.",
-        "price": 18,
-        "file": "whites"
+        "note": "Chardonnay's weight matches a seared scallop, and its roundness softens the sour edge of the rhubarb."
       },
       {
         "id": "BTG-020",
-        "name": "Strauss Sauvignon Blanc, Ried Gamlitzberg, Südsteiermark",
-        "note": "Sauvignon's acidity matches the rhubarb and its green edge runs with the spinach.",
-        "price": 15,
-        "file": "whites"
+        "note": "Sauvignon's acidity matches the rhubarb and its green edge runs with the spinach."
       },
       {
         "id": "713",
-        "name": "Clementine Carter Roussanne, Santa Barbara County",
         "note": "Roussanne has the body for seared scallops and a nutty texture that sits with the tahini in the hummus, poured by the glass through Coravin.",
-        "price": 26,
-        "coravin": true,
-        "file": "whites"
+        "coravin": true
       }
     ],
     "wine_pairings_bottle": [],
@@ -2242,26 +2060,17 @@
     "wine_pairings_btg": [
       {
         "id": "BTG-013",
-        "name": "St. Michael-Eppan Pinot Grigio, Alto Adige",
-        "note": "Pinot Grigio is clean and cold against a tomato broth without competing with the shellfish.",
-        "price": 15,
-        "file": "whites"
+        "note": "Pinot Grigio is clean and cold against a tomato broth without competing with the shellfish."
       },
       {
         "id": "BTG-016",
-        "name": "Mittelbach Rosé of Zweigelt, Kremstal",
-        "note": "Zweigelt rosé is the southern French move on a seafood stew and handles the tomato acidity.",
-        "price": 14,
-        "file": "sparkling"
+        "note": "Zweigelt rosé is the southern French move on a seafood stew and handles the tomato acidity."
       }
     ],
     "wine_pairings_bottle": [
       {
         "id": "737",
-        "name": "Domaine Berthet-Rayne Côtes du Rhône Blanc 2020",
-        "note": "Rhône white has the body for a brothy stew and enough acidity for the tomato.",
-        "price": 49,
-        "file": "whites"
+        "note": "Rhône white has the body for a brothy stew and enough acidity for the tomato."
       }
     ],
     "file": "dinner"
@@ -2351,26 +2160,17 @@
     "wine_pairings_btg": [
       {
         "id": "BTG-005",
-        "name": "Steininger Grüner Veltliner, Ried Loisium, Kamptal",
-        "note": "Grüner's citrus and mineral edge is a direct match for trout with lemon and capers.",
-        "price": 16,
-        "file": "whites"
+        "note": "Grüner's citrus and mineral edge is a direct match for trout with lemon and capers."
       },
       {
         "id": "BTG-020",
-        "name": "Strauss Sauvignon Blanc, Ried Gamlitzberg, Südsteiermark",
-        "note": "Sauvignon Blanc's acidity handles the capers and keeps a rich fish clean.",
-        "price": 15,
-        "file": "whites"
+        "note": "Sauvignon Blanc's acidity handles the capers and keeps a rich fish clean."
       }
     ],
     "wine_pairings_bottle": [
       {
         "id": "063",
-        "name": "Paradise Springs Petit Manseng, Clifton 2023",
-        "note": "Petit Manseng's acidity is built for capers and lemon, and the wine is made here in Clifton.",
-        "price": 55,
-        "file": "whites"
+        "note": "Petit Manseng's acidity is built for capers and lemon, and the wine is made here in Clifton."
       }
     ],
     "file": "dinner"
@@ -2464,36 +2264,25 @@
     "wine_pairings_btg": [
       {
         "id": "BTG-015",
-        "name": "Steindorfer Blaufränkisch, Burgenland",
-        "note": "Blaufränkisch for a guest who wants acidity rather than tannin against a fatty cut.",
-        "price": 17,
-        "file": "reds"
+        "note": "Blaufränkisch for a guest who wants acidity rather than tannin against a fatty cut."
       },
       {
         "id": "2005",
-        "name": "Acumen 'Mountainside' Cabernet, Atlas Peak, Napa Valley",
         "note": "Mountain tannin structured for high marbling, poured by the glass through Coravin.",
-        "price": 43,
-        "coravin": true,
-        "file": "reds"
+        "coravin": true
       }
     ],
     "wine_pairings_bottle": [
       {
         "id": "7005",
-        "name": "Netzl Zweigelt/Merlot/Cab Sauv 'Anna-Christina,' Carnuntum",
-        "note": "A Bordeaux shaped Austrian blend, so the tannin has enough grip for the wagyu without burying the goat cheese.",
-        "price": 125,
-        "file": "reds"
+        "note": "A Bordeaux shaped Austrian blend, so the tannin has enough grip for the wagyu without burying the goat cheese."
       }
     ],
     "file": "dinner",
     "wine_pairings_whisky": [
       {
-        "name": "Michter's Toasted Barrel Finish",
-        "note": "The second barrel pushes char and caramel, which reads straight through the rosemary garlic butter.",
-        "price": 35,
-        "whisky_id": "23"
+        "id": "23",
+        "note": "The second barrel pushes char and caramel, which reads straight through the rosemary garlic butter."
       }
     ]
   },
@@ -2572,27 +2361,18 @@
     "wine_pairings_btg": [
       {
         "id": "BTG-005",
-        "name": "Steininger Grüner Veltliner, Ried Loisium, Kamptal",
-        "note": "Grüner Veltliner with schnitzel is the Austrian pairing, and the acidity cuts fried breading.",
-        "price": 16,
-        "file": "whites"
+        "note": "Grüner Veltliner with schnitzel is the Austrian pairing, and the acidity cuts fried breading."
       },
       {
         "id": "819",
-        "name": "Bernhard Ott Grüner Veltliner 'Fass 4,' Wagram",
         "note": "Peppery enough to cut the fried crust, with the weight to stand up to the pork.",
-        "price": 26,
-        "coravin": true,
-        "file": "whites"
+        "coravin": true
       }
     ],
     "wine_pairings_bottle": [
       {
         "id": "875",
-        "name": "Bründlmayer Ried Berg Vogelsang 1ÖTW, Kamptal 2023",
-        "note": "Single vineyard Grüner with more concentration than the glass pour, so it stands up to the pork while the acidity cuts the fried crust.",
-        "price": 96,
-        "file": "whites"
+        "note": "Single vineyard Grüner with more concentration than the glass pour, so it stands up to the pork while the acidity cuts the fried crust."
       }
     ],
     "file": "dinner"
@@ -2671,17 +2451,11 @@
     "wine_pairings_btg": [
       {
         "id": "BTG-019",
-        "name": "Two Mountain Cabernet Sauvignon, Yakima Valley",
-        "note": "Cabernet tannin against braised beef, and the dark fruit stands up to the andouille.",
-        "price": 16,
-        "file": "reds"
+        "note": "Cabernet tannin against braised beef, and the dark fruit stands up to the andouille."
       },
       {
         "id": "BTG-018",
-        "name": "Cantina dei Vini Tipici dell'Aretino Super Tuscan, Toscana IGT",
-        "note": "Sangiovese acidity cuts the richness of the braise and the mashed potato.",
-        "price": 15,
-        "file": "reds"
+        "note": "Sangiovese acidity cuts the richness of the braise and the mashed potato."
       }
     ],
     "wine_pairings_bottle": [],
@@ -2759,26 +2533,17 @@
     "wine_pairings_btg": [
       {
         "id": "BTG-018",
-        "name": "Cantina dei Vini Tipici dell'Aretino Super Tuscan, Toscana IGT",
-        "note": "Tuscan red cherry and acidity cut the braised pork and stand up to the chili.",
-        "price": 15,
-        "file": "reds"
+        "note": "Tuscan red cherry and acidity cut the braised pork and stand up to the chili."
       },
       {
         "id": "BTG-009",
-        "name": "Ontañon Tempranillo/Garnacha, Crianza, Rioja",
-        "note": "Crianza's soft tannin and spice suit braised pork and caramelized onion.",
-        "price": 16,
-        "file": "reds"
+        "note": "Crianza's soft tannin and spice suit braised pork and caramelized onion."
       }
     ],
     "wine_pairings_bottle": [
       {
         "id": "5079",
-        "name": "Coppo Barbera 'Pomorosso,' Nizza 2019",
-        "note": "Barbera's high acidity and low tannin cut the pork fat without clashing with the chili.",
-        "price": 154,
-        "file": "reds"
+        "note": "Barbera's high acidity and low tannin cut the pork fat without clashing with the chili."
       }
     ],
     "wine_pairings_whisky": [],
@@ -2856,26 +2621,17 @@
     "wine_pairings_btg": [
       {
         "id": "BTG-007",
-        "name": "Maison de la Villette Pinot Noir, Loire Valley",
-        "note": "Light Pinot with an earthy side that matches mushroom and truffle.",
-        "price": 15,
-        "file": "reds"
+        "note": "Light Pinot with an earthy side that matches mushroom and truffle."
       },
       {
         "id": "BTG-004",
-        "name": "The Vice Chardonnay, Napa Valley",
-        "note": "Chardonnay's weight matches a creamy risotto and the goat cheese.",
-        "price": 18,
-        "file": "whites"
+        "note": "Chardonnay's weight matches a creamy risotto and the goat cheese."
       }
     ],
     "wine_pairings_bottle": [
       {
         "id": "995",
-        "name": "Eden Rift 'Valliant' Pinot Noir, Central Coast 2020",
-        "note": "More concentrated Pinot with the earth to sit under truffle.",
-        "price": 73,
-        "file": "reds"
+        "note": "More concentrated Pinot with the earth to sit under truffle."
       }
     ],
     "file": "dinner"
@@ -3225,18 +2981,12 @@
     "chef_notes": "Serves two to three and needs about twenty minutes. Suggest it when the table orders mains so it lands on time. Egg, dairy and gluten are all in the batter.",
     "afters_pairings": [
       {
-        "name": "Monsieur Touton Sauternes",
-        "why": "Sauternes' honey and pear notes run with the spiced pear, and its acidity cuts the caramelised batter.",
-        "price": 14,
-        "afters_id": "242",
-        "afters_page": "afters.html"
+        "id": "242",
+        "note": "Sauternes' honey and pear notes run with the spiced pear, and its acidity cuts the caramelised batter."
       },
       {
-        "name": "Graham's 10 Year Tawny Port",
-        "why": "Tawny's caramel and nut notes match the caramelised edges of the pancake.",
-        "price": 12,
-        "afters_id": "160",
-        "afters_page": "afters.html"
+        "id": "160",
+        "note": "Tawny's caramel and nut notes match the caramelised edges of the pancake."
       }
     ],
     "file": "dessert"
@@ -3315,18 +3065,12 @@
     "chef_notes": "The sauce contains Hennessy cognac, so the dish carries some alcohol. Tell a parent before it goes to a child.",
     "afters_pairings": [
       {
-        "name": "Doisy-Védrines Sauternes",
-        "why": "Sauternes' apricot and honey ride with the pumpkin, and its acidity matches the sour sea buckthorn.",
-        "price": 17,
-        "afters_id": "159",
-        "afters_page": "afters.html"
+        "id": "159",
+        "note": "Sauternes' apricot and honey ride with the pumpkin, and its acidity matches the sour sea buckthorn."
       },
       {
-        "name": "Hennessy VSOP Privilege",
-        "why": "The same cognac house as the sauce, so the brandy's dried fruit and oak repeat what is on the plate.",
-        "price": 20,
-        "afters_id": "165",
-        "afters_page": "afters.html"
+        "id": "165",
+        "note": "The same cognac house as the sauce, so the brandy's dried fruit and oak repeat what is on the plate."
       }
     ],
     "file": "dessert"
@@ -3410,18 +3154,12 @@
     "chef_notes": "Hold the biscotti for a nut or gluten allergy, then confirm the custard itself. The honey is the most local ingredient on the menu, worth naming at the table.",
     "afters_pairings": [
       {
-        "name": "Monsieur Touton Sauternes",
-        "why": "Sauternes' honey and apricot echo the honey custard, with enough acidity to keep it from cloying.",
-        "price": 14,
-        "afters_id": "242",
-        "afters_page": "afters.html"
+        "id": "242",
+        "note": "Sauternes' honey and apricot echo the honey custard, with enough acidity to keep it from cloying."
       },
       {
-        "name": "Graham's 20 Year Tawny Port",
-        "why": "Twenty years of oak brings out nut and toffee notes that match the brown butter pecan biscotti.",
-        "price": 19,
-        "afters_id": "161",
-        "afters_page": "afters.html"
+        "id": "161",
+        "note": "Twenty years of oak brings out nut and toffee notes that match the brown butter pecan biscotti."
       }
     ],
     "file": "dessert"
@@ -3500,18 +3238,12 @@
     "chef_notes": "Contains egg in three components and gluten in two, so it cannot be modified for either.",
     "afters_pairings": [
       {
-        "name": "Graham's 10 Year Tawny Port",
-        "why": "Tawny's nutty caramel and dried fruit sit with dark chocolate, and its acidity handles the marmalade.",
-        "price": 12,
-        "afters_id": "160",
-        "afters_page": "afters.html"
+        "id": "160",
+        "note": "Tawny's nutty caramel and dried fruit sit with dark chocolate, and its acidity handles the marmalade."
       },
       {
-        "name": "Espresso Martini",
-        "why": "Coffee and vanilla vodka against chocolate and orange.",
-        "price": 14,
-        "afters_id": "181",
-        "afters_page": "cocktails.html"
+        "id": "181",
+        "note": "Coffee and vanilla vodka against chocolate and orange."
       }
     ],
     "file": "dessert"
@@ -3585,18 +3317,12 @@
     "chef_notes": "Individual scoops can usually be swapped, which makes this a good suggestion for a difficult allergy table. Confirm which substitutions are available that night.",
     "afters_pairings": [
       {
-        "name": "Artemisia Farm Nocino",
-        "why": "Walnut liqueur's spice and bitterness sits with the spiced apple and the butterscotch.",
-        "price": 10,
-        "afters_id": "142",
-        "afters_page": "afters.html"
+        "id": "142",
+        "note": "Walnut liqueur's spice and bitterness sits with the spiced apple and the butterscotch."
       },
       {
-        "name": "Irish Coffee",
-        "why": "Hot and bitter against three cold sweet scoops.",
-        "price": 14,
-        "afters_id": "182",
-        "afters_page": "cocktails.html"
+        "id": "182",
+        "note": "Hot and bitter against three cold sweet scoops."
       }
     ],
     "file": "dessert"
@@ -3666,18 +3392,12 @@
     "chef_notes": "The safest dessert on the menu for allergy tables and the one to lead with when someone has multiple restrictions. Still worth confirming shared equipment for a severe dairy allergy.",
     "afters_pairings": [
       {
-        "name": "Poli Bianco Vermouth",
-        "why": "Aromatic and low proof, which suits a light fruit dessert better than anything spirit forward.",
-        "price": 8,
-        "afters_id": "151",
-        "afters_page": "afters.html"
+        "id": "151",
+        "note": "Aromatic and low proof, which suits a light fruit dessert better than anything spirit forward."
       },
       {
-        "name": "Alois & Manfred 'Alfred' Semi-Dry Vermouth",
-        "why": "Semi-dry keeps a little sweetness against the fruit without weighing down the sorbet.",
-        "price": 11,
-        "afters_id": "150",
-        "afters_page": "afters.html"
+        "id": "150",
+        "note": "Semi-dry keeps a little sweetness against the fruit without weighing down the sorbet."
       }
     ],
     "file": "dessert"
@@ -3751,18 +3471,12 @@
     "chef_notes": "The selection changes, so confirm with the kitchen every night before describing it. Rennet is the question for strict vegetarians and it depends entirely on which cheeses are on the board.",
     "afters_pairings": [
       {
-        "name": "Doisy-Védrines Sauternes",
-        "why": "Botrytis sweetness balances the salt in a blue or aged cheese.",
-        "price": 17,
-        "afters_id": "159",
-        "afters_page": "afters.html"
+        "id": "159",
+        "note": "Botrytis sweetness balances the salt in a blue or aged cheese."
       },
       {
-        "name": "Graham's 20 Year Tawny Port",
-        "why": "Nutty and dried fruit character that works across a mixed board rather than only one style.",
-        "price": 19,
-        "afters_id": "161",
-        "afters_page": "afters.html"
+        "id": "161",
+        "note": "Nutty and dried fruit character that works across a mixed board rather than only one style."
       }
     ],
     "file": "dessert"

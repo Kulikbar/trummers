@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Data Check — Staff Reference</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=5">
+<link rel="stylesheet" href="site.css?v=6">
 <style>
   
   
@@ -106,21 +106,12 @@ const PAIRING_CAP = 4;
 const idx = arr => Object.fromEntries(arr.map(x => [String(x.id), x]));
 const money = v => (v === null || v === undefined) ? 'none' : '$' + v;
 
-// A Coravin pour sitting in the bottle array carries a glass price, which the
-// price check would read as a mismatch and tell you to "correct" up to the
-// bottle price. That advice is wrong: the price is right, the array is wrong.
-// Detect the case once here so only the Coravin check reports it.
-function misfiledCoravin(pairing, source) {
-  if (!source) return false;
-  return !!(pairing.coravin || (source.coravin && pairing.price === source.coravin_price));
-}
-
 const CHECKS = [
 
 // ── REFERENCES ───────────────────────────────────────────────
 {
   name: 'Pairing links resolve',
-  why: 'Every pairing on a dish links to a card on another page. A reference to an ID that no longer exists produces a dead link, and it happens whenever a wine is pulled from the list but its pairings are left behind.',
+  why: 'A pairing is only an ID and a note. The name, the price and the link all come from the wine or bar record with that ID, so a pairing left behind when a bottle is pulled shows as "No longer on the list".',
   severity: 'error',
   run(D) {
     const wines = idx(D.wines), bar = idx(D.bar), out = [];
@@ -129,23 +120,18 @@ const CHECKS = [
         (dish[field] || []).forEach(p => {
           if (!wines[String(p.id)]) out.push({
             where: `${dish.id} · ${dish.name}`,
-            what: `${field} points at wine <code>${p.id}</code> (${p.name || 'unnamed'}), which is not in wines.json.`,
+            what: `${field} points at wine <code>${p.id}</code>, which is not in wines.json.`,
             fix: 'Remove the pairing, or restore the wine.'
           });
         });
       });
-      (dish.wine_pairings_whisky || []).forEach(p => {
-        if (!bar[String(p.whisky_id)]) out.push({
-          where: `${dish.id} · ${dish.name}`,
-          what: `Whisky pairing points at bar entry <code>${p.whisky_id}</code> (${p.name || 'unnamed'}), which is not in bar.json.`,
-          fix: 'Remove the pairing, or restore the bottle.'
-        });
-      });
-      (dish.afters_pairings || []).forEach(p => {
-        if (!bar[String(p.afters_id)]) out.push({
-          where: `${dish.id} · ${dish.name}`,
-          what: `Afters pairing points at bar entry <code>${p.afters_id}</code> (${p.name || 'unnamed'}), which is not in bar.json.`,
-          fix: 'Remove the pairing, or restore the bottle.'
+      ['wine_pairings_whisky', 'afters_pairings'].forEach(field => {
+        (dish[field] || []).forEach(p => {
+          if (!bar[String(p.id)]) out.push({
+            where: `${dish.id} · ${dish.name}`,
+            what: `${field} points at bar entry <code>${p.id}</code>, which is not in bar.json.`,
+            fix: 'Remove the pairing, or restore the bottle.'
+          });
         });
       });
     });
@@ -154,26 +140,27 @@ const CHECKS = [
 },
 
 {
-  name: 'Tasting menu pairings resolve',
-  why: 'The tasting menu changes monthly, so its pairings are the most likely to point at a wine that has since left the list.',
+  name: 'Pairings hold only an ID and a note',
+  why: 'Names and prices used to be copied into every pairing and went stale when the source changed. A pairing now carries id and note, plus coravin: true on a Coravin glass pour. Anything else is a leftover copy that no page reads.',
   severity: 'error',
   run(D) {
-    if (!D.tasting) return [];
-    const wines = idx(D.wines), bar = idx(D.bar), out = [];
-    (D.tasting.courses || []).forEach(c => {
-      const p = c.pairing;
-      if (!p) return;
-      if (!p.in_list) return;   // exclusive bottles are deliberately absent from the lists
-      const found = wines[String(p.wine_id)] || bar[String(p.wine_id)];
-      if (!found) out.push({
-        where: `Course ${String(c.course).padStart(2,'0')} · ${c.name}`,
-        what: `Pairing is flagged <code>in_list</code> but <code>${p.wine_id}</code> is in neither wines.json nor bar.json.`,
-        fix: 'Set in_list to false if it is a tasting-only bottle, or correct the wine_id.'
-      });
-      if (p.in_list && !p.bin) out.push({
-        where: `Course ${String(c.course).padStart(2,'0')} · ${c.name}`,
-        what: 'Flagged as on the list but has no bin number, so the flight panel cannot render a link.',
-        fix: 'Add the bin number, or set in_list to false.'
+    const out = [];
+    const allowed = ['id', 'note', 'coravin'];
+    D.food.forEach(dish => {
+      ['wine_pairings_btg', 'wine_pairings_bottle', 'wine_pairings_whisky', 'afters_pairings'].forEach(field => {
+        (dish[field] || []).forEach(p => {
+          const extra = Object.keys(p).filter(key => !allowed.includes(key));
+          if (p.id === undefined || !p.note) out.push({
+            where: `${dish.id} · ${dish.name}`,
+            what: `A ${field} entry is missing its <code>id</code> or <code>note</code>.`,
+            fix: 'Give it both.'
+          });
+          if (extra.length) out.push({
+            where: `${dish.id} · ${dish.name}`,
+            what: `${field} entry <code>${p.id}</code> carries ${extra.map(e => `<code>${e}</code>`).join(', ')}.`,
+            fix: 'Remove those fields. The page reads them from the wine or bar record.'
+          });
+        });
       });
     });
     return out;
@@ -182,37 +169,24 @@ const CHECKS = [
 
 // ── PRICES ───────────────────────────────────────────────────
 {
-  name: 'Pre-baked prices match source',
-  why: 'Pairing prices are copied into food.json so pages do not have to cross-reference at render time. That speed comes at a cost: when a price changes at the source, every copy has to be updated by hand.',
+  name: 'Glass pairings have a glass price',
+  why: 'A by-the-glass pairing shows the wine\'s glass price. If the wine is not sold by the glass, the card would show a bottle price under "By the Glass".',
   severity: 'error',
   run(D) {
-    const wines = idx(D.wines), bar = idx(D.bar), out = [];
+    const wines = idx(D.wines), out = [];
     D.food.forEach(dish => {
-      (dish.wine_pairings_bottle || []).forEach(p => {
-        const src = wines[String(p.id)];
-        if (!src || misfiledCoravin(p, src)) return;   // owned by the Coravin check
-        if (p.price !== src.price) out.push({
-          where: `${dish.id} · ${dish.name}`,
-          what: `Bottle pairing ${p.name} shows ${money(p.price)}, wines.json says ${money(src.price)}.`,
-          fix: `Set price to ${money(src.price)} in food.json.`
-        });
-      });
       (dish.wine_pairings_btg || []).forEach(p => {
         const src = wines[String(p.id)];
-        if (!src) return;
-        const expected = p.coravin ? src.coravin_price : (src.btg_price || src.price);
-        if (p.price !== expected) out.push({
+        if (!src) return;   // owned by the links check
+        if (p.coravin && !src.coravin_price) out.push({
           where: `${dish.id} · ${dish.name}`,
-          what: `Glass pairing ${p.name} shows ${money(p.price)}, wines.json says ${money(expected)}.`,
-          fix: `Set price to ${money(expected)} in food.json.`
+          what: `Glass pairing <code>${p.id}</code> (${src.producer} ${src.name}) is marked coravin but the wine has no coravin_price.`,
+          fix: 'Add coravin_price to the wine, or remove the pairing.'
         });
-      });
-      [...(dish.wine_pairings_whisky || []), ...(dish.afters_pairings || [])].forEach(p => {
-        const src = bar[String(p.whisky_id || p.afters_id)];
-        if (src && p.price !== src.price) out.push({
+        if (!p.coravin && !src.btg) out.push({
           where: `${dish.id} · ${dish.name}`,
-          what: `${p.name} shows ${money(p.price)}, bar.json says ${money(src.price)}.`,
-          fix: `Set price to ${money(src.price)} in food.json.`
+          what: `Glass pairing <code>${p.id}</code> (${src.producer} ${src.name}) is not sold by the glass, so it would show its bottle price of ${money(src.price)}.`,
+          fix: 'Add coravin: true if it is a Coravin pour, or move it to wine_pairings_bottle.'
         });
       });
     });
@@ -222,16 +196,16 @@ const CHECKS = [
 
 {
   name: 'Coravin pours filed as glass pours',
-  why: 'A Coravin pour is a glass, not a bottle. Filed under wine_pairings_bottle it renders beside bottle prices while carrying a glass price, which reads as a $43 Napa Cabernet.',
+  why: 'A Coravin pour is a glass, not a bottle. Filed under wine_pairings_bottle it would show the full bottle price.',
   severity: 'error',
   run(D) {
     const wines = idx(D.wines), out = [];
     D.food.forEach(dish => {
       (dish.wine_pairings_bottle || []).forEach(p => {
         const src = wines[String(p.id)];
-        if (misfiledCoravin(p, src)) out.push({
+        if (p.coravin) out.push({
           where: `${dish.id} · ${dish.name}`,
-          what: `${p.name} is a Coravin pour at ${money(p.price)} but sits in <code>wine_pairings_bottle</code>. The bottle is ${money(src && src.price)}.`,
+          what: `<code>${p.id}</code>${src ? ` (${src.producer} ${src.name})` : ''} is marked as a Coravin pour but sits in <code>wine_pairings_bottle</code>.`,
           fix: 'Move the entry into wine_pairings_btg.'
         });
       });
