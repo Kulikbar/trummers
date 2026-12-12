@@ -258,7 +258,7 @@ Then run `validate.html`. Catching a stale copy is what it does most often.
 
 ### Tonight's rotisserie
 
-The home page and `dinner.html` show tonight's rotisserie dish. `shared.js` holds which dish ID runs on which night (`ROTISSERIE_DAYS`, keyed on `getDay()`), and the name and description are read from that dish's record in `food.json`:
+`dinner.html` shows tonight's rotisserie dish. `shared.js` holds which dish ID runs on which night (`ROTISSERIE_DAYS`, keyed on `getDay()`), and the name and description are read from that dish's record in `food.json`:
 
 | Day | ID |
 | --- | --- |
@@ -408,7 +408,7 @@ Section names are 26px serif, prices 24px serif, tableside lines 20px serif ital
 
 Shortcut cards on a hub should be deep links that pre-apply a filter or jump to a section. A card that only repeats a link one tap away is a duplicate.
 
-- `index.html`: `whisky.html?allocated=true`, plus tonight's rotisserie dish (`dinner.html?open=ID`) and the tasting menu
+- `index.html`: `whisky.html?allocated=true`. The home page links straight to every section page, so it needs few shortcuts.
 - `wines.html`: `sparkling.html#sec-champagne`, `afters.html#sec-dessert`, `reds.html#sec-virginia`, `whites.html#sec-natural`
 - `bar.html`: `whisky.html?allocated=true`, `cocktails.html#sec-na`, `beer.html?local=true`, `cocktails.html#sec-dessert`
 - `food.html`: `allergies.html`, `allergies.html?a=vegetarian`, `reds.html?coravin=true`, `afters.html`
@@ -479,6 +479,7 @@ Found in the December 2026 review. Remove each line when it is fixed.
 ## Changelog
 
 **December 2026**
+- Home page reworked as a homage to the original: the masthead, card names, quotations and gradient lines are back, around the search box, section buttons and Allergen check from the redesign. The Tonight panel was removed. Quotations were checked: Stevenson's is quoted as written in *The Silverado Squatters* (1883), Homer Simpson's as spoken in "Homer vs. the Eighteenth Amendment" (1997), and the M.F.K. Fisher line is marked "attributed" because no source for it could be confirmed.
 - Colours went back to the single gold accent after the per-section palette proved too loud in use. The new layout stayed.
 - Search results on the home page and hubs reset when the Back button restores the page.
 - Phase 3 of the restructure, allergens: four distinct badges (Contains, Ask kitchen, Can adapt, Safe) on dinner, dessert and the tasting menu, and a sesame key on every dish and course.

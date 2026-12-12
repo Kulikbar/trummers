@@ -12,6 +12,22 @@
   .home-eyebrow { font-size: var(--fs-label); letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); }
   .home-title { font-family: 'Cormorant Garamond', serif; font-size: 36px; font-weight: 600; line-height: 1.1; color: var(--cream); }
 
+  .home-head { text-align: center; padding: 12px 0 0; }
+  .home-head .home-eyebrow { font-family: 'Cormorant Garamond', serif; font-size: 13px; letter-spacing: 0.2em; white-space: nowrap; color: var(--dot); }
+  .home-title { font-weight: 300; font-size: 44px; letter-spacing: 0.02em; margin-top: 10px; }
+  .home-title em { font-style: italic; color: var(--accent); }
+  .home-sub { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: var(--fs-body); color: var(--muted); margin-top: 4px; }
+  .home-ornament { display: flex; align-items: center; justify-content: center; gap: 12px; margin-top: 14px; }
+  .home-ornament::before, .home-ornament::after { content: ''; width: 60px; height: 1px; background: var(--border2); }
+  .home-ornament i { width: 4px; height: 4px; border-radius: 50%; background: var(--dot); }
+  .home-card { border: 1px solid var(--border); border-top: 0; position: relative; overflow: hidden; padding-top: 18px; }
+  .home-card::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 2px; }
+  .home-card[data-section="wine"]::before { background: linear-gradient(90deg, #8a3a3a, #c96e6e, #8a4a2a); }
+  .home-card[data-section="bar"]::before { background: linear-gradient(90deg, #8a6e42, #c9a96e, #6e5a32); }
+  .home-card[data-section="kitchen"]::before { background: linear-gradient(90deg, #3a6a4a, #6a9a6a, #4a7a3a); }
+  .home-card-name { font-weight: 300; color: var(--cream); }
+  .home-card-quote { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 17px; line-height: 1.5; color: var(--muted); margin-top: -4px; }
+  .home-card-by { font-style: normal; font-size: 15px; letter-spacing: 0.04em; color: var(--dot); margin-top: 2px; }
   .home-search { position: relative; }
   .home-search .search-icon { position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: var(--muted); font-size: var(--fs-body); pointer-events: none; }
   #home-search { width: 100%; height: 52px; background: var(--card); border: 1px solid var(--border2); border-radius: 12px; padding: 0 16px 0 42px; color: var(--cream); font-family: 'Outfit', sans-serif; font-size: var(--fs-body); font-weight: 400; outline: none; -webkit-appearance: none; }
@@ -20,24 +36,13 @@
   .home-meta { font-size: var(--fs-small); color: var(--muted); }
   .home-meta:empty { display: none; }
 
-  .home-label { font-size: var(--fs-label); letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); margin-bottom: 10px; }
-  .home-panel { background: var(--card); border-radius: 12px; display: flex; flex-direction: column; }
-  .home-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 16px; text-decoration: none; color: inherit; }
-  .home-row + .home-row { border-top: 1px solid var(--border); }
-  .home-row-label { font-size: var(--fs-small); color: var(--accent); }
-  .home-row-name { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 600; line-height: 1.15; color: var(--cream); }
-  .home-row-detail { font-size: var(--fs-small); color: var(--muted); line-height: 1.4; margin-top: 2px; }
-  .home-row-price { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 600; color: var(--accent); flex-shrink: 0; }
-  .home-row.quiet .home-row-name { color: var(--muted); }
 
   .home-sections { display: flex; flex-direction: column; gap: 12px; }
-  .home-card { background: var(--card); border-top: 3px solid var(--accent); border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 12px; }
+  .home-card { background: var(--card); border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 12px; }
   /* The three top lines keep the original home page colours. */
-  .home-card[data-section="wine"] { border-top-color: #c96e6e; }
-  .home-card[data-section="kitchen"] { border-top-color: #6a9a6a; }
   .home-card-head { display: flex; justify-content: space-between; align-items: baseline; text-decoration: none; }
-  .home-card-name { font-family: 'Cormorant Garamond', serif; font-size: var(--fs-page); font-weight: 600; line-height: 1; color: var(--accent); }
-  .home-card-count { font-size: var(--fs-small); color: var(--muted); }
+  .home-card-name { font-family: 'Cormorant Garamond', serif; font-size: var(--fs-page); line-height: 1; }
+  .home-card-count { font-size: var(--fs-small); color: var(--accent); padding: 3px 10px; border-radius: 20px; border: 1px solid var(--border2); background: rgba(201,169,110,0.08); }
   .home-chips { display: grid; gap: 8px; }
   .home-chips.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .home-chips.four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
@@ -63,9 +68,11 @@
 <body>
 <main class="home">
 
-  <header>
-    <div class="home-eyebrow">Trummer's on Main</div>
-    <h1 class="home-title">Staff reference</h1>
+  <header class="home-head">
+    <div class="home-eyebrow">Trummer's on Main · Clifton, VA</div>
+    <h1 class="home-title">Staff <em>Reference</em></h1>
+    <div class="home-sub">The complete guide to wine, bar &amp; kitchen</div>
+    <div class="home-ornament"><i></i><i></i><i></i></div>
   </header>
 
   <div class="home-search">
@@ -77,18 +84,14 @@
 
   <div id="browse" class="home-browse">
 
-    <section data-section="kitchen">
-      <div class="home-label" id="tonight-label">Tonight</div>
-      <div class="home-panel" id="tonight"></div>
-    </section>
-
     <div class="home-sections">
 
       <div class="home-card" data-section="wine">
         <a class="home-card-head" href="wines.html">
-          <span class="home-card-name">Wine</span>
+          <span class="home-card-name">The Wine List</span>
           <span class="home-card-count" id="wine-count"></span>
         </a>
+        <div class="home-card-quote">"...and the wine is bottled poetry."<div class="home-card-by">Robert Louis Stevenson</div></div>
         <div class="home-chips three">
           <a class="home-chip" href="sparkling.html">Sparkling<span id="count-sparkling"></span></a>
           <a class="home-chip" href="whites.html">Whites<span id="count-whites"></span></a>
@@ -98,9 +101,10 @@
 
       <div class="home-card" data-section="bar">
         <a class="home-card-head" href="bar.html">
-          <span class="home-card-name">Bar</span>
+          <span class="home-card-name">The Bar</span>
           <span class="home-card-count" id="bar-count"></span>
         </a>
+        <div class="home-card-quote">"To alcohol! The cause of, and solution to, all of life's problems."<div class="home-card-by">Homer Simpson</div></div>
         <div class="home-chips four">
           <a class="home-chip" href="whisky.html">Whisky<span id="count-spirits"></span></a>
           <a class="home-chip" href="cocktails.html">Cocktails<span id="count-cocktails"></span></a>
@@ -112,9 +116,10 @@
 
       <div class="home-card" data-section="kitchen">
         <a class="home-card-head" href="food.html">
-          <span class="home-card-name">Kitchen</span>
+          <span class="home-card-name">The Kitchen</span>
           <span class="home-card-count" id="food-count"></span>
         </a>
+        <div class="home-card-quote">"First we eat, then we do everything else."<div class="home-card-by">Attributed to M.F.K. Fisher</div></div>
         <div class="home-chips three">
           <a class="home-chip" href="dinner.html">Dinner<span id="count-dinner"></span></a>
           <a class="home-chip" href="dessert.html">Dessert<span id="count-dessert"></span></a>
@@ -131,11 +136,10 @@
 
 <script src="shared.js?v=4"></script>
 <script>
-// Everything on this page is read from the four data files. No names, prices
-// or totals are typed into the markup.
+// Every count and search result on this page is read from the four data
+// files. Only the three quotations are typed into the markup.
 let WINES = [], BAR = [], FOOD = [], TASTING = null;
 
-const DAY_NAMES = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
 const WINE_PAGES = { sparkling: 'Sparkling', whites: 'White wine', reds: 'Red wine' };
 // Keys are the `file` values in bar.json. Whisky and afters open a card from
 // the hash, cocktails and beer from ?open=.
@@ -170,39 +174,6 @@ function fillCounts() {
     Object.keys(MENU_LABELS).forEach(m => setText('count-' + m, FOOD.filter(d => d.menu === m).length));
   }
   if (TASTING) setText('count-tasting', TASTING.courses.length + ' courses');
-}
-
-function buildTonight() {
-  setText('tonight-label', 'Tonight, ' + DAY_NAMES[new Date().getDay()]);
-  let html = '';
-  if (FOOD.length) {
-    const dish = rotisserieTonight(FOOD);
-    html += dish
-      ? `<a class="home-row" href="dinner.html?open=${encodeURIComponent(dish.id)}">
-           <div>
-             <div class="home-row-label">From the rotisserie</div>
-             <div class="home-row-name">${esc(dish.name)}</div>
-             <div class="home-row-detail">${esc(dish.description)}</div>
-           </div>
-         </a>`
-      : `<a class="home-row quiet" href="dinner.html">
-           <div>
-             <div class="home-row-label">From the rotisserie</div>
-             <div class="home-row-name">No feature tonight</div>
-             <div class="home-row-detail">Regular menu only</div>
-           </div>
-         </a>`;
-  }
-  if (TASTING) {
-    html += `<a class="home-row" href="tasting.html">
-        <div>
-          <div class="home-row-label">Tasting menu, ${esc(TASTING.courses.length)} courses</div>
-          <div class="home-row-name">${esc(TASTING.theme)}</div>
-        </div>
-        <div class="home-row-price">$${esc(TASTING.price)}</div>
-      </a>`;
-  }
-  document.getElementById('tonight').innerHTML = html;
 }
 
 // One flat list of everything searchable, built once after the data loads.
@@ -293,7 +264,6 @@ Promise.all([loadJson('wines.json'), loadJson('bar.json'), loadJson('food.json')
   .then(([wines, bar, food, tasting]) => {
     WINES = wines || []; BAR = bar || []; FOOD = food || []; TASTING = tasting;
     fillCounts();
-    buildTonight();
     buildIndex();
     handleSearch();
   });
