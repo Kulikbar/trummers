@@ -341,3 +341,19 @@ function barDetail(rec) {
   if (rec.detail !== undefined) return rec.detail || '';
   return [rec.origin, rec.abv ? rec.abv + '%' : ''].concat(rec.style || []).filter(Boolean).join(' · ');
 }
+
+// ── Section intros ───────────────────────────────────────────
+// The short paragraph under each section heading lives in sections.json, keyed
+// by page and then by category. A page with one intro uses the key "_page".
+// loadWithSections() fetches a page's data file and its intros together and
+// hands back the data, so the intros are in place before the first render.
+let SECTION_INTROS = {};
+function loadWithSections(dataFile, page) {
+  return Promise.all([
+    fetch(dataFile).then(r => r.json()),
+    fetch('sections.json').then(r => r.json()).catch(() => ({}))
+  ]).then(([data, sections]) => {
+    SECTION_INTROS = (sections && sections[page]) || {};
+    return data;
+  });
+}

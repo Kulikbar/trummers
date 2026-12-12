@@ -56,7 +56,7 @@
   </div>
 </div>
 
-<script src="shared.js?v=6"></script>
+<script src="shared.js?v=7"></script>
 <script>
 let BEERS = [];
 let activeIcons = new Set();
@@ -78,7 +78,6 @@ const ICON_LABELS = {
   '📍': 'Local'
 };
 
-const SECTION_INTRO = "A deliberately curated list: local DC and Virginia breweries alongside Belgian and German producers, running from German wheat beer to Belgian farmhouse ale. Know the stories behind these beers and they sell themselves.";
 
 function buildFilters() {
   const iconEl = document.getElementById('icon-filters');
@@ -158,7 +157,7 @@ function render() {
 
   let html = `<div class="section-head">
     <span class="section-name">Beer &amp; Cider</span>
-    <div class="section-intro" onclick="this.classList.toggle('open')">${SECTION_INTRO}</div>
+    <div class="section-intro" onclick="this.classList.toggle('open')">${esc(SECTION_INTROS._page || '')}</div>
   </div>`;
 
   filtered.forEach(b => {
@@ -235,8 +234,7 @@ function toggleSec(e, secId) {
   if (arr) arr.textContent = hidden ? '▾' : '▸';
 }
 
-fetch('bar.json')
-  .then(r => r.json())
+loadWithSections('bar.json', 'beer')
   .then(data => {
     BEERS = data.filter(b => b.cat === 'Beer & Cider');
     const params = new URLSearchParams(window.location.search);

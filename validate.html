@@ -90,7 +90,8 @@ const FILES = {
   wines: 'wines.json',
   bar: 'bar.json',
   food: 'food.json',
-  tasting: 'tasting.json'
+  tasting: 'tasting.json',
+  sections: 'sections.json'
 };
 
 // Which `file` values actually have a page that renders them.
@@ -446,6 +447,40 @@ const CHECKS = [
         fix: 'Drop the weakest pairing.'
       } : null;
     }).filter(Boolean);
+  }
+},
+
+{
+  name: 'Section intros match the sections',
+  why: 'The paragraph under each section heading lives in sections.json. A section with no intro shows nothing, and an intro for a section that no longer exists is never shown.',
+  severity: 'warning',
+  run(D) {
+    const out = [];
+    const pages = {
+      sparkling: D.wines.filter(w => w.file === 'sparkling').map(w => w.cat),
+      whites: D.wines.filter(w => w.file === 'whites').map(w => w.cat),
+      reds: D.wines.filter(w => w.file === 'reds').map(w => w.cat),
+      whisky: D.bar.filter(b => b.file === 'spirits').map(b => b.cat),
+      cocktails: D.bar.filter(b => b.file === 'cocktails').map(b => b.cat),
+      afters: D.bar.filter(b => b.file === 'bar').map(b => b.type),
+      beer: ['_page'],
+      dinner: D.food.filter(d => d.menu === 'dinner').map(d => d.cat),
+      dessert: ['_page']
+    };
+    Object.entries(pages).forEach(([page, cats]) => {
+      const have = D.sections[page] || {};
+      const want = [...new Set(cats)];
+      want.filter(c => typeof have[c] !== 'string' || !have[c].trim()).forEach(c => out.push({
+        where: `sections.json · ${page} · ${c}`, what: 'No intro for this section.', fix: 'Add a line for it under this page in sections.json.'
+      }));
+      Object.keys(have).filter(c => !want.includes(c)).forEach(c => out.push({
+        where: `sections.json · ${page} · ${c}`, what: 'An intro for a section with no records.', fix: 'Remove it, or fix the spelling so it matches the category.'
+      }));
+    });
+    Object.keys(D.sections).filter(p => !(p in pages)).forEach(p => out.push({
+      where: `sections.json · ${p}`, what: 'Not a page that reads section intros.', fix: 'Check the spelling of the page key.'
+    }));
+    return out;
   }
 },
 

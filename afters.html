@@ -65,7 +65,7 @@
   </div>
 </div>
 
-<script src="shared.js?v=6"></script>
+<script src="shared.js?v=7"></script>
 <script>
 let AFTERS = [];
 let activeCat = 'All';
@@ -90,13 +90,6 @@ const CAT_ANCHORS = {
   'brandy': 'sec-brandy'
 };
 
-const SECTION_INTROS = {
-  'amaro': "From lightest to most intense — Montenegro is the gateway, Fernet Branca is the destination. Amaro is a category of Italian bitter liqueurs, each with a distinct botanical recipe developed over centuries. Served on the rocks with a lemon twist.",
-  'vermouth': "Fortified wine infused with botanicals — the same category that made the Martini and the Negroni possible. On its own, on the rocks with a lemon twist, it's one of the most underappreciated after dinner drinks in the world. The range here covers dry, blanc, semi-dry, amber, and sweet red from France, Italy, Austria, and Spain.",
-  'dessert_wine': "Two exceptional sweet wines — an ancient Italian Moscato and a classified Sauternes. The Sauternes with the cheese board is one of the great classic pairings in all of gastronomy. Know when to mention it.",
-  'port': "Graham's Tawny in four age statements — 10, 20, 30, and 40 years. Each is a meaningful step up in complexity from the last. Know the difference between them and know when to bring it up.",
-  'brandy': "Hennessy in three expressions — VS, VSOP Privilege, and Paradis. The Paradis at $183 is the most expensive pour in the restaurant. It doesn't need a hard sell — the right table will be interested when you mention it."
-};
 
 const ICON_LABELS = {
   '🌿': 'Herbal',
@@ -218,7 +211,7 @@ function render() {
     html += `<div class="section-head">
       ${anchor ? `<span id="${anchor}" style="display:block;position:relative;top:0;visibility:hidden;"></span>` : ''}
       <span class="section-name">${CAT_LABELS[cat]}</span>
-      ${SECTION_INTROS[cat] ? `<div class="section-intro" onclick="this.classList.toggle('open')">${SECTION_INTROS[cat]}</div>` : ''}
+      ${SECTION_INTROS[cat] ? `<div class="section-intro" onclick="this.classList.toggle('open')">${esc(SECTION_INTROS[cat])}</div>` : ''}
     </div>`;
 
     items.forEach(a => {
@@ -313,8 +306,7 @@ function scrollToHash() {
   }
 }
 
-fetch('bar.json')
-  .then(r => r.json())
+loadWithSections('bar.json', 'afters')
   .then(data => {
     AFTERS = data.filter(a => a.cat === 'Afters');
     buildFilters();

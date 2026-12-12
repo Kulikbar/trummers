@@ -77,14 +77,8 @@
   <div class="loading-spinner"></div>
   <div class="loading-text">Loading wines…</div>
 </div></div>
-<script src="shared.js?v=6"></script>
+<script src="shared.js?v=7"></script>
 <script>
-const SECTION_INTROS = {
-  "Champagne": "The real thing. Every bottle in this section is from the Champagne appellation in northeastern France, the only place in the world legally permitted to call itself Champagne. Method, terroir, and house style vary enormously. Know the differences and you'll be able to steer any guest to exactly what they want.",
-  "Other Bubbles": "Sparkling wine made everywhere else. Austria, Italy, Oregon, Virginia, Brazil, each with its own grape, method, and personality. These aren't consolation prizes for guests who can't afford Champagne. Several are extraordinary on their own terms and worth championing.",
-  "Rosé": "Three rosés, three completely different styles. Oregon Pinot, California Grenache, Sicilian Nero d'Avola, and two Austrian options. None of them are sweet. None of them are interchangeable. Know which guest gets which bottle.",
-  "Large Format": "Magnums and beyond. Large format bottles age more slowly than 750ml, as the reduced ratio of oxygen to wine produces finer, more complex development over time. Every bottle here turns a table into an occasion. Worth mentioning proactively for celebrations before guests think to ask."
-};
 
 let WINES = [];
 
@@ -177,7 +171,7 @@ function render() {
   let html='';
   for(const[cat,wines]of Object.entries(grouped)){
     const anchor=CAT_ANCHORS[cat]||'';
-    html+=`<div class="section-head">${anchor?`<span id="${anchor}" style="display:block;position:relative;top:0;visibility:hidden;"></span>`:''}<span class="section-name">${esc(cat)}</span>${SECTION_INTROS[cat]?`<div class="section-intro" onclick="this.classList.toggle('open')">${SECTION_INTROS[cat]}</div>`:''}</div>`;
+    html+=`<div class="section-head">${anchor?`<span id="${anchor}" style="display:block;position:relative;top:0;visibility:hidden;"></span>`:''}<span class="section-name">${esc(cat)}</span>${SECTION_INTROS[cat]?`<div class="section-intro" onclick="this.classList.toggle('open')">${esc(SECTION_INTROS[cat])}</div>`:''}</div>`;
     wines.forEach(w=>{
       const isOpen=openId===w.id;
       const dc=w.type==='red'?'#8b2020':w.cat==='Champagne'||w.cat==='Other Bubbles'?'#5a8fa8':w.cat==='Rosé'?'#b85a7a':w.cat==='Natural & Orange'?'#5a8a5a':'#c9a96e';
@@ -245,8 +239,7 @@ function scrollToHash() {
     setTimeout(() => scrollToEl(el), 150);
   }
 }
-fetch('wines.json')
-  .then(r => r.json())
+loadWithSections('wines.json', 'sparkling')
   .then(data => {
     WINES = data.filter(w => w.file === 'sparkling');
     const li = document.getElementById('loading-indicator');

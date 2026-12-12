@@ -77,18 +77,8 @@
   <div class="loading-spinner"></div>
   <div class="loading-text">Loading wines…</div>
 </div></div>
-<script src="shared.js?v=6"></script>
+<script src="shared.js?v=7"></script>
 <script>
-const SECTION_INTROS = {
-  "Grüner Veltliner": "Austria's signature grape. Think Sauvignon Blanc's precision crossed with Chardonnay's weight, but drier, more savory, and with a white pepper character that's entirely its own. This is the wine Austria built its reputation on, and the list goes deep.",
-  "Riesling": "Austria owns this grape at the top level. The Wachau, Kamptal, and Kremstal produce Rieslings that rival and often outperform the great German estates. All are bone dry here. The Nikolaihof Vinothek bottlings on this list are among the oldest wines we carry, living proof of what Riesling becomes with time.",
-  "Sauvignon Blanc": "Four countries, four completely different expressions of the same grape. The Tement Zieregg from Styria is nothing like a Loire Sancerre, which is nothing like a Marlborough, which is nothing like a Napa Fumé Blanc. Use the region as your guide.",
-  "Chardonnay": "The world's most widely planted white grape, and the most polarizing. The California section runs from cool-climate Sonoma to rich Napa, where oak is a choice, not a given. The Burgundy section shows what Chardonnay looks like when the focus is entirely on place. Two completely different conversations with the same grape.",
-  "Other Whites": "The most interesting section on the list for the genuinely curious guest. Zierfandler and Rotgipfler from the Thermenregion are varieties grown almost nowhere else on earth. Swiss Chasselas. Greek Assyrtiko. Argentine Torrontés. For guests who want something they've never tried, this is where to send them.",
-  "Virginia Whites": "Virginia's white wine program in full. Linden's Hardscrabble is the flagship, one of the finest white wines made on the East Coast. Beyond that: Petit Manseng, Seyval Blanc, Vidal Blanc, and Grüner Veltliner from producers who understand what Virginia's climate can actually do well. Support the local story wherever you can.",
-  "Natural & Orange": "Skin-contact whites, made by leaving juice on the grape skins far longer than convention allows, producing amber color, grip, and complexity absent from every other section. Occhipinti SP68 is the friendliest entry point. The Muster and Strohmeier wines are for guests who are genuinely ready to be surprised.",
-  "Large Format": "Magnums and beyond. Large format bottles age more slowly than 750ml, as the reduced ratio of oxygen to wine produces finer, more complex development over time. Every bottle here turns a table into an occasion. Worth mentioning proactively for celebrations before guests think to ask."
-};
 
 let WINES = [];
 
@@ -188,7 +178,7 @@ function render() {
   let html='';
   for(const[cat,wines]of Object.entries(grouped)){
     const anchor=CAT_ANCHORS[cat]||'';
-    html+=`<div class="section-head">${anchor?`<span id="${anchor}" style="display:block;position:relative;top:0;visibility:hidden;"></span>`:''}<span class="section-name">${esc(cat)}</span>${SECTION_INTROS[cat]?`<div class="section-intro" onclick="this.classList.toggle('open')">${SECTION_INTROS[cat]}</div>`:''}</div>`;
+    html+=`<div class="section-head">${anchor?`<span id="${anchor}" style="display:block;position:relative;top:0;visibility:hidden;"></span>`:''}<span class="section-name">${esc(cat)}</span>${SECTION_INTROS[cat]?`<div class="section-intro" onclick="this.classList.toggle('open')">${esc(SECTION_INTROS[cat])}</div>`:''}</div>`;
     wines.forEach(w=>{
       const isOpen=openId===w.id;
       const dc=w.type==='red'?'#8b2020':w.cat==='Champagne'||w.cat==='Other Bubbles'?'#5a8fa8':w.cat==='Rosé'?'#b85a7a':w.cat==='Natural & Orange'?'#5a8a5a':'#c9a96e';
@@ -262,8 +252,7 @@ function scrollToHash() {
     setTimeout(() => scrollToEl(el), 150);
   }
 }
-fetch('wines.json')
-  .then(r => r.json())
+loadWithSections('wines.json', 'whites')
   .then(data => {
     WINES = data.filter(w => w.file === 'whites');
     const li = document.getElementById('loading-indicator');

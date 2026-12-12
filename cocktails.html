@@ -57,7 +57,7 @@
     <div class="loading-text">Loading cocktails…</div>
   </div>
 </div>
-<script src="shared.js?v=6"></script>
+<script src="shared.js?v=7"></script>
 <script>
 let ALL_DATA = [];
 let activeCat = 'All', activeIcons = new Set(), openId = null;
@@ -66,12 +66,6 @@ const ICON_LABELS = {'🍋':'Citrus','🌸':'Floral','🌶️':'Spicy','🍓':'F
 
 const SECTION_ORDER = ['House Cocktails','Alcohol Free','Dessert Cocktails','Classic Cocktails'];
 const SECTION_ANCHORS = {'House Cocktails':'sec-house','Alcohol Free':'sec-na','Dessert Cocktails':'sec-dessert','Classic Cocktails':'sec-classics'};
-const SECTION_INTROS = {
-  'House Cocktails': "Know the tableside line for each of these. Titanic is the signature drink and the first recommendation for any table that asks. Ye Who Enter Here is the house Manhattan and the one to offer a guest drinking spirit forward. The tiki drinks come in tiki mugs, so warn a table expecting stemware.",
-  'Alcohol Free': "Mocktails and non-alcoholic wines. The Green Giant and Iceberg mirror the Sage and Titanic, useful for tables where some guests are drinking and some aren't. The NA wines are 750mL bottles, a different conversation than a single mocktail.",
-  'Dessert Cocktails': "Served at the dessert course. The Irish Coffee is the most theatrical. Know the flambé presentation and set expectations before the table orders it.",
-  'Classic Cocktails': "Foundational cocktails, all orderable. Understanding these makes explaining the house menu significantly easier. Each card includes the recipe and background."
-};
 
 function buildFilters() {
   document.getElementById('cat-filters').innerHTML = ['All','Cocktails','Alcohol Free'].map(c =>
@@ -127,7 +121,7 @@ function render() {
     if (!items.length) continue;
     total += sec !== 'Classic Cocktails' ? items.length : 0;
     const anchor = SECTION_ANCHORS[sec];
-    html += `${anchor ? `<span id="${anchor}" style="display:block;visibility:hidden;height:0;"></span>` : ''}<div class="section-head"><span class="section-name">${esc(sec)}</span><div class="section-intro" onclick="this.classList.toggle('open')">${SECTION_INTROS[sec]}</div></div>`;
+    html += `${anchor ? `<span id="${anchor}" style="display:block;visibility:hidden;height:0;"></span>` : ''}<div class="section-head"><span class="section-name">${esc(sec)}</span><div class="section-intro" onclick="this.classList.toggle('open')">${esc(SECTION_INTROS[sec])}</div></div>`;
     items.forEach(c => { html += sec === 'Classic Cocktails' ? buildClassic(c) : buildCard(c); });
   }
 
@@ -219,8 +213,7 @@ function toggleSec(e, secId) {
   if (arr) arr.textContent = hidden ? '▾' : '▸';
 }
 
-fetch('bar.json')
-  .then(r => r.json())
+loadWithSections('bar.json', 'cocktails')
   .then(data => {
     ALL_DATA = data.filter(d => d.file === 'cocktails');
     buildFilters();

@@ -1,0 +1,72 @@
+{
+  "sparkling": {
+    "Champagne": "The real thing. Every bottle in this section is from the Champagne appellation in northeastern France. Method, terroir, and house style vary enormously. Know the differences and you'll be able to steer any guest to exactly what they want.",
+    "Other Bubbles": "Sparkling wine made everywhere else. Austria, Italy, Oregon, Virginia, Brazil, each with its own grape, method, and personality. These aren't consolation prizes for guests who can't afford Champagne. Several are extraordinary on their own terms and worth championing.",
+    "Rosé": "Dry rosé from Oregon and Austria. The Argyle is from the Willamette Valley. The Mittelbach bottles are Zweigelt, one from Niederösterreich and one from Kremstal. None of them are sweet. None of them are interchangeable. Know which guest gets which bottle.",
+    "Large Format": "Magnums and beyond. Large format bottles age more slowly than 750ml, as the reduced ratio of oxygen to wine produces finer, more complex development over time. Every bottle here turns a table into an occasion. Worth mentioning proactively for celebrations before guests think to ask."
+  },
+  "whites": {
+    "Grüner Veltliner": "Austria's signature grape. Think Sauvignon Blanc's precision crossed with Chardonnay's weight, but drier, more savory, and with a white pepper character that's entirely its own. The list goes deep.",
+    "Riesling": "The Wachau, Kamptal, and Kremstal are all here. The older Nikolaihof bottlings are among the oldest wines we carry, proof of what Riesling becomes with time.",
+    "Sauvignon Blanc": "One grape, very different expressions by country. The Tement Zieregg from Styria is nothing like a Loire Sancerre, and neither tastes like California. Use the region as your guide.",
+    "Chardonnay": "The most polarizing white grape. The California bottles run from cool-climate Sonoma to rich Napa, where oak is a choice, not a given. The Burgundy bottles show what Chardonnay looks like when the focus is entirely on place. Two completely different conversations with the same grape.",
+    "Other Whites": "The most interesting section on the list for the curious guest. Zierfandler and Rotgipfler are Austrian varieties most guests will not have met. Fendant from the Swiss Valais. Retsina from Attica. Chenin Blanc from the Citrusdal Mountains. For guests who want something they've never tried, this is where to send them.",
+    "Virginia Whites": "Virginia's white wines in full. Linden's Hardscrabble is the flagship. Beyond that: Petit Manseng, Seyval Blanc, Vidal Blanc, and Grüner Veltliner from producers who understand what Virginia's climate can do well. Support the local story wherever you can.",
+    "Natural & Orange": "Skin-contact whites, made by leaving juice on the grape skins far longer than convention allows, producing amber color, grip, and complexity absent from every other section. Occhipinti SP68 is the friendliest entry point. The Muster and Strohmeier wines are for guests who are ready to be surprised.",
+    "Large Format": "Magnums and beyond. Large format bottles age more slowly than 750ml, as the reduced ratio of oxygen to wine produces finer, more complex development over time. Every bottle here turns a table into an occasion. Worth mentioning proactively for celebrations before guests think to ask."
+  },
+  "reds": {
+    "Austrian Reds": "Blaufränkisch is the reason this list exists. Dark, spicy, and built for the table, it has more in common with Barolo or a serious Rhône than with anything you'd expect from Central Europe. Zweigelt is the easier entry point: juicy, red-fruited, rarely intimidating. Start here when a guest says they want something different.",
+    "Pinot Noir": "The world's most demanding grape. When it's right, nothing else comes close: translucent color, complex aromatics, and a texture that makes you slow down. California pushes ripeness and depth; Burgundy chases perfume and place; Oregon splits the difference.",
+    "Merlot": "Give Merlot a second chance. The real stuff from Napa, Paso Robles, and Washington State is nothing like the soft, forgettable pours that soured everyone in the early 2000s. Deep, plummy, and structured when made well.",
+    "Syrah/Shiraz": "Two names, two personalities. Syrah from cooler climates is all dark olive and cracked pepper. Shiraz from warmer ones is plush, dark-fruited, and generous. Both are on the list. The icons will tell you which direction each wine leans.",
+    "Zinfandel": "California's signature red grape. Black Chicken from Robert Biale is Napa fruit with plenty of structure. Bedrock's Monte Rosso comes from the Moon Mountain District.",
+    "Cabernet": "The king. Napa Cabernet at its best is structured, age-worthy, and unmistakably itself. The range here runs from entry-level bottles to library vintages. Know the difference before you recommend.",
+    "Meritage & Bordeaux Blends": "Meritage is the American term for Bordeaux-variety blends. The goal is a wine that's more than the sum of its parts, with Cabernet as the backbone, softened and rounded by Merlot, Cab Franc, Malbec, and Petit Verdot.",
+    "Other Red Blends": "The list's most international section. Lebanon, Chile, Argentina, Portugal, Paso Robles. If a wine doesn't fit neatly into a varietal box, it ends up here. Great for adventurous guests.",
+    "Other Reds": "The unexpected ones. Malbec, Mourvèdre, Tempranillo, Bonarda, Petite Sirah. For guests who say they want something different and mean it.",
+    "Virginia Reds": "Virginia is Cab Franc country. The grape thrives in the state's red clay soils and produces wines with a tobacco, pencil-lead character that's distinctly its own. RdV is the benchmark. The Walsh Family Tannat is for guests who want to be challenged.",
+    "French Reds": "Bordeaux, the Rhône, and the Languedoc. Three different wine cultures. Use the tableside lines. They make the geography navigable.",
+    "Spanish Reds": "Tempranillo in multiple expressions: young and fresh, oaked and serious. Priorat for concentration. Rioja for the classicist, Ribera del Duero for the modernist.",
+    "Italian Reds": "Barolo and Barbaresco for Nebbiolo depth; Brunello for Sangiovese at its most monumental; Tignanello for the Super Tuscan. Aglianico, Amarone, and Sagrantino for guests who want to go further.",
+    "Natural & Orange Reds": "Many of the same producers making the natural whites, working with red grapes. Minimal intervention, and wines that taste like the place they came from rather than a winemaking recipe. Expect the unexpected.",
+    "Large Format": "Magnums and beyond. Large format bottles age more slowly than 750ml, as the reduced ratio of oxygen to wine produces finer, more complex development over time. The 2001 Dominus and 2008 Cask 23 are both here in magnum. Flag them when a table deserves it."
+  },
+  "whisky": {
+    "Bourbon": "America's native spirit: at least 51% corn, aged in new charred oak, made anywhere in the United States. Kentucky claims the tradition. Use the Allocated filter to see the bottles that are harder to get.",
+    "Single Barrel & Barrel Proof": "One barrel at a time, bottled at full strength. Single barrel means no blending: every pour from the bottle came from one oak cask. Barrel proof means no dilution.",
+    "Rye": "Rye grain produces a drier, spicier spirit than corn: more pepper, more herb, less sweetness. This list covers everything from the bartender's workhorse to long-aged bottles.",
+    "Single Malt Scotch": "Single malt means one distillery, malted barley, and pot still distillation. Speyside gives you fruit and honey; Islay gives you peat and sea. The range here covers both ends of the spectrum and several stops in between.",
+    "Irish": "Approachable by design. Irish whiskey is the right answer for guests who find Scotch too aggressive or bourbon too sweet. Bushmills gives you one distillery's single malt at several ages.",
+    "Other": "The list that doesn't fit the list. Tennessee whiskey with its charcoal mellowing, wheat whiskeys, an American Light Whiskey, Canadian whisky, and blended Scotch for the classicist."
+  },
+  "cocktails": {
+    "House Cocktails": "Know the tableside line for each of these. Titanic is the signature drink and the first recommendation for any table that asks.",
+    "Alcohol Free": "Mocktails, plus non-alcoholic wine and beer. The Green Giant and Iceberg mirror the Sage and Titanic, useful for tables where some guests are drinking and some aren't. The NA wines are 750mL bottles, a different conversation than a single mocktail.",
+    "Dessert Cocktails": "Served at the dessert course. The Irish Coffee is the most theatrical. It is set on fire at the table, so set expectations before the table orders it.",
+    "Classic Cocktails": "Foundational cocktails, all orderable. Understanding these makes explaining the house menu easier. Each card includes the recipe and background."
+  },
+  "beer": {
+    "_page": "Local DC, Maryland and Virginia breweries alongside Belgian and German producers, running from German wheat beer to Belgian farmhouse ale. Know the stories behind these beers and they sell themselves."
+  },
+  "afters": {
+    "amaro": "From lightest to most intense: Montenegro is the gateway, Fernet Branca is the destination. Amaro is the Italian family of bitter herbal liqueurs, and two bottles on this list are made locally, in Virginia and Washington DC. Served on the rocks with a lemon twist.",
+    "vermouth": "Fortified wine infused with botanicals, the same category behind the Martini and the Negroni. On its own, on the rocks with a lemon twist, it works as an after dinner drink. The range here covers dry, blanc, semi-dry, amber, and sweet red from France, Italy, Austria, Spain, and the United States.",
+    "dessert_wine": "Sauternes, the sweet wine of Bordeaux. Know when to mention it.",
+    "port": "Graham's Tawny by age statement. Each step up in age is a step up in complexity. Know the difference between them and know when to bring it up.",
+    "brandy": "Hennessy, from VS up to Paradis. The Paradis doesn't need a hard sell. The right table will be interested when you mention it."
+  },
+  "dinner": {
+    "Appetizers": "The allergens are the thing to know here. The prawn chips on the Buffalo Chicken Dip are shrimp based, the kitchen treats escargot as shellfish, and the chili crisp on the Shrimp and Grits may carry wheat and soy. Ask before you clear anything.",
+    "Bread Service": "Pumpernickel and GF Skillet Cornbread. The cornbread is the gluten free option and is baked in a cast iron skillet, so warn guests before it goes on the table. There is no gluten free version of the pumpernickel.",
+    "Spit Roasted": "These come off our French rotisserie, and it is one of the things Trummer's is most recognized for. Confirm the Joyce Farm portion size and ask the kitchen what meat is on the Butcher Salad. The Whole Roasted Fish is the highest risk dish on the menu for nut allergies: it contains nuts and peanuts and cannot be modified.",
+    "Daily Offerings": "The rotisserie feature changes by night and all of them come with duck fat potatoes, which means the sides are not vegetarian either. Limited availability each evening, so know what is on and when it is running low.",
+    "Sea": "Market fish in the Seafood Stew changes, so ask the kitchen before service. The scallops contain sesame.",
+    "Land": "A range that reflects both sides of the menu, from Snake River Farms Wagyu to a traditional Wienerschnitzel. Two to know for allergies: the Wagyu's almondine sauce is built on almonds, and the Braised Short Ribs carry shellfish in the gumbo.",
+    "Pasta & Rice": "These are full mains. Whether the Wild Mushroom Risotto can be made vegetarian or vegan depends on the pâté, the stock and the finish, so ask rather than assuming a vegetable risotto is safe.",
+    "To Accompany": "Sides, all worth recommending on their own merits. None is confirmed vegetarian yet, so ask the kitchen. The Brussels are one of the most frequently reordered items on the menu."
+  },
+  "dessert": {
+    "_page": "Desserts from Pastry Chef Amanda Siever. Each one has been designed with texture, balance, and seasonal ingredients in mind. The Sorbet Trio is the likeliest vegan option, but it is not confirmed: ask the kitchen whether honey or egg white is used. Every dessert has an after dinner drink pairing. Know them."
+  }
+}

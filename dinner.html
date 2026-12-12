@@ -103,7 +103,7 @@
   </div>
 </div>
 
-<script src="shared.js?v=6"></script>
+<script src="shared.js?v=7"></script>
 <script>
 let DISHES = [];
 let activeCat = 'All';
@@ -129,16 +129,6 @@ const CAT_ANCHORS = {
   'Bread Service': 'sec-bread', 'Spit Roasted': 'sec-spit',
   'Daily Offerings': 'sec-daily', 'Sea': 'sec-sea',
   'Land': 'sec-land', 'Pasta & Rice': 'sec-pasta', 'To Accompany': 'sec-sides'
-};
-const SECTION_INTROS = {
-  'Appetizers': 'Ten dishes, and the allergens are the thing to know here. The prawn chips on the Buffalo Chicken Dip are genuinely shellfish, the escargot are molluscs, and the chili crisp on the Shrimp and Grits may carry wheat and soy. Ask before you clear anything.',
-  'Bread Service': 'Focaccia and GF Skillet Cornbread. The cornbread is the gluten free option and is baked in a cast iron skillet, so warn guests before it goes on the table. There is no gluten free version of the focaccia.',
-  'Spit Roasted': 'These come off our French rotisserie, and it is one of the things Trummer\'s is most recognized for. The rotation and the self-basting nature of the spit produces results you cannot replicate any other way. Confirm the Joyce Farm portion size and ask the kitchen what meat is on the Butcher Salad.',
-  'Daily Offerings': 'The rotisserie feature changes by night and all of them come with duck fat potatoes, which means the sides are not vegetarian either. Limited availability each evening, so know what is on and when it is running low.',
-  'Sea': 'Four preparations. The Whole Roasted Fish is the highest risk dish on the menu for nut allergies, since the curry is peanut and coconut based and cannot be modified. Market fish in the Summer Seafood Stew changes, so ask the kitchen before service.',
-  'Land': 'A range that reflects both sides of the menu, from Snake River Farms Wagyu to a traditional Wienerschnitzel. The Zucchiolo is the vegetarian main, though the feta and honey vinaigrette mean it is not vegan as written.',
-  'Pasta & Rice': 'Both are full mains. Whether the Tomato Water Risotto can be made vegetarian or vegan depends entirely on the stock and the butter finish, so ask rather than assuming a vegetable risotto is safe.',
-  'To Accompany': 'Three sides, all worth recommending on their own merits. The Watermelon Salad is the easiest to modify, since the feta and cashews are both removable garnishes. The Brussels are one of the most frequently reordered items on the menu.'
 };
 
 
@@ -302,7 +292,7 @@ function render() {
     const anchor = CAT_ANCHORS[cat] || '';
     html += `${anchor ? `<span id="${anchor}" style="display:block;visibility:hidden;height:0;"></span>` : ''}<div class="section-head">
       <span class="section-name">${esc(cat)}</span>
-      ${SECTION_INTROS[cat] ? `<div class="section-intro" onclick="this.classList.toggle('open')">${SECTION_INTROS[cat]}</div>` : ''}
+      ${SECTION_INTROS[cat] ? `<div class="section-intro" onclick="this.classList.toggle('open')">${esc(SECTION_INTROS[cat])}</div>` : ''}
     </div>`;
 
     dishes.forEach(d => {
@@ -454,8 +444,7 @@ function toggleLegend() {
 
 
 
-fetch('food.json')
-  .then(r => r.json())
+loadWithSections('food.json', 'dinner')
   .then(data => {
     DISHES = data.filter(d => d.menu === 'dinner');
     buildBanner();

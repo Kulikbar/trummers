@@ -84,7 +84,7 @@
   </div>
 </div>
 
-<script src="shared.js?v=6"></script>
+<script src="shared.js?v=7"></script>
 <script>
 // ── STATE ────────────────────────────────────────────────────────────────────
 let SPIRITS = [];
@@ -114,14 +114,6 @@ const CAT_ANCHORS = {
   'Other': 'sec-other'
 };
 
-const SECTION_INTROS = {
-  'Bourbon': "America's native spirit — at least 51% corn, aged in new charred oak, distilled anywhere in the United States. Kentucky claims the tradition, but the best bottles on this list come from distilleries that have been perfecting the craft for generations. The asterisk means allocated: harder to get, worth knowing about.",
-  'Single Barrel & Barrel Proof': "One barrel at a time, bottled at full strength. Single barrel means no blending — every pour from this bottle came from one specific oak cask. Barrel proof means no dilution. Together they represent the most transparent and uncompromising expression of any distillery's work. Most of what's on this list is allocated.",
-  'Rye': "America's original whiskey, pre-dating bourbon by generations. Rye grain produces a drier, spicier spirit than corn — more pepper, more herb, less sweetness. The category has exploded in the past decade, and this list covers everything from the bartender's workhorse to aged expressions that rival the finest Scotch.",
-  'Single Malt Scotch': "Single malt means one distillery, malted barley, pot still distillation — the most regulated and specific whisky category in the world. Speyside gives you fruit and honey; Islay gives you peat and sea. The range here covers both ends of the spectrum and several stops in between.",
-  'Irish': "Triple distilled, unpeated, and approachable by design. Irish whiskey is the right answer for guests who find Scotch too aggressive or bourbon too sweet. The Bushmills range is the most complete aged single malt lineup on the list; the Spot Whiskeys are the native Irish style that no one else makes.",
-  'Other': "The list that doesn't fit the list. Tennessee whiskey with its charcoal mellowing; rare wheat whiskeys; American Light Whiskey from a forgotten legal category; Canadian whisky; blended Scotch for the classicist. Some of the most interesting pours on the menu live here."
-};
 
 const ICON_LABELS = {
   '🌶️': 'Spice', '🔥': 'High Proof', '🍯': 'Sweet', '🏔️': 'Smoky',
@@ -265,7 +257,7 @@ function render() {
     html += `<div class="section-head">
       ${anchor ? `<span id="${anchor}" style="display:block;position:relative;top:0;visibility:hidden;"></span>` : ''}
       <span class="section-name">${esc(cat)}</span>
-      ${SECTION_INTROS[cat] ? `<div class="section-intro" onclick="this.classList.toggle('open')">${SECTION_INTROS[cat]}</div>` : ''}
+      ${SECTION_INTROS[cat] ? `<div class="section-intro" onclick="this.classList.toggle('open')">${esc(SECTION_INTROS[cat])}</div>` : ''}
     </div>`;
 
     spirits.forEach(s => {
@@ -372,8 +364,7 @@ function scrollToHash() {
 }
 
 // ── BOOT ─────────────────────────────────────────────────────────────────────
-fetch('bar.json')
-  .then(r => r.json())
+loadWithSections('bar.json', 'whisky')
   .then(data => {
     SPIRITS = data.filter(s => s.file === 'spirits');
     const params = new URLSearchParams(window.location.search);

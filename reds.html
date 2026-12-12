@@ -79,30 +79,13 @@
   <div class="loading-text">Loading wines…</div>
 </div></div>
 
-<script src="shared.js?v=6"></script>
+<script src="shared.js?v=7"></script>
 <script>
 const PRICE_MAX = 900;
 let activeCat='All', activeIcons=new Set(), priceMin=0, priceMax=PRICE_MAX, activePreset=null, openId=null, btgOnly=false, coravinOnly=false;
 
 const ICON_LABELS = {'☁️':'Light-bodied','⚖️':'Medium-bodied','💪':'Full-bodied','🍒':'Red fruit','🍑':'Ripe/fruit-forward','🌿':'Herbal/savory','🧂':'Minerality','🍄':'Earthy','🪵':'Oak/vanilla','🌶️':'Spice','🌸':'Floral','☕':'Firm tannins','🧈':'Silky tannins','🏺':'Large format'};
 
-const SECTION_INTROS = {
-  'Austrian Reds': 'Blaufränkisch is the reason this list exists. Dark, spicy, and built for the table, it has more in common with Barolo or a serious Rhône than with anything you\'d expect from Central Europe. Zweigelt is the easier entry point: juicy, red-fruited, rarely intimidating. Start here when a guest says they want something different.',
-  'Pinot Noir': 'The world\'s most demanding grape. When it\'s right, nothing else comes close: translucent color, impossibly complex aromatics, and a texture that makes you slow down. California pushes ripeness and depth; Burgundy chases perfume and place; Oregon splits the difference. Three continents, one obsession.',
-  'Merlot': 'Give Merlot a second chance. The real stuff from Napa, Walla Walla, and Washington State is nothing like the soft, forgettable pours that soured everyone in the early 2000s. Deep, plummy, and structured when made well.',
-  'Syrah/Shiraz': 'Two names, two personalities. Syrah from cooler climates is all dark olive and cracked pepper. Shiraz from warmer ones is plush, dark-fruited, and generous. Both are on the list. The icons will tell you which direction each wine leans.',
-  'Zinfandel': 'California\'s own grape, planted deep into old hillside vineyards that still stand today. Black Chicken from Robert Biale is the real deal: old vines, Napa fruit, plenty of structure.',
-  'Cabernet': 'The king. Napa Cabernet at its best is one of the world\'s great wines, structured, age-worthy, and unmistakably itself. The range here runs from $65 entry-level to $550 library bottles. Know the difference before you recommend.',
-  'Meritage & Bordeaux Blends': 'Meritage is the American term for Bordeaux-variety blends. The goal is a wine that\'s more than the sum of its parts, with Cabernet as the backbone, softened and rounded by Merlot, Cab Franc, Malbec, and Petit Verdot.',
-  'Other Red Blends': 'The list\'s most international section. Lebanon, Switzerland, Chile, Argentina, Portugal, Paso Robles — if a wine doesn\'t fit neatly into a varietal box, it ends up here. Great for adventurous guests.',
-  'Other Reds': 'The genuinely unexpected ones. Malbec, Mourvèdre, Tempranillo, Bonarda, Petite Sirah. For guests who say they want something different and actually mean it.',
-  'Virginia Reds': 'Virginia is Cab Franc country. The grape thrives in the state\'s red clay soils and produces wines with a tobacco, pencil-lead character that\'s distinctly its own. RdV is the benchmark. The Walsh Family Tannat is for guests who want to be challenged.',
-  'French Reds': 'Bordeaux, Burgundy, Languedoc, Loire, Rhône. Five completely different wine cultures. Use the tableside lines — they make the geography navigable.',
-  'Spanish Reds': 'Tempranillo in multiple expressions: young and fresh, oaked and serious, and in the extreme concentration of Priorat and Toro. Rioja for the classicist, Ribera del Duero for the modernist.',
-  'Italian Reds': 'Barolo and Barbaresco for Nebbiolo depth; Brunello for Sangiovese at its most monumental; Tignanello for the wine that changed what Italian red meant. Aglianico, Amarone, and Sagrantino for guests who want to go further.',
-  'Natural & Orange Reds': 'The same producers making the natural whites, working with red grapes. Minimal intervention, organic or biodynamic farming, and wines that taste like the place they came from rather than a winemaking recipe. Expect the unexpected.',
-  'Large Format': 'Magnums and beyond. Large format bottles age more slowly than 750ml, as the reduced ratio of oxygen to wine produces finer, more complex development over time. The 2001 Dominus and 2008 Cask 23 are among the most historically significant bottles in the cellar. Flag them when a table deserves it.'
-};
 
 const CAT_ANCHORS = {
   'Austrian Reds':'sec-austrian','Pinot Noir':'sec-pinot','Merlot':'sec-merlot',
@@ -215,7 +198,7 @@ function render() {
     const anchor=CAT_ANCHORS[cat]||'';
     html+=`<div class="section-head">${anchor?`<span id="${anchor}" style="display:block;position:relative;top:0;visibility:hidden;"></span>`:''}
       <span class="section-name">${esc(cat)}</span>
-      ${SECTION_INTROS[cat]?`<div class="section-intro" onclick="this.classList.toggle('open')">${SECTION_INTROS[cat]}</div>`:''}
+      ${SECTION_INTROS[cat]?`<div class="section-intro" onclick="this.classList.toggle('open')">${esc(SECTION_INTROS[cat])}</div>`:''}
     </div>`;
     wines.forEach(w=>{
       const isOpen=openId===w.id;
@@ -290,8 +273,7 @@ function scrollToHash() {
     setTimeout(() => scrollToEl(el), 150);
   }
 }
-fetch('wines.json')
-  .then(r => r.json())
+loadWithSections('wines.json', 'reds')
   .then(data => {
     WINES = data.filter(w => w.file === 'reds');
     const li = document.getElementById('loading-indicator');
