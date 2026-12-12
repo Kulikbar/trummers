@@ -457,7 +457,7 @@ Section names are 26px serif, prices 24px serif, tableside lines 20px serif ital
 
 Found in the December 2026 review. Remove each line when it is fixed.
 
-- **Wine facts still to check against the bottle.** The December fact check (https://claude.ai/artifact/GGHQ95MC45pugVEy5pKjRE) has been applied to `wines.json`. Where it could not be settled without the bottle or label, the entry carried a `_verify` flag. All have since been answered from the cellar except BTG-018, whose vintage and blend are still open. See `validate.html`.
+- **Wine facts still to check against the bottle.** Every wine card has had a fact pass (sparkling, whites and reds, December 2026). Where a fact could not be settled without the bottle or label, the entry carries a `_verify` flag. These are open until someone checks the bottle in the cellar. `validate.html` lists every open flag; do not quote a count from here. The in-person checklist is at https://claude.ai/artifact/XQgKNVf2N8zBc6gJ5V7x1E.
 - **Allergen statuses waiting on the kitchen.** Every `safe` or `yes` whose note said "expected" or "confirm" is now `check`. Each one needs a kitchen answer before it can go back to `safe`. Shrimp and Grits (d12, pine nuts in the chili crisp) and Whole Roasted Fish (d17, species) also carry `_verify` flags.
 - **Open `_verify` flags** on a few by-the-glass wines, George Dickel 12 (bar 107), two dishes and the fact-check wines above. See `validate.html`.
 - **Wine names repeat the region,** which also shows on the line below the name.
