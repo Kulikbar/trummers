@@ -127,7 +127,7 @@ function render() {
     if (!items.length) continue;
     total += sec !== 'Classic Cocktails' ? items.length : 0;
     const anchor = SECTION_ANCHORS[sec];
-    html += `${anchor ? `<span id="${anchor}" style="display:block;visibility:hidden;height:0;"></span>` : ''}<div class="section-head"><span class="section-name">${esc(sec)}</span><div class="section-intro" onclick="this.classList.toggle('open')">${esc(SECTION_INTROS[sec])}</div></div>`;
+    html += sectionHead(sec, anchor, SECTION_INTROS[sec], true);
     items.forEach(c => { html += sec === 'Classic Cocktails' ? buildClassic(c) : buildCard(c); });
   }
 
@@ -144,58 +144,34 @@ function render() {
 
 function buildCard(c) {
   const isOpen = openId === c.id;
-  return `<div class="cocktail-card${isOpen?' open':''}${c.star?' star':''}" id="card-${esc(c.id)}" onclick="toggleCard('${esc(c.id)}')">
-    <div class="cocktail-card-top">
-      <div class="cocktail-dot${c.star?' gold':''}"></div>
-      <div class="cocktail-main">
-        <div class="cocktail-type">${esc(c.type)}${esc(c.glass?' · '+c.glass:'')}</div>
-        <div class="cocktail-name">${esc([c.producer, c.name].filter(Boolean).join(' '))}</div>
-        <div class="cocktail-ingredients">${esc((c.ingredients||[]).join(', '))}</div>
-        <div class="cocktail-icons">
-          ${c.star?'<span class="star-badge">Signature</span>':''}
-          ${c.na&&c.type==='Mocktail'?'<span class="na-badge">Alcohol free</span>':''}
-          ${c.type==='Non-Alcoholic Wine'?'<span class="na-badge">Non-alcoholic wine</span>':''}
-        </div>
-      </div>
-      <div class="cocktail-right">
-        <div class="cocktail-price">${c.price?'$'+c.price:''}</div>
-        <div class="chevron">▾</div>
-      </div>
-    </div>
-    ${isOpen ? buildExpand(c) : ''}
-  </div>`;
+  return cardShell('cocktail', c.id, isOpen, {
+    cls: c.star ? ' star' : '',
+    dotCls: c.star ? ' gold' : '',
+    main: `<div class="cocktail-type">${esc(c.type)}${esc(c.glass ? ' · ' + c.glass : '')}</div>` +
+      `<div class="cocktail-name">${esc([c.producer, c.name].filter(Boolean).join(' '))}</div>` +
+      `<div class="cocktail-ingredients">${esc((c.ingredients || []).join(', '))}</div>` +
+      `<div class="cocktail-icons">${c.star ? '<span class="star-badge">Signature</span>' : ''}` +
+      `${c.na && c.type === 'Mocktail' ? '<span class="na-badge">Alcohol free</span>' : ''}` +
+      `${c.type === 'Non-Alcoholic Wine' ? '<span class="na-badge">Non-alcoholic wine</span>' : ''}</div>`,
+    right: priceRight('cocktail', c.price ? '$' + esc(c.price) : ''),
+    expand: !isOpen ? '' : `<div class="cocktail-expand">${c.tableside ? tablesideLine(c.tableside) : ''}${styleLine(c.icons, ICON_LABELS)}` +
+      `<div class="detail-label">Ingredients</div>${pills(c.ingredients, 'ingredient-pills', 'ingredient-pill')}` +
+      (c.story ? fold(c.id, 'story', 'The Story', esc(c.story)) : '') +
+      ((c.trivia || []).length ? fold(c.id, 'trivia', 'Trivia', triviaItems(c.trivia)) : '') + `</div>`
+  });
 }
 
-function buildExpand(c) {
-  return `<div class="cocktail-expand">
-    ${c.tableside ? `<div class="tableside-line">${esc(c.tableside)}</div>` : ''}
-          ${styleLine(c.icons, ICON_LABELS)}
-    <div class="detail-label">Ingredients</div>
-    <div class="ingredient-pills">${(c.ingredients||[]).map(i=>`<span class="ingredient-pill">${esc(i)}</span>`).join('')}</div>
-    ${c.story ? `<div class="expand-section"><div class="expand-section-title" onclick="toggleSec(event,'${esc(c.id)}-story')">The Story <span id="arr-${esc(c.id)}-story">▸</span></div><div class="expand-section-body" id="sec-${esc(c.id)}-story" style="display:none">${esc(c.story)}</div></div>` : ''}
-    ${(c.trivia||[]).length ? `<div class="expand-section"><div class="expand-section-title" onclick="toggleSec(event,'${esc(c.id)}-trivia')">Trivia <span id="arr-${esc(c.id)}-trivia">▸</span></div><div class="expand-section-body" id="sec-${esc(c.id)}-trivia" style="display:none">${c.trivia.map(t=>`<div class="trivia-item"><span class="trivia-bullet">◆</span><span>${esc(t)}</span></div>`).join('')}</div></div>` : ''}
-  </div>`;
-}
-
+// Classics have no price and show the one-line pitch in place of a tableside line.
 function buildClassic(c) {
   const isOpen = openId === c.id;
-  return `<div class="cocktail-card${isOpen?' open':''}" id="card-${esc(c.id)}" onclick="toggleCard('${esc(c.id)}')">
-    <div class="cocktail-card-top">
-      <div class="cocktail-dot"></div>
-      <div class="cocktail-main">
-        <div class="cocktail-type">${esc(c.detail||'')}</div>
-        <div class="cocktail-name">${esc(c.name)}</div>
-        <div class="cocktail-ingredients">${esc(c.tagline||'')}</div>
-      </div>
-      <div class="chevron">▾</div>
-    </div>
-    ${isOpen ? `<div class="cocktail-expand">
-      <div class="tableside-line">${esc(c.one_liner||'')}</div>
-          ${styleLine(c.icons, ICON_LABELS)}
-      <div style="font-size:15px;color:var(--muted);line-height:1.7;margin-top:4px;">${esc(c.story||'')}</div>
-      ${(c.trivia||[]).length ? `<div class="expand-section"><div class="expand-section-title" onclick="toggleSec(event,'${esc(c.id)}-trivia')">Trivia <span id="arr-${esc(c.id)}-trivia">▸</span></div><div class="expand-section-body" id="sec-${esc(c.id)}-trivia" style="display:none">${c.trivia.map(t=>`<div class="trivia-item"><span class="trivia-bullet">◆</span><span>${esc(t)}</span></div>`).join('')}</div></div>` : ''}
-    </div>` : ''}
-  </div>`;
+  return cardShell('cocktail', c.id, isOpen, {
+    main: `<div class="cocktail-type">${esc(c.detail || '')}</div><div class="cocktail-name">${esc(c.name)}</div>` +
+      `<div class="cocktail-ingredients">${esc(c.tagline || '')}</div>`,
+    right: '<div class="chevron">▾</div>',
+    expand: !isOpen ? '' : `<div class="cocktail-expand">${tablesideLine(c.one_liner || '')}${styleLine(c.icons, ICON_LABELS)}` +
+      `<div style="font-size:15px;color:var(--muted);line-height:1.7;margin-top:4px;">${esc(c.story || '')}</div>` +
+      ((c.trivia || []).length ? fold(c.id, 'trivia', 'Trivia', triviaItems(c.trivia)) : '') + `</div>`
+  });
 }
 
 function toggleCard(id) {
@@ -209,15 +185,6 @@ function toggleCard(id) {
   });
 }
 
-function toggleSec(e, secId) {
-  e.stopPropagation();
-  const sec = document.getElementById('sec-'+secId);
-  const arr = document.getElementById('arr-'+secId);
-  if (!sec) return;
-  const hidden = sec.style.display === 'none';
-  sec.style.display = hidden ? '' : 'none';
-  if (arr) arr.textContent = hidden ? '▾' : '▸';
-}
 
 loadWithSections('bar.json', 'cocktails')
   .then(data => {

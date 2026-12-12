@@ -252,65 +252,12 @@ function render() {
   for (const cat of CAT_ORDER) {
     const spirits = grouped[cat];
     if (!spirits || !spirits.length) continue;
-    const anchor = CAT_ANCHORS[cat] || '';
-    html += `<div class="section-head">
-      ${anchor ? `<span id="${anchor}" style="display:block;position:relative;top:0;visibility:hidden;"></span>` : ''}
-      <span class="section-name">${esc(cat)}</span>
-      ${SECTION_INTROS[cat] ? `<div class="section-intro" onclick="this.classList.toggle('open')">${esc(SECTION_INTROS[cat])}</div>` : ''}
-    </div>`;
-
-    spirits.forEach(s => {
-      const isOpen = openId === s.id;
-      const fullName = [s.producer, s.name].filter(Boolean).join(' ');
-      html += `<div class="spirit-card${isOpen ? ' open' : ''}" id="card-${esc(s.id)}" onclick="toggleCard('${esc(s.id)}')">
-        <div class="spirit-card-top">
-          <div class="spirit-dot"></div>
-          <div class="spirit-main">
-            <div class="spirit-detail">${esc(barDetail(s))}</div>
-            <div class="spirit-producer">${esc(fullName)}</div>
-            <div class="spirit-icons">
-              ${s.allocated ? `<span class="allocated-badge">Allocated</span>` : ''}
-            </div>
-          </div>
-          <div class="spirit-right">
-            <div class="spirit-price">$${esc(s.price)}</div>
-            <div class="chevron">▾</div>
-          </div>
-        </div>
-        ${isOpen ? `<div class="spirit-expand">
-          <div class="tableside-line">${esc(s.tableside)}</div>
-          ${styleLine(s.icons, ICON_LABELS)}
-          <div class="detail-grid">
-            <div class="detail-block full">
-              <div class="detail-label">Tasting Notes</div>
-              <div class="note-pills">${s.notes.map(n => `<span class="note-pill">${esc(n)}</span>`).join('')}</div>
-            </div>
-            ${s.mash_bill ? `<div class="detail-block full">
-              <div class="detail-label">Mash Bill</div>
-              <div style="font-size:15px;color:var(--muted);line-height:1.6;">${esc(s.mash_bill)}</div>
-            </div>` : ''}
-            ${s.why ? `<div class="detail-block full">
-              <div class="detail-label">Why This Bottle</div>
-              <div style="font-size:15px;color:var(--muted);line-height:1.6;">${esc(s.why)}</div>
-            </div>` : ''}
-            <div class="detail-block full">
-              <div class="detail-label">Food Pairings</div>
-              <div class="pairing-tags">${s.pairings.map(p => `<span class="pairing-tag">${esc(p)}</span>`).join('')}</div>
-            </div>
-          </div>
-          <div class="expand-section">
-            <div class="expand-section-title" onclick="toggleSec(event,'${esc(s.id)}-story')">The Story <span id="arr-${esc(s.id)}-story">▸</span></div>
-            <div class="expand-section-body" id="sec-${esc(s.id)}-story" style="display:none">${esc(s.story)}</div>
-          </div>
-          <div class="expand-section">
-            <div class="expand-section-title" onclick="toggleSec(event,'${esc(s.id)}-trivia')">Trivia &amp; Context <span id="arr-${esc(s.id)}-trivia">▸</span></div>
-            <div class="expand-section-body" id="sec-${esc(s.id)}-trivia" style="display:none">
-              ${(s.trivia || []).map(t => `<div class="trivia-item"><span class="trivia-bullet">◆</span><span>${esc(t)}</span></div>`).join('')}
-            </div>
-          </div>
-        </div>` : ''}
-      </div>`;
-    });
+    html += sectionHead(cat, CAT_ANCHORS[cat], SECTION_INTROS[cat]);
+    html += spirits.map(s => barCard('spirit', s, openId === s.id, ICON_LABELS, {
+      badges: s.allocated ? '<span class="allocated-badge">Allocated</span>' : '',
+      blocks: (s.mash_bill ? detailBlock('Mash Bill', detailText(s.mash_bill)) : '') +
+              (s.why ? detailBlock('Why This Bottle', detailText(s.why)) : '')
+    })).join('');
   }
 
   list.innerHTML = html;
@@ -332,15 +279,6 @@ function toggleCard(id) {
   });
 }
 
-function toggleSec(e, secId) {
-  e.stopPropagation();
-  const sec = document.getElementById('sec-' + secId);
-  const arr = document.getElementById('arr-' + secId);
-  if (!sec) return;
-  const hidden = sec.style.display === 'none';
-  sec.style.display = hidden ? '' : 'none';
-  if (arr) arr.textContent = hidden ? '▾' : '▸';
-}
 
 // ── HASH SCROLL ──────────────────────────────────────────────────────────────
 function scrollToHash() {

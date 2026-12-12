@@ -161,56 +161,11 @@ function render() {
     return;
   }
 
-  let html = `<div class="section-head">
-    <span class="section-name">Beer &amp; Cider</span>
-    <div class="section-intro" onclick="this.classList.toggle('open')">${esc(SECTION_INTROS._page || '')}</div>
-  </div>`;
-
-  filtered.forEach(b => {
-    const isOpen = openId === b.id;
-    const fullName = [b.producer, b.name].filter(Boolean).join(' ');
-    const local = isLocal(b.producer);
-    html += `<div class="beer-card${isOpen ? ' open' : ''}" id="card-${esc(b.id)}" onclick="toggleCard('${esc(b.id)}')">
-      <div class="beer-card-top">
-        <div class="beer-dot"></div>
-        <div class="beer-main">
-          <div class="beer-detail">${esc(barDetail(b))}</div>
-          <div class="beer-producer">${esc(fullName)}</div>
-          <div class="beer-icons">
-            ${local ? `<span class="local-badge">Local</span>` : ''}
-          </div>
-        </div>
-        <div class="beer-right">
-          <div class="beer-price">$${esc(b.price)}</div>
-          <div class="chevron">▾</div>
-        </div>
-      </div>
-      ${isOpen ? `<div class="beer-expand">
-        <div class="tableside-line">${esc(b.tableside)}</div>
-          ${styleLine(b.icons, ICON_LABELS)}
-        <div class="detail-grid">
-          <div class="detail-block full">
-            <div class="detail-label">Flavor Notes</div>
-            <div class="note-pills">${b.notes.map(n => `<span class="note-pill">${esc(n)}</span>`).join('')}</div>
-          </div>
-          <div class="detail-block full">
-            <div class="detail-label">Food Pairings</div>
-            <div class="pairing-tags">${b.pairings.map(p => `<span class="pairing-tag">${esc(p)}</span>`).join('')}</div>
-          </div>
-        </div>
-        <div class="expand-section">
-          <div class="expand-section-title" onclick="toggleSec(event,'${esc(b.id)}-story')">The Story <span id="arr-${esc(b.id)}-story">▸</span></div>
-          <div class="expand-section-body" id="sec-${esc(b.id)}-story" style="display:none">${esc(b.story)}</div>
-        </div>
-        <div class="expand-section">
-          <div class="expand-section-title" onclick="toggleSec(event,'${esc(b.id)}-trivia')">Trivia &amp; Context <span id="arr-${esc(b.id)}-trivia">▸</span></div>
-          <div class="expand-section-body" id="sec-${esc(b.id)}-trivia" style="display:none">
-            ${(b.trivia || []).map(t => `<div class="trivia-item"><span class="trivia-bullet">◆</span><span>${esc(t)}</span></div>`).join('')}
-          </div>
-        </div>
-      </div>` : ''}
-    </div>`;
-  });
+  const html = sectionHead('Beer & Cider', '', SECTION_INTROS._page) +
+    filtered.map(b => barCard('beer', b, openId === b.id, ICON_LABELS, {
+      badges: isLocal(b.producer) ? '<span class="local-badge">Local</span>' : '',
+      notes: 'Flavor Notes'
+    })).join('');
 
   list.innerHTML = html;
   // List length just changed, so re-evaluate whether the controls bar still
@@ -230,15 +185,6 @@ function toggleCard(id) {
   });
 }
 
-function toggleSec(e, secId) {
-  e.stopPropagation();
-  const sec = document.getElementById('sec-' + secId);
-  const arr = document.getElementById('arr-' + secId);
-  if (!sec) return;
-  const hidden = sec.style.display === 'none';
-  sec.style.display = hidden ? '' : 'none';
-  if (arr) arr.textContent = hidden ? '▾' : '▸';
-}
 
 loadWithSections('bar.json', 'beer')
   .then(data => {

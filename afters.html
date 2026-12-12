@@ -207,56 +207,8 @@ function render() {
   for (const cat of CAT_ORDER) {
     const items = grouped[cat];
     if (!items || !items.length) continue;
-    const anchor = CAT_ANCHORS[cat] || '';
-    html += `<div class="section-head">
-      ${anchor ? `<span id="${anchor}" style="display:block;position:relative;top:0;visibility:hidden;"></span>` : ''}
-      <span class="section-name">${CAT_LABELS[cat]}</span>
-      ${SECTION_INTROS[cat] ? `<div class="section-intro" onclick="this.classList.toggle('open')">${esc(SECTION_INTROS[cat])}</div>` : ''}
-    </div>`;
-
-    items.forEach(a => {
-      const isOpen = openId === a.id;
-      const fullName = [a.producer, a.name].filter(Boolean).join(' ');
-      html += `<div class="afters-card${isOpen ? ' open' : ''}" id="card-${esc(a.id)}" onclick="toggleCard('${esc(a.id)}')">
-        <div class="afters-card-top">
-          <div class="afters-dot"></div>
-          <div class="afters-main">
-            <div class="afters-detail">${esc(barDetail(a))}</div>
-            <div class="afters-producer">${esc(fullName)}</div>
-            <div class="afters-icons">
-              </div>
-          </div>
-          <div class="afters-right">
-            <div class="afters-price">$${esc(a.price)}</div>
-            <div class="chevron">▾</div>
-          </div>
-        </div>
-        ${isOpen ? `<div class="afters-expand">
-          <div class="tableside-line">${esc(a.tableside)}</div>
-          ${styleLine(a.icons, ICON_LABELS)}
-          <div class="detail-grid">
-            <div class="detail-block full">
-              <div class="detail-label">Tasting Notes</div>
-              <div class="note-pills">${a.notes.map(n => `<span class="note-pill">${esc(n)}</span>`).join('')}</div>
-            </div>
-            <div class="detail-block full">
-              <div class="detail-label">Pairings</div>
-              <div class="pairing-tags">${a.pairings.map(p => `<span class="pairing-tag">${esc(p)}</span>`).join('')}</div>
-            </div>
-          </div>
-          <div class="expand-section">
-            <div class="expand-section-title" onclick="toggleSec(event,'${esc(a.id)}-story')">The Story <span id="arr-${esc(a.id)}-story">▸</span></div>
-            <div class="expand-section-body" id="sec-${esc(a.id)}-story" style="display:none">${esc(a.story)}</div>
-          </div>
-          <div class="expand-section">
-            <div class="expand-section-title" onclick="toggleSec(event,'${esc(a.id)}-trivia')">Trivia &amp; Context <span id="arr-${esc(a.id)}-trivia">▸</span></div>
-            <div class="expand-section-body" id="sec-${esc(a.id)}-trivia" style="display:none">
-              ${(a.trivia || []).map(t => `<div class="trivia-item"><span class="trivia-bullet">◆</span><span>${esc(t)}</span></div>`).join('')}
-            </div>
-          </div>
-        </div>` : ''}
-      </div>`;
-    });
+    html += sectionHead(CAT_LABELS[cat], CAT_ANCHORS[cat], SECTION_INTROS[cat]);
+    html += items.map(a => barCard('afters', a, openId === a.id, ICON_LABELS, { pairings: 'Pairings' })).join('');
   }
 
   list.innerHTML = html;
@@ -277,15 +229,6 @@ function toggleCard(id) {
   });
 }
 
-function toggleSec(e, secId) {
-  e.stopPropagation();
-  const sec = document.getElementById('sec-' + secId);
-  const arr = document.getElementById('arr-' + secId);
-  if (!sec) return;
-  const hidden = sec.style.display === 'none';
-  sec.style.display = hidden ? '' : 'none';
-  if (arr) arr.textContent = hidden ? '▾' : '▸';
-}
 
 function scrollToHash() {
   if (!window.location.hash) return;
