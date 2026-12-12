@@ -93,7 +93,7 @@
           <span class="pill">Sparkling &amp; Rosé</span>
           <span class="pill">White Wines</span>
           <span class="pill">Red Wines</span>
-          <span class="pill pill-hl">391 bottles</span>
+          <span class="pill pill-hl" id="wine-count">…</span>
         </div>
       </div>
     </a>
@@ -114,7 +114,7 @@
           <span class="pill">Cocktails</span>
           <span class="pill">Beer &amp; Cider</span>
           <span class="pill">Afters</span>
-          <span class="pill pill-hl">166 selections</span>
+          <span class="pill pill-hl" id="bar-count">…</span>
         </div>
       </div>
     </a>
@@ -133,7 +133,7 @@
         <div class="main-card-pills">
           <span class="pill">Dinner</span>
           <span class="pill">Dessert</span>
-          <span class="pill pill-hl" id="food-count">41 dishes</span>
+          <span class="pill pill-hl" id="food-count">…</span>
         </div>
       </div>
     </a>
@@ -171,5 +171,23 @@
 
 </div>
 
+<script>
+// Totals come from the data files, never from numbers typed into this page.
+function fillCount(id, file, label) {
+  fetch(file)
+    .then(r => r.json())
+    .then(data => {
+      const el = document.getElementById(id);
+      if (el) el.textContent = data.length + ' ' + label;
+    })
+    .catch(() => {
+      const el = document.getElementById(id);
+      if (el) el.style.display = 'none';
+    });
+}
+fillCount('wine-count', 'wines.json', 'bottles');
+fillCount('bar-count', 'bar.json', 'selections');
+fillCount('food-count', 'food.json', 'dishes');
+</script>
 </body>
 </html>

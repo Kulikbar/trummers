@@ -100,7 +100,7 @@
     <div class="header-eyebrow">Staff Reference Guide</div>
     <div class="header-title">The Wine List</div>
     <div class="header-subtitle">Search across all sections</div>
-    <div class="wine-count-badge" id="wine-count-badge">383 wines &nbsp;·&nbsp; 3 sections</div>
+    <div class="wine-count-badge" id="wine-count-badge">Loading…</div>
     <div class="header-nav">
       <a href="index.html">← Home</a>
     </div>
@@ -142,7 +142,7 @@
           <span class="pill">Austrian Sekt</span>
           <span class="pill">Rosé</span>
           <span class="pill">Large Format</span>
-          <span class="pill pill-count">45 wines</span>
+          <span class="pill pill-count" id="count-sparkling">…</span>
         </div>
       </a>
 
@@ -165,7 +165,7 @@
           <span class="pill">Riesling</span>
           <span class="pill">Chardonnay</span>
           <span class="pill">Natural &amp; Orange</span>
-          <span class="pill pill-count">154 wines</span>
+          <span class="pill pill-count" id="count-whites">…</span>
         </div>
       </a>
 
@@ -188,7 +188,7 @@
           <span class="pill">Blaufränkisch</span>
           <span class="pill">Cabernet</span>
           <span class="pill">Barolo</span>
-          <span class="pill pill-count">178 wines</span>
+          <span class="pill pill-count" id="count-reds">…</span>
         </div>
       </a>
 
@@ -242,6 +242,11 @@ fetch('wines.json')
     ALL_WINES = data;
     const badge = document.getElementById('wine-count-badge');
     if(badge) badge.textContent = ALL_WINES.length + ' wines · 3 sections';
+    // Section totals are counted from the data, never typed into this page.
+    ['sparkling','whites','reds'].forEach(file => {
+      const pill = document.getElementById('count-' + file);
+      if(pill) pill.textContent = ALL_WINES.filter(w => w.file === file).length + ' wines';
+    });
   })
   .catch(err => {
     const meta = document.getElementById('search-meta');

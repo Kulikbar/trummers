@@ -115,7 +115,7 @@
           <span class="pill">Spit Roasted</span>
           <span class="pill">Sea & Land</span>
           <span class="pill">Pasta & Rice</span>
-          <span class="pill pill-count">33 dishes</span>
+          <span class="pill pill-count" id="count-dinner">…</span>
         </div>
       </a>
 
@@ -136,7 +136,7 @@
         <div class="card-pills">
           <span class="pill">Cheese Board</span>
           <span class="pill">Sorbets</span>
-          <span class="pill pill-count">7 desserts</span>
+          <span class="pill pill-count" id="count-dessert">…</span>
         </div>
       </a>
 
@@ -258,6 +258,11 @@ fetch('food.json')
     const dinner = data.filter(d => d.menu === 'dinner').length;
     const dessert = data.filter(d => d.menu === 'dessert').length;
     if (badge) badge.textContent = `${data.length} dishes · ${dinner} dinner · ${dessert} dessert`;
+    // Section totals are counted from the data, never typed into this page.
+    const dinnerPill = document.getElementById('count-dinner');
+    if (dinnerPill) dinnerPill.textContent = `${dinner} dishes`;
+    const dessertPill = document.getElementById('count-dessert');
+    if (dessertPill) dessertPill.textContent = `${dessert} desserts`;
   })
   .catch(() => {
     const badge = document.getElementById('count-badge');
