@@ -8199,18 +8199,18 @@
       "Cedar",
       "Dark herbs"
     ],
-    "tableside": "Jarvis makes some of the most serious wines in Napa from an extraordinary underground cave winery in the Vaca Mountains. This Merlot is big and structured, not a drink-me-now wine. For guests who appreciate Napa Cabernet's seriousness but want something different from the standard.",
+    "tableside": "Jarvis makes its wine entirely underground, in a cave tunnelled into the hills east of Napa. This is their Merlot, all Merlot, from their own vineyards. Smooth, with dried cherry fruit. For guests who like Napa Cabernet and want something a little different.",
     "pairings": [
       "Prime rib",
       "Lamb osso buco",
       "Short rib",
       "Aged hard cheeses"
     ],
-    "story": "William Jarvis carved a winery directly into the volcanic basalt of the Vaca Mountains, blasting 45,000 square feet of underground tunnels that provide ideal natural storage conditions: constant temperature, high humidity, complete darkness. The Merlot comes from estate vineyards at high elevation where yields are naturally restricted.",
+    "story": "William and Leticia Jarvis bought their property in the Vaca Mountains in 1984 as a weekend retreat and planted a few vines for themselves. The 45,000-square-foot cave, built between 1991 and 1995, holds the whole winery. Every grape is grown within a mile of it. The Merlot ages at least 18 months in new French oak.",
     "trivia": [
-      "Jarvis Winery's cave was one of the first major winery cave projects in California. Since then, cave wineries have become a status symbol in Napa, but Jarvis remains one of the few built primarily for practical wine storage rather than tourism.",
-      "The Vaca Mountains on Napa's eastern boundary are geologically distinct from the valley floor: volcanic basalt rather than alluvial sediments, producing smaller crops with more concentrated flavors.",
-      "William Jarvis has been making wine in Napa since the 1980s and largely avoided the marketing machinery of the industry. Jarvis wines are known through reputation and word of mouth."
+      "One of the vineyards is planted on the rock dug out of the cave.",
+      "The estate covers about 1,300 acres, with only 37 or so in vines.",
+      "Jarvis's first winemaker was Dimitri Tchelistcheff, son of the famous André Tchelistcheff."
     ],
     "file": "reds"
   },
@@ -8237,18 +8237,18 @@
       "Vanilla",
       "Cedar"
     ],
-    "tableside": "Leonetti is arguably Washington State's most iconic producer. Gary Figgins was one of the pioneering figures of Walla Walla wine in the 1970s. This Merlot is dense, rich, and shows why Washington State Merlot is a completely different animal from California: more concentrated, more tannin, longer aging potential.",
+    "tableside": "Leonetti was the first winery in Walla Walla and is still one of Washington's most sought-after names. This is their Merlot. Rich and dark-fruited. For guests who think Merlot can't be serious.",
     "pairings": [
       "Beef tenderloin",
       "Lamb chops",
       "Game meats",
       "Aged hard cheese"
     ],
-    "story": "Gary Figgins founded Leonetti Cellar in 1978, making him one of the true pioneers of Washington State wine. The Walla Walla Valley's hot days and cold nights, even more extreme than Napa's diurnal swings, produce wines with exceptional concentration and structure. The Merlot has been one of Leonetti's flagship expressions from the beginning.",
+    "story": "Gary and Nancy Figgins founded Leonetti Cellar in 1977, the first bonded winery in Walla Walla, and made their first wines in 1978. The name honors Gary's grandparents, Francesco and Rosa Leonetti, who started the family farm in 1906. Their son Chris Figgins has been head winemaker since 2001.",
     "trivia": [
-      "Leonetti Cellar has been on a mailing list allocation system since the early 1980s, with a wait list that stretched to years at its peak. Getting it requires either being on the list or finding restaurant allocations.",
-      "Walla Walla is unusual among American wine regions in that it straddles a state line. Oregon holds about 43% of the planted vines, 1,260 of 2,930 acres.",
-      "Gary Figgins's son Chris now runs Leonetti, continuing the family tradition. It is one of very few original Washington State producers to have remained entirely family-owned through the industry's consolidation."
+      "The 1978 Leonetti Cabernet has been called the most significant wine ever made in Washington.",
+      "Chris Figgins turned Leonetti into an estate-grown winery.",
+      "Gary Figgins caught the wine bug on weekend trips to California wine country while he was in the military."
     ],
     "file": "reds"
   },
@@ -8275,18 +8275,18 @@
       "Dark chocolate",
       "Vanilla"
     ],
-    "tableside": "St. Supery's estate Merlot from Rutherford. Certified sustainable, well-aged (2017), and drinking in a beautiful window right now. Good value for Rutherford Napa, and a useful reply to any guest who thinks Merlot can't be serious.",
+    "tableside": "Estate Merlot from St. Supéry's vineyard in Rutherford, which surrounds the winery. Certified Napa Green, and a 2017, so it has some age. A good answer for a guest who thinks Merlot can't be serious.",
     "pairings": [
       "Beef tenderloin",
       "Lamb",
       "Short rib",
       "Soft-ripened cheeses"
     ],
-    "story": "St. Supery is a Rutherford estate with significant French ownership that has always maintained a Bordeaux-influenced approach. The Rutherford Estate Vineyard, where this Merlot's fruit comes from, is one of the classic Rutherford addresses. Rutherford's famous silky tannin character, sometimes called 'Rutherford Dust', shows up in the wine's long, seamless finish.",
+    "story": "Robert Skalli, a Frenchman, founded St. Supéry. He bought his first Napa ranch in 1982 and the Rutherford land a few years later, and the winery opened in 1989. Chanel, the fashion house, bought it in 2015. Every wine is grown on the estate's own vineyards.",
     "trivia": [
-      "'Rutherford Dust' is one of wine's most famous marketing terms: coined in the 1990s to describe the chalky, mineral quality of tannins in wines from this specific stretch of the Napa Valley floor.",
-      "St. Supery was acquired by Chanel (the fashion house) in 2015: the French luxury brand's first American winery acquisition. Chanel's wine portfolio also includes Château Rauzan-Ségla in Margaux, Château Canon and Château Berliquet in St-Émilion.",
-      "The 2017 Napa vintage was complicated by October wildfires. St. Supery's Rutherford vineyards avoided the worst smoke effects, producing clean, concentrated wine."
+      "St. Supéry was Chanel's first winery outside France.",
+      "Chanel also owns Château Rauzan-Ségla and Château Canon in Bordeaux.",
+      "Both the vineyards and the winery are certified Napa Green."
     ],
     "file": "reds"
   },
@@ -8313,20 +8313,21 @@
       "Dark chocolate",
       "Vanilla"
     ],
-    "tableside": "A bold, full-throttle Paso Robles Syrah from Jada, same estate that makes Hell's Kitchen on the list. Jersey Girl is their varietal Syrah: inky, rich, and built for guests who like big reds. Named with self-deprecating humor (the owner is from New Jersey). An easy sell.",
+    "tableside": "A full-bodied Paso Robles Syrah from Jada, the same estate that makes Hell's Kitchen on our list. Jersey Girl is named for the founder's wife, who was born in New Jersey. Dark fruit, pepper and violet.",
     "pairings": [
       "BBQ",
       "Short rib",
       "Lamb",
       "Dark chocolate"
     ],
-    "story": "Jada Vineyard sits in the oak-studded hills of western Paso Robles, where the Pacific influence moderates temperatures just enough to preserve freshness in otherwise warm-climate grapes. The Jersey Girl Syrah is the estate's statement on what Paso Syrah can be: dense, dark, with enough structure to age but enough fruit to drink young.",
+    "story": "Jack Messina, a Sicilian-American from Brooklyn, bought the land in 1999, on the west side of Paso Robles in what is now the Willow Creek District. He named this wine for his wife Robyn. It is Syrah fermented together with a little Viognier, in the style of Côte-Rôtie, from vines at the top of the hills. The estate is farmed organically.",
     "trivia": [
-      "Paso Robles' western hills benefit from the Templeton Gap, a break in the Santa Lucia mountain range that allows cool Pacific air to flow in each afternoon. The region is also famous for dramatic diurnal swings of up to 50°F between daytime highs and overnight lows, preserving natural acidity in the grapes.",
-      "Syrah in warm climates like Paso tends toward black fruit, tobacco, and dark chocolate. Cool-climate Syrah, Northern Rhône or West Sonoma Coast, is more purple-fruited and peppery.",
-      "At 15% alcohol, this is one of the higher-ABV wines on the list: worth noting for guests who are sensitive to alcohol, though the richness of the wine tends to absorb it well."
+      "Robyn Messina was born in Neptune, New Jersey.",
+      "The Messinas sold their grapes to other wineries before making their own wine.",
+      "The soils are calcareous shale, cooled by ocean air through the Templeton Gap."
     ],
-    "file": "reds"
+    "file": "reds",
+    "_verify": "Card has no Organic badge. Retailers describe Jada as certified organic. Check the label."
   },
   {
     "id": "2520",
@@ -8353,18 +8354,18 @@
       "Coconut oak",
       "Monumental finish"
     ],
-    "tableside": "16.5% alcohol, nearly opaque in the glass, and scored above 99 points in multiple vintages. This is Australian Shiraz at maximum intensity. Not for the faint-hearted, but if a table wants the most powerful red on the list, this is the answer.",
+    "tableside": "Australian Shiraz at full power. Velvet Glove is Mollydooker's top wine: dense, plush and high in alcohol, with plum, chocolate and a lot of oak. For a table that wants a big, rich red.",
     "pairings": [
       "Prime rib",
       "BBQ lamb",
       "Strong aged cheeses",
       "Dark chocolate"
     ],
-    "story": "Sparky and Sarah Marquis founded Mollydooker in McLaren Vale after decades making wine for other estates. Velvet Glove is their prestige Shiraz, sourced from old-vine McLaren Vale fruit. The name comes from the phrase 'iron fist in a velvet glove'. The wine has enormous power wrapped in unusual smoothness for its size.",
+    "story": "Sarah and Sparky Marquis started Mollydooker in McLaren Vale in 2005. Velvet Glove is their top Shiraz, from the Gateway vineyard, fermented and aged in new American oak. The name describes how the wine is meant to feel: fruit that wraps the palate like a velvet glove.",
     "trivia": [
-      "At 16.5% alcohol, Velvet Glove is one of the highest-ABV wines on the list. Australian wine law allows any alcohol level that's accurately stated on the label. There's no upper limit.",
-      "'Mollydooker' is Australian slang for left-handed person. The label art and packaging reflect this theme throughout.",
-      "Mollydooker's trademarks are Marquis Fruit Weight, at 95% or more for Velvet Glove, and the Mollydooker Shake."
+      "Mollydooker is Australian slang for a left-hander. Sarah and Sparky Marquis are both left-handed.",
+      "They grade every wine on their own Marquis Fruit Weight scale. Velvet Glove has to reach 95%.",
+      "The bottle has a real velvet label printed in silver foil."
     ],
     "file": "reds"
   },
@@ -8392,7 +8393,7 @@
       "Pepper",
       "Dark earth"
     ],
-    "tableside": "Black Chicken is one of the most famous Zinfandel labels in California, a reference to a 1940s code word for homemade Zinfandel. Old vines, full body, and the characteristic Napa richness. For guests who think Zinfandel is just a sweet blush wine, this is the education.",
+    "tableside": "Black Chicken is one of the best-known Zinfandels in Napa. The name was a 1940s code word for a jug of the family's homemade wine. Full-bodied, with blackberry and spice. For guests who think Zinfandel is a sweet pink wine.",
     "pairings": [
       "BBQ",
       "Short rib",
@@ -8400,11 +8401,11 @@
       "Pizza",
       "Hard aged cheeses"
     ],
-    "story": "In the 1940s Aldo Biale sold homemade Zinfandel, and 'black chicken' was the code word customers used on a shared party-line phone. Robert Biale now farms old-vine Zinfandel in various parts of the valley, including plots dating to the 19th century. The Black Chicken comes from a specific old-vine block with roots reaching into volcanic Napa soils.",
+    "story": "In the 1940s a teenage Aldo Biale sold homemade Zinfandel along with the farm's eggs and produce. The phone was a shared party line, so customers asked for a 'black chicken' to keep the neighbours and the authorities from catching on. Aldo, his son Bob and two partners founded Robert Biale Vineyards in 1991. The fruit comes mainly from the family's vineyards in the Oak Knoll District.",
     "trivia": [
-      "Robert Biale Vineyards sources from some of Napa's oldest-producing Zinfandel vines. Some over 100 years old, with roots deep into the valley floor. Old vines produce naturally small crops of intensely concentrated berries.",
-      "'Black chicken' was the code word for Aldo Biale's homemade Zinfandel in the 1940s, used because the phone was a shared party line.",
-      "Zinfandel is genetically identical to the Croatian grape Tribidrag (also called Crljenak Kaštelanski), identified through DNA testing in the early 2000s. Its Italian relative, Primitivo, is also the same variety."
+      "In Italian the code was 'gallina nera'.",
+      "Aldo's Vineyard still has vines from 1937.",
+      "The first official Black Chicken was the 2000 vintage."
     ],
     "file": "reds"
   },
@@ -8664,18 +8665,18 @@
       "Vanilla",
       "Dark fruit"
     ],
-    "tableside": "A well-priced Napa Meritage: Cabernet-dominant with Malbec, Cab Franc, and Petit Verdot rounding it out. Good for tables that want a Napa blend without committing to a prestige price. Approachable and crowd-pleasing.",
+    "tableside": "A Napa red blend, mostly Cabernet, from AXR in St. Helena. Cassis, graphite and tobacco. Good for a table that wants a rich Napa red at a friendlier price.",
     "pairings": [
       "Beef",
       "Short rib",
       "Lamb",
       "Hard cheeses"
     ],
-    "story": "AXR sources from established Napa vineyard relationships to produce a Bordeaux-variety blend at a price that's accessible relative to the valley's premium names. The blending approach (using multiple Bordeaux varieties to soften and round out the Cabernet backbone) follows the classic Médoc model that inspired the Meritage tradition.",
+    "story": "AXR was started in 2014 by winemaker Jean Hoefliger and three friends, on a historic pre-Prohibition winery site in St. Helena. The name comes from AxR1, the rootstock much of modern California was planted on until it turned out not to resist phylloxera.",
     "trivia": [
-      "The Meritage Association was founded in 1988 to give American Bordeaux-variety blends a specific identity. The name is a combination of 'merit' and 'heritage', and is officially pronounced to rhyme with 'heritage,' not 'fromage.'",
-      "AXR's blending approach mirrors classic Pauillac and St-Julien recipes, adapted for California conditions: Cab Sauv as the backbone, softened by Malbec, Cab Franc, and Petit Verdot.",
-      "Napa Meritage at this price tier competes directly with entry-level Bordeaux classified châteaux. Many critics argue Napa wins the quality argument at this level."
+      "Jean Hoefliger is Swiss.",
+      "He was the winemaker at Alpha Omega before AXR.",
+      "The site was first a winery in the 1880s."
     ],
     "file": "reds"
   },
@@ -8703,18 +8704,18 @@
       "Mineral",
       "Sage"
     ],
-    "tableside": "Certified organic Napa Cab from Atlas Peak, one of Napa's most distinctive mountain sub-appellations, with volcanic soils and a cooler, windier climate than the valley floor. More mineral and savory than typical Napa Cab. Good for guests who want something unmistakably Napa but not a fruit bomb.",
+    "tableside": "Organic Cabernet from Atlas Peak, one of Napa's mountain districts. Mostly from a vineyard at 1,300 feet. Sage, violet and blackberry. For guests who want Napa Cabernet with some mountain structure.",
     "pairings": [
       "Beef tenderloin",
       "Lamb",
       "Wild mushrooms",
       "Hard aged cheeses"
     ],
-    "story": "Atlas Peak sits above 1,000 feet on the eastern side of the valley. The volcanic soils and cooler temperatures produce Cabernet with more structure and minerality than the alluvial valley floor, less plush, more angular, and built for longer aging. Acumen's organic farming preserves these terroir characteristics without masking them.",
+    "story": "Eric Yuan founded Acumen in 2012 with vineyard land on Atlas Peak. The estate has two vineyards, Attelas and Edcora, with 116 acres of vines, certified organic by CCOF since 2017. Mountainside comes mostly from Attelas. Phillip Titus makes the wines.",
     "trivia": [
-      "Atlas Peak's Antinori-owned Antica winery was one of the first major Italian investments in California wine in the 1980s, a sign that European producers recognized Napa's potential early.",
-      "Volcanic soils have a different mineral composition from valley floor sedimentary soils: higher in magnesium, potassium, and various trace minerals.",
-      "Atlas Peak AVA was established in 1992 and covers just over 11,000 acres, but very little is planted, due to the rugged terrain and difficulty of vineyard establishment."
+      "Edcora vineyard climbs from 1,350 to 1,600 feet.",
+      "Attelas was the home vineyard of Jan Krupp, who went on to plant the well-known Stagecoach Vineyard.",
+      "This Eric Yuan is not the founder of Zoom."
     ],
     "file": "reds",
     "coravin": true,
@@ -8745,18 +8746,18 @@
       "Dark earth",
       "Iron"
     ],
-    "tableside": "Heidi Barrett made Screaming Eagle from its first vintage, 1992, and spent 14 years there. It is arguably the most famous wine ever made in California. Au Sommet is a partnership of Barrett, John Schwartz and Jim Barbour, and this 2011 is now well into its aging arc. A library bottle from one of the most decorated winemakers in American wine history. For the guest who appreciates provenance.",
+    "tableside": "Heidi Barrett made her name at Screaming Eagle, and Robert Parker called her the first lady of wine. Au Sommet is her mountain Cabernet from the top of Atlas Peak, and this is a 2011 with real bottle age. For the guest who cares who made the wine.",
     "pairings": [
       "Beef tenderloin",
       "Aged lamb",
       "Game meats",
       "Aged hard cheeses"
     ],
-    "story": "Robert Parker called Heidi Barrett the 'first lady of wine'. She made Screaming Eagle, whose 1992 vintage sold for a world-record price at auction. Au Sommet means 'at the summit' and is a partnership of Barrett, John Schwartz and Jim Barbour on Schwartz's Atlas Peak property. With bottle age, this 2011 has moved well past its initial power phase into genuine complexity.",
+    "story": "Au Sommet is a partnership of winemaker Heidi Peterson Barrett, her childhood friend John Schwartz and viticulturist Jim Barbour. The wine comes from a seven-acre vineyard at 2,100 feet on top of Atlas Peak, one of the highest in Napa. It is Cabernet Sauvignon with a little Petit Verdot. The first vintage was 2008.",
     "trivia": [
-      "In 2000, a 6-liter bottle of the 1992 Screaming Eagle, made by Barrett, sold at a Napa Valley charity auction for $500,000. The highest price ever paid for a single bottle of wine at that time.",
-      "Heidi Barrett worked as a consulting winemaker for numerous high-profile Napa estates simultaneously, a practice that became controversial when critics began identifying a house style across her clients' wines.",
-      "Atlas Peak's elevation and volcanic soils make it one of the most distinctive Napa sub-appellations: the wines age differently from valley-floor examples, with a more mineral, European-leaning character."
+      "Au sommet is French for 'at the summit'.",
+      "Heidi Barrett grew up in a Napa winemaking family and became a head winemaker at 25.",
+      "Barrett and Schwartz also make Amuse Bouche together."
     ],
     "file": "reds"
   },
@@ -8782,18 +8783,18 @@
       "Dark chocolate",
       "Vanilla"
     ],
-    "tableside": "'Sam Jasper' is the anglicised name used by Delicato founder Gaspare Indelicato, and this bottling honors him. Single-vineyard level quality, rich and full, and immediately approachable. A good mid-range Napa Cab for tables that want something special without going to the prestige tier.",
+    "tableside": "Sam Jasper is a tribute to the founder of the family that owns Black Stallion. It was the English name Gaspare Indelicato went by after he came to California. A Napa Cabernet made with consulting winemaker Thomas Rivers Brown. Rich and full.",
     "pairings": [
       "Prime rib",
       "Short rib",
       "Beef tenderloin",
       "Dark chocolate"
     ],
-    "story": "Black Stallion's estate is in the Oak Knoll District of Napa Valley. The Sam Jasper is their reserve expression, named for Delicato founder Gaspare Indelicato, who used the anglicised name Sam Jasper.",
+    "story": "Black Stallion stands on the site of an old equestrian centre on the Silverado Trail in the Oak Knoll District, and the indoor riding track now houses the winemaking. The Indelicato family bought the winery in 2010. Gaspare Indelicato used the name Sam Jasper and gave it to his first winery, which opened in Manteca in 1935.",
     "trivia": [
-      "Black Stallion's winery building was originally an equestrian facility: the name and branding reference its previous life as a horse property.",
-      "Black Stallion's estate is in Napa's Oak Knoll District.",
-      "The practice of naming reserve wines after individuals (vineyard managers, family members, founding partners) has a long tradition in Napa, humanizing wines that might otherwise be anonymous luxury products."
+      "The equestrian centre's outdoor arena seated 3,000 people.",
+      "The winery opened in 2007.",
+      "Ralf Holdenried is Black Stallion's winemaker."
     ],
     "file": "reds"
   },
@@ -8821,20 +8822,21 @@
       "Cedar",
       "Firm tannins"
     ],
-    "tableside": "Château Montelena won the 1976 Paris Tasting and put California wine on the world map. They've been making classic, age-worthy Napa Cabernet ever since. Calistoga is the warmest part of Napa. The hills trap heat and the wines show it. Structured, serious, and built for the cellar.",
+    "tableside": "Chateau Montelena is the winery whose Chardonnay won the 1976 Paris Tasting. This is their Cabernet from Calistoga, at the northern end of Napa. Structured and made to age. For guests who know the name.",
     "pairings": [
       "Beef tenderloin",
       "Lamb",
       "Aged hard cheeses",
       "Dark chocolate"
     ],
-    "story": "The 1976 Judgment of Paris tasting, organized by Steven Spurrier, featured Montelena's Chardonnay beating top French whites. The estate's Cabernet program is equally distinguished. Built in Calistoga in 1885, the estate has produced consistently excellent wine across decades and winemakers.",
+    "story": "Alfred Tubbs, who made his fortune selling rope in San Francisco, founded the estate in 1882 on land north of Calistoga at the foot of Mount Saint Helena. Jim Barrett bought it in 1972, and his family still owns it. Its 1973 Chardonnay took first place among the whites in Paris in 1976. The first estate Cabernet followed in 1978.",
     "trivia": [
-      "The 1976 Paris Tasting was dramatized in the film Bottle Shock (2008), starring Alan Rickman as Steven Spurrier. It takes significant creative liberties but captures the spirit of the event.",
-      "Château Montelena's stone winery building was constructed in the 1880s, one of the oldest continuously operating winery structures in Napa Valley, restored by the current owners in the 1970s.",
-      "Calistoga is also famous for its geothermal hot springs: the same volcanic heat that gives the soil its mineral character also powers the natural spa facilities that have attracted visitors since the 19th century."
+      "Mike Grgich was the winemaker for the 1973 Chardonnay.",
+      "The stone winery is on the National Register of Historic Places.",
+      "Bo Barrett, Jim's son, is the chief executive."
     ],
-    "file": "reds"
+    "file": "reds",
+    "_verify": "The list says 'Calistoga, Napa Valley'. Montelena makes a Napa Valley Cabernet and the Montelena Estate Cabernet. Check which one this is."
   },
   {
     "id": "2081",
@@ -8859,18 +8861,18 @@
       "Vanilla",
       "Monumental finish"
     ],
-    "tableside": "The wine that turned heads when critics tasted it blind against Napa Cabs and refused to believe it was from Paso Robles. Soul of a Lion is a statement wine: full-bodied, richly oaked, and built to compete with Napa's best. For guests who don't know Paso Robles as a serious address, this is the education.",
+    "tableside": "DAOU's top wine, named for the founders' father. Cabernet with Cabernet Franc and Petit Verdot from their mountain in Paso Robles. Full-bodied and rich. For guests who do not yet know Paso Robles as Cabernet country.",
     "pairings": [
       "Prime rib",
       "Beef Wellington",
       "Lamb",
       "Strong aged cheeses"
     ],
-    "story": "Georges and Daniel Daou planted vineyards in the high-elevation hills above Paso Robles, where limestone soils and extreme day-to-night temperature swings produce Cabernet with genuine structure. When Soul of a Lion was first reviewed alongside first-growth Bordeaux and cult Napa Cabs, the wine world took notice.",
+    "story": "Brothers Georges and Daniel Daou were born in Lebanon. They planted DAOU Mountain, 2,200 feet up in the Adelaida District west of Paso Robles, on calcareous clay and limestone. Daniel created Soul of a Lion after their father Joseph died in 2010.",
     "trivia": [
-      "Soul of a Lion was named after the Daou brothers' father, whose fierce determination they credit with inspiring their careers. The lion is a recurring motif throughout the estate's branding.",
-      "DAOU Estate sits at elevations between 1,700 and 2,200 feet above Paso Robles, high enough that the vineyards receive frost some winters, almost unheard of in California wine country.",
-      "The estate's limestone soils are attributed to the same ancient seabed geology that underlies parts of Burgundy and Bordeaux. A claim Paso Robles producers use to argue their terroir is fundamentally different from other California regions."
+      "The 2020 is about four fifths Cabernet Sauvignon.",
+      "DAOU Mountain is 14 miles from the Pacific.",
+      "The family moved to France in 1975."
     ],
     "file": "reds"
   },
@@ -8899,18 +8901,18 @@
       "Mineral",
       "Long integrated finish"
     ],
-    "tableside": "A 2015 DuMOL Napa Cab, now showing genuine complexity. DuMOL is best known for Pinot, but this Cabernet shows the team can work both sides of the varietal spectrum. The 2015 Napa vintage was excellent. A cellar-pick for guests who like aged wine.",
+    "tableside": "DuMOL is best known for Pinot Noir, and two of their Pinots are on our list. This is their Napa Cabernet from 2015, so it has had time in bottle. Cassis, plum and cedar.",
     "pairings": [
       "Beef tenderloin",
       "Lamb rack",
       "Game meats",
       "Hard aged cheeses"
     ],
-    "story": "The 2015 vintage in Napa Valley was widely celebrated as one of the best of the decade: warm, dry, with excellent concentration and structure. DuMOL's Cabernet draws from carefully selected Napa vineyard sources, and the 2015 has had nearly ten years to develop the secondary complexity that only comes with bottle age.",
+    "story": "DuMOL was founded in 1996 and built its name on Russian River Pinot Noir and Chardonnay. Winemaker Andy Smith also makes small lots of Cabernet Sauvignon and Syrah from vineyards in Napa and Sonoma. One retailer describes the 2015 Napa Cabernet as mountain-grown, from volcanic soils.",
     "trivia": [
-      "The 2015 Napa vintage is consistently rated among the best of the 21st century. Wine Spectator named it among their top picks across multiple issues.",
-      "DuMOL's dual focus on Pinot Noir and Cabernet Sauvignon is unusual. Most top-tier California producers specialize in one or the other.",
-      "Cabernet Sauvignon is the world's most planted premium red variety, grown in virtually every wine region on earth. Despite this ubiquity, the Napa Valley remains its benchmark international address."
+      "Andy Smith is a Scot who studied winemaking in New Zealand.",
+      "In 2015 DuMOL also bottled several single-vineyard Cabernets.",
+      "DuMOL is named for Duncan and Molly, the children of its first winemaker."
     ],
     "file": "reds"
   },
@@ -8940,18 +8942,18 @@
       "Tobacco",
       "Dried herbs"
     ],
-    "tableside": "Randy Dunn is one of Napa's most respected traditionalists. He makes Cabernet the old way, with more tannin, less oak, and the expectation that the wine will improve for fifteen years. The Napa Valley bottling is no compromise. For guests who understand and appreciate structured, age-worthy Cabernet.",
+    "tableside": "Randy Dunn is one of Napa's traditionalists. His Cabernets are firm and structured and made to age. This is the Napa Valley bottling, a little more approachable than his Howell Mountain. For guests who like old-school Cabernet.",
     "pairings": [
       "Beef",
       "Lamb",
       "Game meats",
       "Aged hard cheeses"
     ],
-    "story": "Randy Dunn started Dunn Vineyards on Howell Mountain in 1979 and has never wavered from his winemaking philosophy: low yields, minimal oak, extended maceration, and patience. His wines are often described as austere when young, and extraordinary when they've had time. The Napa Valley blend draws from mountain vineyards and is typically more accessible than the Howell Mountain single-vineyard.",
+    "story": "Randy Dunn was winemaker at Caymus when he bought a small vineyard on Howell Mountain in the late 1970s. The first Dunn Cabernet was the 1979. He added the Napa Valley bottling in 1982, using lighter lots from Howell Mountain together with other Napa fruit. His son Mike now runs the winery day to day.",
     "trivia": [
-      "Dunn Vineyards has one of the most famous mailing lists in Napa: Randy Dunn reportedly kept the allocation structure exactly the same for decades, refusing to prioritize wealthy buyers over loyal longtime customers.",
-      "Howell Mountain was one of the first sub-appellations designated within Napa Valley, approved in December 1983, and Dunn's success was central to establishing its reputation as a serious red wine address.",
-      "Randy Dunn's extended maceration approach (leaving the skins in contact with fermenting wine longer than most producers) is the source of both the wines' tannic structure and their extraordinary aging potential."
+      "Dunn helped draw up the Howell Mountain appellation, the first sub-region of Napa Valley, in 1983.",
+      "Randy Dunn made the wine at Caymus from 1975 to 1982.",
+      "The family farms about 42 acres of Cabernet on Howell Mountain."
     ],
     "file": "reds"
   },
@@ -8977,17 +8979,18 @@
       "Vanilla",
       "Toast"
     ],
-    "tableside": "A mid-range Napa Cab with good value relative to its price. Elizabeth Spencer blends from multiple appellations for this Special Cuvée: rich, oaked, and crowd-pleasing without requiring a second mortgage. Good for tables that want genuine Napa without the intimidation of the bigger names.",
+    "tableside": "A Napa Cabernet from Elizabeth Spencer, a small Rutherford winery. Rich and easy to like. Good for a table that wants Napa Cabernet without a famous-name price.",
     "pairings": [
       "Beef",
       "Short rib",
       "Lamb",
       "Dark chocolate desserts"
     ],
-    "story": "Elizabeth Spencer was founded in 1998 and sources fruit from a range of Napa Valley appellations, giving the team flexibility to blend for consistency across vintages. The Special Cuvée is designed to show what Napa can do at a price that's still accessible relative to the valley's top names.",
+    "story": "Elizabeth Pressler and Spencer Graham, a husband and wife, started Elizabeth Spencer in 1998. Their first wine was a Napa Valley Cabernet, and they have made one every year since. The tasting room is in Rutherford's original brick post office, built in 1872. The Boisset family bought the winery in 2021.",
     "trivia": [
-      "Rutherford, where Elizabeth Spencer is based, is often cited as the best address in Napa for Cabernet Sauvignon. The 'Rutherford Dust' texture has been associated with wines from this stretch of the valley floor for over a century.",
-      "Napa Valley Cabernet's price inflation has made it less accessible to everyday buyers. Mid-range producers like Elizabeth Spencer occupy an important position in the market."
+      "The name is simply their two first names.",
+      "The tasting room moved into the old post office in 2006.",
+      "Heidi Barrett, who makes Au Sommet on our list, has consulted for Elizabeth Spencer."
     ],
     "file": "reds"
   },
@@ -9014,18 +9017,18 @@
       "Dark chocolate",
       "Vanilla"
     ],
-    "tableside": "Far Niente is one of Napa's historic estates. The stone winery building dates to 1885, and the estate was restored in the 1970s after decades of dormancy. Classic, polished, and reliably excellent. An easy sell to guests who want something they've heard of.",
+    "tableside": "Far Niente is one of Napa's historic estates, in a stone winery from 1885 in Oakville. Polished Cabernet from a name many guests know. An easy recommendation.",
     "pairings": [
       "Beef tenderloin",
       "Lamb",
       "Short rib",
       "Aged Gruyère"
     ],
-    "story": "Far Niente was built in 1885, abandoned after Prohibition, and restored by Gil Nickel in 1979 in one of Napa's most remarkable rehabilitation stories. The Oakville estate has been producing consistently excellent Cabernet ever since, combining old-estate gravitas with modern winemaking precision. 'Far niente' means 'doing nothing' in Italian: ironic for a wine that requires this much work.",
+    "story": "John Benson, who came to California in the Gold Rush, founded Far Niente in 1885. The winery was abandoned at Prohibition and sat empty until Gil Nickel bought it in 1979 and spent three years restoring it. The name comes from the Italian 'dolce far niente', the sweetness of doing nothing.",
     "trivia": [
-      "Far Niente was one of the first Napa wineries to install a solar energy system in 2008: the largest winery solar installation in California at the time.",
-      "The estate also makes Dolce, one of California's finest late-harvest dessert wines, from a joint venture, an unusual side project for a primarily Cabernet-focused house.",
-      "The winery's stone building was constructed in 1885 by Hamden McIntyre, the architect who also designed the Inglenook winery in Rutherford. Both buildings are now on the National Register of Historic Places."
+      "The architect was Hamden McIntyre, and the winery is on the National Register of Historic Places.",
+      "John Benson was the uncle of the painter Winslow Homer.",
+      "In 2008 Far Niente floated a solar array on its vineyard pond."
     ],
     "file": "reds"
   },
@@ -9054,18 +9057,18 @@
       "Tobacco",
       "Monumental depth"
     ],
-    "tableside": "'The Mascot' is made from the younger vines of Harlan Estate, BOND and Promontory, one of the most expensive and sought-after Cabernet producers in the world. Harlan itself retails above $1,000. The Mascot draws from the same vineyards and winemaking team for a fraction of the price. For guests who want a Harlan wine at a realistic restaurant price.",
+    "tableside": "The Mascot comes from the family behind Harlan Estate. It is made from the younger vines of their three properties: Harlan Estate, BOND and Promontory. For guests who know the Harlan name and want a way in.",
     "pairings": [
       "Prime rib",
       "Beef Wellington",
       "Lamb",
       "Strong aged cheeses"
     ],
-    "story": "Harlan Estate was founded by Bill Harlan in 1984 with the stated ambition of creating a 'first growth' of Napa Valley. The estate has achieved that goal: Harlan Cab routinely receives 100-point scores and sells at prices rivaling Pétrus and DRC. The Mascot is produced from young vines and lots that don't make the final Harlan blend.",
+    "story": "Will Harlan, son of founder Bill Harlan, started The Mascot. The grapes come from recently replanted blocks at Harlan Estate, BOND and Promontory, vines too young for the main wines. It began as an unlabelled blend poured at the family's own table.",
     "trivia": [
-      "Bill Harlan's ambitious first-growth comparison was initially dismissed by the Napa establishment. Decades later, with multiple 100-point scores and auction prices above $1,000 per bottle, the comparison seems justified.",
-      "Harlan Estate's vineyards are on the western slope of Napa Valley above Oakville: the same Mayacamas Mountain foothills that also produce To Kalon and other iconic Napa sites.",
-      "The BOND project (also run by the Harlan family) makes single-vineyard wines from five different Napa sites, essentially an experiment in expressing the same winemaking philosophy across different terroirs simultaneously."
+      "The dog on the label is Prince, an English bull terrier from an engraving on a bank's stock certificates of the late 1800s.",
+      "Bill Harlan founded Harlan Estate in 1984.",
+      "BOND and Promontory are the Harlan family's other two estates."
     ],
     "file": "reds"
   },
@@ -9091,18 +9094,18 @@
       "Oak",
       "Dark fruit"
     ],
-    "tableside": "A well-priced, accessible Napa Cab. The Revelist is designed as a gateway wine: rich and smooth without being austere or demanding. Good for tables that want something recognizably Napa without the intimidation of the bigger names.",
+    "tableside": "Revelist is the top Cabernet from Joseph Carr, blended from the best lots he finds each year. Rich and smooth. A good choice for a table that wants Napa Cabernet that is easy to enjoy.",
     "pairings": [
       "Beef",
       "Lamb",
       "Short rib",
       "Burgers"
     ],
-    "story": "Joseph Carr founded his Napa label after a career in the wine industry that included time with some of the valley's top producers. The Revelist is built from sourced Napa fruit with a winemaking approach that prioritizes approachability: the kind of wine that makes people fall in love with Napa Cabernet before they're ready to invest in library bottlings.",
+    "story": "Joseph Carr spent about 20 years in the wine business, first as a sommelier and then as an executive, before starting his own label in the mid-2000s. He works as a négociant, buying lots of wine from vineyards across Napa and blending them. He says the name Revelist is about reveling in the everyday.",
     "trivia": [
-      "Napa Valley has over 400 wineries but only about 40,000 acres planted with vines, one of the smallest major wine regions in the world relative to its reputation and commercial impact.",
-      "The term 'entry-level Napa Cab' is relative: what's considered entry-level here ($60–150) would be expensive in most other wine regions.",
-      "Joseph Carr's background as a wine salesperson before becoming a producer gave him a specific understanding of what buyers want. The Revelist reflects that commercial intelligence."
+      "Joseph Carr also founded Josh Cellars, a tribute to his father.",
+      "He learned winemaking alongside Ted Edwards at Freemark Abbey.",
+      "He grew up in upstate New York."
     ],
     "file": "reds"
   },
@@ -9130,18 +9133,18 @@
       "Tobacco",
       "Full powerful finish"
     ],
-    "tableside": "Louis M. Martini is one of Napa's oldest estates, founded in 1933, just after Prohibition. Lot No. 1 is their top Cabernet, a blend of the best blocks from several Napa vineyards. The 2017 has had years in the cellar and is showing the kind of complexity that only time produces.",
+    "tableside": "Louis M. Martini is one of Napa's oldest names, founded in 1933 as Prohibition ended. Lot No. 1 is their top Cabernet, built from the best blocks of several Napa vineyards. This 2017 has had years in bottle. Big and rich.",
     "pairings": [
       "Prime rib",
       "Beef Wellington",
       "Lamb",
       "Aged hard cheeses"
     ],
-    "story": "Louis M. Martini was one of the key figures in rebuilding Napa Valley wine after Prohibition. He arrived from Italy, bought land in the early 1930s, and made wines that established quality standards for decades. Lot No. 1 is a blend of top blocks from several Napa Valley vineyards.",
+    "story": "Louis M. Martini, born in Liguria in 1887, opened his Napa winery in 1933, the year Prohibition ended. The Martini family sold to the Gallo family in 2002. Lot No. 1 is all Cabernet Sauvignon. The 2017 spent 19 months in French oak, most of it new.",
     "trivia": [
-      "The Martini family sold the winery to Gallo in 2002, and the Monte Rosso vineyard, in Sonoma, is particularly prized, planted with vines that date back over 100 years.",
-      "Monte Rosso, the vineyard most associated with Martini, sits at roughly 1,000 feet on the Sonoma side of the Mayacamas Mountains. Lot No. 1 is a Napa wine and does not come from there.",
-      "The 2017 Lot 1 is entering what many call the 'secondary plateau': the phase where primary fruit fades, tertiary characters emerge, and the wine becomes complex."
+      "The blend draws on mountain, benchland and valley-floor blocks.",
+      "Some call Lot No. 1 Napa Valley's first cult wine.",
+      "We also list Martini's newer Napa Cabernet, The Gryphon."
     ],
     "file": "reds"
   },
@@ -9167,18 +9170,18 @@
       "Vanilla",
       "Dark fruit"
     ],
-    "tableside": "The Gryphon is Martini's more accessible Napa Cab, same estate philosophy, slightly wider sourcing, at a price that invites drinking rather than cellaring. Good value for the name and provenance. Having both Lot 1 and The Gryphon on the list allows a useful price comparison from the same historic producer.",
+    "tableside": "The Gryphon is Martini's newer Napa Cabernet, made in a fresher, more traditional style. From several Napa vineyards. We also have their top wine, Lot No. 1.",
     "pairings": [
       "Beef",
       "Short rib",
       "Lamb",
       "Hard cheeses"
     ],
-    "story": "The Gryphon draws from Martini's broader Napa Valley vineyard holdings rather than the specific Monte Rosso site of Lot 1. It's designed as an approachable entry point to the estate's style: classic California Cabernet with the richness and structure that Martini has always prioritized.",
+    "story": "The Gryphon is drawn from vineyards across Napa Valley, leaning toward the southern end, and is made in the same small-lot cellar as Lot No. 1. The winery says it looks back to the Napa Cabernets of the 1960s, with freshness and energy meant for the table.",
     "trivia": [
-      "The gryphon, mythological creature with an eagle's head and lion's body, has been part of Louis M. Martini's visual identity for decades. One of the oldest continuous winery brand icons in California.",
-      "Louis M. Martini pioneered several winemaking practices in California that are now standard, including cold stabilization to remove tartrate crystals before bottling: borrowed from German winemaking tradition.",
-      "The contrast between Lot 1 ($333) and The Gryphon ($140) from the same producer is a useful illustration of how vineyard sourcing and selection affect price."
+      "Louis M. Martini was born in Liguria in 1887.",
+      "The winery has been owned by the Gallo family since 2002.",
+      "Martini has made Napa Cabernet since 1933."
     ],
     "file": "reds"
   },
@@ -9207,18 +9210,18 @@
       "Dense texture",
       "Long powerful finish"
     ],
-    "tableside": "PlumpJack Oakville is one of Napa's most distinctive addresses. The Oakville AVA includes To Kalon, widely considered among the best Cabernet vineyard sites on earth. The 2019 is rich and concentrated. For guests who know the name and want to know if it lives up to the reputation.",
+    "tableside": "PlumpJack's estate Cabernet from Oakville, in the heart of Napa's Cabernet country. Rich and concentrated. For guests who know the name.",
     "pairings": [
       "Prime rib",
       "Beef Wellington",
       "Lamb",
       "Strong aged cheeses"
     ],
-    "story": "PlumpJack was co-founded by Gavin Newsom (now California's Governor) and Gordon Getty in 1995. The Oakville estate produces Cabernet from one of the valley's most prestigious addresses: the same stretch of Highway 29 that houses Opus One, Robert Mondavi, and Harlan.",
+    "story": "Gavin Newsom, now governor of California, and Gordon Getty founded PlumpJack Winery in 1995 on an Oakville estate with a history going back to 1881. The name comes from Shakespeare's Falstaff, known as Plump Jack, and from an opera Getty wrote about him.",
     "trivia": [
-      "PlumpJack's 2000 Cabernet experiment (releasing half the vintage under screwcap and half under cork, then opening them simultaneously in 2005) was one of the most scientifically interesting closure studies ever conducted by a commercial winery.",
-      "Gavin Newsom's involvement with PlumpJack gave the winery unusual media attention during his political career. The winery has maintained its quality independent of its famous co-owner.",
-      "Oakville is the only Napa sub-appellation that includes a continuous stretch of To Kalon Vineyard, described as the most historically important Cabernet Sauvignon vineyard in the Americas."
+      "PlumpJack put screw caps on half of its 1997 Reserve Cabernet, the first luxury Napa wine to use them.",
+      "It all began with a wine shop Newsom opened in San Francisco in 1992.",
+      "They still bottle half of their Cabernet under screw cap and half under cork."
     ],
     "file": "reds"
   },
@@ -9246,18 +9249,18 @@
       "Dark fruit",
       "Velvety tannin"
     ],
-    "tableside": "Adaptation is PlumpJack's second-tier Napa Cab, same vineyard philosophy, slightly wider sourcing, at a price that invites drinking rather than cellaring. Same vintage as the Oakville, which makes for a nice comparison conversation at the table.",
+    "tableside": "Adaptation is the more approachable Napa Cabernet from the PlumpJack group. Same vintage as the PlumpJack Oakville on our list, for a table that wants to compare.",
     "pairings": [
       "Beef",
       "Short rib",
       "Lamb",
       "Dark chocolate"
     ],
-    "story": "Named for Darwin apparently, Adaptation is designed as an approachable entry point to the PlumpJack style. Having both the Oakville ($298) and Adaptation ($196) from the same vintage on the list allows guests to directly compare what more precise sourcing adds.",
+    "story": "Adaptation is part of the PlumpJack family of wineries, owned by Gavin Newsom, Gordon Getty and John Conover. It is made at Odette, their estate in the Stags Leap District, from Napa Valley fruit.",
     "trivia": [
-      "PlumpJack takes its name from Shakespeare's Sir John Falstaff, who is called 'plump Jack'. Co-founder Gordon Getty is the son of oil magnate J. Paul Getty.",
-      "The Adaptation label was created to make the PlumpJack philosophy accessible at a broader price point, a common strategy for estates whose flagship wine commands collector-level prices.",
-      "The 2019 vintage in Napa was clean and well-structured. Having both the Oakville and Adaptation from the same year invites comparison of what sourcing precision does to price and character."
+      "PlumpJack is named for Shakespeare's Falstaff.",
+      "The group also owns CADE on Howell Mountain.",
+      "There is an Adaptation Petite Sirah as well."
     ],
     "file": "reds"
   },
@@ -9283,20 +9286,21 @@
       "Vanilla",
       "Dark fruit"
     ],
-    "tableside": "A commemorative Rutherford Cab from The Vice, same estate that makes the Torie's Vineyard Pinot Noir on the list. The Navy anniversary connection makes it a conversation piece for tables with military connections. Otherwise it's just a well-made Rutherford Cab at a fair price.",
+    "tableside": "A Rutherford Cabernet from The Vice, bottled to mark the U.S. Navy's 250th anniversary. A conversation piece for a table with a Navy connection.",
     "pairings": [
       "Beef",
       "Short rib",
       "Lamb",
       "Hard cheeses"
     ],
-    "story": "The Vice sources from Rutherford, one of Napa's most historically prestigious appellations for Cabernet, and produces this commemorative bottling celebrating the U.S. Navy's 250th anniversary. The wine underneath the occasion is good: rich Rutherford fruit with the classic silky tannin texture the appellation is known for.",
+    "story": "The Vice is the label of Malek Amrani and his wife Torie, who make small batches from across Napa's appellations. Malek started it in 2013. This bottling marks the Navy's 250th anniversary.",
     "trivia": [
-      "The U.S. Navy was established in October 1775, making 2025 the 250th anniversary, which the estate planned this release around.",
-      "The Vice is one of the relatively few Napa producers making both Pinot Noir and Cabernet Sauvignon as signature expressions. The Torie's Vineyard Pinot and this Cabernet illustrate California's climatic range nicely side by side.",
-      "Rutherford's chalky, mineral tannin quality is thought to come from the cobblestone and well-drained alluvial soils of the valley floor, one of the most terroir-specific wine characteristics in California."
+      "The Vice numbers its wines by batch.",
+      "Malek Amrani was born in Morocco.",
+      "We also list The Vice's Five Peaks Cabernet, Torie's Pinot Noir and the Chardonnay by the glass."
     ],
-    "file": "reds"
+    "file": "reds",
+    "_verify": "I could not find this bottling online. Check the label for the batch number and the appellation."
   },
   {
     "id": "2073",
@@ -9320,17 +9324,18 @@
       "Mocha",
       "Cedar"
     ],
-    "tableside": "Five Peaks is The Vice's flagship Napa Cab. Drawing from multiple high-quality Napa sources rather than a single appellation. More expensive than the Navy bottling, more complex, and built for guests who want the full Vice statement.",
+    "tableside": "Five Peaks blends Cabernet from all five of Napa's mountain districts. All Cabernet, full-bodied and unfiltered.",
     "pairings": [
       "Beef tenderloin",
       "Lamb rack",
       "Short rib",
       "Strong aged cheeses"
     ],
-    "story": "'Five Peaks' refers to Napa's five mountain AVAs, where the fruit comes from: Atlas Peak, Mount Veeder, Diamond Mountain, Howell Mountain and Spring Mountain. The wine draws from vineyard sources across this geographic range, blending different elevations and soil types to produce something more complex than any single-vineyard expression could achieve alone.",
+    "story": "The Five Peaks of Napa Valley is all Cabernet Sauvignon, with fruit from Atlas Peak, Mount Veeder, Diamond Mountain, Howell Mountain and Spring Mountain. Malek Amrani first made it in 2018.",
     "trivia": [
-      "The Vice has built a portfolio of Napa Cabernets at different price points (the Five Peaks, the Navy commemorative, and the Torie's Vineyard Pinot Noir) reflecting a boutique approach to multiple market segments.",
-      "The 2020 Napa vintage was complicated by wildfires and power shutdowns. Producers who harvested early avoided smoke exposure; The Vice's mountain sources were among the cleaner sites."
+      "It is bottled unfiltered.",
+      "The Vice makes wine from 15 of Napa's 16 sub-regions.",
+      "We also list The Vice's Navy 250th Cabernet from Rutherford."
     ],
     "file": "reds"
   },
@@ -9357,18 +9362,18 @@
       "Cedar",
       "Dried herbs"
     ],
-    "tableside": "Rudd's entry-level Oakville Cab, same serious estate as the Samantha's on the list, fruit from younger vines. The Oakville address alone justifies the price. A good recommendation for guests who want to explore Rudd before committing to the reserve tier.",
+    "tableside": "Crossroads is the second label of Rudd Estate in Oakville, the same family that makes Samantha's on our list. A way into Rudd.",
     "pairings": [
       "Beef",
       "Lamb",
       "Short rib",
       "Aged cheeses"
     ],
-    "story": "Leslie Rudd built his Napa estate in the late 1990s with a focus on sustainable farming and minimal intervention. The Oakville site is among the most sought-after in the valley. Crossroads draws from the estate's younger vines and provides the Oakville character at a more approachable price.",
+    "story": "Leslie Rudd bought his Oakville estate in 1996. Crossroads by Rudd is the estate's second label. The name comes from the estate's spot on the Oakville Cross Road, at the corner of the Silverado Trail.",
     "trivia": [
-      "Rudd Estate's winery was among the first in Napa to achieve LEED certification, reflecting Leslie Rudd's commitment to sustainability in both farming and construction.",
-      "The Crossroads name references the estate's location at the intersection of several major vineyard roads in Oakville, both literally and philosophically.",
-      "Leslie Rudd died in 2018, and the estate has continued under family stewardship, maintaining the quality standards he established throughout his tenure."
+      "Leslie Rudd also owned the Dean & DeLuca food shops.",
+      "In 2026 St. Supéry, which is owned by Chanel, bought Rudd Estate.",
+      "The Rudd family founded Press restaurant in St. Helena."
     ],
     "file": "reds"
   },
@@ -9398,18 +9403,18 @@
       "Tobacco",
       "Monumental complexity"
     ],
-    "tableside": "The flagship Rudd. Samantha's is the reserve expression from the estate's best Oakville blocks, named for Leslie Rudd's daughter. This is serious, serious Napa Cabernet: concentrated, mineral, and built for two decades of aging. For guests who want the best the estate produces.",
+    "tableside": "Samantha's is Rudd Estate's Cabernet, named for the founder's daughter Samantha, who ran the estate after him. From their vineyard on the eastern side of Oakville. Dense and structured. For guests who want a serious Napa Cabernet.",
     "pairings": [
       "Beef tenderloin",
       "Venison",
       "Lamb rack",
       "Aged hard cheeses"
     ],
-    "story": "Samantha's is made from the oldest, lowest-yielding vines on the estate and aged in a higher proportion of new French oak than the Crossroads. It's a wine that needs time, but for the right guest, it's worth every penny of the wait. The contrast with Crossroads ($168 vs $342) is a useful illustration of what vineyard selection adds.",
+    "story": "The wine is named for Samantha Rudd, daughter of Leslie and Susan Rudd. The first vintage was 2008. The 2018 is all Cabernet Sauvignon, aged 22 months in French oak, about two thirds of it new. Samantha took over in 2018 and pushed organic and biodynamic farming. St. Supéry bought the estate in 2026.",
     "trivia": [
-      "The contrast between Rudd's Crossroads ($168) and Samantha's ($342) illustrates how dramatically price escalates with vineyard selection even within the same estate.",
-      "Oakville's sub-appellations and micro-sites have been studied more extensively than almost any other wine region in America. UC Davis has been mapping Oakville terroir for decades.",
-      "Samantha Rudd has continued her father Leslie's work in sustainability at the estate. She was involved in the winery's green building certifications and ongoing organic farming programs."
+      "The estate was the Girard winery before Leslie Rudd bought it.",
+      "The vineyard is at the foot of Pritchard Hill, near Screaming Eagle.",
+      "We also list Rudd's second label, Crossroads."
     ],
     "file": "reds"
   },
@@ -9438,18 +9443,18 @@
       "Dill",
       "Cedar"
     ],
-    "tableside": "Silver Oak is one of California's most famous wine brands, built on a signature style: American oak aging that gives the wines their characteristic vanilla and dill character, plus bright cherry fruit. Divisive among purists, beloved by customers. An easy conversation wine.",
+    "tableside": "Silver Oak is one of the best-known Cabernets in America. The signature is American oak, which gives vanilla, sweet spice and a touch of dill. An easy bottle for a table that knows the name. We have the 2018 and the 2019.",
     "pairings": [
       "Beef tenderloin",
       "Lamb",
       "Short rib",
       "Hard aged cheeses"
     ],
-    "story": "Justin Meyer and Ray Duncan founded Silver Oak in 1972 with a specific vision: Cabernet aged exclusively in American oak, emphasizing approachability. The choice of American oak was contrarian at the time, most prestige producers use French, and produced a recognizable flavor profile that has made Silver Oak one of the best-known California wines worldwide.",
+    "story": "Ray Duncan and Justin Meyer founded Silver Oak in 1972 in an old dairy barn in Oakville. They decided to make only Cabernet Sauvignon and to age it only in American oak. The wine spends about two years in barrel and more than a year in bottle before release, so it is ready to drink when it is sold.",
     "trivia": [
-      "Silver Oak's use of American oak is one of the most deliberate style choices in California wine. The coopers they work with air-dry their wood for three years before coopering, significantly reducing aggressive tannins while emphasizing vanilla and dill flavors.",
-      "Silver Oak releases their wines only when they believe they're ready to drink. The Napa Valley typically isn't released until four to five years after vintage, an unusual practice in an industry driven by cash flow.",
-      "The Silver Oak brand is arguably one of the most recognizable in the U.S. wine market, which makes it simultaneously an easy sell to guests who know it and a useful entry point for guests discovering California Cab."
+      "The name joins Oakville and the Silverado Trail.",
+      "Silver Oak owns its own cooperage in Missouri.",
+      "Justin Meyer learned winemaking as a Christian Brother, under Brother Timothy."
     ],
     "file": "reds"
   },
@@ -9477,18 +9482,18 @@
       "Vanilla",
       "Dill"
     ],
-    "tableside": "The 2019 Silver Oak: slightly younger and more primary than the 2018, still showing the characteristic vanilla and dill from American oak but with more fresh fruit. For guests who know Silver Oak and want to compare vintages, or who want something slightly more accessible tonight.",
+    "tableside": "The 2019 Silver Oak. Same style as the 2018 on our list: Cabernet aged in American oak. For guests who want to compare vintages.",
     "pairings": [
       "Beef",
       "Lamb",
       "Short rib",
       "Aged cheddar"
     ],
-    "story": "The 2019 Silver Oak Napa is marginally different from the 2018. Warmer conditions produced slightly riper fruit, while the American oak signature remains consistent. Having both on the list allows a classic vintage comparison conversation with guests who appreciate the difference.",
+    "story": "The Duncan family still owns Silver Oak, and Ray Duncan's sons David and Tim run it. The first Napa Valley bottling was the 1979. The Oakville winery was destroyed by fire in 2006, and the rebuilt winery opened in 2008.",
     "trivia": [
-      "Silver Oak's release policy, waiting seven or eight years after vintage, means the winery is always sitting on enormous inventory. This requires significant capital but produces wines that are ready to drink on release.",
-      "The 2019 vintage in Napa was clean and warm, with no major wildfire events. Critics rated it highly, and the wines have developed favorably in the cellar.",
-      "The price difference between the 2018 ($375) and 2019 ($280) Silver Oak reflects release timing: older vintages carry a premium reflecting additional cellar costs and relative scarcity."
+      "Silver Oak makes Cabernet Sauvignon and nothing else.",
+      "Justin Meyer sold his share to the Duncan family in 2001.",
+      "The founders made their first three vintages at the Christian Brothers winery."
     ],
     "file": "reds"
   },
@@ -9518,18 +9523,18 @@
       "Mineral",
       "Layered and persistent"
     ],
-    "tableside": "A 2013 Palmaz, now showing genuine secondary complexity. Palmaz is one of the most technically sophisticated wineries in Napa, with a gravity-flow cave system and AI-assisted fermentation monitoring. The 2013 vintage is considered one of the finest of the 21st century. A real cellar find.",
+    "tableside": "Palmaz makes its wine in an 18-story cave dug into a mountain, so the wine moves by gravity alone. The founder invented the heart stent. This is the 2013, with a decade of age. We have three vintages.",
     "pairings": [
       "Beef tenderloin",
       "Lamb rack",
       "Game meats",
       "Aged hard cheeses"
     ],
-    "story": "Dr. Julio Palmaz invented the cardiovascular stent, a device that has saved millions of lives, and used his earnings to build one of Napa's most remarkable wineries. The underground cave system uses patented gravity-flow technology and computerized monitoring to achieve winemaking precision previously impossible. The vineyards are planted on Mount George in the volcanic eastern hills.",
+    "story": "Dr. Julio Palmaz invented the balloon-expandable stent. He and his wife Amalia bought the old Cedar Knoll estate at the foot of Mount George in 1997. The cave took seven years to build. Inside, 24 fermentation tanks sit on a carousel under a dome.",
     "trivia": [
-      "Dr. Julio Palmaz's stent invention has been called one of the most important medical developments of the 20th century. The expandable stent revolutionized cardiac care by allowing artery widening without open-heart surgery.",
-      "Palmaz's gravity-flow winery uses FILCS, a fermentation control system Christian Palmaz built in-house, to monitor and adjust every fermentation tank simultaneously, a level of technological sophistication unusual even in an industry known for innovation.",
-      "The 2013 Napa vintage is consistently rated among the best of the 21st century: perfectly structured, well-concentrated, and aging well. A 2013 is a special cellar find."
+      "The cave covers about 100,000 square feet, the largest in Napa Valley.",
+      "Mother Teresa was among the patients who received a Palmaz stent.",
+      "The estate was first a winery in 1881."
     ],
     "file": "reds"
   },
@@ -9558,18 +9563,18 @@
       "Vanilla",
       "Mineral"
     ],
-    "tableside": "The 2014 Palmaz, following the legendary 2013, equally serious and now entering its most interesting drinking window. Both vintages are on the list, which is worth noting to guests who enjoy comparing back-to-back years from the same estate.",
+    "tableside": "The 2014 Palmaz. We also have the 2013 and the 2018, for guests who like to compare years from one estate.",
     "pairings": [
       "Beef tenderloin",
       "Lamb",
       "Game meats",
       "Hard aged cheeses"
     ],
-    "story": "The 2014 Napa vintage followed the benchmark 2013 with slightly different character, still excellent, but with marginally more immediate approachability. Having both the 2013 and 2014 on the list allows a direct comparison of two consecutive great years for Napa Cabernet from the same producer.",
+    "story": "The Palmaz winery sits 18 stories deep in Mount George, at the southern end of Napa Valley. Because the wine drops from level to level, it is never pumped, all the way to bottling. The vineyards are planted at three elevations, from 400 to 1,400 feet.",
     "trivia": [
-      "Multiple vintages of the same high-end Napa Cabernet on a restaurant list signals a serious cellar program. The 2013 and 2014 Palmaz are an implicit invitation for guests interested in vertical tasting.",
-      "Napa Valley's string of excellent vintages from 2012–2016 has been called a 'golden era' by many critics. Conditions were reliably good enough that almost every serious producer made excellent wine across those years.",
-      "Palmaz's Mount George vineyard sits on volcanic basalt soils similar to Atlas Peak, producing wines with a distinctive mineral character that differentiates them from valley-floor Cabernet."
+      "The family split the vineyard into 24 parcels, each picked and fermented on its own.",
+      "The cave holds a steady temperature naturally.",
+      "Tina Mitchell is the winemaker."
     ],
     "file": "reds"
   },
@@ -9596,17 +9601,18 @@
       "Cedar",
       "Long powerful finish"
     ],
-    "tableside": "The newest of three Palmaz vintages on the list: the most primary, with dense fruit and big structure still integrating. For guests who want to lay something down, or who want to taste how a wine develops by comparing it against the more evolved 2013 and 2014.",
+    "tableside": "The youngest of our three Palmaz vintages. For a table that wants to compare it with the 2013 or 2014.",
     "pairings": [
       "Prime rib",
       "Beef Wellington",
       "Lamb rack",
       "Aged cheddar"
     ],
-    "story": "Three Palmaz vintages (2013, 2014, and 2018) on the same list is exceptional and allows a genuine conversation about how a single estate expresses itself across different growing seasons. The 2018 was warm and concentrated; the 2013 and 2014 are cooler and more classically structured.",
+    "story": "Christian Palmaz, the founder's son, runs the farming and winemaking. He built FILCS, a system that tracks every fermentation tank and projects the data onto the ceiling of the dome. The family says it frees the winemakers from routine checks.",
     "trivia": [
-      "Comparing the 2013, 2014, and 2018 Palmaz tells a story spanning a benchmark cool year, a transitional year, and a warm concentrated year, an educational range for guests interested in how climate shapes wine.",
-      "Having three vintages of the same prestige Napa Cab on one list makes Palmaz one of the most extensively represented single producers in the cellar."
+      "FILCS is pronounced 'Felix'.",
+      "One of Dr. Palmaz's stents is in the Smithsonian.",
+      "We list the 2013, 2014 and 2018."
     ],
     "file": "reds"
   },
@@ -9633,20 +9639,21 @@
       "Dark herbs",
       "Cedar"
     ],
-    "tableside": "Knight's Valley sits at the northernmost tip of Sonoma, right on the Napa border. The wines have the warmth of Napa but with a bit more rustic character from Sonoma's hillside soils. A good choice for guests who find Napa too polished and want something slightly edgier at a comparable quality level.",
+    "tableside": "Cabernet from Knights Valley, the Sonoma district that borders Napa near Calistoga. Sky Devil was founded by a Marine Corps pilot, and the name is Marine slang for an aviator. Ripe and concentrated.",
     "pairings": [
       "Beef",
       "Lamb",
       "Short rib",
       "Hard cheeses"
     ],
-    "story": "Knight's Valley is a Sonoma AVA that produces Cabernet in a style very similar to Napa: warm days, cold nights, volcanic soils similar to Howell Mountain. Sky Devil is a smaller producer sourcing exclusively from this appellation, making wines with a genuine mountain character: more angular, more mineral, less immediately approachable than valley-floor Napa.",
+    "story": "Sky Devil's founder is a third-generation naval aviator who flew Harrier jets for the Marines. The 2018 is all Cabernet Sauvignon from Knights Valley.",
     "trivia": [
-      "Knight's Valley is technically in Sonoma County but shares soil and climate characteristics with Napa's mountain appellations, one of the clearest examples of how county lines don't align neatly with wine regions or quality tiers.",
-      "Some of Sonoma's best Cabernet-producing sites (Knight's Valley, Alexander Valley) rival Napa in quality at lower prices. The zip code difference is real and worth pointing out to curious guests.",
-      "At $240, Sky Devil positions itself as an alternative to comparable Napa bottlings at higher prices: the argument being that the terroir is similar but the appellation recognition is not."
+      "The fruit comes from Reisacher Vineyards.",
+      "The winery's symbol is the F4U Corsair, the gull-winged fighter of World War II.",
+      "It spent 26 months in new French oak."
     ],
-    "file": "reds"
+    "file": "reds",
+    "_verify": "Card says 14.5% ABV. Retailers list the 2018 at 15.4%. Check the label."
   },
   {
     "id": "2709",
@@ -12485,18 +12492,19 @@
       "Dried herb",
       "Firm tannin"
     ],
-    "tableside": "Sonoma Cabernet from the Dry Creek Valley, where the style runs leaner and more structured than Napa valley floor wines. Blackcurrant, dark plum, cedar, and dried herb with firm tannin that wants food. Adobe Road's Blue Dog is a serious bottle at a price that makes it easy to recommend.",
+    "tableside": "Blue Dog is the Cabernet from Adobe Road, the winery owned by racing driver Kevin Buckler. Ripe blue and black fruit with sweet oak spice. Made only in years when the blend comes out right.",
     "pairings": [
       "Ribeye",
       "Lamb",
       "Hard aged cheese"
     ],
-    "story": "Dry Creek Valley has long been known for Zinfandel, but its Cabernet Sauvignon program is increasingly attracting attention. The valley's warm days and cool nights, moderated by fog from the Petaluma Gap, produce Cabernet with more freshness and structure than many Napa counterparts.",
+    "story": "Adobe Road's winemaker, Garrett Martin, describes Blue Dog as a blend of Cabernet from two regions: Rutherford in Napa and the Dry Creek Valley in Sonoma. In the 2021 a little over half came from Dry Creek. He makes it only in years when he likes the blend.",
     "trivia": [
-      "Dry Creek Valley was established as an AVA in 1983, one of the first wine regions in California to receive the designation, a recognition of its distinct identity as a Zinfandel and Cabernet producer.",
-      "Adobe Road was founded by Kevin Buckler, a professional race car driver who brings the same precision-focused approach to winemaking.",
-      "Sonoma Cabernet typically shows more herbal, savory character than Napa: the result of cooler temperatures and the influence of the Pacific."
-    ]
+      "Kevin Buckler has won at Le Mans and the 24 Hours of Daytona.",
+      "We also list Adobe Road's Petaluma Gap Pinot Noir.",
+      "Adobe Road is based in Petaluma."
+    ],
+    "_verify": "The list calls this Dry Creek Valley, Sonoma. Reviews of the 2021 say the fruit is from Rutherford in Napa and Dry Creek. Check the appellation on the label."
   },
   {
     "id": "2062",
@@ -12524,18 +12532,19 @@
       "Soft tannin",
       "Generous finish"
     ],
-    "tableside": "Pahlmeyer's most accessible Cabernet, sourced from across Napa rather than the estate's most prestigious blocks. Black cherry, cassis, vanilla oak, and soft tannin. More immediate and generous than the Jayson, and considerably easier to commit to.",
+    "tableside": "The Bench is a mountain Cabernet from Atlas Peak, from the Pahlmeyer family of wines. Rich, with dark fruit and plenty of new oak. An easier way into Pahlmeyer.",
     "pairings": [
       "Prime rib",
       "Burgers",
       "Grilled vegetables"
     ],
-    "story": "Pahlmeyer built its reputation on powerful, structured Napa Cabernet, but The Bench fills a different role. An introduction to the house style at a price that makes it accessible. The 2023 vintage was warm and generous in Napa, producing wines of immediate appeal.",
+    "story": "The Bench is bottled under Jayson, Pahlmeyer's second label. The 2023 is 94% Cabernet Sauvignon with a little Petit Verdot and Merlot, from Atlas Peak, aged 16 months in mostly new French oak.",
     "trivia": [
-      "Pahlmeyer was founded by Jayson Pahlmeyer in 1986 and became one of the first 'cult' Napa Cabernets. Wines produced in small quantities that developed a waiting list before they were ever released.",
-      "The Bench designation refers to the elevated benchland terraces that run along the hillsides of Napa Valley, not as prestigious as hillside sites but producing wines of more consistency than valley floor vineyards.",
-      "Napa Valley's 2023 vintage was marked by good winter rains ending a prolonged drought, producing wines of generous fruit and good structural balance."
-    ]
+      "Jayson Pahlmeyer founded the winery in 1986.",
+      "James Suckling scored the 2023 at 94 points.",
+      "Katie Vogt is the winemaker."
+    ],
+    "_verify": "Retailers list this as 'Jayson by Pahlmeyer, The Bench, Atlas Peak'. The card says Pahlmeyer, Napa Valley. Check the label."
   },
   {
     "id": "2706",
@@ -13275,18 +13284,18 @@
       "Rutherford dust",
       "Black tea"
     ],
-    "tableside": "Beckstoffer Georges III is a heritage Rutherford vineyard and the fruit goes to a short list of producers under strict terms. Decant it, and give the table some warning on the price before you open it.",
+    "tableside": "Georges III is one of the historic Cabernet vineyards of Rutherford. This is Williams Selyem's bottling, from a winery better known for Pinot Noir. A big-occasion Cabernet.",
     "pairings": [
       "Beef tenderloin",
       "Prime rib",
       "Lamb",
       "Strong aged cheeses"
     ],
-    "story": "Andy Beckstoffer bought the Georges III vineyard in 1988 and replanted it to modern Cabernet clones with tighter spacing. He sells fruit rather than making wine, and his bottle pricing model ties grape cost to the producer's bottle price, which reshaped how Napa values vineyard land.",
+    "story": "Part of the vineyard was planted in 1895 by Mrs. Thomas Rutherford. Georges de Latour of Beaulieu bought the 300-acre parcel in 1928 and called it Beaulieu Vineyard No. 3. Andy Beckstoffer bought it in 1988 and renamed it Georges III. Williams Selyem has made a Cabernet from it since 2016.",
     "trivia": [
-      "Rutherford dust is the term André Tchelistcheff used for the fine, dusty tannin character of the district, and it is still used seriously.",
-      "Beckstoffer's pricing formula ties grape cost to the winery's bottle price, which aligned grower and vintner incentives in a way the region had not seen.",
-      "A portion was first planted in 1895 by Mrs. Thomas Rutherford. Georges de Latour of Beaulieu bought the 300 acre parcel in 1928 and called it Beaulieu Vineyard #3, the source of Tchelistcheff's Rutherford Cabernets."
+      "For decades this was the source of Beaulieu's Rutherford Cabernets under winemaker André Tchelistcheff.",
+      "The vineyard lies between Conn Creek Road and the Silverado Trail, next to Caymus.",
+      "Much of it is under a conservation easement that keeps it farmland for good."
     ],
     "file": "reds"
   },
@@ -13315,18 +13324,18 @@
       "Sweet oak",
       "Dried fig"
     ],
-    "tableside": "Monte Rosso is a mountain vineyard above the fog line with vines planted in the 1880s. Old vine Zinfandel from this site has structure most Zinfandel does not, so it drinks like a serious red rather than a fruit bomb. Good pour for a guest who says they do not like Zinfandel.",
+    "tableside": "Monte Rosso is a famous old mountain vineyard in Sonoma, with vines planted in the 1880s. This Zinfandel has more structure and perfume than most. A good bottle for a guest who says they do not like Zinfandel.",
     "pairings": [
       "Grilled meats",
       "Barbecue",
       "Short rib",
       "Aged cheddar"
     ],
-    "story": "Bedrock was founded in 2007 by Morgan Twain-Peterson, who grew up in the cellar at Ravenswood where his father Joel Peterson built a career on Zinfandel. Monte Rosso was first planted in 1886 and later expanded by Louis M. Martini, and Bedrock specialises in old vine field blends from sites like it.",
+    "story": "Morgan Twain-Peterson started Bedrock in 2007 in a converted chicken coop. He grew up in the cellar at Ravenswood, the Zinfandel house founded by his father, Joel Peterson. Bedrock's old block at Monte Rosso was planted in 1886. The vineyard belongs to the Gallo family, who also own Louis M. Martini.",
     "trivia": [
-      "Monte Rosso sits above the fog line at roughly 1,000 feet, and its red volcanic soil is where the name comes from.",
-      "Some vines on the site date to 1886 and are still producing.",
-      "Morgan Twain-Peterson is a Master of Wine, one of a small number of working California winemakers to hold the title."
+      "Morgan Twain-Peterson became a Master of Wine in 2017.",
+      "The old block is mostly Zinfandel, with a little Alicante Bouschet and Grand Noir mixed in.",
+      "The 2021 is a blend from two blocks."
     ],
     "file": "reds"
   },
@@ -14128,11 +14137,11 @@
       "Lamb",
       "Aged cheddar"
     ],
-    "story": "Two Mountain Winery was established in 2002 in Zillah, in the Rattlesnake Hills of the Yakima Valley. Brothers Matthew and Patrick Rawn run it, Matthew making the wine and Patrick farming the estate Copeland Vineyard, and their family has farmed the valley for four generations.",
+    "story": "Two Mountain Winery is in Zillah, in the Rattlesnake Hills of the Yakima Valley. Brothers Matthew and Patrick Rawn run it: Matthew makes the wine and Patrick farms the vineyard. They planted vines in 2000 with their uncle, on orchard land their grandfather had farmed since 1951, and made their first vintage in 2002.",
     "trivia": [
-      "Yakima Valley became Washington's first AVA in 1983.",
-      "Rattlesnake Hills, where Two Mountain sits, was recognised as its own AVA within the Yakima Valley in 2006.",
-      "Washington's red wine country lies east of the Cascades in a rain shadow, so vineyards there depend on irrigation."
+      "The two mountains are Adams and Rainier, both visible from the vineyard.",
+      "Copeland Vineyard is named for their great-grandmother, Gladys Copeland Schmidt.",
+      "Rattlesnake Hills is an appellation within the Yakima Valley."
     ],
     "file": "reds",
     "bottle_price": 64
@@ -14321,18 +14330,18 @@
       "Complex depth",
       "Extraordinary length"
     ],
-    "tableside": "Luc Morlet makes two wines at the top of the California pantheon: this Bordeaux blend and the Côteaux Nobles Pinot Noir. Both are extraordinary. Mon Chevalier, 'my knight', is his statement on what Knight's Valley Cabernet blending can achieve. The 2017 is drinking well.",
+    "tableside": "Mon Chevalier is Luc Morlet's Cabernet from his own vineyard in Knights Valley. The name means 'my knight', and it is dedicated to his son Paul. Firm, with dark berry fruit. We also list his Pinot Noir.",
     "pairings": [
       "Prime rib",
       "Beef Wellington",
       "Venison",
       "Aged hard cheeses"
     ],
-    "story": "Luc Morlet's approach to Mon Chevalier mirrors what the great Bordeaux estates do: blend the five Bordeaux varieties in proportions that express the specific growing season, with Cabernet Sauvignon as the backbone. Knight's Valley's volcanic soils and high-elevation climate give the wine a mineral spine that differentiates it from valley-floor Napa.",
+    "story": "Luc and Jodie Morlet's vineyard is in the foothills of Knights Valley, near Calistoga, with a view of Mount St. Helena. The soils are rocky loam and volcanic ash. The 2017 is 94% Cabernet Sauvignon and 6% Cabernet Franc.",
     "trivia": [
-      "Morlet named this wine 'Mon Chevalier', 'My Knight', as a play on Knight's Valley, the appellation, while evoking the chivalric tradition of personal honor he believes should guide winemaking.",
-      "Luc Morlet's family Champagne house in France (Pierre Morlet) has operated since 1930. The French tradition of precision and terroir expression is in his DNA and shows in everything he makes in California.",
-      "At $402, Mon Chevalier sits in the same price tier as some classified Bordeaux châteaux, a comparison Morlet embraces, arguing that Knight's Valley terroir merits the same serious treatment."
+      "Robert Parker said an early vintage might be the finest wine he had tasted from Knights Valley.",
+      "Luc Morlet grew up on his family's domaine in Champagne.",
+      "He invented a grape sorting table and sold 325 of them to help fund the winery."
     ],
     "file": "reds"
   },
@@ -14774,18 +14783,18 @@
       "Blueberry",
       "Sweet spice"
     ],
-    "tableside": "Merlot from the Adelaida District of Paso Robles, high on calcareous limestone. Richer and darker than a Bordeaux Merlot, but the limestone keeps acidity in it. Good bottle for a guest who thinks they do not like Merlot.",
+    "tableside": "Reserve Merlot from DAOU in Paso Robles. Rich and dark. A good bottle for a guest who thinks they do not like Merlot.",
     "pairings": [
       "Short rib",
       "Lamb",
       "Mushroom dishes",
       "Hard cheeses"
     ],
-    "story": "DAOU was founded by brothers Georges and Daniel Daou on Daou Mountain in the Adelaida District, on a site they sought out specifically for its limestone soils, which are rare in California and closer to what you find in Bordeaux or Burgundy.",
+    "story": "Sequentis is DAOU's Reserve Merlot. The Reserve wines come from DAOU Mountain and other top vineyards in Paso Robles. The Daou brothers call it their tribute to Merlot.",
     "trivia": [
-      "Sequentis refers to the sequence of blending trials the wine goes through before the final assemblage.",
-      "The Adelaida District sits at up to 2,200 feet and is one of the coolest and highest parts of Paso Robles.",
-      "Limestone is uncommon in California vineyards and is prized for holding water through a dry summer."
+      "DAOU Mountain sits at 2,200 feet in the Adelaida District.",
+      "The soils there are calcareous clay and limestone.",
+      "We also list DAOU's top Cabernet, Soul of a Lion."
     ],
     "file": "reds",
     "coravin": false
