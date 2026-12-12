@@ -29,7 +29,7 @@ This file covers structure, conventions and decisions: things that don't change 
 | Tasting menu | `tasting.html` |
 | Allergy briefing | `allergies.html` (reads `food.json` and `tasting.json`, linked from `food.html`) |
 | Shared styles | `site.css` (linked by all 16 pages) |
-| Shared code | `shared.js` (loaded by the nine section pages) |
+| Shared code | `shared.js` (loaded by the nine section pages and the home page) |
 | Data check | `validate.html` (manager-facing, not linked from the hubs) |
 | Data | `wines.json`, `bar.json`, `food.json`, `tasting.json` |
 
@@ -252,17 +252,17 @@ Then run `validate.html`. Catching a stale copy is what it does most often.
 
 ### Tonight's rotisserie
 
-The banner on `food.html` and `dinner.html` picks the dish by day of the week. The map is hard-coded in `dinner.html`, keyed on `getDay()`:
+The home page and `dinner.html` show tonight's rotisserie dish. `shared.js` holds which dish ID runs on which night (`ROTISSERIE_DAYS`, keyed on `getDay()`), and the name and description are read from that dish's record in `food.json`:
 
-| Day | Dish | ID |
-| --- | --- | --- |
-| Tuesday | Ibérico Rack of Pork | `d18` |
-| Wednesday | Rack of Lamb | `d19` |
-| Thursday | Tomahawk Ribeye | `d20` |
-| Friday, Saturday | Prime Rib | `d21` |
-| Sunday, Monday | No feature | |
+| Day | ID |
+| --- | --- |
+| Tuesday | `d18` |
+| Wednesday | `d19` |
+| Thursday | `d20` |
+| Friday, Saturday | `d21` |
+| Sunday, Monday | No feature |
 
-If a rotisserie dish or its ID changes, update this map by hand in `dinner.html`.
+If the rotation changes, edit `ROTISSERIE_DAYS` in `shared.js` and bump `?v=`. A change to the dish itself is a `food.json` edit only.
 
 ### Kitchen notes
 
@@ -321,29 +321,28 @@ A monthly change is a `tasting.json` edit only. The rail and flight render from 
 
 ## Shared code
 
-`shared.js` holds the code that is identical across the nine section pages: the controls-collapse handler, `scrollToEl()`, `applyScrollMargins()` and `esc()`. Each section page loads it with `<script src="shared.js?v=2"></script>` before its own inline script.
+`shared.js` holds the code that is identical across the nine section pages: the filter panel handler, `scrollToEl()`, `applyScrollMargins()`, `esc()`, `foldText()`, `abvText()`, `styleLine()` and the rotisserie rotation. Each section page and the home page loads it with `<script src="shared.js?v=3"></script>` before its own inline script.
 
 - Only identical code belongs there. `render`, `buildFilters`, `clearAll`, `normalize` and `toggleCard` differ per page and stay inline. If a change needs an `if (page === 'reds')` branch, the function does not belong in `shared.js`.
-- After editing `shared.js`, bump the `?v=` number on all nine script tags, or browsers serve the cached copy.
-- Every JSON value written into an `innerHTML` template goes through `esc()`, so a stray `<`, `&` or quote in the data shows as text. Do not use it for `textContent`, search or lookups. The hubs, `allergies.html`, `tasting.html` and `validate.html` do not load `shared.js` and do not escape yet.
+- After editing `shared.js`, bump the `?v=` number on all ten script tags, or browsers serve the cached copy.
+- Every JSON value written into an `innerHTML` template goes through `esc()`, so a stray `<`, `&` or quote in the data shows as text. Do not use it for `textContent`, search or lookups. The three hubs, `allergies.html`, `tasting.html` and `validate.html` do not load `shared.js` and do not escape yet.
 - If `shared.js` fails to load, the section pages do not render, because their templates call `esc()`.
 
 ### Shared styles
 
-`site.css` holds every CSS rule that is identical across the pages that use it, plus the `:root` variables that have one value site-wide. Each page links it with `<link rel="stylesheet" href="site.css?v=1">` before its own inline `<style>`.
+`site.css` holds every CSS rule that is identical across the pages that use it, plus the `:root` variables that have one value site-wide. Each page links it with `<link rel="stylesheet" href="site.css?v=2">` before its own inline `<style>`.
 
 - A rule stays inline in a page only when it is unique to that page or differs from the shared version. An inline rule with the same selector as one in `site.css` is a deliberate override, so check it before deleting it.
 - Change a shared style in `site.css`, not in a page. After editing it, bump the `?v=` number on all 16 link tags.
-- `--muted` is still set per page because its value differs between pages.
 
-### Controls collapse
+### Filter panel
 
-The filter bar sits in normal flow, so collapsing it shortens the page. On a short filtered list that can pull the scroll position back under the threshold and re-expand the bar, which reads as a stutter. Two guards prevent it:
+The search box and the category chips are always on screen. Everything else in the controls bar (style filters, price, allergens, the dinner filter guide) sits in `.controls-collapsible`, which starts folded so the first card is visible when a page opens.
 
-- Split thresholds: collapse above 60px, expand below 24px.
-- Runway check: never collapse unless the page would still scroll past the threshold afterward.
-
-The handler is throttled with `requestAnimationFrame`. Each page calls `window.recheckControls()` at the end of `render()`.
+- The Filters button calls `toggleFilters()` to open and close the panel.
+- Once open, the panel folds itself when the page scrolls more than 120px either way, so it never rides down the list.
+- Each page calls `window.recheckControls()` at the end of `render()`, which resets that 120px anchor after a filter changes the list.
+- Active filters show as tags under the chips, so they stay visible when the panel is folded.
 
 ### Scrolling
 
@@ -355,35 +354,57 @@ The handler is throttled with `requestAnimationFrame`. Each page calls `window.r
 
 ## Design
 
-The CSS variables in `site.css` are the authority (`--muted` is the exception, still set in each page). Current values:
+`site.css` is the authority for colour, type and every shared component. A page's inline `<style>` holds only what is unique to that page.
+
+**Colour.** The page is cream on near-black. Each section has one accent, set from `data-section` on `<html>` (or on any element, which is how the home page colours its three cards):
+
+| `data-section` | `--accent` | `--accent-bg` | Pages |
+| --- | --- | --- | --- |
+| `wine` | `#f08c9b` | `#3d1722` | wines, sparkling, whites, reds |
+| `bar` | `#f2b23e` | `#3b2a08` | bar, whisky, cocktails, beer, afters |
+| `kitchen` | `#7fc9b4` | `#0f3029` | food, dinner, dessert, tasting, allergies |
+| none | `#d9bd85` | `#2b2416` | index, validate |
+
+The accent is used for the page title, section names, whatever is active (chip, open card border, filter button), and the "Say at the table" panel. Nothing else. Prices are cream.
 
 | Token | Value |
 | --- | --- |
 | `--bg` | `#0e0c0a` |
 | `--bg2` | `#161310` |
-| `--bg3` | `#1e1a16` |
+| `--bg3` | `#1e1a16` (open card) |
 | `--card` | `#1a1612` |
-| `--gold` | `#c9a96e` |
-| `--gold2` | `#e8c98a` |
-| `--gold-dim` | `#8a6e42` |
-| `--cream` | `#f0e8d8` |
-| `--muted` | `#8a7e6e` |
-| `--green` | `#5a9a6a` |
-| `--red` | `#c94a4a` |
-| `--yellow` | `#c9a020` |
-| Coravin purple | `#b894e0` |
+| `--cream` | `#f0e8d8` (text, prices) |
+| `--muted` | `#b8ad9a` (secondary text, labels) |
+| `--border` | `rgba(240,232,216,0.12)` |
+| `--border2` | `rgba(240,232,216,0.22)` |
+| `--green`, `--red`, `--yellow` | `#5a9a6a`, `#c94a4a`, `#c9a020` (allergen status only) |
 
-- Cormorant Garamond for headings, prices, quotes and tableside lines. Outfit for UI, labels and body.
-- Sizes: 10px micro labels, 13px UI chrome, 15px body, 18px card titles, prices and tableside lines.
-- Cards expand on tap. Order inside: tableside line, then ingredients or tasting notes, then mash bill and why (whisky), then allergens or flavour notes, then story, trivia, key terms, sourcing, chef notes and pairings.
-- Pairing cards share one style: `--bg3` background, full border, 8px radius, name in cream, note in muted, price in gold serif on the right (purple for Coravin), and a section label under the price when the card links somewhere.
+`--gold`, `--gold2` and `--gold-dim` still exist as aliases for cream and muted so nothing breaks. Do not use them in new rules.
+
+**Type.** Cormorant Garamond for titles, prices and tableside lines. Outfit for everything else.
+
+| Token | Size | Used for |
+| --- | --- | --- |
+| `--fs-label` | 12px | Upper-case labels, badges |
+| `--fs-small` | 14px | Secondary text, chips, buttons |
+| `--fs-body` | 16px | Body text, search |
+| `--fs-title` | 21px serif | Card titles |
+| `--fs-page` | 30px serif | Page titles |
+
+Section names are 26px serif, prices 24px serif, tableside lines 20px serif italic. Page-specific leftovers (allergen grid, pairing cards, the tasting and allergy pages, hub cards) still carry older sizes.
+
+**Cards.** One look for every list card: wine, spirit, afters, beer, cocktail and dish cards are styled together in `site.css` by their class prefix.
+
+- Closed: small upper-case line, serif name, one line of detail, badges, price on the right (bin number under it on wine).
+- Open: "Say at the table" panel first, then the style words, tasting notes or ingredients, pairings, allergens. Story, trivia, key terms, sourcing and chef notes start folded.
+- Style and allergen labels are words. The emoji in `icons` arrays and `ICON_LABELS` are keys only and are never shown.
 - Wine section pages link back to `wines.html`, not `index.html`.
 
 ### Hub shortcuts
 
 Shortcut cards on a hub should be deep links that pre-apply a filter or jump to a section. A card that only repeats a link one tap away is a duplicate.
 
-- `index.html`: `whisky.html?allocated=true`, `dinner.html`, `tasting.html`, `cocktails.html`
+- `index.html`: `whisky.html?allocated=true`, plus tonight's rotisserie dish (`dinner.html?open=ID`) and the tasting menu
 - `wines.html`: `sparkling.html#sec-champagne`, `afters.html#sec-dessert`, `reds.html#sec-virginia`, `whites.html#sec-natural`
 - `bar.html`: `whisky.html?allocated=true`, `cocktails.html#sec-na`, `beer.html?local=true`, `cocktails.html#sec-dessert`
 - `food.html`: `allergies.html`, `allergies.html?a=vegetarian`, `reds.html?coravin=true`, `afters.html`
@@ -432,11 +453,13 @@ Found in the December 2026 review. Remove each line when it is fixed.
 - **`modifiable` and `check` look the same.** Both render the same badge, so a server can't tell "kitchen can adapt it" from "nobody has confirmed it".
 - **No fish or sesame tracking.**
 - **Price slider label.** On the red and sparkling pages the label reads "All" from $600 up while the filter still excludes more expensive bottles.
-- **Low text contrast.** `--muted` on the dark background is below the 4.5:1 contrast that small text needs.
 - **Public and indexable.** The site has no `noindex` tag and no login, so search engines and guests can find staff notes and prices.
 - **Open `_verify` flags** on a few by-the-glass wines, George Dickel 12 (bar 107), two dishes and the fact-check wines above. See `validate.html`.
 - **Em dashes in `wines.json`.** `bar.json` and `food.json` have none. `wines.json` still has well over a thousand.
 - **Leftover check.** `validate.html` still has a "Flight pours link to real wines" check, though the flight feature was removed.
+- **Hub cards not redesigned.** `wines.html`, `bar.html` and `food.html` have the new header and colours, but their browse cards still use the old layout and quotations.
+- **Dead code after the redesign.** The `dotColor()` maps and the `-dot` elements on cards are no longer shown. Remove them when the wine pages get one shared renderer.
+- **Wine names repeat the region and vintage,** which now also show on the line below the name.
 
 ## Waiting on someone
 
@@ -455,6 +478,7 @@ Found in the December 2026 review. Remove each line when it is fixed.
 ## Changelog
 
 **December 2026**
+- Phase 2 of the restructure, the new look: one accent colour per section, cream prices, lighter secondary text and a five-step type scale. Home page rebuilt around search and tonight's menu. Section pages got a compact header, one chip row, folded filters and a redesigned card. Emoji labels replaced with words. Tonight's rotisserie dish is read from `food.json`.
 - Phase 1 of the restructure: shared styles moved into `site.css`, hub totals computed from the JSON, `esc()` added to `shared.js` and applied on the nine section pages. A stray CSS fragment in `sparkling.html` that dropped the list padding was removed.
 - Tasting menu rolled over to The Holidays From All Around. Allergens on every course wait on the kitchen.
 - Bottle checks applied to `wines.json`: fact-check flags answered, two 86'd wines removed, by the glass vintages and ABVs filled in.
