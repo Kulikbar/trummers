@@ -69,7 +69,6 @@
       </div>
     </div>
   </div>
-  </div>
   <div class="active-summary" id="active-summary"></div>
 </div>
 
@@ -235,17 +234,17 @@ function render() {
           <div class="wine-right">${w.btg && w.bottle_price ? `
             <div>
               <div class="wine-price">$${w.btg_price || w.price}</div>
-              <div style="font-size:15px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:right;">glass</div>
-              <div style="font-family:'Cormorant Garamond',serif;font-size:15px;color:var(--muted);margin-top:3px;">$${esc(w.bottle_price)}</div>
-              <div style="font-size:15px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:right;">bottle</div>
+              <div class="price-unit">glass</div>
+              <div class="price-second">$${esc(w.bottle_price)}</div>
+              <div class="price-unit">bottle</div>
             </div>` : w.coravin ? `
             <div>
               <div class="wine-price">$${esc(w.price)}</div>
-              <div style="font-size:15px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:right;">bottle</div>
-              <div style="font-family:'Cormorant Garamond',serif;font-size:15px;color:var(--muted);margin-top:3px;">$${esc(w.coravin_price)}</div>
-              <div style="font-size:15px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:right;">glass</div>
+              <div class="price-unit">bottle</div>
+              <div class="price-second">$${esc(w.coravin_price)}</div>
+              <div class="price-unit">glass</div>
             </div>` : `<div class="wine-price">$${esc(w.price)}</div>`}
-          <div class="wine-bin">Bin ${esc(w.id)}</div><div class="chevron">▾</div></div>
+          <div class="wine-bin">${esc(binText(w.id))}</div><div class="chevron">▾</div></div>
         </div>
         ${isOpen?`<div class="wine-expand">
           <div class="tableside-line">${esc(w.tableside)}</div>

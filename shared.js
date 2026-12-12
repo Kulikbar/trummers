@@ -155,6 +155,14 @@ function abvText(v) {
   return typeof v === 'number' ? v + '%' : String(v);
 }
 
+// Wine IDs are bin numbers, except by-the-glass records (BTG-001), which have
+// no bin, and a few lettered ones that are shown as they are.
+function binText(id) {
+  const s = String(id);
+  if (/^\d/.test(s)) return 'Bin ' + s;
+  return s.startsWith('BTG') ? '' : s;
+}
+
 // The style line on an open card: the record's icon keys shown as words.
 // `labels` is the page's ICON_LABELS map. `lead` is an optional first item,
 // such as the ABV.

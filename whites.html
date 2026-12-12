@@ -68,7 +68,6 @@
       </div>
     </div>
   </div>
-  </div>
   <div class="active-summary" id="active-summary"></div>
 </div>
 
@@ -161,12 +160,14 @@ function buildSummary() {
   activeIcons.forEach(ic=>tags.push({label:ICON_LABELS[ic],clear:()=>{activeIcons.delete(ic);buildFilters();render();}}));
   const isPriceActive=priceMin>0||priceMax<PRICE_MAX;
   if(isPriceActive){const pl=priceMax>=PRICE_MAX?`$${priceMin}+`:`$${priceMin}–$${priceMax}`;tags.push({label:pl,clear:()=>{priceMin=0;priceMax=PRICE_MAX;activePreset=null;document.querySelectorAll('.preset-btn').forEach(b=>b.classList.remove('active'));updateSliderUI();buildSummary();render();}});}
+  if(btgOnly) tags.push({label:'By the glass',clear:()=>{btgOnly=false;buildFilters();render();}});
+  if(coravinOnly) tags.push({label:'Coravin',clear:()=>{coravinOnly=false;buildFilters();render();}});
   const s=document.getElementById('active-summary');
   if(!tags.length){s.innerHTML='';return;}
   s.innerHTML=tags.map((t,i)=>{window._clearTag=window._clearTag||[];window._clearTag[i]=t.clear;return `<span class="active-tag">${esc(t.label)}<button onclick="window._clearTag[${esc(i)}]()">✕</button></span>`;}).join('')+`<button class="clear-all" onclick="clearAll()">Clear all</button>`;
 }
 
-function clearAll(){activeCat='All';activeIcons.clear();priceMin=0;priceMax=PRICE_MAX;activePreset=null;openId=null;document.getElementById('search').value='';document.querySelectorAll('.preset-btn').forEach(b=>b.classList.remove('active'));updateSliderUI();buildFilters();render();}
+function clearAll(){activeCat='All';btgOnly=false;coravinOnly=false;activeIcons.clear();priceMin=0;priceMax=PRICE_MAX;activePreset=null;openId=null;document.getElementById('search').value='';document.querySelectorAll('.preset-btn').forEach(b=>b.classList.remove('active'));updateSliderUI();buildFilters();render();}
 
 function render() {
   const q=normalize(document.getElementById('search').value);
@@ -203,17 +204,17 @@ function render() {
           <div class="wine-right">${w.btg && w.bottle_price ? `
             <div>
               <div class="wine-price">$${esc(w.price)}</div>
-              <div style="font-size:15px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:right;">glass</div>
-              <div style="font-family:'Cormorant Garamond',serif;font-size:15px;color:var(--muted);margin-top:3px;">$${esc(w.bottle_price)}</div>
-              <div style="font-size:15px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:right;">bottle</div>
+              <div class="price-unit">glass</div>
+              <div class="price-second">$${esc(w.bottle_price)}</div>
+              <div class="price-unit">bottle</div>
             </div>` : w.coravin ? `
             <div>
               <div class="wine-price">$${esc(w.price)}</div>
-              <div style="font-size:15px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:right;">bottle</div>
-              <div style="font-family:'Cormorant Garamond',serif;font-size:15px;color:var(--muted);margin-top:3px;">$${esc(w.coravin_price)}</div>
-              <div style="font-size:15px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:right;">glass</div>
+              <div class="price-unit">bottle</div>
+              <div class="price-second">$${esc(w.coravin_price)}</div>
+              <div class="price-unit">glass</div>
             </div>` : `<div class="wine-price">$${w.btg_price || w.price}</div>`}
-          <div class="wine-bin">Bin ${esc(w.id)}</div><div class="chevron">▾</div></div>
+          <div class="wine-bin">${esc(binText(w.id))}</div><div class="chevron">▾</div></div>
         </div>
         ${isOpen?`<div class="wine-expand">
           <div class="tableside-line">${esc(w.tableside)}</div>

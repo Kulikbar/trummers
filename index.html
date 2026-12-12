@@ -208,7 +208,7 @@ function buildIndex() {
   INDEX = [];
   WINES.forEach(w => INDEX.push({
     section: 'wine',
-    where: (WINE_PAGES[w.file] || 'Wine') + ' · Bin ' + w.id,
+    where: [WINE_PAGES[w.file] || 'Wine', binText(w.id)].filter(Boolean).join(' · '),
     name: [w.producer, w.name].filter(Boolean).join(', '),
     detail: [w.region, w.vintage].filter(Boolean).join(' · '),
     price: w.price,

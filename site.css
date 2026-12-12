@@ -204,6 +204,9 @@ body{background:var(--bg);color:var(--cream);font-family:'Outfit',sans-serif;fon
 .wine-right,.spirit-right,.afters-right,.beer-right,.cocktail-right,.dish-right{display:flex;flex-direction:column;align-items:flex-end;gap:4px;flex-shrink:0}
 .wine-price,.spirit-price,.afters-price,.beer-price,.cocktail-price,.dish-price{font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:600;line-height:1;color:var(--cream)}
 .wine-bin,.dish-price-note{font-size:var(--fs-label);color:var(--muted);white-space:nowrap}
+.wine-bin:empty{display:none}
+.price-unit{font-size:var(--fs-label);letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);text-align:right}
+.price-second{font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:600;color:var(--muted);text-align:right;margin-top:4px}
 .chevron{color:var(--muted);font-size:var(--fs-small);transition:transform 0.25s}
 .wine-card.open .chevron,.spirit-card.open .chevron,.afters-card.open .chevron,.beer-card.open .chevron,.cocktail-card.open .chevron,.dish-card.open .chevron,.course-card.open .chevron{transform:rotate(180deg)}
 .dish-card.tonight{border-color:var(--accent)}
