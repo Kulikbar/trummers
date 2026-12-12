@@ -207,6 +207,7 @@
   </div><!-- end browse-section -->
 
 </div><!-- end wrap -->
+<script src="shared.js?v=7"></script>
 <script>
 let ALL_WINES = [];
 fetch('wines.json')
@@ -272,16 +273,16 @@ function handleSearch() {
 
   results.innerHTML = matches.map(w => {
     const url = FILE_URLS[w.file] + '?open=' + w.id;
-    return `<a class="result-card" href="${url}">
+    return `<a class="result-card" href="${esc(url)}">
       <div class="result-top">
-        <div class="result-producer">${w.producer}</div>
-        <div class="result-price">$${w.price}</div>
+        <div class="result-producer">${esc(w.producer)}</div>
+        <div class="result-price">$${esc(w.price)}</div>
       </div>
-      <div class="result-name">${w.name}</div>
+      <div class="result-name">${esc(w.name)}</div>
       <div class="result-meta">
-        <span class="result-tag" style="color:var(--cream);border-color:var(--border2);">Bin ${w.id}</span>
-        <span class="result-tag">${w.cat}</span>
-        <span class="result-tag">${w.vintage}</span>
+        <span class="result-tag" style="color:var(--cream);border-color:var(--border2);">Bin ${esc(w.id)}</span>
+        <span class="result-tag">${esc(w.cat)}</span>
+        <span class="result-tag">${esc(w.vintage)}</span>
         <span class="result-file">${FILE_LABELS[w.file]}</span>
       </div>
     </a>`;

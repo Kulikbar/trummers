@@ -29,7 +29,7 @@ This file covers structure, conventions and decisions: things that don't change 
 | Tasting menu | `tasting.html` |
 | Allergy briefing | `allergies.html` (reads `food.json` and `tasting.json`, linked from `food.html`) |
 | Shared styles | `site.css` (linked by all 16 pages) |
-| Shared code | `shared.js` (loaded by the nine section pages, the home page and `bar.html`) |
+| Shared code | `shared.js` (loaded by the nine section pages, the four hubs and `allergies.html`) |
 | Data check | `validate.html` (manager-facing, not linked from the hubs) |
 | Data | `wines.json`, `bar.json`, `food.json`, `tasting.json`, `sections.json` |
 | Home-screen icon | `icon-32.png` (browser tab), `icon-180.png` (iPhone), `icon-192.png` and `icon-512.png` (Android), `site.webmanifest` (name, colours, opens full screen) |
@@ -330,11 +330,11 @@ A monthly change is a `tasting.json` edit only. The rail and flight render from 
 
 ## Shared code
 
-`shared.js` holds the code that is identical across the nine section pages: the filter panel handler, `scrollToEl()`, `applyScrollMargins()`, `esc()`, `foldText()`, `abvText()`, `binText()`, `styleLine()`, the allergen badges and list, the rotisserie rotation, the pairing lookups (`loadPairingSources()`, `winePairing()`, `barPairing()`), `barDetail()` and `loadWithSections()`. Each section page, the home page and `bar.html` loads it with `<script src="shared.js?v=7"></script>` before its own inline script.
+`shared.js` holds the code that is identical across the nine section pages: the filter panel handler, `scrollToEl()`, `applyScrollMargins()`, `esc()`, `foldText()`, `abvText()`, `binText()`, `styleLine()`, the allergen badges and list, the rotisserie rotation, the pairing lookups (`loadPairingSources()`, `winePairing()`, `barPairing()`), `barDetail()` and `loadWithSections()`. Each section page, each hub and `allergies.html` loads it with `<script src="shared.js?v=7"></script>` before its own inline script.
 
 - Only identical code belongs there. `render`, `buildFilters`, `clearAll`, `normalize` and `toggleCard` differ per page and stay inline. If a change needs an `if (page === 'reds')` branch, the function does not belong in `shared.js`.
-- After editing `shared.js`, bump the `?v=` number on all eleven script tags, or browsers serve the cached copy.
-- Every JSON value written into an `innerHTML` template goes through `esc()`, so a stray `<`, `&` or quote in the data shows as text. Do not use it for `textContent`, search or lookups. `wines.html`, `food.html`, `allergies.html`, `tasting.html` and `validate.html` do not load `shared.js` and do not escape yet. `bar.html` loads it for `barDetail()` and escapes that line only.
+- After editing `shared.js`, bump the `?v=` number on all fourteen script tags, or browsers serve the cached copy.
+- Every JSON value written into an `innerHTML` template goes through `esc()`, so a stray `<`, `&` or quote in the data shows as text. Do not use it for `textContent`, search or lookups. The hubs and `allergies.html` load `shared.js` for it. `tasting.html` and `validate.html` do not load `shared.js` and carry their own copy of `esc()`. Messages in `validate.html` go through `msg()`, which escapes everything and then allows `<code>` back in.
 - If `shared.js` fails to load, the section pages do not render, because their templates call `esc()`.
 
 ### Shared styles
@@ -477,6 +477,7 @@ Found in the December 2026 review. Remove each line when it is fixed.
 ## Changelog
 
 **December 2026**
+- Escaping finished: the wine and kitchen hubs, the allergy briefing, the tasting menu and `validate.html` now show every data value as text, like the section pages.
 - Small fixes: the price slider on the red and sparkling pages reads "All" only at the top of its range, em dashes removed from fixed page text and tab titles, and the validate check for the removed flight feature deleted.
 - Every page carries `<meta name="robots" content="noindex, nofollow">`, asking search engines not to list staff notes and prices. The site is still public to anyone with the link. A new page needs the same tag.
 - Home-screen icon added: a gold T in a double ring on the site's near-black. Every page links the icon files and `site.webmanifest`, so the site saves to a phone with a proper icon and opens without the browser bars. A new page needs the same five header lines as the others.

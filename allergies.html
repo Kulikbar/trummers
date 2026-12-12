@@ -81,6 +81,7 @@
 
 <div id="out"><div class="loading">Loading menus…</div></div>
 
+<script src="shared.js?v=7"></script>
 <script>
 // ─────────────────────────────────────────────────────────────
 // Allergy Briefing
@@ -156,7 +157,7 @@ function reasonText(reasons) {
   return reasons.map(r => {
     const name = LABEL[r.key].toLowerCase();
     const note = trim(r.note, 44);
-    return note ? `<b>${name}</b> ${note}` : `<b>${name}</b>`;
+    return note ? `<b>${esc(name)}</b> ${esc(note)}` : `<b>${esc(name)}</b>`;
   }).join(' · ');
 }
 
@@ -172,9 +173,9 @@ function bucket(items) {
 function rowsHtml(entries, page) {
   return entries.map(e => {
     const why = reasonText(e.reasons);
-    const inner = `<div class="row-name">${e.item.name}</div>${why ? `<div class="row-why">${why}</div>` : ''}`;
+    const inner = `<div class="row-name">${esc(e.item.name)}</div>${why ? `<div class="row-why">${why}</div>` : ''}`;
     return page
-      ? `<div class="row"><a class="row-link" href="${page}?open=${e.item.id}">${inner}</a></div>`
+      ? `<div class="row"><a class="row-link" href="${page}?open=${esc(e.item.id)}">${inner}</a></div>`
       : `<div class="row">${inner}</div>`;
   }).join('');
 }
@@ -290,7 +291,7 @@ Promise.all([
   render();
 }).catch(err => {
   document.getElementById('out').innerHTML =
-    `<div class="loading">Could not load the menus. ${err.message}</div>`;
+    `<div class="loading">Could not load the menus. ${esc(err.message)}</div>`;
 });
 </script>
 </body>

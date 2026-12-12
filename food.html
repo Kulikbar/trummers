@@ -164,6 +164,7 @@
 
 </div>
 
+<script src="shared.js?v=7"></script>
 <script>
 let ALL_FOOD = [];
 let TASTING_ITEMS = [];
@@ -180,8 +181,8 @@ function buildTastingPanel(data) {
     <div class="tonight-dot"></div>
     <div style="flex:1;">
       <div class="tonight-label">Tasting Menu</div>
-      <div class="tonight-name">${data.theme}</div>
-      <div class="tonight-detail">${data.date} · ${data.courses.length} courses · $${data.price}/person · +$${data.pairing_price} wine pairing</div>
+      <div class="tonight-name">${esc(data.theme)}</div>
+      <div class="tonight-detail">${esc(data.date)} · ${data.courses.length} courses · $${esc(data.price)}/person · +$${esc(data.pairing_price)} wine pairing</div>
       <a class="tonight-link" href="tasting.html">View full menu &amp; pairings →</a>
     </div>
   </div>`;
@@ -206,7 +207,7 @@ function buildTastingCard(data) {
   if (!wrap) return;
 
   const accent = Array.isArray(data.accent) && data.accent.length === 3 ? data.accent : TASTING_ACCENT;
-  const dots = accent.map(c => `<div class="dot" style="background:${c};"></div>`).join('');
+  const dots = accent.map(c => `<div class="dot" style="background:${esc(c)};"></div>`).join('');
 
   // Pills describe the shape of the menu, not the theme, so they hold up month
   // to month without editing.
@@ -222,9 +223,9 @@ function buildTastingCard(data) {
         </div>
         <div class="card-arrow">›</div>
       </div>
-      <div class="card-desc">${data.theme} <span style="font-style:normal;font-size:15px;letter-spacing:0.05em;color:var(--muted);">· ${data.date}</span></div>
+      <div class="card-desc">${esc(data.theme)} <span style="font-style:normal;font-size:15px;letter-spacing:0.05em;color:var(--muted);">· ${esc(data.date)}</span></div>
       <div class="card-pills">
-        <span class="pill">$${data.price} per person</span>
+        <span class="pill">$${esc(data.price)} per person</span>
         <span class="pill">${pours} wine pours</span>
         <span class="pill pill-count">${data.courses.length} courses</span>
       </div>
@@ -290,7 +291,7 @@ function handleSearch() {
   });
 
   if (!matches.length) {
-    results.innerHTML = `<div class="no-results">Nothing found for "${q}"</div>`;
+    results.innerHTML = `<div class="no-results">Nothing found for "${esc(q)}"</div>`;
     meta.textContent = '';
     return;
   }
@@ -307,15 +308,15 @@ function handleSearch() {
     const vegan = item.allergens?.vegan?.status;
     const priceDisplay = item.price ? `$${item.price}` : item.badge ? item.badge : item.day ? item.day : '';
 
-    return `<a class="result-card" href="${url}">
+    return `<a class="result-card" href="${esc(url)}">
       <div class="result-top">
-        <div class="result-name">${item.name}</div>
-        <div class="result-price">${priceDisplay}</div>
+        <div class="result-name">${esc(item.name)}</div>
+        <div class="result-price">${esc(priceDisplay)}</div>
       </div>
-      <div class="result-desc">${item.description||''}</div>
+      <div class="result-desc">${esc(item.description||'')}</div>
       <div class="result-meta">
-        <span class="result-section">${menuLabel}</span>
-        <span class="result-cat">${item.cat}</span>
+        <span class="result-section">${esc(menuLabel)}</span>
+        <span class="result-cat">${esc(item.cat)}</span>
         ${veg==='yes'?'<span class="result-veg">Vegetarian</span>':''}
         ${vegan==='yes'?'<span class="result-veg">Vegan</span>':''}
       </div>

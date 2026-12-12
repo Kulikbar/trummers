@@ -625,17 +625,17 @@ function render(D) {
         <div class="check-head" onclick="toggleCheck(${i})">
           <div class="check-icon">${icon}</div>
           <div class="check-main">
-            <div class="check-name">${r.name}</div>
-            <div class="check-result">${result}</div>
+            <div class="check-name">${esc(r.name)}</div>
+            <div class="check-result">${esc(result)}</div>
           </div>
           <div class="check-chevron">▾</div>
         </div>
         <div class="check-body">
-          <div class="check-why">${r.why}</div>
+          <div class="check-why">${msg(r.why)}</div>
           ${r.issues.map(is => `<div class="issue">
-            <div class="issue-where">${is.where}</div>
-            <div class="issue-what">${is.what}</div>
-            ${is.fix ? `<div class="issue-fix">${is.fix}</div>` : ''}
+            <div class="issue-where">${msg(is.where)}</div>
+            <div class="issue-what">${msg(is.what)}</div>
+            ${is.fix ? `<div class="issue-fix">${msg(is.fix)}</div>` : ''}
           </div>`).join('')}
         </div>
       </div>`;
@@ -643,6 +643,17 @@ function render(D) {
 
   document.getElementById('footer').textContent =
     'Read only. This page never changes your data.';
+}
+
+// Check messages are built from the data, so they are shown as text. The one
+// piece of markup a message may use is <code>, which is put back afterwards.
+function esc(v) {
+  return String(v ?? '').replace(/[&<>"']/g, ch => (
+    { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]
+  ));
+}
+function msg(v) {
+  return esc(v).replace(/&lt;(\/?)code&gt;/g, '<$1code>');
 }
 
 function toggleCheck(i) {
@@ -661,7 +672,7 @@ Promise.all(Object.entries(FILES).map(([key, path]) =>
     document.getElementById('verdict-wrap').innerHTML = `<div class="verdict fail">
       <div class="verdict-mark">✕</div>
       <div class="verdict-line">A file could not be read</div>
-      <div class="verdict-sub">${broken.map(([k, v]) => `${FILES[k]}: ${v.__error}`).join(' · ')}</div>
+      <div class="verdict-sub">${esc(broken.map(([k, v]) => `${FILES[k]}: ${v.__error}`).join(' · '))}</div>
     </div>`;
     document.getElementById('results-wrap').innerHTML =
       `<div class="loading">Usually a JSON syntax error, most often a trailing comma or a smart quote pasted in from a document.</div>`;

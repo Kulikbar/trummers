@@ -223,6 +223,14 @@
 </div>
 
 <script>
+// Every JSON value written into an innerHTML template goes through esc(), the
+// same function as shared.js, which this page does not load.
+function esc(v) {
+  return String(v ?? '').replace(/[&<>"']/g, ch => (
+    { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]
+  ));
+}
+
 let COURSES = [];
 let openId = null;
 let focusAllergen = null;
@@ -452,9 +460,9 @@ function renderRail() {
       const cls = statusClass(c.allergens?.[focusAllergen]?.status);
       if (cls !== 'safe') flag = ` flagged ${cls}`;
     }
-    return `<button class="rail-btn${active}${flag}" onclick="jumpToCourse('${c.id}')">
+    return `<button class="rail-btn${active}${flag}" onclick="jumpToCourse('${esc(c.id)}')">
       <span class="rail-num">${String(c.course).padStart(2,'0')}</span>
-      <span class="rail-label">${c.section}</span>
+      <span class="rail-label">${esc(c.section)}</span>
     </button>`;
   }).join('');
 }
@@ -488,20 +496,20 @@ function renderFlight(data) {
       return `<div class="flight-item">${num}
         <div class="flight-main">
           <div class="flight-producer" style="color:var(--muted);">No pour</div>
-          <div class="flight-meta">${c.name}</div>
+          <div class="flight-meta">${esc(c.name)}</div>
         </div>
       </div>`;
     }
     const link = p.in_list
-      ? `<a class="flight-link" href="${hashPages.includes(p.file) ? `${p.file}.html#card-${p.wine_id}` : `${p.file}.html?open=${p.wine_id}`}" onclick="event.stopPropagation()">
-           <span class="flight-bin">#${p.bin}</span><span class="flight-arrow">→</span>
+      ? `<a class="flight-link" href="${hashPages.includes(p.file) ? `${esc(p.file)}.html#card-${esc(p.wine_id)}` : `${esc(p.file)}.html?open=${esc(p.wine_id)}`}" onclick="event.stopPropagation()">
+           <span class="flight-bin">#${esc(p.bin)}</span><span class="flight-arrow">→</span>
          </a>`
       : `<div class="flight-none">—</div>`;
     return `<div class="flight-item">${num}
       <div class="flight-main">
-        <div class="flight-producer">${p.producer}</div>
-        <div class="flight-wine">${p.name}</div>
-        <div class="flight-meta">${[p.grapes, p.region, p.vintage].filter(Boolean).join(' · ')}</div>
+        <div class="flight-producer">${esc(p.producer)}</div>
+        <div class="flight-wine">${esc(p.name)}</div>
+        <div class="flight-meta">${esc([p.grapes, p.region, p.vintage].filter(Boolean).join(' · '))}</div>
         ${!p.in_list ? '<div class="flight-tag">Tasting menu only</div>' : ''}
       </div>
       ${link}
@@ -551,13 +559,13 @@ function render() {
 
     return `
     <div class="course-card${isOpen ? ' open' : ''}${!isVisible ? ' filtered-out' : ''}${focusCls}"
-         id="card-${course.id}" onclick="toggleCard('${course.id}')">
+         id="card-${esc(course.id)}" onclick="toggleCard('${esc(course.id)}')">
       <div class="card-top">
         <div class="course-num">${String(course.course).padStart(2,'0')}</div>
         <div class="card-main">
-          <div class="course-section-label">${course.section}</div>
-          <div class="course-name">${course.name}</div>
-          <div class="course-desc">${course.description}</div>
+          <div class="course-section-label">${esc(course.section)}</div>
+          <div class="course-name">${esc(course.name)}</div>
+          <div class="course-desc">${esc(course.description)}</div>
           <div class="card-badges">
             ${focusBadge}
             ${vegan ? '<span class="veg-badge">Vegan</span>' : veg ? '<span class="veg-badge">Vegetarian</span>' : ''}
@@ -581,7 +589,6 @@ function buildAllergenGrid(course) {
   const ORDER = ['contains', 'ask', 'adapt', 'safe'];
   const TEXT = { contains: 'Contains', ask: 'Ask kitchen', adapt: 'Can adapt', safe: 'Safe' };
   const DIET_TEXT = { contains: 'No', ask: 'Ask kitchen', adapt: 'Can adapt', safe: 'Yes' };
-  const esc = v => String(v).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
   const rows = (keys, text, diet) => keys
     .map(key => {
       const a = course.allergens?.[key] || {};
@@ -606,8 +613,8 @@ function buildPairingCard(pairing) {
         const href = hashPages.includes(pairing.file)
           ? `${pairing.file}.html#card-${pairing.wine_id}`
           : `${pairing.file}.html?open=${pairing.wine_id}`;
-        return `<a class="bin-link" href="${href}" onclick="event.stopPropagation()">
-          <div class="bin-number">#${pairing.bin}</div>
+        return `<a class="bin-link" href="${esc(href)}" onclick="event.stopPropagation()">
+          <div class="bin-number">#${esc(pairing.bin)}</div>
           <div class="bin-arrow">→</div>
          </a>`;
       })()
@@ -619,61 +626,61 @@ function buildPairingCard(pairing) {
     <div class="pairing-top">
       <div class="pairing-top-row">
         <div>
-          <div class="pairing-wine-name">${pairing.name}</div>
-          <div class="pairing-producer">${pairing.producer}</div>
+          <div class="pairing-wine-name">${esc(pairing.name)}</div>
+          <div class="pairing-producer">${esc(pairing.producer)}</div>
         </div>
         ${binEl}
       </div>
       <div class="pairing-detail-row">
         <div>
           <div class="pairing-detail-label">Grapes</div>
-          <div class="pairing-detail-value">${pairing.grapes}</div>
+          <div class="pairing-detail-value">${esc(pairing.grapes)}</div>
         </div>
         <div>
           <div class="pairing-detail-label">Region</div>
-          <div class="pairing-detail-value">${pairing.region}</div>
+          <div class="pairing-detail-value">${esc(pairing.region)}</div>
         </div>
         <div>
           <div class="pairing-detail-label">Vintage</div>
-          <div class="pairing-detail-value">${pairing.vintage}</div>
+          <div class="pairing-detail-value">${esc(pairing.vintage)}</div>
         </div>
       </div>
     </div>
     <div class="pairing-bottom">
-      <div class="pairing-note">${pairing.note}</div>
+      <div class="pairing-note">${esc(pairing.note)}</div>
       ${!pairing.in_list ? `<div class="pairing-exclusive-note">This wine is exclusive to the tasting menu pairing and is not on the regular wine list.</div>` : ''}
     </div>
   </div>`;
 }
 
 function buildExpand(course) {
-  const ingredients = course.ingredients.map(i => `<span class="tag">${i}</span>`).join('');
+  const ingredients = course.ingredients.map(i => `<span class="tag">${esc(i)}</span>`).join('');
 
   const allergenGrid = buildAllergenGrid(course);
 
   const keyTermsHtml = course.key_terms?.length
-    ? course.key_terms.map(t => `<div class="key-term"><div class="key-term-name">${t.term}</div>${t.definition}</div>`).join('')
+    ? course.key_terms.map(t => `<div class="key-term"><div class="key-term-name">${esc(t.term)}</div>${esc(t.definition)}</div>`).join('')
     : '';
 
   const sourcingHtml = course.sourcing?.length
-    ? course.sourcing.map(s => `<div class="sourcing-item"><div class="sourcing-name">${s.name}</div>${s.description}</div>`).join('')
+    ? course.sourcing.map(s => `<div class="sourcing-item"><div class="sourcing-name">${esc(s.name)}</div>${esc(s.description)}</div>`).join('')
     : '';
 
   const chefHtml = course.chef_notes
-    ? `<div class="chef-note"><div class="chef-note-label">From the kitchen</div>${course.chef_notes}</div>`
+    ? `<div class="chef-note"><div class="chef-note-label">From the kitchen</div>${esc(course.chef_notes)}</div>`
     : '';
 
   // Optional. Render only when the month's menu supplies them, so neither field
   // is required to ship a new menu.
-  const storyHtml = course.story ? `<div>${course.story}</div>` : '';
+  const storyHtml = course.story ? `<div>${esc(course.story)}</div>` : '';
   const triviaHtml = Array.isArray(course.trivia) && course.trivia.length
-    ? course.trivia.map(t => `<div class="key-term">${t}</div>`).join('')
+    ? course.trivia.map(t => `<div class="key-term">${esc(t)}</div>`).join('')
     : '';
 
   const pairingCard = buildPairingCard(course.pairing);
 
   return `
-    <div class="tableside-line">${course.tableside}</div>
+    <div class="tableside-line">${esc(course.tableside)}</div>
 
     <div class="detail-label">Ingredients</div>
     <div class="ingredient-tags">${ingredients}</div>
@@ -683,37 +690,37 @@ function buildExpand(course) {
 
     ${keyTermsHtml ? `
     <div class="expand-section">
-      <div class="expand-section-title" onclick="toggleSec(event,'${course.id}-terms')">Key Terms <span id="arr-${course.id}-terms">▾</span></div>
-      <div class="expand-section-body" id="sec-${course.id}-terms">${keyTermsHtml}</div>
+      <div class="expand-section-title" onclick="toggleSec(event,'${esc(course.id)}-terms')">Key Terms <span id="arr-${esc(course.id)}-terms">▾</span></div>
+      <div class="expand-section-body" id="sec-${esc(course.id)}-terms">${keyTermsHtml}</div>
     </div>` : ''}
 
     ${sourcingHtml ? `
     <div class="expand-section">
-      <div class="expand-section-title" onclick="toggleSec(event,'${course.id}-sourcing')">Sourcing &amp; Provenance <span id="arr-${course.id}-sourcing">▾</span></div>
-      <div class="expand-section-body" id="sec-${course.id}-sourcing">${sourcingHtml}</div>
+      <div class="expand-section-title" onclick="toggleSec(event,'${esc(course.id)}-sourcing')">Sourcing &amp; Provenance <span id="arr-${esc(course.id)}-sourcing">▾</span></div>
+      <div class="expand-section-body" id="sec-${esc(course.id)}-sourcing">${sourcingHtml}</div>
     </div>` : ''}
 
     ${chefHtml ? `
     <div class="expand-section">
-      <div class="expand-section-title" onclick="toggleSec(event,'${course.id}-chef')">Chef &amp; Service Notes <span id="arr-${course.id}-chef">▾</span></div>
-      <div class="expand-section-body" id="sec-${course.id}-chef">${chefHtml}</div>
+      <div class="expand-section-title" onclick="toggleSec(event,'${esc(course.id)}-chef')">Chef &amp; Service Notes <span id="arr-${esc(course.id)}-chef">▾</span></div>
+      <div class="expand-section-body" id="sec-${esc(course.id)}-chef">${chefHtml}</div>
     </div>` : ''}
 
     ${storyHtml ? `
     <div class="expand-section">
-      <div class="expand-section-title" onclick="toggleSec(event,'${course.id}-story')">Story <span id="arr-${course.id}-story">▾</span></div>
-      <div class="expand-section-body" id="sec-${course.id}-story">${storyHtml}</div>
+      <div class="expand-section-title" onclick="toggleSec(event,'${esc(course.id)}-story')">Story <span id="arr-${esc(course.id)}-story">▾</span></div>
+      <div class="expand-section-body" id="sec-${esc(course.id)}-story">${storyHtml}</div>
     </div>` : ''}
 
     ${triviaHtml ? `
     <div class="expand-section">
-      <div class="expand-section-title" onclick="toggleSec(event,'${course.id}-trivia')">Trivia <span id="arr-${course.id}-trivia">▾</span></div>
-      <div class="expand-section-body" id="sec-${course.id}-trivia">${triviaHtml}</div>
+      <div class="expand-section-title" onclick="toggleSec(event,'${esc(course.id)}-trivia')">Trivia <span id="arr-${esc(course.id)}-trivia">▾</span></div>
+      <div class="expand-section-body" id="sec-${esc(course.id)}-trivia">${triviaHtml}</div>
     </div>` : ''}
 
     <div class="expand-section">
-      <div class="expand-section-title" onclick="toggleSec(event,'${course.id}-pairing')">Wine Pairing <span id="arr-${course.id}-pairing">▾</span></div>
-      <div class="expand-section-body" id="sec-${course.id}-pairing">${pairingCard}</div>
+      <div class="expand-section-title" onclick="toggleSec(event,'${esc(course.id)}-pairing')">Wine Pairing <span id="arr-${esc(course.id)}-pairing">▾</span></div>
+      <div class="expand-section-body" id="sec-${esc(course.id)}-pairing">${pairingCard}</div>
     </div>
   `;
 }
@@ -748,7 +755,7 @@ fetch('tasting.json')
     document.getElementById('header-theme').textContent = data.theme;
     document.getElementById('header-meta').textContent = `${data.date} · ${data.courses.length} courses`;
     const pricing = document.getElementById('header-pricing');
-    pricing.innerHTML = `<span>$${data.price} / person</span> · <span style="color:var(--muted);">+$${data.pairing_price} wine pairing</span>`;
+    pricing.innerHTML = `<span>$${esc(data.price)} / person</span> · <span style="color:var(--muted);">+$${esc(data.pairing_price)} wine pairing</span>`;
     pricing.style.display = 'inline-flex';
 
     const intro = document.getElementById('intro-block');
