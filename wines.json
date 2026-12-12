@@ -3364,17 +3364,17 @@
       "Garrigue",
       "Warm spice"
     ],
-    "tableside": "Adobe Road's flagship red blend: Grenache, Syrah, and Mourvèdre from Sonoma County in the southern Rhône tradition. Rich, spiced, and generously fruited. For guests who want something bold and Rhône-inspired without going to France.",
+    "tableside": "A Rhône-style red from Sonoma: Grenache, Mourvèdre and Syrah. The owner is a racing driver, and the wine is named for the 24-hour races at Daytona and Le Mans. Ripe red fruit and spice. For guests who want something bold that is not Cabernet.",
     "pairings": [
       "Lamb",
       "Grilled pork",
       "Herb-roasted dishes"
     ],
-    "story": "Adobe Road is built around Kevin Buckler's dual passions, motorsport and wine. The GSM blend draws on Grenache for fruit and body, Syrah for structure and spice, and Mourvèdre for depth and earthy complexity.",
+    "story": "The 24 is part of Adobe Road's Racing Series, a set of red blends that owner Kevin Buckler launched in 2019 during race week at Daytona. It is Grenache, Mourvèdre and Syrah, finished with a little Malbec. Garrett Martin makes the wines.",
     "trivia": [
-      "Kevin Buckler is a professional endurance racing driver who has competed at Le Mans multiple times: the same discipline and attention to detail that defines elite motorsport is applied to every aspect of Adobe Road's winemaking.",
-      "The GSM blend (Grenache, Syrah, Mourvèdre) is the backbone of southern Rhône wines like Châteauneuf-du-Pape and Gigondas. California producers have embraced the combination as a natural fit for the state's warm, Mediterranean-influenced climate.",
-      "Sonoma County's diversity of sub-appellations (from the cool Petaluma Gap to the warmer Dry Creek Valley) allows Adobe Road to source GSM components from the ideal climate for each variety."
+      "The metal chronograph on the label is a nod to the Rolex that times the 24-hour races.",
+      "Kevin Buckler's team has won the Rolex 24 at Daytona four times.",
+      "We also list Adobe Road's Blue Dog Cabernet and a Pinot Noir."
     ],
     "file": "reds",
     "btg": false
@@ -8432,20 +8432,21 @@
       "Violets",
       "Soft tannins"
     ],
-    "tableside": "Good Argentine Malbec at a fair price. Serenade is Alta Vista's premium expression, more concentration and structure than their entry-level wine. Malbec is Argentina's signature variety: deeply colored, spicy, and satisfying in a way that works with a wide range of food.",
+    "tableside": "Malbec from Mendoza, from a winery owned by a French family that used to own Piper-Heidsieck Champagne. Dark fruit and spice. An easy bottle for a table that likes a full red.",
     "pairings": [
       "Beef",
       "Lamb",
       "Burgers",
       "Short rib"
     ],
-    "story": "Alta Vista sources from vineyards at multiple elevations in Mendoza, blending for complexity. Malbec was originally a minor Bordeaux variety before being transformed in Argentina: brought over by French immigrants in the 19th century, it found conditions in Mendoza's high-altitude vineyards far more suited to its expression than its European home.",
+    "story": "The d'Aulan family started Alta Vista in the late 1990s. They restored a winery built in 1890 in Chacras de Coria, in Mendoza. Alta Vista was the first in Argentina to bottle Malbec from single vineyards.",
     "trivia": [
-      "Malbec in Mendoza is grown at elevations up to 5,000 feet. The altitude reduces temperatures and UV radiation, allowing slower ripening that preserves natural acidity and produces more aromatic, complex wines than lower-altitude expressions.",
-      "Malbec is essentially the national grape of Argentina. The wine industry has been so successful promoting it internationally that the variety now sells more Argentine wine than all others combined.",
-      "In Bordeaux, Malbec (also called Côt or Auxerrois) was largely abandoned after phylloxera and hard winters devastated the variety in the 19th century. It survived in Argentina while disappearing from its homeland."
+      "The d'Aulans owned Piper-Heidsieck for close to 150 years.",
+      "The underground cellars are part of the original 1890 building.",
+      "Alta Vista also has vineyards in Salta, in the north of Argentina."
     ],
-    "file": "reds"
+    "file": "reds",
+    "_verify": "I could not find a 'Serenade' bottling from Alta Vista. Check the exact name on the label."
   },
   {
     "id": "2533",
@@ -8469,7 +8470,7 @@
       "Fresh herbs",
       "Light tannins"
     ],
-    "tableside": "Bonarda is Argentina's second most planted variety after Malbec, but almost no one outside Argentina has heard of it. Light, fresh, and very food-friendly. For guests who want something unexpected from South America.",
+    "tableside": "Bonarda is Argentina's other red grape, and few people outside the country know it. This one is light, juicy and unoaked. The makers call it their trattoria wine. For guests who want something easy and a little different.",
     "pairings": [
       "Pizza",
       "Pasta",
@@ -8477,13 +8478,14 @@
       "Light meats",
       "Salads"
     ],
-    "story": "Bonarda was planted extensively in Argentina by Italian immigrants who found it easier to work with than other varieties. It produces light, fresh, slightly lively wines in the local tradition, something like the Argentine equivalent of Beaujolais. Colonia Las Liebres specializes in Bonarda as a tribute to the variety's underappreciated character.",
+    "story": "Colonia Las Liebres is the sister label of Altos Las Hormigas, a Malbec specialist in Mendoza. Its Italian winemakers saw what Bonarda could do on its own and released the first one in 2003. The grapes are organically farmed in Luján de Cuyo, fermented with native yeast and aged in concrete, with no oak.",
     "trivia": [
-      "Bonarda is Argentina's second most planted red variety after Malbec, but while Malbec commands export attention, Bonarda remains largely domestic.",
-      "The exact identity of Argentine Bonarda is debated. DNA testing suggests it may be the same variety as Charbono (California) and Douce Noir (Savoie, France).",
-      "At $45, this is one of the most affordable wines on the list. Its obscurity is part of the appeal. Guests who try it rarely expect to enjoy it as much as they do."
+      "The name means Colony of Hares, after the wild hares that run through the vines.",
+      "The vines are trained overhead on pergolas.",
+      "The winemakers think of it as their Beaujolais."
     ],
-    "file": "reds"
+    "file": "reds",
+    "_verify": "Card has no Organic badge. The producer and importer describe this wine as certified organic. Check the label."
   },
   {
     "id": "2523",
@@ -8510,18 +8512,18 @@
       "Light tannins",
       "Savory finish"
     ],
-    "tableside": "Pure Mourvèdre from Santa Barbara: unusual, savory, and a bit wild. Mourvèdre is the grape behind the great wines of Bandol in Provence, where it produces deeply colored, herb-and-game-scented reds. California Mourvèdre is lighter but captures the variety's savory character. For adventurous guests.",
+    "tableside": "All Mourvèdre from Santa Barbara County, a grape usually used in blends. Lighter in body than you would expect, with dark fruit, pepper and earth. For adventurous guests.",
     "pairings": [
       "Duck confit",
       "Game meats",
       "Lamb",
       "Strong aged cheeses"
     ],
-    "story": "Clementine Carter is a small Santa Barbara producer making varietal wines from grapes that most California producers blend into other things. Mourvèdre is traditionally a blending grape, the M in GSM, but as a varietal wine it reveals a character that disappears in blends: garrigue, olive, and a slightly meaty, almost wild quality.",
+    "story": "Clementine Carter is the label of Sonja Magdevski, a journalist turned winemaker in the small town of Los Alamos. Her focus is Rhône grapes from Santa Barbara County. The 2021 comes from three vineyards, fermented mostly as whole bunches and aged in old barrels.",
     "trivia": [
-      "Mourvèdre (also known as Monastrell in Spain and Mataro in California and Australia) is one of the oldest grape varieties in the Western Mediterranean, potentially originating in Valencia before spreading throughout the region.",
-      "Bandol, the Provence appellation that mandates Mourvèdre as the dominant variety, produces wines considered among the longest-lived reds in France. Some need 20 years to open fully.",
-      "'Garrigue' is the French term for the wild scrubland covering the hills of Provence: lavender, rosemary, thyme, wild fennel. It's both a real landscape and a tasting note for wines that grow in proximity to it."
+      "Clementine Carter is a character in the Western 'My Darling Clementine', a film Sonja watched with her father.",
+      "The label started in 2016. Her winery was called Casa Dumetz until 2024.",
+      "Mourvèdre is the M in a GSM blend."
     ],
     "file": "reds"
   },
@@ -8549,20 +8551,21 @@
       "Vanilla",
       "Dried herbs"
     ],
-    "tableside": "Napa Valley Tempranillo. Unusual enough that guests will ask about it. Jarvis grows Tempranillo in their high-altitude Vaca Mountain vineyards, and it produces something quite different from Rioja: richer, more concentrated, but with the grape's characteristic aromatic lift.",
+    "tableside": "Tempranillo from Napa, which you almost never see. Jarvis grows it on their own estate in the hills east of the city of Napa and makes the wine in their cave. Richer than a Rioja. Guests will ask about it.",
     "pairings": [
       "Lamb",
       "Beef",
       "Roast pork",
       "Manchego"
     ],
-    "story": "Tempranillo is Spain's most important red variety, but it's rarely grown in Napa. Jarvis's Vaca Mountain vineyards provide the elevation and cool nights that give the grape the acidity it needs to balance the California sun. The result is a California interpretation of a Spanish classic: familiar in structure, different in fruit character.",
+    "story": "Tempranillo is Spain's best-known red grape. Jarvis grows it alongside Cabernet and Merlot on its estate vineyards, between Mount George and Milliken Canyon. Like everything at Jarvis, the grapes come from within a mile of the cave where the wine is made.",
     "trivia": [
-      "Tempranillo's name comes from the Spanish 'temprano' (early), a reference to the grape's tendency to ripen earlier than other varieties in its native Spanish regions.",
-      "California had significant plantings of Tempranillo in the early 20th century when Spanish immigrants brought it over. Most were pulled during Prohibition or replaced with more commercially valuable varieties.",
-      "Jarvis's Vaca Mountain location is one of the few California sites cool enough to ripen Tempranillo without losing its characteristic acidity. At lower elevations, the heat would produce overripe, flabby wine."
+      "We also list the Jarvis Merlot.",
+      "The whole Jarvis winery is underground.",
+      "It is all Tempranillo, with nothing blended in."
     ],
-    "file": "reds"
+    "file": "reds",
+    "_verify": "Card says 14% ABV. Reviews list the 2020 at 14.6%. Check the label."
   },
   {
     "id": "2531",
@@ -8589,18 +8592,18 @@
       "Iron",
       "Elegant finish"
     ],
-    "tableside": "Varietal Napa Cab Franc, a grape that's usually blended with Cabernet Sauvignon but shows extraordinary complexity on its own. Peju's version is fully ripe, which removes the aggressive green character Cab Franc can show in cooler climates. Elegant, savory, and unusual on any Napa list.",
+    "tableside": "Cabernet Franc from Peju, a family winery in Rutherford. Usually a blending grape in Napa, here it leads, with a little Cabernet Sauvignon. Red fruit, herbs and spice.",
     "pairings": [
       "Duck",
       "Salmon",
       "Mushroom dishes",
       "Soft-ripened cheeses"
     ],
-    "story": "Cab Franc has been having a global moment. Its natural elegance and freshness at lower alcohol levels have attracted a new generation of winemakers. Peju Province, a family estate in Rutherford, has made varietal Cab Franc for decades and understands how to ripen it fully without losing its characteristic tobacco and pencil-shaving aromatics.",
+    "story": "Tony and Herta Peju bought thirty acres in Rutherford in 1983 and sold their first wines out of their garage. Tony died in 2023, and their daughters Lisa and Ariana now run the winery. The 2021 is 81% Cabernet Franc and 19% Cabernet Sauvignon, aged 18 months in French and American oak.",
     "trivia": [
-      "Cabernet Franc is thought to be one of the parent varieties of Cabernet Sauvignon: DNA testing in the 1990s confirmed that Cab Sauv is a natural crossing of Cab Franc and Sauvignon Blanc, occurring sometime in the 17th or 18th century in Bordeaux.",
-      "The Loire Valley's best Cab Franc (Bourgueil, Chinon, Saumur-Champigny) is lighter and more herbal than Napa expressions. California trades Loire's grassiness for riper fruit while retaining the variety's characteristic lift.",
-      "Cab Franc's ability to ripen in cooler conditions than Cabernet Sauvignon makes it an increasingly important variety in the context of climate change. Regions that can't ripen Cab Sauv can often ripen Cab Franc successfully."
+      "Sara Fowler is the winemaker.",
+      "The Rutherford estate vineyard has been certified organic since 2007.",
+      "Tony Peju planted the sycamores that line the driveway and pruned them into a canopy."
     ],
     "file": "reds"
   },
@@ -8627,7 +8630,7 @@
       "Dense tannins",
       "Long powerful finish"
     ],
-    "tableside": "Petite Sirah is California's most misunderstood variety, not a small Syrah, not related to Shiraz, and nothing like Pinot Noir. Dense, inky, and tannic. For guests who want the most full-bodied red on the list that isn't the Mollydooker Velvet Glove, this is the one.",
+    "tableside": "Petite Sirah is not a small Syrah. It is its own grape: dark, dense and tannic. This one is from Ridge's Lytton Springs estate in Dry Creek Valley. For guests who want one of the fullest reds on the list.",
     "pairings": [
       "BBQ",
       "Short rib",
@@ -8635,13 +8638,14 @@
       "Dark chocolate",
       "Strong cheeses"
     ],
-    "story": "Ridge makes Petite Sirah in the same way they make all their wines: minimal intervention, honest blending, and transparency about what goes into the bottle. The Lytton Estate is the same source as the famous Lytton Springs Zinfandel. Petite Sirah often grows alongside old Zinfandel vines in Dry Creek Valley field blends.",
+    "story": "For decades Ridge blended this Petite Sirah into its Lytton Springs Zinfandel. In 2002 it began bottling some of it separately. The fruit comes from the western half of the estate, where clay soils give the grape more color and tannin. It is all Petite Sirah.",
     "trivia": [
-      "Petite Sirah's official name is Durif, after French botanist Dr. François Durif who first cultivated it in the 1880s in the Rhône Valley. It was brought to California by Italian immigrants and planted extensively in the early 20th century.",
-      "Petite Sirah produces one of the deepest-colored wines of any red variety. Its near-opaque color comes from very high levels of anthocyanins, the same pigments that contribute to its intense tannins.",
-      "Ridge's commitment to old-vine California varieties (Zinfandel, Petite Sirah, Carignane) is one of the most principled preservation efforts in American wine. Many of these vines would have been pulled and replaced without producers like Ridge."
+      "The oldest Petite Sirah vines on the estate were planted in 1901.",
+      "Petite Sirah is a cross of Syrah and Peloursin, made in France in the 1860s by François Durif.",
+      "We also list Ridge's Lytton Springs and Monte Bello."
     ],
-    "file": "reds"
+    "file": "reds",
+    "_verify": "Card has no Organic badge. Ridge lists this wine as organically grown. Check the label."
   },
   {
     "id": "2733",
@@ -9680,18 +9684,18 @@
       "Dark herbs",
       "Extraordinary length"
     ],
-    "tableside": "100 points from Robert Parker, one of only a handful of South American wines ever to receive a perfect score. Gran Enemigo Gualtallary is a Cab Franc/Malbec blend from one of Argentina's highest-elevation sites. For a table that wants to discuss an RP 100-pointer, this is the one.",
+    "tableside": "Cabernet Franc from a high vineyard in Mendoza, made by the head winemaker at Catena Zapata. Critics score it very highly, and this vintage has a 100-point review. For a table that wants something special.",
     "pairings": [
       "Beef tenderloin",
       "Lamb rack",
       "Venison",
       "Strong aged cheeses"
     ],
-    "story": "Gran Enemigo, 'the great enemy', refers to the challenge of making great wine from Argentina's high-altitude Mendoza vineyards. The Gualtallary Single Vineyard is sourced from above 4,000 feet elevation, with shallow limestone soils and extreme temperature swings. The combination of Cab Franc and Malbec produces a wine of extraordinary complexity that has stunned international critics.",
+    "story": "El Enemigo is a partnership between winemaker Alejandro Vigil and Adrianna Catena, a historian and the daughter of Nicolás Catena. They share a love of Cabernet Franc. This wine comes from chalky soils in Gualtallary, in the Uco Valley, at about 4,800 feet. It is mostly Cabernet Franc with a little Malbec.",
     "trivia": [
-      "The Gualtallary bottling received a perfect 100-point score from Robert Parker's Wine Advocate, one of the rarest scores in wine criticism and one that immediately drove up demand and price.",
-      "Gualtallary is in the Uco Valley, one of Argentina's most dynamic wine regions. Its extreme elevation and limestone soils are quite different from the warmer, lower-altitude Mendoza of traditional Argentine wine fame.",
-      "Cabernet Franc is increasingly recognized as one of the world's great red varieties when planted in appropriate sites. Gualtallary's limestone appears to produce something comparable to the finest Loire Valley expressions."
+      "The 'enemy' in the name is the one inside: the inner battles that make us who we are.",
+      "Alejandro Vigil ages the wine in very old, large oak casks.",
+      "Adrianna Catena grew up drinking old Bordeaux with her father."
     ],
     "file": "reds"
   },
@@ -9717,18 +9721,18 @@
       "Tobacco",
       "Spice"
     ],
-    "tableside": "Named for the infernal heat of Paso Robles summers, Hell's Kitchen is Jada's Rhône-variety blend with unusual additions of Graciano and Tannat. A mouthful in every sense. For guests who want big, interesting, and slightly unusual.",
+    "tableside": "A big Paso Robles blend led by Syrah, with Grenache, Graciano and Tannat. Named for the New York neighborhood, not the weather. Dark fruit, pepper and violets. We also have Jada's Jersey Girl Syrah.",
     "pairings": [
       "BBQ",
       "Short rib",
       "Lamb",
       "Strong aged cheeses"
     ],
-    "story": "Graciano and Tannat in a Paso Robles blend is unusual. Both varieties are known for intense tannins and dark fruit, and adding them to Syrah and Grenache produces something with extraordinary concentration and structure. Jada's name gestures at the conditions required to ripen these varieties: extreme heat, extreme sun, extreme ambition.",
+    "story": "Hell's Kitchen is Jada's signature Rhône-style blend, grown on their own vineyard in the Willow Creek District. Graciano, a Spanish grape, and Tannat, from southwest France, add color and grip to the Syrah and Grenache. The Messina family founded Jada in 1999.",
     "trivia": [
-      "Tannat is the traditional variety of the Madiran appellation in southwest France, where it produces wines of such tannic intensity that regulations require blending with at least one other variety. In Uruguay, it was adopted in the 19th century and has become that country's signature grape.",
-      "Graciano is one of Spain's most ancient varieties. Historically used as a blending component in Rioja, it fell out of favor in the 20th century but is experiencing a renaissance.",
-      "Paso Robles' peak summer temperatures regularly exceed 110°F, making it one of the hottest grape-growing areas in the United States, earning Hell's Kitchen its name."
+      "The label shows a city skyline.",
+      "Founder Jack Messina is from Brooklyn.",
+      "The Riboli family, also winemakers, now own Jada."
     ],
     "file": "reds"
   },
@@ -9759,18 +9763,18 @@
       "Mineral",
       "Exceptional length and complexity"
     ],
-    "tableside": "Monte Bello is the wine that beat the First Growths at the 30th anniversary Paris Tasting in 2006. This is the most important American wine on the list, and one of the most important wines on earth. For a guest celebrating something extraordinary.",
+    "tableside": "Monte Bello is one of America's great Cabernets, from high in the Santa Cruz Mountains. The 1971 was in the famous Paris Tasting of 1976, and it won the rematch thirty years later. For a guest celebrating something big.",
     "pairings": [
       "Prime rib",
       "Lamb rack",
       "Venison",
       "Aged hard cheeses"
     ],
-    "story": "Ridge Vineyards planted Monte Bello's limestone ridgeline in the Santa Cruz Mountains in the 1940s. The wine became internationally famous in 2006 when a rematch of the 1976 Paris Tasting was held and Ridge Monte Bello placed first among all wines: red and white, American and French. Paul Draper made it one of California's most age-worthy Cabernets over a 50-year career.",
+    "story": "Monte Bello is a Cabernet-based blend from Ridge's mountain vineyard above Silicon Valley. The first Monte Bello wine was made in 1892, and Ridge has made it since 1962. In Paris in 1976 the 1971 placed fifth among the reds. When the same wines were tasted again in 2006, it came first.",
     "trivia": [
-      "At the original 1976 Judgment of Paris, the 1971 Ridge Monte Bello came in fifth. California still won the red category overall (Stag's Leap took first), but Monte Bello wasn't the top American wine. In the 2006 rematch, Monte Bello came first by 18 points, a remarkable vindication of the wine's aging potential.",
-      "Paul Draper worked at Ridge for over 50 years, becoming one of the most respected winemakers in American history. He stepped back from day-to-day winemaking around 2016 but has remained involved as a consultant.",
-      "Monte Bello's limestone soils at elevations up to 2,600 feet in the Santa Cruz Mountains produce Cabernet that's more mineral and less fruit-forward than valley-floor Napa, often described as the most 'Bordeaux-like' wine in California."
+      "It won the 2006 tasting by 18 points.",
+      "Paul Draper made the 1971 without any formal training in winemaking.",
+      "The winery sits at 2,300 feet."
     ],
     "file": "reds"
   },
@@ -9800,20 +9804,21 @@
       "Tobacco",
       "Monumental complexity"
     ],
-    "tableside": "The Rudd flagship: above Samantha's in the estate hierarchy. This is the full expression of what their Oakville vineyard can produce, blended with total precision and aged with care. For the table celebrating something extraordinary. The most expensive Rudd on the list and worth every dollar.",
+    "tableside": "Rudd's top wine, from their estate in Oakville. Nearly all Cabernet Sauvignon with a little Cabernet Franc. Dense, dark and polished. We also list Samantha's and Crossroads from the same estate.",
     "pairings": [
       "Prime rib",
       "Beef tenderloin",
       "Lamb rack",
       "Aged hard cheeses"
     ],
-    "story": "The Rudd Oakville Estate Proprietary Red is the estate's most ambitious expression, a Bordeaux-variety blend assembled from the best lots across all of Rudd's Oakville holdings. It represents the culmination of their sustainable farming philosophy and decades of experience with these specific sites. Having the Crossroads ($168), Samantha's ($342), and Proprietary ($485) all on the list gives guests a complete picture of the estate's hierarchy.",
+    "story": "The Oakville Estate Red is the best of what Rudd's vineyard gives each year. The vines grow on red volcanic soil and an alluvial fan on the eastern side of Oakville. The 2019 is Cabernet Sauvignon with 7% Cabernet Franc. Natalie Bath is the winemaker.",
     "trivia": [
-      "At $485, the Rudd Proprietary is among the most expensive wines on the list. The price reflects both the quality of the Oakville terroir and the estate's reputation built over decades.",
-      "The contrast between the Rudd Crossroads ($168), Samantha's ($342), and Proprietary ($485) offers a complete picture of how the same estate scales quality and price within a single lineup. A useful teaching tool for guests interested in how Napa pricing works.",
-      "Proprietary blends in Napa often exceed single-varietal wines in price because they represent the estate's ultimate curation, only the best lots from the best blocks, assembled without constraints of any single variety or site."
+      "Leslie Rudd bought the estate in 1996, and the first vintage was 2000.",
+      "Natalie Bath first worked in the Rudd cellar in 2012.",
+      "St. Supéry, owned by Chanel, bought Rudd Estate in 2026."
     ],
-    "file": "reds"
+    "file": "reds",
+    "_verify": "Card says 14.5% ABV. A retailer lists the 2019 at 14.9%. Check the label."
   },
   {
     "id": "073",
@@ -9840,18 +9845,18 @@
       "Mineral",
       "Elegant structure"
     ],
-    "tableside": "Virginia Bordeaux blend from one of the state's most respected producers. Delaplane sources from multiple Virginia AVAs and assembles this blend as a statement of what the state can do with the classic Bordeaux varieties. A good choice for local pride, and worth the recommendation on its own merits.",
+    "tableside": "A Virginia Bordeaux-style blend from Delaplane Cellars, a family winery in the Blue Ridge foothills. Cabernet Franc, Cabernet Sauvignon, Merlot and Petit Verdot. A good local bottle to recommend.",
     "pairings": [
       "Beef",
       "Lamb",
       "Duck",
       "Hard cheeses"
     ],
-    "story": "Delaplane Cellars is based in the foothills of the Blue Ridge Mountains and sources from some of Virginia's finest vineyard sites. The Piedmont Station blend (named for Piedmont Station, the village of Delaplane's name until 1874, after its railroad stop) combines the classic Bordeaux varieties in proportions that work for Virginia's climate: Cab Franc for structure and aromatics, Merlot for roundness, Cab Sauv and Petit Verdot for concentration and color.",
+    "story": "Jim and Betsy Dolphin built Delaplane Cellars on Lost Mountain, looking over the Crooked Run Valley, and opened it around 2010. Jim learned winemaking from Jim Law at Linden Vineyards. Piedmont Station was the original name of the village of Delaplane, which grew up around a railroad stop.",
     "trivia": [
-      "Virginia's wine industry has grown from fewer than 10 wineries in 1980 to over 300 today, one of the fastest growth rates of any American wine region. Thomas Jefferson's failed attempts at growing European vines at Monticello in the 18th century are now seen as precursors to the industry that finally succeeded two centuries later.",
-      "The Virginia Piedmont (the gentle hills between the Blue Ridge Mountains and the tidal coastal plain) has proven particularly suited to Bordeaux varieties, especially Cab Franc. The combination of red clay soils, moderate rainfall, and warm summers produces wines with genuine character.",
-      "Virginia's climate has been compared to that of Bordeaux, both regions experience Atlantic maritime influence and similar latitude. Virginia is warmer and more humid, but the best producers have learned to manage these conditions."
+      "The village was renamed in 1874 for W. E. Delaplane, who ran the general store.",
+      "In 1861 Stonewall Jackson's troops boarded trains at Piedmont Station, the first time a railroad carried soldiers to a battle.",
+      "The winery is a few minutes from RdV."
     ],
     "file": "reds"
   },
@@ -9880,18 +9885,18 @@
       "Rustic character",
       "Textured finish"
     ],
-    "tableside": "Rusticity leans into the name: Cab Franc and Petit Verdot, minimal softening. More angular and savory than the Piedmont Station blend. For guests who want something Virginian rather than an imitation of Bordeaux.",
+    "tableside": "Cabernet Franc and Petit Verdot from Delaplane Cellars. Firmer and more savory than their Piedmont Station blend. For guests who want a Virginia red with some grip.",
     "pairings": [
       "Game meats",
       "Duck",
       "Lamb",
       "Aged hard cheeses"
     ],
-    "story": "Rusticity uses only Cab Franc and Petit Verdot in a blend that emphasizes Virginia's character rather than conforming to an international template. The name celebrates rather than apologizes for the wine's rustic quality: the pencil shaving and tobacco notes from Virginia Cab Franc, dense color from Petit Verdot, and an overall sense that this wine comes from a specific place.",
+    "story": "Rusticity is a two-grape blend from Jim and Betsy Dolphin's winery in Delaplane. Cabernet Franc brings the red fruit and herbs, and Petit Verdot brings color and tannin. Jim Dolphin makes the wines himself.",
     "trivia": [
-      "Petit Verdot is normally a minor blending variety in Bordeaux. In Virginia it ripens more consistently than in most French regions, allowing producers to use it more prominently than anywhere else in the world.",
-      "'Rusticity' as a label name is unusual in an industry that generally projects polish and prestige. Delaplane's honest embrace of the term suggests genuine confidence in what their wine actually is.",
-      "Virginia's Cab Franc frequently shows tobacco, cedar, and pencil-lead notes characteristic of cooler-climate expressions, more similar to Loire Franc than to riper California interpretations."
+      "Jim Dolphin worked in real estate before he built the winery.",
+      "He studied winemaking with Jim Law of Linden Vineyards.",
+      "We also list Delaplane's Piedmont Station blend."
     ],
     "file": "reds"
   },
@@ -9920,18 +9925,18 @@
       "Structured tannins",
       "Long savory finish"
     ],
-    "tableside": "Virginia Cabernet Sauvignon from one of the state's oldest and most established producers. Gray Ghost has been farming in Rappahannock County since the 1980s. Structured, savory, and regional, not trying to be Napa, just being itself.",
+    "tableside": "Virginia Cabernet Sauvignon from Gray Ghost, a family winery in Rappahannock County that has been open since 1994. Structured and savory. A good bottle for guests who want to drink local.",
     "pairings": [
       "Beef",
       "Lamb",
       "Short rib",
       "Hard cheeses"
     ],
-    "story": "Al and Cheryl Kellert founded Gray Ghost in the 1980s, making it one of Virginia's pioneering estates. Their Amissville vineyards sit in Rappahannock County in the foothills of the Blue Ridge, where elevations moderate the summer heat and the red clay soils provide the drainage and mineral character that give the wines their distinctively Virginian quality.",
+    "story": "Al and Cheryl Kellert planted their first vines in Amissville in 1986, on what had been a horse farm. They sold their grapes to other wineries for years before opening Gray Ghost in 1994. Al is the winemaker.",
     "trivia": [
-      "Gray Ghost's name references the Confederate cavalry raider John S. Mosby, known as the 'Gray Ghost' for his ability to appear suddenly, strike, and disappear. Mosby operated extensively in Rappahannock County throughout the Civil War.",
-      "Rappahannock County is one of Virginia's least developed and most scenically intact regions. Strict land-use regulations have prevented the suburban sprawl that has consumed much of northern Virginia's agricultural land.",
-      "Gray Ghost has been making Cabernet Sauvignon since the early 1990s, giving them decades of experience with the variety in Virginia conditions that most newer producers are only beginning to accumulate."
+      "The Gray Ghost was Confederate cavalry colonel John S. Mosby. One of Al Kellert's relatives rode with him.",
+      "Volunteers help pick the grapes every harvest.",
+      "The tasting room is full of Civil War paintings and memorabilia."
     ],
     "file": "reds"
   },
@@ -9958,18 +9963,18 @@
       "Earth",
       "Approachable structure"
     ],
-    "tableside": "The more accessible Gray Ghost. A Bordeaux blend at a better price from the same Amissville vineyards. Good for tables that want to explore Virginia reds without committing to the higher-end bottles.",
+    "tableside": "Gray Ghost's Bordeaux-style blend, made from all five red Bordeaux grapes. Dark fruit and soft tannins. An easy way into Virginia reds.",
     "pairings": [
       "Beef",
       "Chicken",
       "Burgers",
       "Light meats"
     ],
-    "story": "The Ranger's Reserve is Gray Ghost's entry into the Virginia Bordeaux blend category: designed for earlier drinking and broader appeal than the single-varietal Cabernet. The name continues the Civil War-era Mosby theme that runs through the winery's identity.",
+    "story": "Ranger Reserve blends Cabernet Sauvignon, Petit Verdot, Merlot, Cabernet Franc and Malbec from the Kellert family's vineyard in Amissville. The name keeps to the winery's Mosby theme: his cavalrymen were known as Mosby's Rangers.",
     "trivia": [
-      "The John S. Mosby legacy in Rappahannock County is so pervasive that the area is sometimes called 'Mosby Country' in local tourism marketing. The guerrilla leader's near-mythological status has been adapted into the Gray Ghost brand.",
-      "Virginia's Bordeaux blends tend to be more approachable young than single-varietal Cabernets from the same estates. The Merlot component softens tannins and adds roundness.",
-      "At $91, Ranger's Reserve is one of the more modestly priced bottles on the list from a family-run Virginia estate with decades of experience."
+      "Al and Cheryl Kellert planted the vineyard in 1986.",
+      "The winery opened on July 9, 1994.",
+      "We also list Gray Ghost's Cabernet Sauvignon and Petit Verdot."
     ],
     "file": "reds"
   },
@@ -9999,18 +10004,18 @@
       "Dense tannins",
       "Long powerful finish"
     ],
-    "tableside": "Virginia Petit Verdot as a varietal wine. Something you'll rarely see anywhere outside the state. Petit Verdot is too late-ripening for Bordeaux, but Virginia's warm summer consistently ripens it fully. Deep color, powerful tannins, and a spice character that's unusual. Great talking point for guests who know their Bordeaux varieties.",
+    "tableside": "Petit Verdot on its own, which you rarely see outside Virginia. In Bordeaux it is a small part of the blend. Here it gets fully ripe. Deep color, firm tannins and spice.",
     "pairings": [
       "Short rib",
       "Beef tenderloin",
       "Lamb",
       "Strong aged cheeses"
     ],
-    "story": "Petit Verdot as a varietal expression is almost exclusively a Virginia phenomenon. In Bordeaux it's never more than 5% of any blend because it can't ripen consistently. Virginia's warm summers change that equation entirely: the grape ripens fully and produces wines of extraordinary color, concentration, and spice. Gray Ghost has been making varietal Petit Verdot longer than almost any other estate in the state.",
+    "story": "Petit Verdot is one of the grapes Al and Cheryl Kellert grow at Gray Ghost in Amissville, in Rappahannock County. It also goes into their Ranger Reserve blend. Al Kellert makes the wines.",
     "trivia": [
-      "Petit Verdot's name means 'little green' in French. A reference to the grape's tendency to remain green and unripe in cooler years in Bordeaux. In Virginia's warmer climate, this is rarely an issue.",
-      "The variety's deep pigmentation makes it one of the most intensely colored red wines possible. Some Virginia Petit Verdots are nearly opaque even at standard dilution.",
-      "Virginia's success with Petit Verdot has attracted attention from wine researchers studying how climate change may shift the balance of Bordeaux varieties. If Bordeaux warms significantly, Petit Verdot may become more viable there too."
+      "Petit Verdot means 'little green', because it ripens late.",
+      "Al Kellert has served on the Virginia Winegrowers Advisory Board.",
+      "The Kellerts were among the early growers in Virginia's modern wine scene."
     ],
     "file": "reds"
   },
@@ -10039,18 +10044,18 @@
       "Light structure",
       "Savory finish"
     ],
-    "tableside": "Cab Franc from Charlottesville, made by a producer who also works in Burgundy. Michael Shaps understands what good Cab Franc should taste like at its source and brings that understanding to Virginia. The tobacco and pencil-shaving character here is unmistakably the variety, and unmistakably Virginia.",
+    "tableside": "Cabernet Franc from Michael Shaps in Charlottesville. He trained in Burgundy and still makes wine there. Red fruit, tobacco and herbs. One of the best-known names in Virginia wine.",
     "pairings": [
       "Duck",
       "Pork",
       "Salmon",
       "Soft cheeses"
     ],
-    "story": "Michael Shaps is unusual among Virginia winemakers: he splits his time between his Virginia Wineworks project and making Burgundy at his French domaine. This transatlantic perspective gives him a particular understanding of where Virginia's strengths lie, and Cab Franc is clearly one of them. The grape's tobacco and herb character is a virtue in Virginia's cooler Red Clay terroir.",
+    "story": "Michael Shaps studied winemaking in Beaune, in Burgundy, and came to Virginia in 1995 to make the wine at Jefferson Vineyards. He started his own label in 2004. The same year he opened a small winery in Meursault with his old mentor, and it now carries his name, Maison Shaps.",
     "trivia": [
-      "Michael Shaps's ability to work simultaneously in Burgundy and Virginia reflects a broader trend of experienced winemakers taking Virginia's terroir seriously on the international stage.",
-      "Charlottesville is the center of Virginia's wine culture: surrounded by multiple AVAs and home to some of the state's most ambitious producers.",
-      "Cab Franc's tobacco and herb notes at lower alcohol levels make it naturally food-friendly in a way that bigger, riper reds often aren't."
+      "His Charlottesville winery also makes wine for many other Virginia wineries.",
+      "You can taste his Burgundies in the Charlottesville tasting room.",
+      "He read about Virginia in a wine magazine while working in Burgundy."
     ],
     "file": "reds"
   },
@@ -10076,18 +10081,18 @@
       "Light herbs",
       "Fresh structure"
     ],
-    "tableside": "The most accessible Virginia Cab Franc on the list: lighter, fresher, and very food-friendly. Paradise Springs is a boutique Clifton producer close to the DC suburbs. Good entry-level Virginia red for guests exploring local wine for the first time.",
+    "tableside": "Cabernet Franc from Paradise Springs in Clifton, the closest winery to Washington. Lighter and fresh, with red fruit. A good first Virginia red for a guest who is curious.",
     "pairings": [
       "Chicken",
       "Pork",
       "Light pasta",
       "Soft cheeses"
     ],
-    "story": "Paradise Springs is a small family winery in Clifton, one of the Virginia wine appellations closest to the Washington DC metro area. The Cab Franc is their signature wine and reflects the lighter, more aromatic style that's emerging from younger Virginia producers who prioritize freshness over concentration.",
+    "story": "Kirk Wiles and his mother, Jane Kincheloe Wiles, founded Paradise Springs in 2007 on land that has been in their family since a 1716 grant from Lord Fairfax. It was the first winery in Fairfax County. The county argued it was not a farm use, and the tasting room did not open until 2010.",
     "trivia": [
-      "Paradise Springs is Fairfax County's first winery. Clifton sits just 30 miles from Washington DC, making it one of the most accessible wine destinations in the state. The property borders the Bull Run River and the surrounding Occoquan watershed.",
-      "Virginia's proximity to Washington DC has created an engaged, educated wine consumer base that supports quality-focused producers. Restaurant demand from the capital has helped elevate overall standards across the state.",
-      "Paradise Springs at $60 is the most affordable Virginia red on the list, a useful starting point for guests curious about local wine who aren't ready to commit to RdV pricing."
+      "The name comes from spring water that was bottled in Clifton in 1910.",
+      "The first vines they planted, in 2008, were Cabernet Franc.",
+      "The tasting room started out in an old log cabin on the property."
     ],
     "file": "reds"
   },
@@ -10117,18 +10122,18 @@
       "Medium structure",
       "Elegant finish"
     ],
-    "tableside": "RdV is Virginia's most prestigious estate, built with resources and ambition comparable to top Napa producers. Friends and Family is the second label: lighter, more accessible, and still serious. A great way to introduce guests to RdV's philosophy before committing to the flagship wines.",
+    "tableside": "RdV is Virginia's most famous estate, near Middleburg. Friends and Family is their house red, a blend of the estate's Bordeaux grapes. The easiest way to try RdV. We also have Rendezvous and Lost Mountain.",
     "pairings": [
       "Beef",
       "Duck",
       "Lamb",
       "Hard cheeses"
     ],
-    "story": "Rutger de Vink built RdV with the explicit goal of making Virginia wine that could compete with the best in the world. Joshua Grainer MW is the winemaker, and the estate grows Cab Franc, Merlot, and Cab Sauv in the Middleburg foothills with the precision of a first-growth estate. The Bouygues family, owners of Château Montrose in Bordeaux, bought the estate in June 2024 and are renaming it Lost Mountain. Friends and Family is the second label: wine from younger vines and second-selection lots.",
+    "story": "Rutger de Vink, a former Marine, founded RdV in 2006 to make a Bordeaux-style red that could stand with the best. Joshua Grainer, a Master of Wine, has made the wines from the start. Friends and Family is made from the wine that does not go into the two main bottlings. In 2024 the Bouygues family, owners of Château Montrose in Bordeaux, bought the estate.",
     "trivia": [
-      "RdV stands for Rutger de Vink's initials. The estate was sold in June 2024 to the Bouygues family, owners of Château Montrose in Bordeaux, and is being renamed Lost Mountain.",
-      "RdV's estate has been profiled in major national and international wine publications as evidence that Virginia can produce seriously competitive wine. The estate's Wine Spectator scores consistently place it at the top of Virginia's quality hierarchy.",
-      "Middleburg, Virginia has historically been one of the wealthiest equestrian communities in the country: the concentration of agricultural land, old money, and a clientele that understands quality farming has supported RdV's high-investment approach."
+      "RdV are the founder's initials.",
+      "The estate is being renamed Lost Mountain.",
+      "It was the Bouygues family's first winery outside France."
     ],
     "file": "reds"
   },
@@ -10158,18 +10163,18 @@
       "Firm structure",
       "Long complex finish"
     ],
-    "tableside": "The Rendezvous is RdV's Merlot-dominant blend: the softer, more elegant side of Virginia terroir. Still serious, still built for the table. For guests who want something more immediately approachable than Lost Mountain.",
+    "tableside": "Rendezvous is RdV's second wine, usually led by Merlot. Softer and ready sooner than Lost Mountain. For guests who want to try the estate without going to the top bottle.",
     "pairings": [
       "Beef",
       "Duck confit",
       "Lamb",
       "Aged hard cheeses"
     ],
-    "story": "Rendezvous is RdV's Merlot-led blend: generally ready earlier and more approachable than the Cab Franc-dominant Lost Mountain. It demonstrates RdV's understanding that Virginia terroir can produce both immediate pleasure and long-term aging potential from the same vineyards.",
+    "story": "RdV makes two main wines from about sixteen acres of vines: Lost Mountain and Rendezvous. Rendezvous is a blend of the estate's four Bordeaux grapes often with Merlot in the lead. About 1,000 cases are made a year.",
     "trivia": [
-      "Merlot performs particularly well in Virginia because the variety ripens earlier than Cabernet Sauvignon. In regions where late-season rains can be a problem, early ripening varieties have a natural advantage.",
-      "RdV's Rendezvous and Lost Mountain represent two philosophical approaches to Virginia red wine: one that prioritizes roundness and approachability (Rendezvous), and one that prioritizes structure and longevity (Lost Mountain).",
-      "The 2020 vintage in Virginia was considered excellent. Dry conditions through harvest and warm temperatures produced ripe, concentrated wines with good acid retention."
+      "Joshua Grainer has been the winemaker since the first vintage.",
+      "Bordeaux consultant Eric Boissenot helps with the blends.",
+      "The owners of Château Montrose bought the estate in 2024."
     ],
     "file": "reds"
   },
@@ -10199,18 +10204,18 @@
       "Firm structured tannins",
       "Extraordinary length"
     ],
-    "tableside": "RdV's flagship. Lost Mountain is Virginia's most serious red wine. Cab Franc-dominant, built for long cellaring, and priced like the top-tier wine it is. For tables celebrating something important and willing to invest in something world-class from their home state.",
+    "tableside": "Lost Mountain is RdV's top wine and the best-known red in Virginia. A Cabernet Sauvignon-led blend, built to age. For a table celebrating something and wanting to drink local.",
     "pairings": [
       "Beef tenderloin",
       "Venison",
       "Lamb rack",
       "Aged hard cheeses"
     ],
-    "story": "Lost Mountain is named for the ridge visible from RdV's vineyard in the Middleburg hills. It's the estate's ultimate expression of Virginia terroir: Cab Franc providing the backbone, the region's red clay soils giving the mineral character, and precise farming producing the concentration that justifies the price. It ages differently from Napa Cabernet. Virginia's higher acid and cooler nights produce something more Bordeaux-like in its development arc.",
+    "story": "Lost Mountain is the flagship of the estate that Rutger de Vink founded in 2006. It is a blend of estate-grown Cabernet Sauvignon, Merlot, Cabernet Franc and Petit Verdot, and about 1,200 cases are made a year. The estate itself is now taking the name Lost Mountain under its new owners, the Bouygues family of Château Montrose.",
     "trivia": [
-      "Lost Mountain has been served at White House state dinners, a recognition of its quality that has done more for Virginia's wine reputation than any amount of critical scoring.",
-      "The iron content in Virginia's red clay soils is thought to contribute to the distinctive mineral quality in wines like Lost Mountain, a terroir characteristic that's hard to replicate elsewhere.",
-      "RdV releases Lost Mountain only when the estate believes it's ready: sometimes holding back vintages for years before release, a practice more common in Bordeaux than in American wine culture."
+      "Rutger de Vink nearly called the winery Lost Mountain. A Bordeaux consultant suggested RdV instead.",
+      "The blend changes each year.",
+      "Joshua Grainer, the winemaker, is a Master of Wine."
     ],
     "file": "reds"
   },
@@ -10239,18 +10244,18 @@
       "Dense tannins",
       "Long austere finish"
     ],
-    "tableside": "Virginia Tannat, one of the most unusual wines on the list. Tannat is native to the Basque region of France and is the signature variety of Madiran and Uruguay. Walsh grows it in Loudoun County and produces a wine of extraordinary structure. For guests who want the most tannic, unconventional Virginia red.",
+    "tableside": "Virginia Tannat, one of the biggest reds on the list. Tannat is the grape of Madiran in southwest France. Very ripe and powerful, with firm tannins. For guests who want something bold and unusual.",
     "pairings": [
       "Short rib",
       "Game meats",
       "Lamb",
       "Strong aged cheeses"
     ],
-    "story": "Walsh Family Winery farms in Purcellville in Loudoun County, one of Virginia's most active wine-growing areas. Their decision to plant Tannat reflects the experimental spirit that defines the best Virginia producers. A willingness to try varieties outside the Bordeaux template to see what the state's soils can do with them. Tannat's high tannin and dark fruit character is surprisingly well-suited to Virginia's red clay soils.",
+    "story": "Nate and Sarah Walsh started Walsh Family Wine in 2014, when they took a lease on Bethany Ridge, a vineyard in Loudoun County. Their Tannat comes from that site. Nate was the winemaker at Sunset Hills before going out on his own.",
     "trivia": [
-      "Tannat is the signature variety of Madiran in southwest France, where appellation rules require blending with at least one other variety to soften its formidable tannins. Walsh's varietal Tannat makes no such concession.",
-      "In Uruguay, Tannat was introduced by Basque immigrants in the 19th century and has become the country's national grape, producing wines generally rounder and more approachable than French Madiran.",
-      "Loudoun County, Virginia, sometimes called 'DC Wine Country', has one of the highest concentrations of wineries per square mile of any county in the state."
+      "The Walshes opened their Purcellville tasting room in 2019.",
+      "They share their winery with young winemakers who are starting their own labels.",
+      "Tannat is also the national grape of Uruguay."
     ],
     "file": "reds"
   },
@@ -10280,18 +10285,18 @@
       "Light earth",
       "Elegant finish"
     ],
-    "tableside": "Walsh's approachable expression. A Merlot-led Bordeaux blend named for the peony flower that grows on the estate. Lighter and more immediately drinkable than the Tannat. Good for tables that want Virginia red at a fair price without the intensity.",
+    "tableside": "Walsh's red blend: Merlot with Cabernet Franc and Petit Verdot. Softer and easier than their Tannat. A good Virginia red for the table.",
     "pairings": [
       "Duck",
       "Pork",
       "Light beef dishes",
       "Soft cheeses"
     ],
-    "story": "'Paeonia' is the Latin name for the peony flower, which grows throughout the Walsh estate in Purcellville. The blend leads with Merlot for roundness, Cab Franc adds the tobacco and pencil-shaving notes that are Virginia's signature, and Petit Verdot contributes color and structure. Designed as the estate's everyday expression, something to enjoy without ceremony.",
+    "story": "Paeonia is the blend from Nate and Sarah Walsh, who farm several vineyards across Loudoun County. Sarah worked in wine sales and teaching, and Nate in the cellar. They met in 2012, married in 2013 and started the winery in 2014.",
     "trivia": [
-      "Walsh Family's pairing of a serious tannic wine (Tannat) with an approachable everyday blend (Paeonia) gives the winery a wine for every type of guest and every price point.",
-      "The peony (Paeonia) has been cultivated in China for over 2,000 years as both an ornamental flower and a medicinal plant. It arrived in Europe in the 18th century and has been a garden staple ever since.",
-      "At $75, Paeonia sits just above the Paradise Springs Cab Franc as an easy recommendation for guests curious about local wine at an accessible price."
+      "Paeonia is the botanical name for the peony.",
+      "There is a Paeonia white as well.",
+      "Their vineyards include Bethany Ridge, Twin Notch and North Gate."
     ],
     "file": "reds"
   },
@@ -10327,13 +10332,14 @@
       "Grilled lamb",
       "Hard aged cheeses"
     ],
-    "story": "Howard O'Brien Jr. bought the Northpoint property in Markham in 2003, on steep, rocky slopes in the Blue Ridge foothills of Fauquier County, and the winery began producing wine in 2005. Tannat has become the estate's calling card, made as a Limited Reserve, a late harvest wine and a rosé.",
+    "story": "Howard O'Brien Jr. bought the Northpoint property in Markham in 2002. The winery made its first wines in 2005 and opened its tasting room the next year. It sits at the top of a steep hill in Fauquier County. Tannat has become the estate's calling card, made as a Limited Reserve and as a late harvest wine.",
     "trivia": [
       "Tannat is the signature grape of Madiran in southwest France and the national grape of Uruguay.",
-      "Tannat carries some of the highest tannin levels of any red grape, which is the trait its name is usually traced to.",
-      "Château O'Brien sits on the Fauquier County Wine Trail, about an hour west of Clifton."
+      "Northpoint was the name of the old railroad depot here, which shipped apples.",
+      "Howard O'Brien often pours the wines himself."
     ],
-    "file": "reds"
+    "file": "reds",
+    "_verify": "The card has no ABV. Read it off the label."
   },
   {
     "id": "085a",
@@ -10367,13 +10373,14 @@
       "Grilled sausage",
       "Mushroom dishes"
     ],
-    "story": "Howard O'Brien Jr. bought the Northpoint property in Markham in 2003, on steep, rocky slopes in the Blue Ridge foothills of Fauquier County, and the winery began producing wine in 2005. Tannat has become the estate's calling card, made as a Limited Reserve, a late harvest wine and a rosé.",
+    "story": "Howard O'Brien Jr. bought the Northpoint property in Markham in 2002. The winery made its first wines in 2005 and opened its tasting room the next year. It sits at the top of a steep hill in Fauquier County, and is best known for Tannat.",
     "trivia": [
       "Mourvèdre is the M in the Rhône GSM blend of Grenache, Syrah and Mourvèdre.",
-      "Red Bandol on the Provence coast must contain at least 50% Mourvèdre.",
-      "Spain calls the same grape Monastrell, and in Australia and California it has long been known as Mataro."
+      "Spain calls the same grape Monastrell.",
+      "We also list Château O'Brien's Tannat Reserve."
     ],
-    "file": "reds"
+    "file": "reds",
+    "_verify": "The card has no ABV. Read it off the label."
   },
   {
     "id": "8021",
@@ -12571,17 +12578,17 @@
       "Cracked pepper",
       "Toasted oak"
     ],
-    "tableside": "L'Aventure is a French producer who found in Paso Robles the freedom to blend Syrah, Cabernet, and Petit Verdot simultaneously. Optimus delivers dark plum, black olive, cracked pepper, and toasted oak. Paso Robles concentration with serious winemaking behind it.",
+    "tableside": "A Frenchman's Paso Robles blend of Syrah, Cabernet and Petit Verdot. He left Bordeaux because the rules would not let him mix those grapes. Dark plum, black olive and pepper. Big and rich.",
     "pairings": [
       "Grilled red meat",
       "Lamb",
       "Aged cheese"
     ],
-    "story": "Stephan Asseo left Bordeaux in the late 1990s, frustrated by the AOC restrictions on what he could plant and blend. He found in Paso Robles the freedom to work with Syrah, Cabernet, Grenache, and Petit Verdot simultaneously, producing wines that don't fit any European category but stand on their own terms.",
+    "story": "Stephan Asseo made wine in Bordeaux for 17 years before moving his family to Paso Robles and founding L'Aventure in 1998. He wanted to blend Bordeaux and Rhône grapes, which French appellation rules do not allow. Optimus is one of his 'Paso blends'. The estate is in the Willow Creek District, on the west side.",
     "trivia": [
-      "Stephan Asseo left France specifically because Bordeaux regulations prohibited him from blending Rhône varieties like Syrah with Bordeaux varieties like Cabernet. Something he considered essential to his vision.",
-      "Paso Robles sits on a similar latitude to the southern Rhône but has a continental climate rather than Mediterranean. The diurnal temperature swings can exceed 50°F, preserving freshness in very ripe grapes.",
-      "L'Aventure, French for 'the adventure', references Asseo's decision to leave the certainty of French winemaking tradition for the unknown of California."
+      "L'Aventure is French for 'the adventure'.",
+      "Asseo looked at vineyards from South Africa to Lebanon before choosing Paso Robles.",
+      "His daughter Chloé works at the winery."
     ]
   },
   {
@@ -12609,18 +12616,19 @@
       "Violet",
       "White pepper"
     ],
-    "tableside": "Jolie-Laide makes wines from obscure French varieties almost nobody else grows in California. Glou d'État is built on Valdiguié with Mourvèdre and Grenache: strawberry, cranberry, violet, and white pepper at 12.5% alcohol. Light, chillable, and fun.",
+    "tableside": "A light, juicy California red built on Valdiguié with Mourvèdre and Grenache. Strawberry, cranberry and white pepper. Low in alcohol and easy to drink. For guests who like lighter reds.",
     "pairings": [
       "Charcuterie",
       "Pizza",
       "Light fish dishes"
     ],
-    "story": "Jolie-Laide makes wines from obscure French varieties grown in California. The name means 'unconventionally attractive' in French, which describes both the wines and the philosophy. Scott Schultz sources from old California vineyards planted with varieties most producers have never heard of.",
+    "story": "Scott Schultz, a former sommelier, started Jolie-Laide in 2010 in Sebastopol, and his partner Jenny Schultz makes the wines with him. Glou d'État is their take on a European house wine, blended from vineyards around California.",
     "trivia": [
-      "Valdiguié was once widely planted in California under the mistaken name 'Napa Gamay'. DNA testing in the 1990s revealed it was actually a southern French variety unrelated to Beaujolais Gamay.",
-      "At 12.5% alcohol, Glou d'État is one of the lowest-alcohol reds on the list, a deliberate choice that makes it exceptionally versatile with food.",
-      "Jolie-Laide takes its name from the French concept of beauty found in unconventional places. The winery's entire philosophy is built around varieties and styles that mainstream California ignores."
-    ]
+      "Jolie-laide means 'pretty-ugly' in French, a term for something beautiful in an unconventional way.",
+      "A different artist designs the label for each vintage.",
+      "The first vintage was 500 cases."
+    ],
+    "_verify": "The list says Sonoma. Retailers describe the 2023 as a California blend from several regions, and list it as organic. Check the appellation and any organic mark on the label."
   },
   {
     "id": "975",
@@ -13364,18 +13372,18 @@
       "Sandy earth",
       "Cranberry"
     ],
-    "tableside": "Evangelho is a field blend planted in forty feet of sand, which meant phylloxera could never reach the roots, so these vines are still on their originals. Lighter and more perfumed than the Monte Rosso. Serve it with a slight chill if the guest wants.",
+    "tableside": "An old field blend, mostly Zinfandel with Mourvèdre and Carignan, from vines planted in the 1890s in deep sand. The vines are still on their own roots. Fresher and more perfumed than Bedrock's Monte Rosso.",
     "pairings": [
       "Charcuterie",
       "Roast pork",
       "Duck",
       "Mushroom dishes"
     ],
-    "story": "The Evangelho vineyard in Contra Costa County was planted in the 1890s on forty foot deep banks of pure sand near the Sacramento River delta. Bedrock now owns and farms it, part of a broader effort to preserve California's surviving pre-Prohibition plantings.",
+    "story": "The Evangelho vineyard is in Antioch, in Contra Costa County, on forty-foot banks of sand near the Sacramento River delta. A Portuguese family from the Azores planted it in the 1890s. The Evangelho family farmed it for decades. Bedrock now owns part of it and leases the rest from the power company PG&E.",
     "trivia": [
-      "Phylloxera cannot move through pure sand, which is why these vines survive ungrafted on their original roots.",
-      "A field blend means multiple varieties are interplanted and picked together rather than blended after fermentation.",
-      "Overhead PG&E power lines have helped save the site, since the utility opposes development beneath them, leaving the vineyard an island amid suburban sprawl."
+      "Phylloxera cannot live in pure sand, which is why the vines never needed grafting.",
+      "Power lines run right over the vineyard.",
+      "The vineyard is one of the last pieces of farmland left in a built-up area."
     ],
     "file": "reds"
   },
@@ -13404,18 +13412,18 @@
       "Wild herbs",
       "Tomato leaf"
     ],
-    "tableside": "Lebanese wine from the Bekaa Valley, and the most unusual bottle on the list. Musar has a savoury, slightly oxidative style that tastes older than its vintage, which surprises people. Perfect pour for a guest who wants something they have never had.",
+    "tableside": "Lebanese red from the Bekaa Valley, and one of the most unusual bottles on the list. Cinsault, Grenache and Cabernet. Savory and spicy. A good pour for a guest who wants something they have never had.",
     "pairings": [
       "Lamb",
       "Game meats",
       "Roasted vegetables",
       "Aged sheep cheese"
     ],
-    "story": "Château Musar was founded in 1930 by Gaston Hochar and became internationally known under his son Serge. The estate continued producing through the Lebanese civil war, missing only the 1976 vintage. Hochar is the second label, named for the family.",
+    "story": "Gaston Hochar founded Chateau Musar in 1930 after a stay in Bordeaux. His son Serge took over in 1959 and kept making wine through Lebanon's civil war. Hochar Père et Fils comes from a single vineyard in the Bekaa Valley and is made to drink younger than the main Musar red.",
     "trivia": [
-      "Note the ID change: this wine moved from code 2717 to 2712 on the new list.",
-      "The Bekaa Valley sits at around 3,000 feet, and the altitude is what makes viticulture possible at that latitude.",
-      "In 1984 roads were blocked and the harvest reached the Ghazir winery by ferry after five days, fermenting in its own juice on the way. 1976 was the only vintage entirely lost to the war."
+      "In the whole of the war, 1976 was the only vintage that was not made.",
+      "Decanter magazine named Serge Hochar its first Man of the Year in 1984.",
+      "The winery is in an 18th-century castle in Ghazir, north of Beirut."
     ],
     "file": "reds"
   },
@@ -13444,18 +13452,18 @@
       "Black pepper",
       "Bitter chocolate"
     ],
-    "tableside": "Douro table wine made from the same grapes that go into Port, but fermented dry. Meandro is the second wine of a very serious estate, so it is the affordable way into an address that would otherwise cost three times as much.",
+    "tableside": "A dry Douro red made from the grapes that go into Port. Meandro is the second wine of Quinta do Vale Meão, so it is the easier way into a famous estate. We also list the top wine.",
     "pairings": [
       "Beef",
       "Lamb",
       "Game meats",
       "Hard cheeses"
     ],
-    "story": "Dona Antónia Adelaide Ferreira bought this land in the Douro Superior in 1877 and spent eight years building a model estate on it, dying in 1896 shortly after it was finished. Its fruit went into Barca Velha, first made in 1952 and long Portugal's most celebrated red. The Olazabal family became sole owners in 1994 and launched estate wines in 1998. Meandro is the second wine.",
+    "story": "Dona Antónia Adelaide Ferreira bought this land in the Douro Superior in 1877. For decades its fruit went into Barca Velha, first made in 1952 and long Portugal's most famous red. Her descendants, the Olazabal family, took full ownership in 1994 and began bottling their own wines a few years later.",
     "trivia": [
-      "The Douro was demarcated in 1756, making it one of the oldest protected wine regions in the world.",
-      "Meão means middle, a reference to the loop of the river that wraps the property and makes it feel like an island.",
-      "Dona Antónia survived a boating accident at Cachão da Valeira that drowned the Baron of Forrester, and is still known in the Douro as Ferreirinha."
+      "Meandro is named for the sharp bend the Douro makes around the estate.",
+      "Dona Antónia survived the boating accident at Cachão da Valeira that drowned the Baron of Forrester.",
+      "Xito Olazabal, the founder's descendant, is the winemaker."
     ],
     "file": "reds"
   },
@@ -14171,20 +14179,21 @@
       "Vanilla oak",
       "Blueberry"
     ],
-    "tableside": "A six variety Napa blend led by Malbec rather than Cabernet, which makes it plusher and darker than most Napa reds at this price. Good steer for a guest who wants a big red but has had enough Cabernet.",
+    "tableside": "A Napa blend led by Malbec instead of Cabernet, which makes it plush and dark. Good for a guest who wants a big red but has had enough Cabernet.",
     "pairings": [
       "Beef tenderloin",
       "Short rib",
       "Grilled meats",
       "Aged hard cheeses"
     ],
-    "story": "The Hess Collection was founded on Mount Veeder in 1978 by Swiss entrepreneur Donald Hess, who paired the winery with a substantial contemporary art collection open to visitors. Lion Tamer is the more approachable blended range, drawing fruit from across Napa rather than from the mountain estate alone.",
+    "story": "Donald Hess, a Swiss businessman, founded the Hess Collection on Mount Veeder in 1978. His daughter Sabrina and her husband Tim Persson run it today. The winery has long used Malbec to soften the tannin in its mountain Cabernet, and Lion Tamer became the cellar's nickname for the grape.",
     "trivia": [
-      "Note the ID change: code 2717 previously belonged to Château Musar Hochar, which now appears as 2712.",
-      "Petite Sirah is not a small Syrah but a distinct crossing of Syrah and Peloursin, and it contributes most of the colour and tannin in blends like this.",
-      "The Hess winery on Mount Veeder houses a public art museum, an unusual pairing that has been part of the estate's identity since it opened."
+      "The lion is the Hess family emblem.",
+      "The Malbec in the blend is grown on Mount Veeder.",
+      "The winery now goes by Hess Persson Estates."
     ],
-    "file": "reds"
+    "file": "reds",
+    "_verify": "The card has no vintage. Read it off the label."
   },
   {
     "id": "2701",
@@ -14210,7 +14219,7 @@
       "Spice",
       "Earth"
     ],
-    "tableside": "Ridge Lytton Springs is the other half of the Ridge legend. While Monte Bello is the refined Cabernet blend, Lytton Springs is the old-vine Zinfandel blend that shows what California's historic varietals can do. Jammy, spicy, and full of character. A great conversation wine for guests who haven't explored California heritage blends.",
+    "tableside": "Lytton Springs is Ridge's famous Zinfandel blend, from vines more than a hundred years old in Dry Creek Valley. Ripe berry fruit and spice. For guests who want to taste old-vine California.",
     "pairings": [
       "BBQ",
       "Short rib",
@@ -14218,13 +14227,14 @@
       "Pizza",
       "Hard cheeses"
     ],
-    "story": "Lytton Springs in Dry Creek Valley is home to some of California's oldest Zinfandel vines, planted by Italian immigrants in the late 19th century. Ridge sources from these venerable old plantings and blends them with Petite Sirah, Carignane, and other field blend varieties, maintaining the tradition of mixed-variety vineyard planting that was standard practice before varietal wine became the industry norm.",
+    "story": "Paul Draper first saw the Lytton Springs vineyard in 1972, when its vines were already about eighty years old, and made Ridge's first wine from it that year. Ridge bought the estate in 1991. The old Zinfandel is planted together with Petite Sirah and Carignane.",
     "trivia": [
-      "Ridge's Lytton Springs estate was planted by Italian immigrant families in the late 1800s who wanted to make wine similar to the field blends of their home villages.",
-      "The blend composition of Lytton Springs changes every year based on which lots pass Ridge's quality threshold. This is considered a feature, not a bug, by producers who prioritize honesty about what the vineyard produced.",
-      "Paul Draper's insistence on listing all varieties and approximate percentages on the label, a practice Ridge has maintained since the 1970s, was contrarian when it started and is now celebrated as a model of wine transparency."
+      "The 2022 was Ridge's fiftieth Lytton Springs.",
+      "The heart of the vineyard dates from 1901.",
+      "We also list Ridge's Petite Sirah from the same estate."
     ],
-    "file": "reds"
+    "file": "reds",
+    "_verify": "Card has no Organic badge. Ridge lists recent Lytton Springs vintages as organically grown. Check the label."
   },
   {
     "id": "2705",
@@ -14248,18 +14258,18 @@
       "Light herbs",
       "Spice"
     ],
-    "tableside": "The best value red blend on the list. Baron Philippe de Rothschild makes this Chilean everyday wine: the same family that owns Mouton Rothschild in Bordeaux. For tables that want a crowd-pleasing, affordable red, this is the reliable choice.",
+    "tableside": "A Chilean red blend from the Rothschild family, who own Château Mouton Rothschild in Bordeaux. Five grapes, led by Cabernet. Full, with dark fruit and spice. A reliable choice for a table that wants an easy red.",
     "pairings": [
       "Burgers",
       "Pizza",
       "Grilled meats",
       "Casual dinners"
     ],
-    "story": "Escudo Rojo, 'Red Shield' in Spanish, is the Chilean venture of the Rothschild family, using the family crest as the wine's emblem. The Central Valley of Chile is ideal for Bordeaux varieties: moderate temperatures, significant diurnal variation, and plentiful sunshine produce fruit with good concentration at reasonable prices.",
+    "story": "Baroness Philippine de Rothschild founded Escudo Rojo in 1999. The winery is at Buin in the Maipo Valley, south of Santiago. This is the Gran Reserva, a blend of five varieties aged a year in French oak. Emmanuel Riffaud is the winemaker.",
     "trivia": [
-      "Carmenère was considered extinct in France until the 1990s, when DNA testing revealed that much of what Chilean producers thought was Merlot was actually the old Bordeaux variety Carmenère, which survived in Chile while being wiped out by phylloxera in France.",
-      "Baron Philippe de Rothschild's ventures outside Bordeaux include Opus One in California (with Robert Mondavi) and this Chilean project. The family has been one of the most active international wine investors of any Bordeaux dynasty.",
-      "The 'Red Shield' on the label is the original meaning of the Rothschild name in German: Rot = red, Schild = shield. The family crest literally depicts the red shield that gave the dynasty its name."
+      "Escudo Rojo is Spanish for 'red shield', which is what Rothschild means in German.",
+      "Baroness Philippine was the daughter of Baron Philippe de Rothschild.",
+      "The family also makes a top Chilean wine named for her, Baronesa P."
     ],
     "file": "reds"
   },
@@ -14289,18 +14299,18 @@
       "Dark spice",
       "Powerful mineral finish"
     ],
-    "tableside": "Vale Meão is one of the most prestigious estates in the Douro: the same property that produced Barca Velha, Portugal's most legendary red wine, for decades before it was divided. Serious Portuguese red from indigenous varieties grown on schist terraces. For guests who want something different and world-class.",
+    "tableside": "The top wine of Quinta do Vale Meão, the estate where Barca Velha, Portugal's most famous red, was born. Port grapes made as a dry red. Dark and structured. For guests who want something different and serious.",
     "pairings": [
       "Roast lamb",
       "Game meats",
       "Stewed beef",
       "Aged cheeses"
     ],
-    "story": "Quinta do Vale Meão was the source of Barca Velha, Portugal's most celebrated red wine, until the estate changed hands. The current owners have continued making exceptional wine from the same schist terraces in the upper Douro, using the traditional blend of indigenous varieties. Dark, structured, and massively age-worthy.",
+    "story": "Barca Velha was made at Vale Meão from 1952, when the estate's grapes went to the Ferreira Port house. After Ferreira was sold, the Olazabal family, descendants of founder Dona Antónia Ferreira, kept the quinta and started making wine under its own name. Xito Olazabal is the winemaker.",
     "trivia": [
-      "Barca Velha is often called 'Portugal's Petrus'. Made in tiny quantities only in exceptional years, with waiting lists and auction prices to match.",
-      "The Douro's schist soils are some of the most inhospitable for viticulture in the world: cracked, slate-like rock that retains heat during the day and radiates it at night. Roots must penetrate deep into the rock to find water and nutrients.",
-      "Tinta Roriz, one of the main grapes in this blend, is the same variety as Tempranillo in Spain. Its presence in the Douro reflects historical trade routes between Portugal and Spain's Rioja region."
+      "Dona Antónia bought the land at auction in 1877.",
+      "The estate is in the Douro Superior, close to the Spanish border.",
+      "We also list Meandro, the estate's second wine."
     ],
     "file": "reds"
   },
@@ -14378,11 +14388,11 @@
       "Lamb chops",
       "Aged cheddar"
     ],
-    "story": "St. Supéry farms an estate vineyard around its Rutherford winery and the larger Dollarhide Ranch in the hills of eastern Napa. Since 2015 it has been owned by the Wertheimer family, owners of Chanel. Élu follows the Bordeaux model: Cabernet Sauvignon at the core, supported by the other four classic Bordeaux varieties.",
+    "story": "St. Supéry farms an estate vineyard around its Rutherford winery and the larger Dollarhide Ranch in the hills of eastern Napa. Chanel has owned it since 2015. Élu is blended from both estates each year, a wine first shaped by winemaker Michael Scholz with consultant Michel Rolland.",
     "trivia": [
       "The 2019 is 71% Cabernet Sauvignon, 18% Merlot, 5% Cabernet Franc, 3% Malbec and 3% Petit Verdot.",
-      "Élu is French for 'chosen.'",
-      "The same owners hold Château Rauzan-Ségla in Margaux and Château Canon in St-Émilion."
+      "Élu is French for 'chosen'.",
+      "Every St. Supéry wine is grown on the estate's own vineyards."
     ],
     "file": "reds"
   },
