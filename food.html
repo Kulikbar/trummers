@@ -11,7 +11,7 @@
 <meta name="apple-mobile-web-app-title" content="Trummer's">
 <title>The Kitchen · Staff Reference</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=6">
+<link rel="stylesheet" href="site.css?v=7">
 <style>
   
   
@@ -67,7 +67,6 @@
     <div class="header-chef" id="count-badge">Loading…</div>
   </div>
 
-  <div id="tasting-wrap"></div>
 
   <div class="search-section">
     <div class="search-wrap">
@@ -80,91 +79,22 @@
   <div class="results-container" id="results"></div>
 
   <div class="browse-section" id="browse-section">
-
-    <div class="divider"></div>
-    <div class="section-label">Browse by Menu</div>
-    <div class="cards">
-
-      <a class="card" href="dinner.html">
-        <div class="card-meta">Evening Service</div>
-        <div class="card-top">
-          <div>
-            <div class="dot-row">
-              <div class="dot" style="background:var(--cream);"></div>
-              <div class="dot" style="background:var(--muted);"></div>
-              <div class="dot" style="background:var(--cream);"></div>
-            </div>
-            <div class="card-title">Dinner</div>
-          </div>
-          <div class="card-arrow">›</div>
-        </div>
-        <div class="card-desc">"Food had power. It could inspire, astonish, shock, excite, delight and impress." <span style="font-style:normal;font-size:15px;letter-spacing:0.05em;color:var(--muted);">— Anthony Bourdain, Kitchen Confidential</span></div>
-        <div class="card-pills" id="dinner-pills">
-          <span class="pill">Spit Roasted</span>
-          <span class="pill">Sea & Land</span>
-          <span class="pill">Pasta & Rice</span>
-          <span class="pill pill-count" id="count-dinner">…</span>
-        </div>
-      </a>
-
-      <a class="card" href="dessert.html">
-        <div class="card-meta">Dessert Service</div>
-        <div class="card-top">
-          <div>
-            <div class="dot-row">
-              <div class="dot" style="background:#9a7aca;"></div>
-              <div class="dot" style="background:#7a5aaa;"></div>
-              <div class="dot" style="background:#c9a9ea;"></div>
-            </div>
-            <div class="card-title">Dessert</div>
-          </div>
-          <div class="card-arrow">›</div>
-        </div>
-        <div class="card-desc">"My policy on cake is pro having it and pro eating it." <span style="font-style:normal;font-size:15px;letter-spacing:0.05em;color:var(--muted);">— Boris Johnson</span></div>
-        <div class="card-pills">
-          <span class="pill">Cheese Board</span>
-          <span class="pill">Sorbets</span>
-          <span class="pill pill-count" id="count-dessert">…</span>
-        </div>
-      </a>
-
+    <div class="hub-cards">
       <div id="tasting-card-wrap"></div>
-
-    </div>
-
-    <div class="divider"></div>
-        <div class="section-label">Quick Access</div>
-    <div class="quick-cards">
-      <a class="quick-card" href="allergies.html">
-        <div class="quick-label">What Can They Have</div>
-        <div class="quick-title">Allergy Briefing</div>
-      </a>
-      <a class="quick-card" href="allergies.html?a=vegetarian">
-        <div class="quick-label">Pre-filtered</div>
-        <div class="quick-title">Vegetarian</div>
-      </a>
-      <a class="quick-card" href="reds.html?coravin=true">
-        <div class="quick-label">Premium by the Glass</div>
-        <div class="quick-title">Coravin Reds</div>
-      </a>
-      <a class="quick-card" href="afters.html">
-        <div class="quick-label">Port, Amaro &amp; More</div>
-        <div class="quick-title">Something Sweet</div>
-      </a>
-    </div>
-
-    <div class="footer">
-      <div class="footer-text">
-        Search above reaches across all food sections.<br>
-        Each menu page has full allergen filters and dish detail.
+      <div class="hub-card" style="--line:linear-gradient(90deg,#3a6a4a,#6a9a6a,#4a7a3a)">
+        <a class="hub-head" href="dinner.html"><span class="hub-name">Dinner</span><span class="hub-count" id="count-dinner"></span></a>
+        <div class="hub-quote">"Food had power. It could inspire, astonish, shock, excite, delight and impress."<div class="hub-by">Anthony Bourdain, Kitchen Confidential</div></div>
+        <div class="hub-chips" id="chips-dinner"></div>
       </div>
+      <div class="hub-card" style="--line:linear-gradient(90deg,#9a7aca,#c9a9ea,#7a5aaa)">
+        <a class="hub-head" href="dessert.html"><span class="hub-name">Dessert</span><span class="hub-count" id="count-dessert"></span></a>
+        <div class="hub-quote">"My policy on cake is pro having it and pro eating it."<div class="hub-by">Boris Johnson</div></div>
+      </div>
+      <a class="hub-allergy" href="allergies.html">Allergen check</a>
     </div>
-
   </div>
-
 </div>
-
-<script src="shared.js?v=7"></script>
+<script src="shared.js?v=8"></script>
 <script>
 let ALL_FOOD = [];
 let TASTING_ITEMS = [];
@@ -176,19 +106,7 @@ const MENU_LABELS = { dinner: 'Dinner', dessert: 'Dessert', tasting: 'Tasting Me
 const TASTING_ACCENT = ['#c9a96e', '#8a6e42', '#e8c98a'];
 
 function buildTastingPanel(data) {
-  const wrap = document.getElementById('tasting-wrap');
-  wrap.innerHTML = `<div class="tonight-banner" style="margin-bottom:0;">
-    <div class="tonight-dot"></div>
-    <div style="flex:1;">
-      <div class="tonight-label">Tasting Menu</div>
-      <div class="tonight-name">${esc(data.theme)}</div>
-      <div class="tonight-detail">${esc(data.date)} · ${data.courses.length} courses · $${esc(data.price)}/person · +$${esc(data.pairing_price)} wine pairing</div>
-      <a class="tonight-link" href="tasting.html">View full menu &amp; pairings →</a>
-    </div>
-  </div>`;
-
   buildTastingCard(data);
-
   // Flatten the courses into the same shape the hub search already expects, so
   // a dish on the tasting menu is findable from the kitchen hub like any other.
   TASTING_ITEMS = data.courses.map(c => ({
@@ -201,57 +119,40 @@ function buildTastingPanel(data) {
     allergens: c.allergens
   }));
 }
-
 function buildTastingCard(data) {
   const wrap = document.getElementById('tasting-card-wrap');
   if (!wrap) return;
-
+  // The top line takes the month's three accent colours from tasting.json.
   const accent = Array.isArray(data.accent) && data.accent.length === 3 ? data.accent : TASTING_ACCENT;
-  const dots = accent.map(c => `<div class="dot" style="background:${esc(c)};"></div>`).join('');
-
-  // Pills describe the shape of the menu, not the theme, so they hold up month
-  // to month without editing.
-  const pours = data.courses.filter(c => c.pairing).length;
-
   wrap.outerHTML = `
-    <a class="card" href="tasting.html">
-      <div class="card-meta">Monthly Menu</div>
-      <div class="card-top">
-        <div>
-          <div class="dot-row">${dots}</div>
-          <div class="card-title">Tasting Menu</div>
-        </div>
-        <div class="card-arrow">›</div>
-      </div>
-      <div class="card-desc">${esc(data.theme)} <span style="font-style:normal;font-size:15px;letter-spacing:0.05em;color:var(--muted);">· ${esc(data.date)}</span></div>
-      <div class="card-pills">
-        <span class="pill">$${esc(data.price)} per person</span>
-        <span class="pill">${pours} wine pours</span>
-        <span class="pill pill-count">${data.courses.length} courses</span>
-      </div>
-    </a>`;
+      <div class="hub-card" style="--line:linear-gradient(90deg,${accent.map(esc).join(',')})">
+        <a class="hub-head" href="tasting.html"><span class="hub-name">Tasting Menu</span><span class="hub-count">${data.courses.length} courses</span></a>
+        <div class="hub-detail"><span style="color:var(--cream)">${esc(data.theme)}</span><br>${esc(data.date)} · $${esc(data.price)} per person · +$${esc(data.pairing_price)} wine pairing</div>
+      </div>`;
 }
-
 fetch('tasting.json')
   .then(r => r.json())
   .then(data => buildTastingPanel(data))
   .catch(() => {
-    document.getElementById('tasting-wrap').innerHTML = '';
+    const wrap = document.getElementById('tasting-card-wrap');
+    if (wrap) wrap.remove();
   });
 
-fetch('food.json')
-  .then(r => r.json())
-  .then(data => {
+Promise.all([
+  fetch('food.json').then(r => r.json()),
+  fetch('sections.json').then(r => r.json()).catch(() => ({}))
+]).then(([data, sections]) => {
     ALL_FOOD = data;
     const badge = document.getElementById('count-badge');
-    const dinner = data.filter(d => d.menu === 'dinner').length;
+    const dinner = data.filter(d => d.menu === 'dinner');
     const dessert = data.filter(d => d.menu === 'dessert').length;
-    if (badge) badge.textContent = `${data.length} dishes · ${dinner} dinner · ${dessert} dessert`;
-    // Section totals are counted from the data, never typed into this page.
+    if (badge) badge.textContent = `${data.length} dishes · ${dinner.length} dinner · ${dessert} dessert`;
+    // Totals and section chips are counted from the data, never typed into this page.
     const dinnerPill = document.getElementById('count-dinner');
-    if (dinnerPill) dinnerPill.textContent = `${dinner} dishes`;
+    if (dinnerPill) dinnerPill.textContent = `${dinner.length} dishes`;
     const dessertPill = document.getElementById('count-dessert');
     if (dessertPill) dessertPill.textContent = `${dessert} desserts`;
+    hubChips(document.getElementById('chips-dinner'), 'dinner', dinner.map(d => d.cat), Object.keys(sections.dinner || {}));
   })
   .catch(() => {
     const badge = document.getElementById('count-badge');

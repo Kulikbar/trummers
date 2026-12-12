@@ -11,7 +11,7 @@
 <meta name="apple-mobile-web-app-title" content="Trummer's">
 <title>Bar Guide · Staff Reference</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=6">
+<link rel="stylesheet" href="site.css?v=7">
 <style>
   
   
@@ -71,151 +71,55 @@
   <div class="results-container" id="results"></div>
 
   <div class="browse-section" id="browse-section">
-
-    <div class="divider"></div>
-    <div class="section-label">Browse by Section</div>
-    <div class="cards">
-
-      <a class="card" href="whisky.html">
-        <div class="card-meta">Whisky Program</div>
-        <div class="card-top">
-          <div>
-            <div class="dot-row">
-              <div class="dot" style="background:var(--cream)"></div>
-              <div class="dot" style="background:var(--muted)"></div>
-              <div class="dot" style="background:var(--cream)"></div>
-            </div>
-            <div class="card-title">Whisky</div>
-          </div>
-          <div class="card-arrow">›</div>
-        </div>
-        <div class="card-quote">"The water was not fit to drink. To make it palatable, we had to add whisky. By diligent effort, I learned to like it." <span class="card-quote-attr">— Winston Churchill</span></div>
-        <div class="card-pills">
-          <span class="pill">Bourbon</span>
-          <span class="pill">Rye</span>
-          <span class="pill">Scotch</span>
-          <span class="pill">Irish</span>
-          <span class="pill pill-count" id="count-spirits">…</span>
-        </div>
-      </a>
-
-      <a class="card" href="cocktails.html">
-        <div class="card-meta">Cocktails</div>
-        <div class="card-top">
-          <div>
-            <div class="dot-row">
-              <div class="dot" style="background:#7aafca"></div>
-              <div class="dot" style="background:#b85a7a"></div>
-              <div class="dot" style="background:#5a9a6a"></div>
-            </div>
-            <div class="card-title">Cocktails</div>
-          </div>
-          <div class="card-arrow">›</div>
-        </div>
-        <div class="card-quote">"I drink to make other people more interesting." <span class="card-quote-attr">— Ernest Hemingway</span></div>
-        <div class="card-pills">
-          <span class="pill">Cocktails</span>
-          <span class="pill">Alcohol Free</span>
-          <span class="pill pill-count" id="count-cocktails">…</span>
-        </div>
-      </a>
-
-      <a class="card" href="beer.html?local=true">
-        <div class="card-meta">Beer &amp; Cider</div>
-        <div class="card-top">
-          <div>
-            <div class="dot-row">
-              <div class="dot" style="background:#c9a050"></div>
-              <div class="dot" style="background:#5a8a5a"></div>
-              <div class="dot" style="background:#8a6030"></div>
-            </div>
-            <div class="card-title">Beer &amp; Cider</div>
-          </div>
-          <div class="card-arrow">›</div>
-        </div>
-        <div class="card-quote">"Beer is proof that God loves us and wants us to be happy." <span class="card-quote-attr">— Benjamin Franklin</span></div>
-        <div class="card-pills">
-          <span class="pill">Local DC &amp; VA</span>
-          <span class="pill">Belgian</span>
-          <span class="pill">German</span>
-          <span class="pill pill-count" id="count-beer">…</span>
-        </div>
-      </a>
-
-      <a class="card" href="afters.html">
-        <div class="card-meta">Digestivo &amp; Afters</div>
-        <div class="card-top">
-          <div>
-            <div class="dot-row">
-              <div class="dot" style="background:#7a4a8a"></div>
-              <div class="dot" style="background:#8a3030"></div>
-              <div class="dot" style="background:var(--cream)"></div>
-            </div>
-            <div class="card-title">Afters</div>
-          </div>
-          <div class="card-arrow">›</div>
-        </div>
-        <div class="card-quote">"After dinner, rest a while; after supper, walk a mile." <span class="card-quote-attr">— English proverb</span></div>
-        <div class="card-pills">
-          <span class="pill">Amaro</span>
-          <span class="pill">Vermouth</span>
-          <span class="pill">Port</span>
-          <span class="pill">Brandy</span>
-          <span class="pill pill-count" id="count-bar">…</span>
-        </div>
-      </a>
-
-    </div>
-
-    <div class="divider"></div>
-        <div class="section-label">Quick Access</div>
-    <div class="quick-cards">
-      <a class="quick-card" href="whisky.html?allocated=true">
-        <div class="quick-label">Rare &amp; Sought-After</div>
-        <div class="quick-title">Allocated Whisky</div>
-      </a>
-      <a class="quick-card" href="cocktails.html#sec-na">
-        <div class="quick-label">Alcohol Free</div>
-        <div class="quick-title">Mocktails</div>
-      </a>
-      <a class="quick-card" href="beer.html?local=true">
-        <div class="quick-label">DC &amp; Virginia</div>
-        <div class="quick-title">Local Breweries</div>
-      </a>
-      <a class="quick-card" href="cocktails.html#sec-dessert">
-        <div class="quick-label">After Dinner</div>
-        <div class="quick-title">Dessert Cocktails</div>
-      </a>
-    </div>
-
-    <div class="footer">
-      <div class="footer-text">
-        Search above reaches across all bar sections.<br>
-        Each section has its own filters, icons, and detail views.
+    <div class="hub-cards">
+      <div class="hub-card" style="--line:linear-gradient(90deg,#8a6e42,#c9a96e,#6e5a32)">
+        <a class="hub-head" href="whisky.html"><span class="hub-name">Whisky</span><span class="hub-count" id="count-spirits"></span></a>
+        <div class="hub-quote">"The water was not fit to drink. To make it palatable, we had to add whisky. By diligent effort, I learned to like it."<div class="hub-by">Attributed to Winston Churchill</div></div>
+        <div class="hub-chips" id="chips-whisky"></div>
+      </div>
+      <div class="hub-card" style="--line:linear-gradient(90deg,#7aafca,#b85a7a,#5a9a6a)">
+        <a class="hub-head" href="cocktails.html"><span class="hub-name">Cocktails</span><span class="hub-count" id="count-cocktails"></span></a>
+        <div class="hub-quote">"I drink to make other people interesting."<div class="hub-by">George Jean Nathan, 1923</div></div>
+        <div class="hub-chips" id="chips-cocktails"></div>
+      </div>
+      <div class="hub-card" style="--line:linear-gradient(90deg,#c9a050,#5a8a5a,#8a6030)">
+        <a class="hub-head" href="beer.html"><span class="hub-name">Beer &amp; Cider</span><span class="hub-count" id="count-beer"></span></a>
+        <div class="hub-quote">"Beer is proof that God loves us and wants us to be happy."<div class="hub-by">Not Benjamin Franklin. He said it of wine.</div></div>
+        <div class="hub-row"><a class="hub-short" href="beer.html?local=true">Local only</a></div>
+      </div>
+      <div class="hub-card" style="--line:linear-gradient(90deg,#7a4a8a,#8a3030,#f0e8d8)">
+        <a class="hub-head" href="afters.html"><span class="hub-name">Afters</span><span class="hub-count" id="count-bar"></span></a>
+        <div class="hub-quote">"After dinner, rest a while; after supper, walk a mile."<div class="hub-by">English proverb</div></div>
+        <div class="hub-chips" id="chips-afters"></div>
       </div>
     </div>
-
   </div>
-
 </div>
 
-<script src="shared.js?v=7"></script>
+<script src="shared.js?v=8"></script>
 <script>
 let ALL_BAR = [];
 
-fetch('bar.json')
-  .then(r => r.json())
-  .then(data => {
+Promise.all([
+  fetch('bar.json').then(r => r.json()),
+  fetch('sections.json').then(r => r.json()).catch(() => ({}))
+]).then(([data, sections]) => {
     ALL_BAR = data;
     const badge = document.getElementById('count-badge');
     if (badge) badge.textContent = ALL_BAR.length + ' selections · 4 sections';
-    // Section totals are counted from the data, never typed into this page.
+    // Totals and section chips are counted from the data, never typed into this page.
     // Keys are the `file` values in bar.json.
-    const COUNT_LABELS = { spirits: 'whiskies', cocktails: 'cocktails', beer: 'selections', bar: 'selections' };
+    const COUNT_LABELS = { spirits: 'whiskies', cocktails: 'cocktails', beer: 'beers and ciders', bar: 'pours' };
+    const of = file => ALL_BAR.filter(b => b.file === file);
     Object.keys(COUNT_LABELS).forEach(file => {
       const pill = document.getElementById('count-' + file);
-      if (pill) pill.textContent = ALL_BAR.filter(b => b.file === file).length + ' ' + COUNT_LABELS[file];
+      if (pill) pill.textContent = of(file).length + ' ' + COUNT_LABELS[file];
     });
+    const order = page => Object.keys(sections[page] || {});
+    hubChips(document.getElementById('chips-whisky'), 'whisky', of('spirits').map(b => b.cat), order('whisky'));
+    hubChips(document.getElementById('chips-cocktails'), 'cocktails', of('cocktails').map(b => b.cat), order('cocktails'));
+    hubChips(document.getElementById('chips-afters'), 'afters', of('bar').map(b => b.type), order('afters'),
+      { labels: { amaro: 'Amaro', vermouth: 'Vermouth', dessert_wine: 'Dessert Wine', port: 'Port', brandy: 'Brandy' } });
   })
   .catch(err => {
     const meta = document.getElementById('search-meta');

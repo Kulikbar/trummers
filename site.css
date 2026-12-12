@@ -268,3 +268,25 @@ body{background:var(--bg);color:var(--cream);font-family:'Outfit',sans-serif;fon
 .pairing-item-price{font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:600;line-height:1.1;color:var(--accent)}
 .pairing-item-price.coravin{color:var(--coravin)}
 .pairing-item-link{font-size:var(--fs-label);color:var(--muted);margin-top:4px;white-space:nowrap}
+
+/* ── Hub cards (wines.html, bar.html, food.html) ─────────────────────────── */
+.hub-cards{padding:16px 16px 0;display:flex;flex-direction:column;gap:12px}
+.hub-card{background:var(--card);border:1px solid var(--border);border-top:0;border-radius:12px;padding:18px 16px 16px;display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden}
+.hub-card::before{content:'';position:absolute;left:0;right:0;top:0;height:2px;background:var(--line,var(--accent))}
+.hub-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;text-decoration:none}
+.hub-name{font-family:'Cormorant Garamond',serif;font-size:var(--fs-page);font-weight:300;line-height:1;color:var(--cream)}
+.hub-count{font-size:var(--fs-small);color:var(--accent);padding:3px 10px;border-radius:20px;border:1px solid var(--border2);background:rgba(201,169,110,0.08);white-space:nowrap}
+.hub-count:empty{display:none}
+.hub-quote{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:17px;line-height:1.5;color:var(--muted);margin-top:-4px}
+.hub-by{font-style:normal;font-size:15px;letter-spacing:0.04em;color:var(--dot);margin-top:2px}
+.hub-detail{font-size:var(--fs-small);color:var(--muted);line-height:1.4;margin-top:-4px}
+.hub-chips{display:flex;flex-wrap:wrap;gap:8px}
+.hub-chips:empty{display:none}
+.hub-chip{min-height:40px;padding:0 12px;background:rgba(240,232,216,0.08);border:0;border-radius:10px;display:flex;align-items:center;gap:8px;font-family:'Outfit',sans-serif;font-size:var(--fs-small);font-weight:300;color:var(--cream);text-decoration:none;cursor:pointer}
+.hub-chip span{font-size:var(--fs-label);color:var(--muted)}
+.hub-chip.hub-more{background:none;border:1px solid var(--border2);color:var(--accent)}
+.hub-row{display:flex;gap:8px}
+.hub-short{flex:1;min-height:44px;background:none;border:1px solid var(--border2);border-radius:10px;display:flex;align-items:center;justify-content:center;font-family:'Outfit',sans-serif;font-size:var(--fs-small);font-weight:300;color:var(--accent);text-decoration:none;cursor:pointer}
+.hub-short.coravin{color:var(--coravin);border-color:rgba(184,148,224,0.35)}
+.hub-allergy{min-height:52px;border-radius:12px;background:var(--accent);color:var(--on-accent);font-size:var(--fs-body);font-weight:500;display:flex;align-items:center;justify-content:center;text-decoration:none}
+.hub-back{align-self:flex-start;min-height:40px;padding:0 12px;background:none;border:1px solid var(--border2);border-radius:10px;font-family:'Outfit',sans-serif;font-size:var(--fs-small);color:var(--accent);cursor:pointer}

@@ -11,7 +11,7 @@
 <meta name="apple-mobile-web-app-title" content="Trummer's">
 <title>Dinner · Staff Reference</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=6">
+<link rel="stylesheet" href="site.css?v=7">
 <style>
   
   
@@ -109,7 +109,7 @@
   </div>
 </div>
 
-<script src="shared.js?v=7"></script>
+<script src="shared.js?v=8"></script>
 <script>
 let DISHES = [];
 let activeCat = 'All';
@@ -130,12 +130,7 @@ const ALLERGENS = [
 ];
 
 const CAT_ORDER = ['Appetizers','Bread Service','Spit Roasted','Daily Offerings','Sea','Land','Pasta & Rice','To Accompany'];
-const CAT_ANCHORS = {
-  'Appetizers': 'sec-apps',
-  'Bread Service': 'sec-bread', 'Spit Roasted': 'sec-spit',
-  'Daily Offerings': 'sec-daily', 'Sea': 'sec-sea',
-  'Land': 'sec-land', 'Pasta & Rice': 'sec-pasta', 'To Accompany': 'sec-sides'
-};
+const CAT_ANCHORS = PAGE_ANCHORS.dinner;
 
 
 
@@ -474,6 +469,11 @@ loadWithSections('food.json', 'dinner')
           applyScrollMargins();
           setTimeout(() => { scrollToEl(document.getElementById('card-' + openParam)); }, 100);
         });
+      }
+      // A section link from the kitchen hub, e.g. dinner.html#sec-sea
+      const hash = window.location.hash.slice(1);
+      if (!openParam && hash.startsWith('sec-')) {
+        setTimeout(() => { scrollToEl(document.getElementById(hash)); }, 150);
       }
     });
   })

@@ -330,7 +330,7 @@ A monthly change is a `tasting.json` edit only. The rail and flight render from 
 
 ## Shared code
 
-`shared.js` holds the code that is identical across the nine section pages: the filter panel handler, `scrollToEl()`, `applyScrollMargins()`, `esc()`, `foldText()`, `abvText()`, `binText()`, `styleLine()`, the allergen badges and list, the rotisserie rotation, the pairing lookups (`loadPairingSources()`, `winePairing()`, `barPairing()`), `barDetail()` and `loadWithSections()`. Each section page, each hub and `allergies.html` loads it with `<script src="shared.js?v=7"></script>` before its own inline script.
+`shared.js` holds the code that is identical across the nine section pages: the filter panel handler, `scrollToEl()`, `applyScrollMargins()`, `esc()`, `foldText()`, `abvText()`, `binText()`, `styleLine()`, the allergen badges and list, the rotisserie rotation, the pairing lookups (`loadPairingSources()`, `winePairing()`, `barPairing()`), `barDetail()`, `loadWithSections()`, the section anchors (`PAGE_ANCHORS`) and the hub chip builder (`hubChips()`). Each section page, each hub and `allergies.html` loads it with `<script src="shared.js?v=8"></script>` before its own inline script.
 
 - Only identical code belongs there. `render`, `buildFilters`, `clearAll`, `normalize` and `toggleCard` differ per page and stay inline. If a change needs an `if (page === 'reds')` branch, the function does not belong in `shared.js`.
 - After editing `shared.js`, bump the `?v=` number on all fourteen script tags, or browsers serve the cached copy.
@@ -339,7 +339,7 @@ A monthly change is a `tasting.json` edit only. The rail and flight render from 
 
 ### Shared styles
 
-`site.css` holds every CSS rule that is identical across the pages that use it, plus the `:root` variables that have one value site-wide. Each page links it with `<link rel="stylesheet" href="site.css?v=5">` before its own inline `<style>`.
+`site.css` holds every CSS rule that is identical across the pages that use it, plus the `:root` variables that have one value site-wide. Each page links it with `<link rel="stylesheet" href="site.css?v=7">` before its own inline `<style>`.
 
 - A rule stays inline in a page only when it is unique to that page or differs from the shared version. An inline rule with the same selector as one in `site.css` is a deliberate override, so check it before deleting it.
 - Change a shared style in `site.css`, not in a page. After editing it, bump the `?v=` number on all 16 link tags.
@@ -407,14 +407,16 @@ Section names are 26px serif, prices 24px serif, tableside lines 20px serif ital
 - Style and allergen labels are words. The emoji in `icons` arrays and `ICON_LABELS` are keys only and are never shown.
 - Wine section pages link back to `wines.html`, not `index.html`.
 
-### Hub shortcuts
+### Hub cards
 
-Shortcut cards on a hub should be deep links that pre-apply a filter or jump to a section. A card that only repeats a link one tap away is a duplicate.
+`wines.html`, `bar.html` and `food.html` share one card (`.hub-card` in `site.css`): a coloured top line, the name with a live count, a quotation with its author on a separate line, then chips.
 
-- `index.html`: none. The home page links straight to every section page.
-- `wines.html`: `sparkling.html#sec-champagne`, `afters.html#sec-dessert`, `reds.html#sec-virginia`, `whites.html#sec-natural`
-- `bar.html`: `whisky.html?allocated=true`, `cocktails.html#sec-na`, `beer.html?local=true`, `cocktails.html#sec-dessert`
-- `food.html`: `allergies.html`, `allergies.html?a=vegetarian`, `reds.html?coravin=true`, `afters.html`
+- **Chips are sections, not samples.** Each chip is a real section with its record count and links straight to it (`reds.html#sec-virginia`). They are built by `hubChips()` in `shared.js` from the records, in the order `sections.json` lists them. Nothing is typed into the hub.
+- **Section anchors** live in `PAGE_ANCHORS` in `shared.js`. The section pages and the hub chips read the same table, so a new section needs one line there.
+- **Red Wines is capped.** It shows six chips, Austrian Reds pinned and the rest chosen by bottle count, and a "+N more" chip opens the others in place.
+- **Filter shortcuts** sit on the card they apply to: "Local only" under Beer (`beer.html?local=true`). On the wine hub, "By the glass" and "Coravin pours" list those wines across all three sections in the results area (`showPours()` in `wines.html`), with an "All sections" button back.
+- **The kitchen hub** leads with the tasting menu card, whose top line takes the three `accent` colours from `tasting.json`, and ends with the Allergen check button.
+- **Quotations must be sourced.** Checked December 2026: Churchill on Champagne (1946), Franklin on wine (letter to Morellet, 1779), Shakespeare (Othello, act 2 scene 3), George Jean Nathan (The Smart Set, 1923), Bourdain (Kitchen Confidential), Boris Johnson on cake. The whisky line is marked "attributed" because the usual wording could not be traced to a source. The beer line is kept with a note that Franklin did not say it.
 
 ### URL params
 
@@ -457,7 +459,6 @@ Found in the December 2026 review. Remove each line when it is fixed.
 - **Wine facts still to check against the bottle.** The December fact check (https://claude.ai/artifact/GGHQ95MC45pugVEy5pKjRE) has been applied to `wines.json`. Where it could not be settled without the bottle or label, the entry carried a `_verify` flag. All have since been answered from the cellar except BTG-018, whose vintage and blend are still open. See `validate.html`.
 - **Allergen statuses waiting on the kitchen.** Every `safe` or `yes` whose note said "expected" or "confirm" is now `check`. Each one needs a kitchen answer before it can go back to `safe`. Shrimp and Grits (d12, pine nuts in the chili crisp) and Whole Roasted Fish (d17, species) also carry `_verify` flags.
 - **Open `_verify` flags** on a few by-the-glass wines, George Dickel 12 (bar 107), two dishes and the fact-check wines above. See `validate.html`.
-- **Hub cards not redesigned.** `wines.html`, `bar.html` and `food.html` have the new header and colours, but their browse cards still use the old layout and quotations.
 - **Wine names repeat the region and vintage,** which now also show on the line below the name.
 
 ## Waiting on someone
@@ -477,6 +478,7 @@ Found in the December 2026 review. Remove each line when it is fixed.
 ## Changelog
 
 **December 2026**
+- Hub pages redesigned to match the home page: one card per section page with live counts and a chip for every section, each linking straight to it. The Quick Access cards and footers are gone. Five hub quotations were replaced or re-attributed after checking sources.
 - Escaping finished: the wine and kitchen hubs, the allergy briefing, the tasting menu and `validate.html` now show every data value as text, like the section pages.
 - Small fixes: the price slider on the red and sparkling pages reads "All" only at the top of its range, em dashes removed from fixed page text and tab titles, and the validate check for the removed flight feature deleted.
 - Every page carries `<meta name="robots" content="noindex, nofollow">`, asking search engines not to list staff notes and prices. The site is still public to anyone with the link. A new page needs the same tag.

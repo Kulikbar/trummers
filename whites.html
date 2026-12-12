@@ -11,7 +11,7 @@
 <meta name="apple-mobile-web-app-title" content="Trummer's">
 <title>White Wines · Wine Guide</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=6">
+<link rel="stylesheet" href="site.css?v=7">
 <style>
   
   
@@ -83,19 +83,14 @@
   <div class="loading-spinner"></div>
   <div class="loading-text">Loading wines…</div>
 </div></div>
-<script src="shared.js?v=7"></script>
+<script src="shared.js?v=8"></script>
 <script>
 
 let WINES = [];
 
 
 const CATS = ["All","Grüner Veltliner","Riesling","Sauvignon Blanc","Chardonnay","Other Whites","Virginia Whites","Natural & Orange","Large Format"];
-const CAT_ANCHORS = {
-  "Grüner Veltliner":"sec-gruner","Riesling":"sec-riesling",
-  "Sauvignon Blanc":"sec-sauvignon","Chardonnay":"sec-chardonnay",
-  "Other Whites":"sec-other","Virginia Whites":"sec-virginia",
-  "Natural & Orange":"sec-natural","Large Format":"sec-largeformat"
-};
+const CAT_ANCHORS = PAGE_ANCHORS.whites;
 const ICONS = ["☁️","⚖️","💪","🍋","🍑","🌿","🧂","🍄","🪵","🧈","🌸","🍊","🏺"];
 const ICON_LABELS = {"☁️":"Light-bodied","⚖️":"Medium-bodied","💪":"Full-bodied","🍋":"High acidity","🍑":"Fruit-forward","🌿":"Herbal/savory","🧂":"Minerality","🍄":"Earthy","🪵":"Oak/toasty","🧈":"Creamy/rich","🌸":"Floral","🍊":"Natural/orange","🏺":"Large format"};
 const PRICE_MAX = 600;

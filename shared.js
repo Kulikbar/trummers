@@ -357,3 +357,51 @@ function loadWithSections(dataFile, page) {
     return data;
   });
 }
+
+// ── Section anchors ──────────────────────────────────────────
+// Each section heading on a section page carries one of these ids, so a link
+// like reds.html#sec-virginia lands on that section. The section pages and the
+// hub chips both read this one table.
+const PAGE_ANCHORS = {
+  sparkling: { 'Champagne': 'sec-champagne', 'Other Bubbles': 'sec-bubbles', 'Rosé': 'sec-rose', 'Large Format': 'sec-largeformat' },
+  whites: { 'Grüner Veltliner': 'sec-gruner', 'Riesling': 'sec-riesling', 'Sauvignon Blanc': 'sec-sauvignon', 'Chardonnay': 'sec-chardonnay', 'Other Whites': 'sec-other', 'Virginia Whites': 'sec-virginia', 'Natural & Orange': 'sec-natural', 'Large Format': 'sec-largeformat' },
+  reds: { 'Austrian Reds': 'sec-austrian', 'Pinot Noir': 'sec-pinot', 'Merlot': 'sec-merlot', 'Syrah/Shiraz': 'sec-syrah', 'Zinfandel': 'sec-zin', 'Cabernet': 'sec-cab', 'Meritage & Bordeaux Blends': 'sec-meritage', 'Other Red Blends': 'sec-otherblends', 'Other Reds': 'sec-otherreds', 'Virginia Reds': 'sec-virginia', 'French Reds': 'sec-french', 'Spanish Reds': 'sec-spanish', 'Italian Reds': 'sec-italian', 'Natural & Orange Reds': 'sec-natural', 'Last Chance': 'sec-lastchance', 'Large Format': 'sec-largeformat' },
+  whisky: { 'Bourbon': 'sec-bourbon', 'Single Barrel & Barrel Proof': 'sec-sbp', 'Rye': 'sec-rye', 'Single Malt Scotch': 'sec-scotch', 'Irish': 'sec-irish', 'Other': 'sec-other' },
+  cocktails: { 'House Cocktails': 'sec-house', 'Alcohol Free': 'sec-na', 'Dessert Cocktails': 'sec-dessert', 'Classic Cocktails': 'sec-classics' },
+  afters: { 'amaro': 'sec-amaro', 'vermouth': 'sec-vermouth', 'dessert_wine': 'sec-dessert', 'port': 'sec-port', 'brandy': 'sec-brandy' },
+  dinner: { 'Appetizers': 'sec-apps', 'Bread Service': 'sec-bread', 'Spit Roasted': 'sec-spit', 'Daily Offerings': 'sec-daily', 'Sea': 'sec-sea', 'Land': 'sec-land', 'Pasta & Rice': 'sec-pasta', 'To Accompany': 'sec-sides' }
+};
+
+// ── Hub chips ────────────────────────────────────────────────
+// Fills a hub card with one chip per section: the section name, how many
+// records it holds, and a link straight to it. Nothing is typed in: the
+// sections come from the records and their order from sections.json.
+//   el      the .hub-chips element
+//   page    the section page the chips link to ('reds')
+//   cats    one category per record on that page
+//   order   category names in page order
+//   opts    labels: display names. limit: show only this many, the largest
+//           first, with a "+N more" chip that opens the rest. pin: a category
+//           that always makes the cut.
+function hubChips(el, page, cats, order, opts) {
+  if (!el) return;
+  opts = opts || {};
+  const counts = {};
+  cats.forEach(c => { counts[c] = (counts[c] || 0) + 1; });
+  const all = (order || []).filter(c => counts[c]).concat(Object.keys(counts).filter(c => !(order || []).includes(c)));
+  let shown = all;
+  if (opts.limit && all.length > opts.limit && !el.dataset.open) {
+    const ranked = all.slice().sort((a, b) => counts[b] - counts[a]);
+    const keep = new Set(opts.pin && counts[opts.pin] ? [opts.pin] : []);
+    ranked.forEach(c => { if (keep.size < opts.limit) keep.add(c); });
+    shown = all.filter(c => keep.has(c));
+  }
+  const anchors = PAGE_ANCHORS[page] || {};
+  const label = c => (opts.labels && opts.labels[c]) || c;
+  el.innerHTML = shown.map(c =>
+    `<a class="hub-chip" href="${page}.html${anchors[c] ? '#' + anchors[c] : ''}">${esc(label(c))}<span>${counts[c]}</span></a>`
+  ).join('') + (shown.length < all.length
+    ? `<button class="hub-chip hub-more" type="button">+${all.length - shown.length} more</button>` : '');
+  const more = el.querySelector('.hub-more');
+  if (more) more.onclick = () => { el.dataset.open = '1'; hubChips(el, page, cats, order, opts); };
+}

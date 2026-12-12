@@ -11,7 +11,7 @@
 <meta name="apple-mobile-web-app-title" content="Trummer's">
 <title>Red Wines · Wine Guide</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=6">
+<link rel="stylesheet" href="site.css?v=7">
 <style>
   
   
@@ -85,7 +85,7 @@
   <div class="loading-text">Loading wines…</div>
 </div></div>
 
-<script src="shared.js?v=7"></script>
+<script src="shared.js?v=8"></script>
 <script>
 const PRICE_MAX = 900;
 let activeCat='All', activeIcons=new Set(), priceMin=0, priceMax=PRICE_MAX, activePreset=null, openId=null, btgOnly=false, coravinOnly=false;
@@ -93,14 +93,7 @@ let activeCat='All', activeIcons=new Set(), priceMin=0, priceMax=PRICE_MAX, acti
 const ICON_LABELS = {'☁️':'Light-bodied','⚖️':'Medium-bodied','💪':'Full-bodied','🍒':'Red fruit','🍑':'Ripe/fruit-forward','🌿':'Herbal/savory','🧂':'Minerality','🍄':'Earthy','🪵':'Oak/vanilla','🌶️':'Spice','🌸':'Floral','☕':'Firm tannins','🧈':'Silky tannins','🏺':'Large format'};
 
 
-const CAT_ANCHORS = {
-  'Austrian Reds':'sec-austrian','Pinot Noir':'sec-pinot','Merlot':'sec-merlot',
-  'Syrah/Shiraz':'sec-syrah','Zinfandel':'sec-zin','Cabernet':'sec-cab',
-  'Meritage & Bordeaux Blends':'sec-meritage','Other Red Blends':'sec-otherblends',
-  'Other Reds':'sec-otherreds','Virginia Reds':'sec-virginia','French Reds':'sec-french',
-  'Spanish Reds':'sec-spanish','Italian Reds':'sec-italian','Natural & Orange Reds':'sec-natural',
-  'Last Chance':'sec-lastchance','Large Format':'sec-largeformat'
-};
+const CAT_ANCHORS = PAGE_ANCHORS.reds;
 
 let WINES = [];
 

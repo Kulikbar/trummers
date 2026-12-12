@@ -11,7 +11,7 @@
 <meta name="apple-mobile-web-app-title" content="Trummer's">
 <title>Wine Guide</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=6">
+<link rel="stylesheet" href="site.css?v=7">
 <style>
   
   
@@ -100,126 +100,48 @@
   <div class="results-container" id="results"></div>
 
   <div class="browse-section" id="browse-section">
-
-    <div class="divider"></div>
-    <div class="section-label">Browse by Section</div>
-    <div class="cards">
-
-      <a class="card" href="sparkling.html">
-        <div class="card-meta">Sparkling &amp; Rosé</div>
-        <div class="card-top">
-          <div>
-            <div class="dot-row">
-              <div class="dot" style="background:#5a8fa8"></div>
-              <div class="dot" style="background:#7aafca"></div>
-              <div class="dot" style="background:#b85a7a"></div>
-            </div>
-            <div class="card-title">Sparkling &amp; Rosé</div>
-          </div>
-          <div class="card-arrow">›</div>
-        </div>
-        <div class="card-desc" style="font-style:italic;font-family:'Cormorant Garamond',serif;font-size:15px;">&ldquo;In victory, you deserve Champagne. In defeat, you need it.&rdquo;<div style="font-style:normal;font-size:15px;letter-spacing:0.05em;color:var(--muted);margin-top:4px;">— Napoleon Bonaparte</div></div>
-        <div class="card-pills">
-          <span class="pill">Champagne</span>
-          <span class="pill">Austrian Sekt</span>
-          <span class="pill">Rosé</span>
-          <span class="pill">Large Format</span>
-          <span class="pill pill-count" id="count-sparkling">…</span>
-        </div>
-      </a>
-
-      <a class="card" href="whites.html">
-        <div class="card-meta">White Wines</div>
-        <div class="card-top">
-          <div>
-            <div class="dot-row">
-              <div class="dot" style="background:var(--cream)"></div>
-              <div class="dot" style="background:#d4b88a"></div>
-              <div class="dot" style="background:#5a8a5a"></div>
-            </div>
-            <div class="card-title">White Wines</div>
-          </div>
-          <div class="card-arrow">›</div>
-        </div>
-        <div class="card-desc" style="font-style:italic;font-family:'Cormorant Garamond',serif;font-size:15px;">&ldquo;Wine is a living thing, a piece of history, a reflection of the earth and the people who made it.&rdquo;<div style="font-style:normal;font-size:15px;letter-spacing:0.05em;color:var(--muted);margin-top:4px;">— Karen MacNeil</div></div>
-        <div class="card-pills">
-          <span class="pill">Grüner Veltliner</span>
-          <span class="pill">Riesling</span>
-          <span class="pill">Chardonnay</span>
-          <span class="pill">Natural &amp; Orange</span>
-          <span class="pill pill-count" id="count-whites">…</span>
-        </div>
-      </a>
-
-      <a class="card" href="reds.html">
-        <div class="card-meta">Red Wines</div>
-        <div class="card-top">
-          <div>
-            <div class="dot-row">
-              <div class="dot" style="background:#8b2020"></div>
-              <div class="dot" style="background:#6b1818"></div>
-              <div class="dot" style="background:#a03030"></div>
-            </div>
-            <div class="card-title">Red Wines</div>
-          </div>
-          <div class="card-arrow">›</div>
-        </div>
-        <div class="card-desc" style="font-style:italic;font-family:'Cormorant Garamond',serif;font-size:15px;">&ldquo;The vine makes the wine, but the soil makes the vine.&rdquo;<div style="font-style:normal;font-size:15px;letter-spacing:0.05em;color:var(--muted);margin-top:4px;">— Burgundian proverb</div></div>
-        <div class="card-pills">
-          <span class="pill">Pinot Noir</span>
-          <span class="pill">Blaufränkisch</span>
-          <span class="pill">Cabernet</span>
-          <span class="pill">Barolo</span>
-          <span class="pill pill-count" id="count-reds">…</span>
-        </div>
-      </a>
-
-    </div>
-
-    <div class="divider"></div>
-        <div class="section-label">Quick Access</div>
-    <div class="quick-cards">
-      <a class="quick-card" href="sparkling.html#sec-champagne">
-        <div class="quick-label">Celebration</div>
-        <div class="quick-title">Champagne</div>
-      </a>
-      <a class="quick-card" href="afters.html#sec-dessert">
-        <div class="quick-label">Dessert Wine &amp; Port</div>
-        <div class="quick-title">Something Sweet</div>
-      </a>
-      <a class="quick-card" href="reds.html#sec-virginia">
-        <div class="quick-label">Local Pride</div>
-        <div class="quick-title">Virginia Reds</div>
-      </a>
-      <a class="quick-card" href="whites.html#sec-natural">
-        <div class="quick-label">The Unexpected</div>
-        <div class="quick-title">Natural &amp; Orange</div>
-      </a>
-    </div>
-
-    <div class="footer">
-      <div class="footer-text">
-        Filters, icons, and price sliders available within each section.<br>
-        Use the search above to find any wine across the full list.
+    <div class="hub-cards">
+      <div class="hub-card" style="--line:linear-gradient(90deg,#5a8fa8,#7aafca,#b85a7a)">
+        <a class="hub-head" href="sparkling.html"><span class="hub-name">Sparkling &amp; Rosé</span><span class="hub-count" id="count-sparkling"></span></a>
+        <div class="hub-quote">"I could not live without Champagne. In victory I deserve it. In defeat I need it."<div class="hub-by">Winston Churchill, 1946</div></div>
+        <div class="hub-chips" id="chips-sparkling"></div>
+      </div>
+      <div class="hub-card" style="--line:linear-gradient(90deg,#f0e8d8,#d4b88a,#5a8a5a)">
+        <a class="hub-head" href="whites.html"><span class="hub-name">White Wines</span><span class="hub-count" id="count-whites"></span></a>
+        <div class="hub-quote">"...a constant proof that God loves us, and loves to see us happy."<div class="hub-by">Benjamin Franklin on wine, 1779</div></div>
+        <div class="hub-chips" id="chips-whites"></div>
+      </div>
+      <div class="hub-card" style="--line:linear-gradient(90deg,#8b2020,#a03030,#6b1818)">
+        <a class="hub-head" href="reds.html"><span class="hub-name">Red Wines</span><span class="hub-count" id="count-reds"></span></a>
+        <div class="hub-quote">"Good wine is a good familiar creature, if it be well used."<div class="hub-by">Shakespeare, Othello</div></div>
+        <div class="hub-chips" id="chips-reds"></div>
+      </div>
+      <div class="hub-row">
+        <button class="hub-short" type="button" onclick="showPours('btg')">By the glass</button>
+        <button class="hub-short coravin" type="button" onclick="showPours('coravin')">Coravin pours</button>
       </div>
     </div>
-
   </div><!-- end browse-section -->
 
 </div><!-- end wrap -->
-<script src="shared.js?v=7"></script>
+<script src="shared.js?v=8"></script>
 <script>
 let ALL_WINES = [];
-fetch('wines.json')
-  .then(r => r.json())
-  .then(data => {
+Promise.all([
+  fetch('wines.json').then(r => r.json()),
+  fetch('sections.json').then(r => r.json()).catch(() => ({}))
+]).then(([data, sections]) => {
     ALL_WINES = data;
     const badge = document.getElementById('wine-count-badge');
     if(badge) badge.textContent = ALL_WINES.length + ' wines · 3 sections';
-    // Section totals are counted from the data, never typed into this page.
+    // Totals and section chips are counted from the data, never typed into this page.
     ['sparkling','whites','reds'].forEach(file => {
+      const wines = ALL_WINES.filter(w => w.file === file);
       const pill = document.getElementById('count-' + file);
-      if(pill) pill.textContent = ALL_WINES.filter(w => w.file === file).length + ' wines';
+      if(pill) pill.textContent = wines.length + ' wines';
+      hubChips(document.getElementById('chips-' + file), file, wines.map(w => w.cat),
+        Object.keys(sections[file] || {}),
+        file === 'reds' ? { limit: 6, pin: 'Austrian Reds' } : {});
     });
   })
   .catch(err => {
@@ -271,12 +193,15 @@ function handleSearch() {
 
   meta.textContent = matches.length + ' wine' + (matches.length !== 1 ? 's' : '') + ' found';
 
-  results.innerHTML = matches.map(w => {
-    const url = FILE_URLS[w.file] + '?open=' + w.id;
-    return `<a class="result-card" href="${esc(url)}">
+  results.innerHTML = matches.map(w => resultCard(w, '$' + esc(w.price))).join('');
+}
+
+function resultCard(w, price) {
+  const url = FILE_URLS[w.file] + '?open=' + w.id;
+  return `<a class="result-card" href="${esc(url)}">
       <div class="result-top">
         <div class="result-producer">${esc(w.producer)}</div>
-        <div class="result-price">$${esc(w.price)}</div>
+        <div class="result-price">${price}</div>
       </div>
       <div class="result-name">${esc(w.name)}</div>
       <div class="result-meta">
@@ -286,7 +211,23 @@ function handleSearch() {
         <span class="result-file">${FILE_LABELS[w.file]}</span>
       </div>
     </a>`;
-  }).join('');
+}
+
+// By the glass and Coravin pours sit on all three wine pages, so the hub lists
+// them here, across sections, in place of the browse cards.
+function showPours(kind) {
+  if (!ALL_WINES.length) return;
+  const list = ALL_WINES.filter(w => kind === 'btg' ? w.btg : w.coravin);
+  document.getElementById('search').value = '';
+  document.getElementById('browse-section').classList.add('hidden');
+  document.getElementById('search-meta').textContent =
+    list.length + (kind === 'btg' ? ' by the glass' : ' Coravin pours');
+  document.getElementById('results').innerHTML =
+    '<button class="hub-back" type="button" onclick="resetSearch()">← All sections</button>' +
+    list.map(w => resultCard(w, kind === 'btg'
+      ? '$' + esc(w.price) + ' glass'
+      : (w.coravin_price ? '$' + esc(w.coravin_price) + ' Coravin' : '$' + esc(w.price)))).join('');
+  window.scrollTo(0, 0);
 }
 
 // Leaving this page and coming back with the Back button must land on a clean
