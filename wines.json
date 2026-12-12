@@ -1508,7 +1508,7 @@
       "Roast chicken",
       "Dover sole"
     ],
-    "story": "Bründlmayer is the estate you point to when a guest asks why Austrian wine matters. Their whole philosophy is restraint. No chasing ripeness, no flattering the wine with oak, just letting the vineyard speak. The Loiserberg site sits at elevation on primary rock, which is why the wine has that chiseled, almost stony quality. It's the kind of bottle that makes Chardonnay fans reconsider everything.",
+    "story": "Bründlmayer is the estate you point to when a guest asks why Austrian wine matters. Their whole philosophy is restraint. No chasing ripeness, no flattering the wine with oak, just letting the vineyard speak. The Loiserberg rises to 380 meters on primary rock, which is why the wine has that chiseled, almost stony quality. It's the kind of bottle that makes Chardonnay fans reconsider everything.",
     "trivia": [
       "The white pepper note in Grüner Veltliner comes from rotundone: the same compound that makes Syrah peppery. You can't add it, you can't fake it.",
       "Kamptal DAC rules require the wine to be completely dry and made only from Grüner Veltliner or Riesling. The appellation is built around purity.",
@@ -1546,11 +1546,11 @@
       "Goat cheese",
       "Spring vegetables"
     ],
-    "story": "Ried Berg Vogelsang is one of Bründlmayer's classified single-vineyard Grüner Veltliners.",
+    "story": "Berg Vogelsang sits on the windy southwest side of the Loiserberg, next to a forest, and is the coolest of Bründlmayer's Grüner sites. The soil is bare gneiss.",
     "trivia": [
-      "Berg Vogelsang translates to 'mountain birdsong': the vineyard name appears in historical records dating back several centuries.",
+      "Vogelsang means 'birdsong'. The vineyard borders a mixed forest full of birds.",
       "Erste Lage (1ÖTW) is the ÖTW growers' vineyard classification, based on a site's record over many vintages.",
-      "Practicing sustainable viticulture (PR) means Bründlmayer follows organic and sustainable principles without pursuing formal certification: common among top European estates."
+      "Bründlmayer has farmed organically, with certification, since 2015."
     ],
     "file": "whites",
     "coravin": false
@@ -1578,18 +1578,18 @@
       "River stone",
       "Long dry mineral finish"
     ],
-    "tableside": "Bründlmayer's Ried Spiegel Vincent is their most serious single-vineyard Grüner, a premier cru site that produces wines with more texture and depth than the Berg Vogelsang series. The 2021 is showing well right now: settled, mineral, and composed.",
+    "tableside": "Ried Spiegel Vincent is Vincent Bründlmayer's own Grüner, from a premier cru loess site that gives more texture and depth than the Berg Vogelsang. The 2021 is showing well right now: settled, mineral, and composed.",
     "pairings": [
       "Roast pork",
       "Veal with herb jus",
       "Aged Comté",
       "Mushroom risotto"
     ],
-    "story": "The Spiegel is one of Kamptal's classified 1ÖTW vineyards and Bründlmayer's top Grüner expression. 'Vincent' is named for Vincent Bründlmayer, who took on the vineyard in 2010. The 2021 has just entered a beautiful drinking window: the primary citrus and pepper of a young Grüner have softened into something more textured and complex, while the freshness remains fully intact.",
+    "story": "The Spiegel is one of Kamptal's classified 1ÖTW vineyards, with old Grüner Veltliner vines on loess. 'Vincent' is named for Vincent Bründlmayer, who took on the vineyard in 2010. The 2021 has just entered a beautiful drinking window: the primary citrus and pepper of a young Grüner have softened into something more textured and complex, while the freshness remains fully intact.",
     "trivia": [
       "The Spiegel vineyard's soil is loess.",
       "2021 was a cool, precise vintage in Kamptal. Wines from this year are built for medium-term aging and are generally more structured than the warmer 2022 and 2023 vintages.",
-      "'Vincent' is named for Vincent Bründlmayer, who took on the Spiegel vineyard in 2010."
+      "'Vincent' is named for Vincent Bründlmayer, who took on the Spiegel vineyard in 2010 and made his first vintage in 2011."
     ],
     "file": "whites"
   },
@@ -1617,16 +1617,16 @@
       "Gentle spice",
       "Rounded mineral finish"
     ],
-    "tableside": "A mature Erste Lage Grüner from one of Kamptal's oldest estates: the Renner site, farmed by Gobelsburg for centuries. The 2016 is now showing the integration and depth that makes aged Grüner so compelling. The acidity is still very much alive.",
+    "tableside": "A mature Erste Lage Grüner from one of Kamptal's oldest estates: the Renner site, on the slope below the Gaisberg. The 2016 is now showing the integration and depth that makes aged Grüner so compelling. The acidity is still very much alive.",
     "pairings": [
       "Roast poultry",
       "Veal",
       "Root vegetables",
       "Mushroom dishes"
     ],
-    "story": "The Renner vineyard sits directly below the Schloss Gobelsburg castle on deep loess soils over primary rock, one of the estate's most historically significant sites. At nearly a decade, this 2016 is showing what Austrian Grüner does with time: the sharp white pepper and citrus of youth have given way to something more rounded and contemplative, while the firm Kamptal acidity continues to hold everything together.",
+    "story": "The Renner vineyard sits on the lower slope of the Gaisberg, below the Riesling terraces, on deep loess mixed with gneiss, mica and amphibolite washed down from above. This 2016 is showing what Austrian Grüner does with time: the sharp white pepper and citrus of youth have given way to something more rounded and contemplative, while the firm Kamptal acidity continues to hold everything together.",
     "trivia": [
-      "Schloss Gobelsburg has been making wine since 1171: documented in Cistercian monastic records that still exist in Austrian archives.",
+      "Schloss Gobelsburg has been making wine since 1171, when Cistercian monks from Zwettl began farming here.",
       "Loess soils produce wines with a slightly rounder, more generous texture than primary rock sites. This is why the Renner feels softer than the Steinsetz despite coming from the same estate.",
       "The word 'Erste Lage' is Austria's designation for premier cru vineyards: the same sites as 1ÖTW, just the German language version of the classification term."
     ],
@@ -1702,8 +1702,7 @@
     ],
     "story": "Having both the 2021 and 2022 Lamm on the list is a chance to compare vintages, same premier cru vineyard, different vintage personalities. The 2021 is tighter and needs time; the 2022 is more generous and drinkable now. Neither is better. They're different expressions of the same great site.",
     "trivia": [
-      "The 2022 vintage was one of the warmest in Kamptal in recent decades, but the Lamm retained enough natural acidity to keep the wine fresh.",
-      "Schloss Gobelsburg releases both the 2021 and 2022 Lamm simultaneously to allow guests and staff to compare vintages directly, an unusual and instructive choice.",
+      "2022 was a warm year in Kamptal, and the Lamm kept enough natural acidity to stay fresh.",
       "Erste Lage is the ÖTW growers' vineyard classification, based on a site's record over many vintages."
     ],
     "file": "whites"
@@ -1740,9 +1739,9 @@
     ],
     "story": "Ried Lamm in Kamptal is farmed by several estates, among them Schloss Gobelsburg and Hirsch, and comparing the two is one of the most instructive exercises on this list. Gobelsburg's Lamm tends toward more body and generosity; Hirsch's is leaner, higher toned and more mineral. We carry Gobelsburg's Lamm in two vintages, so a guest can taste the site across producers and across years.",
     "trivia": [
-      "Johannes Hirsch converted his estate to biodynamic farming in the early 2000s and has since become one of Austria's most vocal advocates for the practice.",
+      "Johannes Hirsch's father began farming organically in the 1970s. Johannes went biodynamic and helped found Respekt, the growers' group that certifies the estate.",
       "The Lamm vineyard's name has nothing to do with the animal. It comes from the local dialect word for loam.",
-      "Hirsch's wines are made with minimal sulfur additions compared to most Austrian producers, a commitment to naturalness that adds complexity but requires careful handling in storage."
+      "Since 1999 Hirsch has grown only Grüner Veltliner and Riesling. The red vines were pulled out at the height of the red wine boom."
     ],
     "file": "whites"
   },
@@ -1769,20 +1768,21 @@
       "White pepper",
       "Clean mineral finish"
     ],
-    "tableside": "Hirsch's Gaisberg, a different premier cru site from the Lamm, with a slightly warmer exposure and more generous character. Still the Hirsch precision and purity, but a little more approachable on day one. A great entry point into Hirsch's single-vineyard range.",
+    "tableside": "Hirsch's Gaisberg, a different premier cru site from the Lamm. The Gaisberg is better known for Riesling, and this Grüner shows it: pure and linear, a little lighter on its feet than the Lamm. A great entry point into Hirsch's single-vineyard range.",
     "pairings": [
       "Grilled fish",
       "Pork dishes",
       "Firm white cheeses",
       "Vegetable preparations"
     ],
-    "story": "The Gaisberg is one of Kamptal's most celebrated premier cru sites, a south-facing slope above Langenlois on gneiss and primary rock soils. Hirsch farms it with the same biodynamic approach as the Lamm, but the warmer exposure produces a wine with more immediate fruit and a slightly softer mineral edge. For guests who want the Hirsch quality but find the Lamm too austere, the Gaisberg is the right recommendation.",
+    "story": "The Gaisberg is the hill next to the Heiligenstein, above the villages of Kammern and Zöbing. Riesling grows on its upper terraces, and Hirsch's Grüner comes from the Kammern side, on loess over mica schist. Hirsch farms it biodynamically, as he does the Lamm. For guests who find the Lamm too powerful, the Gaisberg is the right recommendation.",
     "trivia": [
-      "Langenlois is the largest wine town in Austria. The main street is lined with wine estates and the town has been a center of Grüner Veltliner production for centuries.",
-      "The Gaisberg faces south-southwest, giving it significantly more sun exposure than north or east-facing sites, which is why the wine has more ripe fruit character than the Lamm.",
-      "Hirsch is listed as a biodynamic estate."
+      "Hirsch is based in Kammern, the village next to Langenlois, which has more vineyard than any other town in Austria.",
+      "Hirsch makes both a Riesling and a Grüner Veltliner from the Gaisberg.",
+      "Hirsch is certified biodynamic."
     ],
-    "file": "whites"
+    "file": "whites",
+    "_verify": "List says Langenlois. Hirsch labels its Gaisberg Grüner as Kammern. Check the bottle."
   },
   {
     "id": "831",
@@ -1807,18 +1807,18 @@
       "White pepper",
       "Focused dry finish"
     ],
-    "tableside": "Hiedler's top Grüner. The Kittmannsberg is their premier cru site and the most serious wine in their range. Precise, mineral, and built for food. The 2021 is in a good place right now: past the initial tightness of a young Grüner, with plenty of freshness still ahead.",
+    "tableside": "A premier cru Grüner from Hiedler. The Kittmannsberg is one of the highest vineyards in Kamptal. Precise, mineral, and built for food. The 2021 is in a good place right now: past the initial tightness of a young Grüner, with plenty of freshness still ahead.",
     "pairings": [
       "Wiener schnitzel",
       "Grilled fish",
       "Veal",
       "Firm cheeses"
     ],
-    "story": "Hiedler has been a Kamptal estate since 1856. The Kittmannsberg is their most important site: a classified Erste Lage on primary rock that produces their most concentrated and age-worthy Grüner. The 2021 vintage gave them a precise, structured wine that sits comfortably alongside the more famous estates in the appellation.",
+    "story": "The Hiedler family has run this Langenlois estate since 1856. The Kittmannsberg is a classified Erste Lage just west of the town: a wide bowl, high up, that opens to the southeast. The 2021 vintage gave them a precise, structured wine that sits comfortably alongside the more famous estates in the appellation.",
     "trivia": [
-      "Hiedler was founded in 1856.",
-      "The Kittmannsberg site faces primarily east and southeast, a classic orientation for Kamptal Grüner, giving morning sun while protecting the vines from the hottest afternoon temperatures.",
-      "Practicing sustainable viticulture at Hiedler means cover crops between vine rows, no synthetic chemicals, and vineyard management focused on encouraging biodiversity."
+      "Hiedler has been family-run since 1856, and the owl on the label is the estate's symbol.",
+      "The Kittmannsberg opens to the southeast, toward the Langenlois basin.",
+      "Hiedler farms sustainably and was an early mover in ecological winegrowing in Kamptal."
     ],
     "file": "whites"
   },
@@ -1854,9 +1854,8 @@
     ],
     "story": "Having both the 2017 and 2021 Kittmannsberg on the list gives the same comparative opportunity as the Gobelsburg Lamm vintages, same site, same producer, years apart. The 2017 has had time to integrate and shows a softer, more harmonious character than the younger wine. Not better, just different, and a useful demonstration for guests who ask whether Austrian whites actually age.",
     "trivia": [
-      "2017 was a warm, generous vintage in Kamptal. The wines developed more quickly than cooler years and are now at a beautiful peak of maturity.",
-      "Unlike red wines where aging is often obvious and expected, white wine aging surprises many guests. The transformation from crisp and primary to layered and complex is dramatic and worth pointing out.",
-      "Hiedler releases both current and back vintages when they feel the older wine still shows well. The 2017 being on the list in 2026 is a statement about its aging quality."
+      "2017 was a warm vintage in Kamptal, and the wines opened up sooner than those from cooler years.",
+      "Unlike red wines where aging is often obvious and expected, white wine aging surprises many guests. The transformation from crisp and primary to layered and complex is dramatic and worth pointing out."
     ],
     "file": "whites"
   },
@@ -1883,17 +1882,17 @@
       "Saline finish",
       "Textured mineral"
     ],
-    "tableside": "A second premier cru Grüner from Hiedler. The Käferberg is a warmer, rounder site than the Kittmannsberg. Where the Kittmannsberg is lean and precise, this has more body and generosity. For guests who want Hiedler's quality but prefer something a little broader.",
+    "tableside": "A second premier cru Grüner from Hiedler. The Käferberg is a sunny, windy site above Langenlois, and its wine is always a little richer than the Kittmannsberg. For guests who want Hiedler's quality but prefer something a little broader.",
     "pairings": [
       "Roast chicken",
       "Pork belly",
       "Creamy vegetable dishes",
       "Semi-firm cheeses"
     ],
-    "story": "Hiedler farms two classified Erste Lage sites, the Kittmannsberg and the Käferberg, and they produce noticeably different wines despite being only a few kilometers apart. The Käferberg faces more toward the south and sits on deeper soils, which produces a Grüner with more weight and ripeness than the Kittmannsberg's precision. Comparing the two is an excellent way to show guests how dramatically aspect and soil type shape wine within the same small appellation.",
+    "story": "The Käferberg overlooks Langenlois and is one of the best-known Grüner Veltliner vineyards in Kamptal. Its soils change within a few steps: crystalline rock such as gneiss, amphibolite and mica schist next to much younger clay marl and sand. Old vines root deep in the rocky ground. Comparing it with the Kittmannsberg shows guests how much a site shapes the wine within one small appellation.",
     "trivia": [
-      "Two premier cru sites from the same producer is unusual in Kamptal. Most estates focus their top efforts on a single flagship vineyard.",
-      "The name Käferberg's exact etymology is uncertain: like many old Austrian vineyard names, its roots predate modern record-keeping, though it appears in documents going back several centuries.",
+      "Hiedler ferments the Käferberg in small oak barrels.",
+      "Hiedler's Erste Lage Grüner sites are Kittmannsberg, Käferberg and Schenkenbichl. Its Erste Lage Rieslings come from Heiligenstein, Gaisberg and Steinhaus.",
       "Hiedler produces both the Kittmannsberg and Käferberg as premier cru expressions. Tasting them side by side shows how dramatically different two classified sites from the same producer can be."
     ],
     "file": "whites"
@@ -1929,7 +1928,7 @@
       "Grilled fish",
       "Starters"
     ],
-    "story": "Jurtschitsch is a Langenlois estate with a long history in Kamptal and a clear focus on making the region accessible. Terrassen refers to the terraced vineyards it comes from. It is their entry-level expression, built to show the essential character of Kamptal Grüner at an everyday price. Note the printed list spells the estate Jurtschitsc and the wine Terrasen; both are missing letters.",
+    "story": "Jurtschitsch is a family estate in Langenlois, run since 2006 by Alwin and Stefanie Jurtschitsch, who converted all of the vineyards to organic farming. Terrassen is their entry-level Grüner, from several vineyards around the Kamptal, mostly on loess. Note the printed list spells the estate Jurtschitsc and the wine Terrasen; both are missing letters.",
     "trivia": [
       "The name Terrasen, 'terraces' in German, refers to the terraced vineyard structure common throughout Kamptal's hillside sites.",
       "Entry-level Kamptal Grüner is often blended from multiple sites across the appellation, giving the winemaker more flexibility to balance freshness and weight.",
@@ -1960,18 +1959,18 @@
       "Deep mineral",
       "Long textured finish"
     ],
-    "tableside": "Bernhard Ott is the reference producer for Wagram Grüner, a region north of Vienna that most people overlook in favor of the more famous Kamptal and Wachau. The Ried Stein is his top site: a full-bodied, textured Grüner with serious mineral depth.",
+    "tableside": "Bernhard Ott is the best-known name in Wagram Grüner, though this wine comes from just over the border in Kamptal. Ried Stein, 'stone', is loess with a lot of gneiss in it: a full-bodied, textured Grüner with a stonier edge than his Wagram wines.",
     "pairings": [
       "Rich fish",
       "Roast pork",
       "Aged cheeses",
       "Mushroom dishes"
     ],
-    "story": "Bernhard Ott has spent decades making the case that Wagram deserves the same attention as Kamptal and Wachau, and the Ried Stein is his strongest argument. The Wagram plateau sits north of Vienna on deep loess soils that produce Grüner with more body and richness than the rockier Kamptal sites: rounder, more textured, less angular. Ott farms sustainably with very low yields, which concentrates the fruit and gives his top wines a weight and length that rivals anything in the appellation.",
+    "story": "Bernhard Ott is the fourth generation of a family growing wine in Feuersbrunn since 1889, and he farms biodynamically. He has three classified vineyards: Spiegel and Rosenberg in Wagram, and Stein in the Kamptal village of Engabrunn. Where the Wagram sites are deep loess and give rounder wines, Stein has gneiss running through it and gives a tighter, more mineral Grüner.",
     "trivia": [
       "The Stein vineyard is classified 1ÖTW, Austria's premier cru. It lies in Engabrunn and carries the Kamptal DAC, although Ott is a Wagram producer.",
-      "Wagram's deep loess soils can reach 20 meters in depth in some areas: significantly deeper than in Kamptal, providing excellent water retention and consistent vine nutrition even in dry years.",
-      "Bernhard Ott is arguably the most important ambassador for the Wagram appellation internationally. His wines have appeared on high-profile restaurant lists worldwide."
+      "Ott helped found Respekt, a biodynamic growers' group, together with Johannes Hirsch, whose wines are also on this list.",
+      "Ried Stein is fermented in stainless steel and stays on its lees until bottling."
     ],
     "file": "whites"
   },
@@ -2005,10 +2004,10 @@
       "Mushroom dishes",
       "Aged hard cheeses"
     ],
-    "story": "Old vines produce less fruit than younger plantings. The vine's energy goes into fewer grapes, concentrating flavor and building the kind of complexity that young vines can't deliver. Nigl's Alte Reben draws on some of the oldest Grüner vines in Kremstal, farmed sustainably to maximize the purity of what the site expresses. The result is one of the most concentrated Grüners on the list at any price.",
+    "story": "Old vines produce less fruit than younger plantings. The vine's energy goes into fewer grapes, concentrating flavor and building the kind of complexity that young vines can't deliver. Nigl's Alte Reben comes from the estate's old Grüner vines and is raised in large used oak casks. The result is one of the most concentrated Grüners on the list at any price.",
     "trivia": [
-      "Old vines, generally considered to be over 40 years old, produce smaller yields but more concentrated fruit. Some of Nigl's oldest Grüner plantings date back to the 1960s and 70s.",
-      "Nigl farms sustainably and avoids copper sprays in the vineyard.",
+      "Martin Nigl took over his family's vineyards in Senftenberg in 1985 and began bottling the wine under the family name.",
+      "Nigl farms sustainably, with cover crops between the rows and no herbicides or insecticides.",
       "Alte Reben is technically a Kremstal DAC wine rather than a single-vineyard expression. It blends fruit from multiple old-vine parcels across the estate."
     ],
     "file": "whites"
@@ -2047,8 +2046,8 @@
     "story": "Martin Nigl makes wines at every level of the quality and price spectrum, and the Freiheit sits at the accessible end, not because it's an afterthought, but because Nigl believes careful farming and honest winemaking shouldn't be reserved for expensive bottles. The name is said to mark vineyard land that was among the first in the valley to be privately owned, free of Church and feudal estates.",
     "trivia": [
       "The word 'Freiheit' means 'freedom' in German. The vineyard land is said to have been among the first in the valley to be privately owned, free of Church and feudal estates.",
-      "Nigl farms sustainably and avoids copper sprays in the vineyard.",
-      "At 12.5% alcohol, the Freiheit is one of the lightest Grüners on the list: achieved by picking earlier to preserve freshness."
+      "Nigl farms sustainably, with cover crops between the rows and no herbicides or insecticides.",
+      "Freiheit comes from four loess vineyards in the hills above the city of Krems."
     ],
     "file": "whites"
   },
@@ -2076,18 +2075,18 @@
       "Deep mineral",
       "Long integrated finish"
     ],
-    "tableside": "An aged Grüner from Nigl's top site. The Privat designation means this is the estate's finest expression, made only in exceptional years. The 2016 is showing everything that makes aged Grüner so compelling: complexity, depth, and acidity that still holds everything together.",
+    "tableside": "An aged Grüner from Nigl's top site. Privat is the name Nigl gives his top wines, from old vines in the Pellingen vineyard. The 2016 is showing everything that makes aged Grüner so compelling: complexity, depth, and acidity that still holds everything together.",
     "pairings": [
       "Aged hard cheeses",
       "Roast veal",
       "Duck",
       "Mushroom preparations"
     ],
-    "story": "The Pellingen is Nigl's grand cru, a steep, rocky site in Kremstal that produces his most concentrated and age-worthy wines. The Privat designation goes further: it means this specific barrel selection was the best of the best from the best vintage. With bottle age, the 2016 is in a beautiful place. The primary white pepper and citrus have given way to something deeper, more contemplative, and more complex.",
+    "story": "Pellingen is a south-facing premier cru site near Senftenberg, on mica schist and gneiss. The best wines in Nigl's range carry the name Privat, and the Grüner comes from old vines here. With bottle age, the 2016 is in a beautiful place. The primary white pepper and citrus have given way to something deeper, more contemplative, and more complex.",
     "trivia": [
       "The Privat designation at Nigl has no legal definition. It's entirely the producer's own judgment about which wines merit the designation in a given vintage.",
       "2016 was a balanced, precise vintage in Kremstal: cooler than recent years, with high natural acidity that has helped the wine age gracefully.",
-      "The Pellingen vineyard name appears in Austrian wine records dating back several centuries, one of the most historically documented sites in Kremstal."
+      "The Privat Grüner is raised in large used wooden casks."
     ],
     "file": "whites"
   },
@@ -2123,9 +2122,9 @@
     ],
     "story": "The Steinertal site produces both Riesling and Grüner Veltliner for Alzinger, and comparing the two varieties from one vineyard is among the most instructive exercises on this list. The Riesling emphasises acidity and mineral precision; the Grüner brings more body and spice. The soil is weathered gneiss, a hard metamorphic rock that drains fast and forces the vines deep.",
     "trivia": [
-      "Grüner Veltliner and Riesling are the two permitted varieties for Wachau DAC wines. All other varieties made in the region carry the broader Niederösterreich designation.",
-      "The gneiss in the Steinertal stores heat during the day and releases it slowly at night. This extended warmth allows both varieties to reach Smaragd ripeness despite the site's elevation.",
-      "Alzinger produces similar quantities of Grüner and Riesling from the Steinertal. Neither variety is prioritized over the other, which is unusual for a region more associated with Riesling."
+      "Grüner Veltliner and Riesling are the only two varieties allowed for single-vineyard Wachau DAC wines. Village and regional wines may use others.",
+      "The Steinertal is one of the cooler sites in Loiben, with very stony, shallow gneiss soils.",
+      "Riesling grows on the higher, rockier terraces of the Steinertal and Grüner Veltliner on the lower ones, where there is some loess."
     ],
     "file": "whites"
   },
@@ -2161,9 +2160,9 @@
     ],
     "story": "Two vintages of Alzinger's Steinertal Grüner side by side, 2022 and 2023, show what vintage variation does at the top of the Wachau hierarchy. The 2022 is cooler and more mineral driven; the 2023 is warmer and more generous. Only the 2023 carries the Smaragd designation on our list. Both come off weathered gneiss, which is what gives the site its drive.",
     "trivia": [
-      "2023 was one of the warmest vintages on record in the Wachau, but the river's cooling influence and the region's granite soils kept the wines fresh despite the heat.",
+      "2023 was a warm year in the Wachau, and the cool nights of the Danube valley kept the wines fresh.",
       "Smaragd wines from warm vintages like 2023 are often more immediately approachable than those from cooler years. The fruit is riper and more generous right out of the gate.",
-      "The Wachau's unique position, a narrow granite gorge carved by the Danube, creates a microclimate significantly cooler than the surrounding lowlands."
+      "The Wachau is a narrow stretch of the Danube valley cut through hard crystalline rock, mostly gneiss."
     ],
     "file": "whites"
   },
@@ -2191,17 +2190,17 @@
       "Herb",
       "Fresh clean finish"
     ],
-    "tableside": "Domäne Wachau is the largest single landowner in the Wachau, a cooperative farming over 450 hectares across the region's most famous sites. Their Federspiel is the region's most accessible entry point: honest, fresh, and well-made at a price that makes it an easy recommendation.",
+    "tableside": "Domäne Wachau is the Wachau's cooperative: about 250 growers farming roughly a third of the region between them, including its most famous sites. Their Federspiel is the easy way into the region: honest, fresh and well made.",
     "pairings": [
       "Aperitif",
       "Grilled fish",
       "Salads",
       "Light starters"
     ],
-    "story": "Domäne Wachau was formed as a cooperative in the 1930s when small growers realized that working together was the only way to survive economically in the difficult post-war years. Today it's the largest single wine estate in Austria, farming over 450 hectares across the Wachau's most celebrated slopes. Their Federspiel is the cooperative's everyday expression. Reliable, honest Wachau Grüner at a price no small estate could match.",
+    "story": "The cooperative was founded in 1938, when the growers bought the Starhemberg family's winery in Dürnstein. It took the name Domäne Wachau in 2008 and is the largest producer in the region. The Federspiel is its everyday wine: reliable, honest Wachau Grüner.",
     "trivia": [
-      "Domäne Wachau farms over 450 hectares. By comparison, most individual Wachau estates farm between 5 and 20 hectares. Their scale gives them unmatched access to fruit from across the entire region.",
-      "The cooperative was founded in 1938 and has been instrumental in maintaining the Wachau's reputation during periods when individual estates struggled economically.",
+      "The growers farm about 440 hectares between them, most of them only a hectare or two each.",
+      "Domäne Wachau was a founding member of Vinea Wachau in 1983, the growers' association behind the Steinfeder, Federspiel and Smaragd categories.",
       "Federspiel wines from Domäne Wachau are intentionally made for early drinking, but with bottle age this one has developed a roundness and harmony that makes it interesting. A useful conversation about how even 'simple' Wachau Grüner can evolve."
     ],
     "file": "whites"
@@ -2238,7 +2237,7 @@
     ],
     "story": "Nikolaihof makes both Riesling and Grüner from the Im Weingebirge, and the Grüner gets far less attention than the celebrated Rieslings, which makes it one of the best-value bottles from this estate. The same biodynamic farming, the same ancient cellar, the same no-compromise philosophy, just applied to Grüner rather than Riesling. The 2019 is showing the early stages of the complexity that Nikolaihof wines develop with bottle age.",
     "trivia": [
-      "Nikolaihof is Austria's oldest winery, built on Roman foundations with documented winemaking dating to 470 AD. The Saahs family has owned the estate since 1894.",
+      "Nikolaihof is Austria's oldest winery, built on Roman foundations, with a history of almost 2,000 years. The Saahs family has owned the estate since 1894.",
       "The Im Weingebirge designation is one of the oldest named vineyard sites in Austria, appearing in historical documents from the early medieval period.",
       "Nikolaihof began practicing biodynamics in 1971 and became Demeter certified in 1998, making them one of the longest-established biodynamic wine estates in the world and Austria's first Demeter-certified winery."
     ],
@@ -2273,10 +2272,10 @@
       "Veal with cream sauce",
       "Aged hard cheeses"
     ],
-    "story": "Rudi Pichler runs a small estate in Wösendorf with an almost obsessive focus on quality: low yields, late harvesting, and extended aging before release. His wines consistently appear on lists of the finest Wachau producers, often mentioned alongside F.X. Pichler despite no family relation. The Hochrein is his lightest-touch Smaragd: still powerful by most standards, but more approachable than his more famous top-site bottlings.",
+    "story": "Rudi Pichler runs a small estate in Wösendorf where the Pichler family has tended vines for generations. He took over in 1997, works only in stainless steel and avoids malolactic fermentation, which keeps the wines pure and taut. The Hochrein is his lightest-touch Smaragd: still powerful by most standards, but more approachable than his more famous top-site bottlings.",
     "trivia": [
-      "Despite sharing the surname, Rudi Pichler and F.X. Pichler are not related, both built their reputations entirely independently.",
-      "The Hochrein vineyard sits at the highest elevation of Rudi Pichler's main sites: the altitude contributes to the wine's fresh acidity and mineral precision.",
+      "Rudi Pichler was Falstaff's Vintner of the Year in 2010.",
+      "Hochrain means 'high place'. It is a southeast-facing terraced vineyard in Wösendorf, on weathered primary rock and loess.",
       "Rudi Pichler is a member of Vinea Wachau and one of the signatories of the Codex Wachau: the voluntary set of strict production standards governing the region's best producers."
     ],
     "file": "whites"
@@ -2304,18 +2303,17 @@
       "Warm spice",
       "Rich textured finish"
     ],
-    "tableside": "A second Rudi Pichler Smaragd. The Kollmutz is a warmer, more south-facing site than the Hochrein and produces a richer, spicier Grüner. Same meticulous winemaking, more generous fruit. For guests who want Pichler's precision with a little more warmth.",
+    "tableside": "A second Rudi Pichler Smaragd. The Kollmütz is a steep, rocky, south-facing site, and its old vines give a Grüner with more structure and power than the Hochrein. Same meticulous winemaking, more grip.",
     "pairings": [
       "Roast pork belly",
       "Rich fish preparations",
       "Duck",
       "Cream sauces"
     ],
-    "story": "Comparing the Hochrein and Kollmutz side by side is one of the best site-comparison exercises on the list. Both are Rudi Pichler Smaragd 2022 (same producer, same vintage, same grape) but the Kollmutz faces more toward the south and sits on slightly deeper soils, which produces noticeably more body and spice. The Hochrein is about precision; the Kollmutz is about generosity.",
+    "story": "Comparing the Hochrein and Kollmutz side by side is one of the best site-comparison exercises on the list. Both are Rudi Pichler Smaragd 2022 (same producer, same vintage, same grape) but the Kollmütz climbs higher, on rocky soils left by an ancient landslide, rich in iron and magnesium. The Hochrein is the gentler of the two; the Kollmütz is denser and more mineral.",
     "trivia": [
-      "The Kollmutz faces roughly south-southwest, one of the most sun-exposed orientations in the Wachau, which is why it consistently produces riper, richer wines.",
-      "Rudi Pichler uses large-format neutral casks for aging his Smaragd wines, adding subtle texture without introducing oak flavor.",
-      "Having two Smaragd wines from the same producer and vintage at the same price is unusual. Most producers price warmer-site wines higher because demand tends to be greater."
+      "The Kollmütz faces south and climbs from about 200 to 400 meters above the village of Wösendorf.",
+      "Rudi Pichler makes his wines entirely in stainless steel, with no malolactic fermentation."
     ],
     "file": "whites"
   },
@@ -2349,11 +2347,10 @@
       "Foie gras",
       "Aged hard cheeses"
     ],
-    "story": "The Achleiten is a legendary Wachau site, a vast, amphitheater-shaped vineyard above Weissenkirchen that has been recognized as exceptional for centuries. Its complexity comes from multiple aspects and soil types within a single classified site: Gföhl gneiss and amphibolite soils, with some parts facing east and some south. Multiple producers farm the Achleiten, and comparing their wines is a lesson in Wachau terroir. Rudi Pichler's version is one of the most powerful and complex expressions available.",
+    "story": "The Achleiten is a legendary Wachau site, a steep terraced vineyard above Weissenkirchen, on Gföhl gneiss and amphibolite. Multiple producers farm the Achleiten, and comparing their wines is a lesson in Wachau terroir. Rudi Pichler's version is one of the most powerful and complex expressions available.",
     "trivia": [
-      "The Achleiten is one of the most studied vineyards in Austria. Its geological complexity has been the subject of multiple academic papers and soil surveys.",
-      "Multiple prestigious producers farm the Achleiten: Prager, Domäne Wachau and Rudi Pichler among the most celebrated. Each produces a noticeably different wine from the same site.",
-      "The Achleiten's amphitheater shape creates a natural heat trap: warm air collects in the bowl during the day, allowing grapes to reach full Smaragd ripeness even on the cooler northern portions."
+      "Rudi Pichler's vineyards are spread between Wösendorf, Joching, Weissenkirchen and Mautern.",
+      "Multiple prestigious producers farm the Achleiten: Prager, Domäne Wachau and Rudi Pichler among the most celebrated. Each produces a noticeably different wine from the same site."
     ],
     "file": "whites"
   },
@@ -2380,20 +2377,20 @@
       "White pepper",
       "Structured mineral finish"
     ],
-    "tableside": "Donabaum's single-vineyard Weingarten, a step up from the entry level, with more concentration and site definition. The 2020 has had time to settle and is showing the structured, mineral character that Spitz Grüner is known for.",
+    "tableside": "Donabaum's Weingärten, 'vineyards', a Grüner from the terraces around Spitz. The 2020 has had time to settle and is showing the structured, mineral character that Spitz Grüner is known for.",
     "pairings": [
       "Grilled fish",
       "Pork",
       "Veal",
       "Firm cheeses"
     ],
-    "story": "The Weingarten is Donabaum's primary single-vineyard expression, a site in Spitz on the granitic soils typical of this part of the Wachau. The 2020 vintage was warm in Austria but the cooler Spitz microclimate kept the acidity intact, producing a wine with real structure and the kind of mineral backbone that ages gracefully.",
+    "story": "Sighardt Donabaum's family winery is on the Zornberg in Spitz, with steep terraced vineyards on primary rock. Weingärten is his estate Grüner. The 2020 vintage was warm in Austria, but the wine kept its acidity and has the kind of mineral backbone that ages well.",
     "trivia": [
-      "The name Weingarten simply means 'vineyard' in German, a common naming convention for sites that were historically just referred to as 'the vineyard' without a more specific designation.",
-      "Spitz's granitic soils produce Grüner with a particularly linear, mineral character: noticeably different from the rounder loess-grown wines of Wagram.",
-      "Donabaum ages his single-vineyard wines in large neutral casks for several months before bottling, adding subtle texture without oak flavor."
+      "Weingärten simply means 'vineyards' in German. The label calls it 'the smart fox in the vineyards'.",
+      "Spitz's primary rock soils produce Grüner with a particularly linear, mineral character: noticeably different from the rounder loess-grown wines of Wagram."
     ],
-    "file": "whites"
+    "file": "whites",
+    "_verify": "List says Weingarten, as if a single vineyard. The importer lists this wine as Weingärten, an estate Grüner. Check the label."
   },
   {
     "id": "853",
@@ -2425,7 +2422,7 @@
       "Duck",
       "Mushroom-based dishes"
     ],
-    "story": "The '8000' designation refers to something specific: 8,000 vines per hectare, compared to the regional norm of around 4,000 to 5,000. High density planting forces the vines to compete for resources, producing smaller grapes with more concentrated flavors and naturally lower yields. It's a farming philosophy that prioritizes quality over volume: rare in the Weinviertel, where high-volume production has historically been the norm. At a decade, this reserve wine has developed the complexity and integration that most Weinviertel Grüner never reaches.",
+    "story": "The '8000' designation refers to something specific: 8,000 vines per hectare, compared to a regional norm of around 3,000. High density planting forces the vines to compete for resources, producing smaller grapes with more concentrated flavors and naturally lower yields. It's a farming philosophy that prioritizes quality over volume: rare in the Weinviertel, where high-volume production has historically been the norm. With age, this reserve wine has developed the complexity and integration that most Weinviertel Grüner never reaches.",
     "trivia": [
       "High-density planting (8,000 or more vines per hectare) is common in regions like Burgundy and Champagne but unusual in most of Austria. Setzer adopted it specifically to improve quality.",
       "The 2015 vintage was warm in the Weinviertel, producing wines with more body and ripeness than typical. Combined with low yields from high-density planting, the result is a wine of unusual concentration for the region.",
@@ -2463,11 +2460,11 @@
       "Veal",
       "Aged hard cheeses"
     ],
-    "story": "Anton Bauer built the Wagram appellation's international reputation almost single-handedly, and his Grand Reserve was always the wine that made the clearest case for the region. Wagram's deep loess soils produce Grüner with more body and richness than the rockier Kamptal or Wachau sites: rounder, more generous, built for the table.",
+    "story": "Anton Bauer took over his family's estate in Feuersbrunn in 1992, the fourth generation, and made it one of the best-known names in Wagram. This is the top Grüner in the range. Wagram's deep loess soils produce Grüner with more body and richness than the rockier Kamptal or Wachau sites: rounder, more generous, built for the table.",
     "trivia": [
-      "Anton Bauer died at the age of 54, a significant loss for the Wagram region. The winery is still trading.",
-      "Wagram's loess soils are among the deepest in Austria, in some areas reaching 20 meters below the surface, providing excellent water retention and consistent vine nutrition even in dry years.",
-      "Bauer was instrumental in establishing Wagram as a serious appellation. His powerful reds and structured whites were among the first Wagram wines to achieve international recognition."
+      "Anton Bauer died suddenly at the age of 54. The estate carries on under his name.",
+      "Wagram's loess is deep and holds water well, which keeps the vines fed even in dry years.",
+      "Bauer was known as a red wine pioneer in Wagram, planting red varieties early alongside Grüner Veltliner, Roter Veltliner and Riesling."
     ],
     "file": "whites"
   },
@@ -2494,18 +2491,18 @@
       "Loess mineral",
       "Warm textured finish"
     ],
-    "tableside": "'Der Ott', literally 'The Ott', is Bernhard Ott's flagship wine and the one most people think of when they think of Wagram Grüner. Rich, round, textured, and unmistakably Wagram. A wine that makes a confident statement about what this region can do.",
+    "tableside": "'Der Ott', literally 'The Ott', is Bernhard Ott's signature Grüner, made from the younger vines of his three best vineyards. Rich, round, textured, and unmistakably Wagram. A wine that makes a confident statement about what this region can do.",
     "pairings": [
       "Rich fish",
       "Roast pork",
       "Mushroom risotto",
       "Aged cheeses"
     ],
-    "story": "If the Ried Stein is Ott's most serious single-vineyard expression, Der Ott is his manifesto, a wine blended from multiple sites across the estate designed to express Wagram character in its most complete form. Rounder and more textured than Kamptal, richer than most Wachau, Der Ott occupies a distinctive space in the Austrian Grüner landscape: generous, food-friendly, and immediately recognizable.",
+    "story": "If the Ried Stein is Ott's most serious single-vineyard expression, Der Ott is his manifesto, a blend from the younger vines of his three classified sites, Spiegel, Rosenberg and Stein. Rounder and more textured than Kamptal, richer than most Wachau, Der Ott occupies a distinctive space in the Austrian Grüner landscape: generous, food-friendly, and immediately recognizable.",
     "trivia": [
-      "Der Ott is blended from multiple Wagram parcels, giving Ott the flexibility to balance freshness and richness across different sites and exposures.",
+      "Der Ott comes from the younger vines in Spiegel, Rosenberg and Stein, the three vineyards Ott also bottles on their own.",
       "The 2023 vintage was warm in Wagram, which suits Der Ott's naturally generous style. The riper fruit adds to the characteristic roundness rather than tipping it toward heaviness.",
-      "Bernhard Ott is regularly cited in international wine media as the best argument for taking Wagram seriously as a fine wine region."
+      "Ott farms biodynamically and grows mostly Grüner Veltliner, with a little Riesling."
     ],
     "file": "whites"
   },
@@ -2540,11 +2537,10 @@
       "Salads",
       "Grilled vegetables"
     ],
-    "story": "Ott named this wine after the specific barrel it was aged in during its first years of production, a nod to the transparency and honesty that characterizes his approach. The Fass 4 is made from younger vines and lighter parcels, designed to be fresh and accessible rather than weighty and complex. The right answer when someone wants a glass of good Austrian Grüner without committing to a premium bottle.",
+    "story": "Fass 4 means 'cask 4'. The name goes back to Bernhard Ott's father, whose customers kept picking the wine from the fourth cask in the cellar. The fruit comes from several villages along the Wagram. The right answer when someone wants a glass of good Austrian Grüner without committing to a premium bottle.",
     "trivia": [
-      "The name Fass 4 is an unusual choice for a wine label. Most producers use vineyard names or estate names rather than barrel numbers. Ott's choice reflects his desire to be transparent about what the wine is and where it comes from.",
-      "At 12.5% alcohol, the Fass 4 is noticeably lighter than Der Ott or the Ried Stein. A deliberate choice to make an approachable everyday wine rather than a powerful statement.",
-      "The 2024 vintage is the freshest wine in the Wagram section: released recently, with all the primary freshness of a young Grüner intact."
+      "Fass 4 is one of the wines that made Ott's name. He has bottled it since 1988.",
+      "The grapes come from the villages of Feuersbrunn, Engabrunn, Gösing and Fels."
     ],
     "file": "whites",
     "coravin": true,
@@ -13768,9 +13764,9 @@
       "Grilled fish",
       "Vegetable dishes"
     ],
-    "story": "Steininger is a Kamptal estate with a dual identity: serious still wines and one of Austria's finest Sekt programs. The Loisium vineyard sits in the heart of Kamptal's best growing zone, producing Grüner Veltliner with the characteristic white pepper and minerality the variety is famous for.",
+    "story": "Steininger is a Kamptal estate with a dual identity: still wines and traditional-method Sekt. Ried Loisium is the vineyard beside the family's winery in Langenlois, producing Grüner Veltliner with the characteristic white pepper and minerality the variety is famous for.",
     "trivia": [
-      "The Loisium is also the name of a famous wine spa and hotel in Langenlois built around a labyrinth of historic wine cellars. The Steininger estate is closely associated with the cultural life of the Kamptal wine world.",
+      "The vineyard shares its name with the Loisium, the wine visitor centre that opened on the estate's land in 2003. The Steiningers are one of its three founding families, and its cellar passages connect to theirs.",
       "Kamptal's name comes from the Kamp River, whose valley creates the temperature variation that gives the region's wines their freshness and precision.",
       "Steininger's sparkling wines appear multiple times on the sparkling list. Having their still Grüner on the BTG list gives guests a way to explore the producer's range beyond the bubbles."
     ],
@@ -14496,9 +14492,9 @@
       "Fresh cheeses",
       "Vegetable dishes"
     ],
-    "story": "Mühlpoint is one of Alzinger's Unterloiben parcels. Federspiel wines are made from earlier-picked fruit and sit between 11.5 and 12.5 percent alcohol, which makes them the everyday tier in the Wachau hierarchy rather than the cellar tier.",
+    "story": "Mühlpoint is the lower part of the Steinertal slope in Unterloiben, where loess and loam mix with gneiss debris. Federspiel wines are made from earlier-picked fruit and sit between 11.5 and 12.5 percent alcohol, which makes them the everyday tier in the Wachau hierarchy rather than the cellar tier.",
     "trivia": [
-      "Federspiel is named after the lure used in falconry, a sport historically practiced in the Wachau.",
+      "Federspiel is named after falconry: it was the lure used to call the falcon back.",
       "The three Vinea Wachau tiers are Steinfeder, Federspiel and Smaragd, in ascending order of ripeness.",
       "Federspiel caps alcohol at 12.5 percent, so these wines stay light by regulation rather than by choice."
     ],
