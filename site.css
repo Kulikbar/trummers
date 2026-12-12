@@ -1,11 +1,10 @@
 /* Trummer's staff reference: styles shared by every page.
    Page-specific rules stay inline in each page, after this file.
 
-   Colour: the page is cream on near-black. Each section has one accent
-   (--accent), set from data-section on <html>: rose for wine, amber for the
-   bar, green for the kitchen. The accent marks the page title, the section
-   names, whatever is active, and the "Say at the table" panel. Nothing else.
-   Prices are cream.
+   Colour: cream text on near-black with one accent, gold (--accent). Gold
+   marks page titles, section names, prices, whatever is active, and the
+   "Say at the table" label. Hairlines are a faint gold. The only other
+   colours on the site are the four allergen badges.
 
    Type: three sans sizes (--fs-label, --fs-small, --fs-body) and two serif
    sizes (--fs-title, --fs-page). Section names sit between the two at 26px. */
@@ -16,10 +15,10 @@
   --card:#1a1612;
   --cream:#f0e8d8;
   --muted:#b8ad9a;
-  --border:rgba(240,232,216,0.12);
-  --border2:rgba(240,232,216,0.22);
-  --accent:#d9bd85;
-  --accent-bg:#2b2416;
+  --border:rgba(201,169,110,0.15);
+  --border2:rgba(201,169,110,0.3);
+  --accent:#c9a96e;
+  --accent-bg:#231e15;
   --on-accent:#100e0c;
   --fs-label:12px;
   --fs-small:14px;
@@ -37,11 +36,8 @@
   --yellow:#c9a020;
   --yellow-dim:rgba(201,160,32,0.12);
   --card2:#1e1a15;
-  --border3:rgba(240,232,216,0.08);
+  --border3:rgba(201,169,110,0.08);
 }
-[data-section="wine"]{--accent:#f08c9b;--accent-bg:#3d1722}
-[data-section="bar"]{--accent:#f2b23e;--accent-bg:#3b2a08}
-[data-section="kitchen"]{--accent:#7fc9b4;--accent-bg:#0f3029}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--cream);font-family:'Outfit',sans-serif;font-weight:400;min-height:100vh;-webkit-font-smoothing:antialiased}
@@ -187,7 +183,7 @@ body{background:var(--bg);color:var(--cream);font-family:'Outfit',sans-serif;fon
 .cert-badge,.btg-badge,.coravin-badge,.allocated-badge,.local-badge,.na-badge,.star-badge,.veg-badge,.vegan-badge,.tonight-badge{font-size:var(--fs-label);padding:3px 9px;margin-top:3px;border-radius:10px;border:1px solid var(--border2);color:var(--cream);white-space:nowrap}
 .btg-badge,.allocated-badge,.star-badge,.tonight-badge{border-color:var(--accent);color:var(--accent)}
 .wine-right,.spirit-right,.afters-right,.beer-right,.cocktail-right,.dish-right{display:flex;flex-direction:column;align-items:flex-end;gap:4px;flex-shrink:0}
-.wine-price,.spirit-price,.afters-price,.beer-price,.cocktail-price,.dish-price{font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:600;line-height:1;color:var(--cream)}
+.wine-price,.spirit-price,.afters-price,.beer-price,.cocktail-price,.dish-price{font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:600;line-height:1;color:var(--accent)}
 .wine-bin,.dish-price-note{font-size:var(--fs-label);color:var(--muted);white-space:nowrap}
 .wine-bin:empty{display:none}
 .price-unit{font-size:var(--fs-label);letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);text-align:right}
