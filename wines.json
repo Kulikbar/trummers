@@ -10568,18 +10568,18 @@
       "Dried herbs",
       "Extraordinary length"
     ],
-    "tableside": "Barolo from Castello di Verduno, one of the oldest estates in the appellation, making wine in the traditional style: long maceration, large Slavonian oak casks, no compromise on the variety's structure. The Monvigliero is one of Barolo's most prized single vineyards. For guests who know Barolo, this is the serious conversation.",
+    "tableside": "Barolo Riserva from Monvigliero, the best-known vineyard in the village of Verduno. Made the traditional way, with long aging in large casks. Rose, red cherry and firm tannins. For guests who know Barolo.",
     "pairings": [
       "Beef brasato",
       "Truffle dishes",
       "Aged Parmigiano-Reggiano",
       "Game meats"
     ],
-    "story": "Castello di Verduno has been making wine in the Barolo commune since the early 19th century. It was actually the preferred supplier to the royal House of Savoy. The Monvigliero vineyard in Verduno produces Barolo with a more delicate, floral character than the more powerful expressions from La Morra or Serralunga d'Alba, and Castello di Verduno is considered the benchmark producer for this site.",
+    "story": "The castle at Verduno was bought in 1838 by King Carlo Alberto of Savoy, whose winemaker made some of the first dry Nebbiolo wines here, the beginnings of Barolo. The Burlotto family bought it in 1909 and still owns it. The Monvigliero Riserva is one of the estate's top wines.",
     "trivia": [
-      "Nebbiolo is one of the world's most challenging grapes to grow: it buds early (making it frost-sensitive), ripens late (requiring a long, warm autumn), and produces wines of such high acidity and tannin that they need years, sometimes decades, to become approachable.",
-      "The classic tasting note for Barolo is 'tar and roses': the tar coming from the grape's high tannin and the rose from its distinctive floral aromatics. It's one of the most instantly recognizable flavor profiles in fine wine.",
-      "The Monvigliero vineyard in Verduno is one of Barolo's most prized single-vineyard sites, known for producing wines of exceptional elegance and floral aromatics compared to the more powerful expressions from other communes."
+      "The castle itself dates from the early 1500s.",
+      "Gabriella Burlotto and Franco Bianco own the estate today.",
+      "We also list their Pelaverga, a rare local red."
     ],
     "file": "reds"
   },
@@ -10609,20 +10609,21 @@
       "Firm tannins",
       "Long elegant finish"
     ],
-    "tableside": "Barbaresco is Barolo's neighbor and rival, same Nebbiolo grape, slightly different soils and microclimate, and a reputation for wines that are more approachable younger. Ceretto is one of Piedmont's most respected estates. A great introduction to Nebbiolo for guests who find Barolo too demanding.",
+    "tableside": "Barbaresco is Barolo's neighbor, made from the same grape, Nebbiolo. Ceretto is one of the big family names in Piedmont. Red cherry, rose and fine tannins. A good first Nebbiolo for a guest who finds Barolo too firm.",
     "pairings": [
       "Truffle pasta",
       "Beef brasato",
       "Roast lamb",
       "Aged Parmigiano"
     ],
-    "story": "Ceretto is a family estate that has been at the forefront of modern Piedmontese wine for decades, working with some of the finest single vineyards in both Barolo and Barbaresco. Their Barbaresco tends toward the elegant, approachable end of the Nebbiolo spectrum. More immediately drinkable than their single-vineyard Barolo expressions, but with all the complexity the grape is capable of.",
+    "story": "Riccardo Ceretto started the business in Alba in the 1930s, making wine from bought grapes. In the 1960s his sons Bruno and Marcello began buying the best vineyards they could find, starting in Barbaresco in 1968. Their children run it now, and Alessandro Ceretto makes the wine.",
     "trivia": [
-      "Barbaresco and Barolo are both made from 100% Nebbiolo, but Barbaresco's soils tend to produce wines that open earlier and show more aromatic complexity in their youth.",
-      "Ceretto is famous not just for wine but for art. The family has commissioned remarkable architectural installations in their vineyards, including the famous 'Acino' (grape berry) glass tasting room at their winery in Alba.",
-      "The 2020 Barbaresco vintage was widely celebrated, a warm, dry year that produced wines with excellent concentration and earlier approachability than more classic years like 2016 or 2019."
+      "Bruno and Marcello were among the first to bottle Barolo and Barbaresco from single vineyards.",
+      "The estate has a viewing room shaped like a grape, called the Acino.",
+      "All the wines have been certified organic since the 2015 vintage."
     ],
-    "file": "reds"
+    "file": "reds",
+    "_verify": "Card has no Organic badge. Ceretto has been certified organic since the 2015 vintage. Check the label."
   },
   {
     "id": "5079",
@@ -10646,18 +10647,18 @@
       "Dark chocolate",
       "Mocha"
     ],
-    "tableside": "Pomorosso is one of Italy's most ambitious Barbera expressions, aged in new French oak for 18 months, concentrated from old vines, and built like a serious red wine rather than an everyday Italian table staple. For guests who think they know Barbera from cheap Barbera d'Asti, this is the education.",
+    "tableside": "Pomorosso is Coppo's top Barbera, from Nizza, an appellation in the Asti hills known for Barbera. Rich and dark, with oak and bright acidity. For guests who think Barbera is only a simple table wine.",
     "pairings": [
       "Beef tenderloin",
       "Short rib",
       "Dark chocolate",
       "Aged hard cheeses"
     ],
-    "story": "Coppo has been making wine in Canelli in the Asti province since 1892, and Pomorosso (named for the pomodorose tomatoes that used to grow on the property) is their showcase for what Barbera can achieve when treated with serious intent. Old vines, low yields, and new French oak transform a variety usually associated with everyday drinking into something ambitious.",
+    "story": "Coppo was founded in 1892 in Canelli, in the Asti hills. Its old cellars run deep into the hillside and are part of a UNESCO World Heritage Site. Pomorosso is all Barbera, and Coppo has made it since 1984.",
     "trivia": [
-      "Barbera is Italy's third most planted red variety after Sangiovese and Montepulciano. It's ubiquitous as an everyday table wine throughout Piedmont. But old-vine Barbera from serious producers like Coppo has almost nothing in common with the industrial version.",
-      "Nizza became its own DOCG appellation in 2014, carved out of the broader Barbera d'Asti zone to recognize the superior quality of wines from this specific area around the town of Nizza Monferrato.",
-      "Barbera's naturally high acidity is one of its defining characteristics, even in warm vintages, it retains the freshness that makes it work with food. Combined with very low natural tannin, it's one of the most food-friendly of all Italian red varieties."
+      "The cellars are called the Underground Cathedrals, for their vaulted ceilings.",
+      "They were dug by hand into the soft rock.",
+      "Nizza became its own appellation in 2014."
     ],
     "file": "reds"
   },
@@ -10688,18 +10689,18 @@
       "Tobacco",
       "Powerful austere finish"
     ],
-    "tableside": "A 2015 single-vineyard Barolo, now entering its drinking window. Lazzarito is a top vineyard of Serralunga d'Alba, known for producing Barolo of exceptional power and longevity. For guests who want to understand why Barolo is called the 'king of Italian wines.'",
+    "tableside": "A single-vineyard Barolo from the 2015 vintage. Lazzarito is one of the well-known vineyards of Serralunga d'Alba, a village known for structured Barolo. Dried rose, cherry and leather.",
     "pairings": [
       "Beef brasato",
       "White truffle",
       "Game meats",
       "Aged Parmigiano-Reggiano"
     ],
-    "story": "Lazzarito is one of the Barolo MGA (Menzione Geografica Aggiuntiva: the Italian equivalent of Premier Cru) sites in the Serralunga d'Alba commune, where the compact Helvetian soils produce wines of extraordinary structure and longevity. The 2015 vintage was warm and produced wines with more immediate fruit than the austere classic vintages, but the Lazzarito's structure is still very much present.",
+    "story": "Pietro Lanzavecchia founded Villadoria in 1959 in Serralunga d'Alba. His son Daniele and granddaughter Paola run it today. The family has about three acres in Lazzarito, and only recently began bottling it on its own.",
     "trivia": [
-      "Barolo's MGA system, established in 2010, officially recognized 181 distinct vineyard sites within the appellation, finally giving legal identity to the single-vineyard distinctions that producers had been making informally for decades.",
-      "Serralunga d'Alba's Helvetian soils are the oldest and most compact in the Barolo zone. They produce wines of extreme structure and longevity that need more time than wines from softer-soiled communes like La Morra.",
-      "The 2015 Barolo vintage was initially compared to the legendary 2010: warmer and more immediately approachable than 2010, but with excellent underlying structure. The best bottles are just now entering their drinking window."
+      "The family's start in wine was a vine nursery in the late 1800s.",
+      "The estate has about 20 hectares, mostly Nebbiolo.",
+      "The soils in Lazzarito are chalky marl."
     ],
     "file": "reds"
   },
@@ -10728,18 +10729,18 @@
       "Earthy depth",
       "Long complex finish"
     ],
-    "tableside": "The flagship red of Regaleali, one of Sicily's most historic estates. Rosso del Conte is a blend of Nero d'Avola and the ancient Perricone variety, and has been made since 1970. The 2017 is now showing real complexity. For guests who want to explore serious Sicilian red.",
+    "tableside": "The top red of Regaleali, the Tasca d'Almerita family estate in Sicily. Nero d'Avola and Perricone from one old vineyard. Dark fruit, spice and firm structure. For guests who want a serious Sicilian red.",
     "pairings": [
       "Lamb",
       "Game meats",
       "Aged Pecorino",
       "Rich pasta dishes"
     ],
-    "story": "Tenuta Regaleali (also known as Tasca d'Almerita) has been the benchmark for quality Sicilian wine since the post-war era. Rosso del Conte was the wine that first demonstrated that Sicily could produce wines of genuine complexity and aging potential. Before it, most Sicilian red went north for blending rather than being bottled under its own identity. The Perricone component adds freshness and herbal character to the dark, plummy Nero d'Avola.",
+    "story": "Count Giuseppe Tasca planted the San Lucio vineyard in 1959 with Perricone and Nero d'Avola, trained as low bush vines. The first wine from it was the 1970 vintage, sold as Riserva del Conte, 'the Count's reserve'. It was the first wine in Sicily made from a single vineyard.",
     "trivia": [
-      "Nero d'Avola is Sicily's signature red variety. Its name means 'black grape of Avola,' a town in the southeastern corner of the island. It produces deeply colored, rich wines that have attracted international attention since the 1990s.",
-      "Perricone (also called Pignatello) is one of Sicily's oldest native varieties, mentioned in historical records going back centuries. It was nearly extinct in the late 20th century before estates like Regaleali began preserving it.",
-      "Sicily is one of the world's most geologically diverse wine regions. The island has been shaped by volcanic activity, African tectonic movement, and millennia of Mediterranean climate, producing soils unlike anywhere else in Italy."
+      "The Tasca family has farmed in Sicily for eight generations.",
+      "The early vintages had more Perricone than Nero d'Avola.",
+      "The vineyard sits at about 480 meters."
     ],
     "file": "reds"
   },
@@ -10770,18 +10771,18 @@
       "Firm tannins",
       "Long austere finish"
     ],
-    "tableside": "A 2012 Brunello-style Sangiovese from Antinori's Montalcino estate, now in a beautiful drinking window. Brunello di Montalcino requires 100% Sangiovese and extended aging, producing wines of extraordinary longevity. This is a rare opportunity to drink a properly aged example.",
+    "tableside": "Brunello di Montalcino from Antinori's estate, and a 2012, so it is mature. All Sangiovese, aged in large casks. Dried cherry, leather and soft tannins. A chance to drink Brunello with real age.",
     "pairings": [
       "Wild boar",
       "Beef brasato",
       "Truffle dishes",
       "Aged hard cheeses"
     ],
-    "story": "Antinori's Pian delle Vigne estate in Montalcino was acquired in the 1990s and has become one of the appellation's respected producers. The wine is made under Brunello di Montalcino DOCG rules: 100% Sangiovese, minimum 5 years aging before release including at least 2 in barrel. The 2012 has had time to develop the complexity and softness that make aged Brunello one of Italy's great wine experiences.",
+    "story": "The Antinori family bought the Pian delle Vigne estate in 1995 and made its first Brunello that same year. It lies a few miles southwest of the town of Montalcino. The estate ages its wine in large casks, to keep the character of the Sangiovese.",
     "trivia": [
-      "Brunello di Montalcino is one of Italy's longest-lived wines. Top vintages can age for 30–50 years. The extended aging requirement (5 years for standard, 6 for Riserva) makes it one of the most expensive wines to produce in Italy.",
-      "The Sangiovese clone grown in Montalcino is called Brunello: genetically the same variety as the Chianti Classico Sangiovese, but adapted over centuries to Montalcino's specific conditions.",
-      "Antinori is one of the oldest wine families in the world. Records of the family's involvement in the Florence wine trade go back to 1385, making it one of the longest continuously operating wine businesses in history."
+      "The estate is named for its area, which has a railway station from the 1800s.",
+      "Antinori also makes Tignanello, on our list.",
+      "The Antinori family has been in the wine business since 1385."
     ],
     "file": "reds"
   },
@@ -10811,18 +10812,18 @@
       "Firm tannins",
       "Monumental length"
     ],
-    "tableside": "Tignanello became the first Sangiovese-based Super Tuscan in 1971 when Antinori first blended Sangiovese with Cabernet and aged it in small French oak barrels, at the time a radical departure from Chianti Classico rules. It remains the most famous Super Tuscan and one of Italy's most important wines. For any guest who appreciates Italian wine at a serious level.",
+    "tableside": "Tignanello is one of the most famous wines in Italy and one of the first Super Tuscans. Mostly Sangiovese with Cabernet Sauvignon and Cabernet Franc. Red cherry, spice and polished tannins. For any guest who loves Italian wine.",
     "pairings": [
       "Beef tenderloin",
       "Wild boar",
       "Aged Parmigiano",
       "Truffle dishes"
     ],
-    "story": "Tignanello's creation in 1971 is one of the defining moments in modern Italian wine history. Giacomo Tachis, Antinori's legendary winemaker, blended Sangiovese with Cabernet Sauvignon and Cabernet Franc, aged it in barriques rather than large Slavonian oak casks, and released it as a vino da tavola (table wine) because it didn't conform to the Chianti Classico DOCG rules. The wine was immediately recognized as extraordinary, and, after Sassicaia, it helped define the Super Tuscan category.",
+    "story": "Piero Antinori made the first Tignanello in 1971 with his winemaker Giacomo Tachis. It was the first Sangiovese aged in small French oak barrels, and the first modern Tuscan red to add Cabernet to the blend. It was also one of the first reds from Chianti Classico made without white grapes. The vineyard is at San Casciano, south of Florence.",
     "trivia": [
-      "Tignanello was technically a 'table wine' (the lowest category in Italian wine law) when it was first released: because it contained non-traditional varieties and used French oak aging. The absurdity of Italy's finest wines being classified as table wine eventually led to the IGT category reform in 1992.",
-      "Antinori acquired the Tignanello estate in the mid-1800s.",
-      "The 2021 vintage in Tuscany was considered excellent, a balanced year with moderate temperatures and good acid retention that produced wines with both concentration and elegance."
+      "The first vintage went on sale in 1974.",
+      "The label was designed that year by Silvio Coppola.",
+      "The Antinori family has made wine for 26 generations."
     ],
     "file": "reds"
   },
@@ -10850,20 +10851,21 @@
       "Tobacco",
       "Long elegant finish"
     ],
-    "tableside": "Il Blu is one of Tuscany's finest Super Tuscans, a Cabernet-dominant blend from the Swiss Widmer family who have been farming in Chianti Classico since the 1980s. More structured and age-worthy than many Super Tuscans. For guests who want a serious Tuscan red that isn't Tignanello.",
+    "tableside": "Il Blu is the top wine of Brancaia, a Swiss-owned estate in Chianti Classico. These days it is mostly Merlot, with Sangiovese and Cabernet Sauvignon. Dark fruit, tobacco and smooth tannins. A Merlot-led Super Tuscan.",
     "pairings": [
       "Beef tenderloin",
       "Wild boar",
       "Lamb",
       "Aged hard cheeses"
     ],
-    "story": "Brancaia was founded in 1981 when the Widmer family from Switzerland purchased a run-down estate in the Chianti Classico zone. Il Blu (named for the family's favorite color) is made from their best parcels across both their Chianti Classico and Maremma estates, blended to create a wine of greater complexity than either site alone could produce.",
+    "story": "Bruno and Brigitte Widmer, from Zurich, bought the abandoned Brancaia estate in Castellina in Chianti in 1981. Their daughter Barbara has made the wines since 1998. Il Blu was first made in 1988. It began as a Sangiovese-led blend, and the share of Merlot has grown as the vines have aged.",
     "trivia": [
-      "Brancaia's two estates (one in the Chianti Classico hills and one in the Maremma coastal zone) produce fruit with quite different characters: the Chianti fruit is more structured and herbal, the Maremma fruit richer and more Mediterranean. Il Blu blends both to create complexity.",
-      "The Maremma, where part of Brancaia's fruit comes from, was a malaria-ridden swamp until Mussolini had it drained in the 1930s. It's now one of Tuscany's most dynamic wine regions.",
-      "The Super Tuscan category (which doesn't officially exist in Italian wine law but is universally understood) encompasses wines that use non-traditional varieties or methods and are labeled as IGT Toscana rather than under a specific DOCG appellation."
+      "Bruno Widmer ran an advertising agency, and the label was designed there.",
+      "The family first bought the estate as a holiday home.",
+      "Brancaia also has an estate in the Maremma, near the coast."
     ],
-    "file": "reds"
+    "file": "reds",
+    "_verify": "The list shows Cab/Sangiovese/Merlot at 14%. Retailers list the 2020 as 80% Merlot, 10% Cabernet Sauvignon, 10% Sangiovese, 14.5%, and organic. Check the label for ABV and an organic mark."
   },
   {
     "id": "5057",
@@ -10892,20 +10894,21 @@
       "Firm tannins",
       "Long mineral finish"
     ],
-    "tableside": "Brunello di Montalcino from a smaller producer: 100% Sangiovese, extended aging, and the mineral, herb-driven character that defines wines from this hilltop town. The 2018 vintage was excellent in Montalcino. A good benchmark Brunello for guests exploring the appellation.",
+    "tableside": "Brunello di Montalcino from a small family estate. All Sangiovese. Dark cherry, spice and firm tannins. A good Brunello with a story behind it.",
     "pairings": [
       "Wild boar",
       "Beef brasato",
       "Truffle dishes",
       "Aged Pecorino"
     ],
-    "story": "Mate is a smaller estate in Montalcino making Brunello in the traditional style: large Slavonian oak casks, extended aging, minimal intervention. The 2018 vintage was warm and produced wines with excellent concentration and the characteristic mineral depth that Montalcino's galestro and alberese soils contribute.",
+    "story": "Ferenc Máté, a writer, and his wife Candace, a painter, left New York in 1990 and bought an abandoned farm at Santa Restituta, on the seaward side of Montalcino. They restored its 13th-century friary first, and planted vines in 1996. The estate is farmed organically.",
     "trivia": [
-      "Montalcino sits on a hilltop at about 1,700 feet above sea level. The elevation moderates the summer heat and allows Sangiovese to ripen slowly, developing complexity without losing acidity.",
-      "Brunello di Montalcino was one of the first wines to receive DOCG status (the highest classification in Italian wine) in 1980, a recognition of its quality and historical significance.",
-      "The 2018 vintage in Montalcino was warm and dry. Some producers considered it comparable to the legendary 2015 and 2016 vintages, with generous fruit and excellent structure for long aging."
+      "Ferenc Máté wrote about the move in his book 'A Vineyard in Tuscany'.",
+      "Their neighbors include Angelo Gaja's Montalcino estate.",
+      "Their son Peter helps make the wine."
     ],
-    "file": "reds"
+    "file": "reds",
+    "_verify": "Card has no Organic badge. Sources describe Máté as certified organic. Check the label."
   },
   {
     "id": "5019",
@@ -10930,18 +10933,18 @@
       "Cedar",
       "Dried herbs"
     ],
-    "tableside": "Mazzei's 'Philip' is an unusual Tuscan red. Pure Cabernet Sauvignon rather than the traditional Sangiovese, so it is bottled as Toscana IGT and not as Chianti Classico. It comes from one of the appellation's oldest estates. The 2015 is now drinking well. For guests who love Cab and want to see what Tuscany does with it.",
+    "tableside": "Tuscan Cabernet Sauvignon with a Virginia connection. It is named for Philip Mazzei, a friend of Thomas Jefferson who helped start winegrowing in Virginia. The 2015 has some age. Dark fruit, cedar and tobacco.",
     "pairings": [
       "Beef tenderloin",
       "Lamb",
       "Game meats",
       "Aged hard cheeses"
     ],
-    "story": "The Mazzei family has been farming in Chianti Classico since 1435, one of the oldest wine dynasties in Italy. 'Philip' is named for Filippo Mazzei, an 18th-century figure who became a close friend of Thomas Jefferson and helped introduce Italian viticulture to Virginia (a connection that adds a nice local resonance for this Washington DC-area restaurant). The wine is a statement on what Cabernet Sauvignon can achieve in Tuscany's specific soil and climate.",
+    "story": "The Mazzei family has owned Castello di Fonterutoli, in Chianti Classico, since 1435. Philip is all Cabernet Sauvignon, from Fonterutoli and from the family's estate in the Maremma, so it is bottled as Toscana IGT. It honors their ancestor Philip Mazzei, who lived from 1730 to 1816.",
     "trivia": [
-      "Filippo Mazzei, for whom this wine is named, moved to Virginia in 1773 at Thomas Jefferson's invitation and established one of the first Italian-style vineyards in America at Colle, adjacent to Jefferson's Monticello. The Virginia connection between the Mazzei family and American wine history is genuine and direct.",
-      "The Mazzei family's estate, Fonterutoli, has been continuously owned by the same family since 1435: through wars, plagues, political upheavals, and the complete restructuring of Italian wine law. It's one of the longest continuous wine estate ownerships in the world.",
-      "Cabernet Sauvignon was planted widely in Tuscany during the Super Tuscan boom of the 1980s and 1990s. While most Super Tuscan blends use it as a supporting variety, Philip's 100% Cabernet expression shows how Tuscan conditions give the grape a distinctly Italian character, more herbal and mineral than California."
+      "President Kennedy wrote that Jefferson's 'all men are created equal' was paraphrased from Philip Mazzei.",
+      "A Mazzei ancestor wrote the first known document to mention Chianti wine, in 1398.",
+      "Philip Mazzei's portrait is on the label."
     ],
     "file": "reds"
   },
@@ -10968,20 +10971,21 @@
       "Cedar",
       "Dried herbs"
     ],
-    "tableside": "Bolgheri is the coastal Tuscan zone that produced Sassicaia: the wine that started the Super Tuscan revolution. Tenuta Sette Cieli is a smaller estate in the same area, making an unusual Malbec-led blend. The coastal microclimate and the unusual variety combination make this one of the most distinctive wines on the Italian section.",
+    "tableside": "A Tuscan coast blend of Malbec, Cabernet Sauvignon and Merlot in equal parts, which is unusual here. From a hilltop estate near Bolgheri. Dark berries, graphite and spice.",
     "pairings": [
       "Beef tenderloin",
       "Lamb",
       "Short rib",
       "Aged hard cheeses"
     ],
-    "story": "Tenuta Sette Cieli ('Estate of Seven Skies') sits in the hills above Bolgheri, where the microclimate is influenced by both the Tyrrhenian Sea and the Apennine Mountains. The Indaco blend leads with Malbec (unusual for Bolgheri, where Cabernet Sauvignon and Merlot dominate) and produces a wine with a distinctive violet and plum character.",
+    "story": "The Ratti family bought this isolated hilltop near Monteverdi Marittimo in 1994 and began planting vines in 2000. The vineyards are at 1,300 feet, looking out over the sea, between Bolgheri and Castagneto Carducci. Elena Pozzolini makes the wines, and the estate uses organic practices.",
     "trivia": [
-      "Bolgheri became famous when Sassicaia (made by the Incisa della Rocchetta family) was revealed to be one of Italy's finest wines in a 1978 Decanter tasting. It had been produced for decades as a private wine before being commercially released.",
-      "Malbec in Bolgheri produces wines quite different from Argentine Malbec. The Italian coastal climate gives the wine more freshness and herbal complexity than the high-altitude Mendoza expression.",
-      "'Sette Cieli' means 'seven skies', for the views from the estate's hilltop. 'Indaco' means indigo, the colour of the sky at sunset."
+      "Sette Cieli means 'seven skies', for the views in every direction.",
+      "Indaco is Italian for indigo, the color of the sky there at sunset.",
+      "Elena Pozzolini worked in Argentina, Australia and California before coming home to Tuscany."
     ],
-    "file": "reds"
+    "file": "reds",
+    "_verify": "Card region says Bolgheri. The importer lists Indaco as Toscana IGT, from Monteverdi Marittimo near Bolgheri. Check the appellation on the label."
   },
   {
     "id": "5007",
@@ -11009,22 +11013,23 @@
       "Iron",
       "Massive tannins"
     ],
-    "tableside": "Sagrantino di Montefalco is one of the world's most tannic red wines. It makes Barolo look approachable. Grown only in a tiny area of Umbria, the variety produces wines of extraordinary structure that need years to open. This is for the guest who says they want the most intense red on the list.",
+    "tableside": "Sagrantino from Montefalco in Umbria, a thick-skinned grape that makes very tannic wine. Dark fruit, spice and a firm grip. For the guest who wants a big, firm red.",
     "pairings": [
       "Aged lamb",
       "Game meats",
       "Wild boar",
       "Hard aged cheeses"
     ],
-    "story": "Sagrantino is grown almost exclusively in the hills around Montefalco in Umbria, where it has been cultivated since at least the 17th century. The grape has the highest polyphenol content of any red variety in the world, meaning massive tannins that require years of aging to soften. Rocca di Fabbri is one of the appellation's respected producers, making Sagrantino in the traditional way with extended maceration and oak aging.",
+    "story": "Pietro Vitali, an antiques dealer, founded Rocca di Fabbri in 1984. The cellar is inside the Rocca, a fortress from the 1300s. His daughters Roberta and Simona run the estate now, and they use only grapes they grow themselves. The wine is all Sagrantino.",
     "trivia": [
-      "Sagrantino has the highest tannin levels of any commercially produced red variety in the world: significantly higher than Barolo's Nebbiolo or Bordeaux's Cabernet Sauvignon. Young Sagrantino can be almost undrinkable; with age it becomes magnificent.",
-      "Montefalco Sagrantino DOCG requires a minimum of 37 months aging before release: 12 months in oak, the rest in bottle. This is one of Italy's longest mandatory aging requirements.",
-      "Sagrantino was historically a sweet wine (Sagrantino Passito) used for religious purposes. 'Sagrantino' is thought to derive from 'sacrament.' The dry version we know today became dominant only in the late 20th century."
+      "Sagrantino is grown in a small area around the hill town of Montefalco.",
+      "The label shows an old painting of a saint holding up the town.",
+      "A tunnel links the old fortress to the modern winery."
     ],
     "file": "reds",
     "coravin": true,
-    "coravin_price": 29
+    "coravin_price": 29,
+    "_verify": "Card says 14.5% ABV. A retailer lists the 2020 at 15%. Check the label."
   },
   {
     "id": "5075",
@@ -11051,18 +11056,18 @@
       "Tobacco",
       "Monumental finish"
     ],
-    "tableside": "Amarone is made from partially dried grapes. The clusters are laid on bamboo racks for 3–4 months, concentrating the sugars and flavors before pressing and fermenting to dryness. The result is one of Italy's most powerful and distinctive red wines. At $99, this is one of the best price-to-quality plays on the entire list.",
+    "tableside": "Amarone is made from grapes that are dried before they are pressed, which makes a rich, powerful red. Dried cherry, raisin and spice.",
     "pairings": [
       "Beef brasato",
       "Game meats",
       "Strong aged cheeses",
       "Dark chocolate"
     ],
-    "story": "Zeni's Amarone at this price is remarkable: Amarone from serious producers typically starts at $80–100 and climbs rapidly to several hundred dollars. The fact that Zeni can produce a DOCG Classico Amarone at this price reflects their scale, efficiency, and long-standing relationships with growers throughout the Valpolicella Classico zone. The 2022 vintage was warm and produced wines with excellent concentration.",
+    "story": "The Zeni family has been in the wine trade since 1870, when Bartolomeo Zeni carted wine and food to the villages around Lake Garda. The family is based in Bardolino and is now in its fifth generation. Its Amarone grapes are dried at a second cellar in Fumane, in the Valpolicella Classico zone.",
     "trivia": [
-      "Amarone is fermented completely dry. The name comes from 'amaro' (bitter) to distinguish it from Recioto della Valpolicella, the sweet version made from the same dried grapes. When early producers first made a fully dry version, the name 'Amarone' (big bitter) was applied informally and eventually became official.",
-      "The appassimento (grape drying) process for Amarone reduces the grape weight by 30–40% through water evaporation, concentrating sugars, acids, and flavor compounds dramatically. This is why the wine is so rich and powerful.",
-      "At 15.5% alcohol, Amarone is one of the highest-ABV naturally fermented dry red wines produced anywhere in the world: the result of fermenting the concentrated sugar in dried grapes to complete dryness."
+      "The family runs a wine museum at the Bardolino winery. It opened in 1991.",
+      "Bartolomeo Zeni was also a talented painter.",
+      "Fausto, Elena and Federica Zeni run the business today."
     ],
     "file": "reds"
   },
@@ -12704,18 +12709,19 @@
       "Iron mineral",
       "Firm tannin"
     ],
-    "tableside": "Argiano is one of Montalcino's oldest estates, making Brunello in a style that is approachable earlier than some producers but no less serious. Dark cherry, dried fig, leather, and iron mineral with firm tannin and a finish that goes on. The 2020 is a warm, generous vintage that shows well now.",
+    "tableside": "Brunello from one of the oldest estates in Montalcino. All Sangiovese. Dark cherry, dried fig and leather, with firm tannins. An elegant style.",
     "pairings": [
       "Wild boar",
       "Bistecca alla Fiorentina",
       "Aged pecorino"
     ],
-    "story": "Argiano has been making wine in Montalcino since the 16th century, predating the modern Brunello appellation by several hundred years. The estate was bought by Noemi Marone Cinzano in 1992 and by Brazilian investor André Esteves in 2013, and has been modernized: new cellars, new vineyard management, and a more international approach to winemaking while maintaining the traditional variety.",
+    "story": "The villa at Argiano was built in the late 1500s. André Esteves, a Brazilian businessman, bought the estate in 2013, and Bernardino Sani runs it and makes the wine. The vineyards are certified organic, and in 2019 Argiano became the first winery in Montalcino to stop using single-use plastic.",
     "trivia": [
-      "Brunello di Montalcino requires a minimum of five years aging before release: two years in oak and at least four months in bottle. The 2020 vintage will have aged for this minimum before reaching the list.",
-      "Argiano's vineyards sit at elevations between 250 and 350 meters on the southwest slopes of Montalcino, a position that provides excellent sun exposure while maintaining fresh afternoon breezes.",
-      "The 2020 Brunello vintage was widely praised for producing wines of excellent ripeness with good natural acidity. The combination of warm days and cool nights preserved freshness in what could have been an overripe year."
-    ]
+      "Wine Spectator named Argiano's 2018 Brunello its Wine of the Year.",
+      "Argiano was a founding member of the Brunello growers' association in 1967.",
+      "The estate also makes a Super Tuscan called Solengo."
+    ],
+    "_verify": "Card has no Organic badge. Argiano is certified organic. Check the label."
   },
   {
     "id": "5029",
@@ -12743,17 +12749,17 @@
       "Cranberry",
       "Silky and light"
     ],
-    "tableside": "Pelaverga is grown almost exclusively in the tiny commune of Verduno. Castello di Verduno is the benchmark producer, and this is unlike anything else on the list: rose petal, white cherry, white pepper, and cranberry at 13%. Silky, perfumed, and impossible to place without context.",
+    "tableside": "Pelaverga is a rare red grape grown almost only around the village of Verduno. Light in color, with strawberry, rose and white pepper. A good pick for Pinot Noir drinkers.",
     "pairings": [
       "Antipasti",
       "Vitello tonnato",
       "White truffle dishes"
     ],
-    "story": "Verduno Pelaverga is protected by its own DOC designation, a recognition of the variety's unique character and its near-exclusive geographic concentration in this small commune adjacent to Barolo. Castello di Verduno has championed this grape for generations, producing a wine that is simultaneously one of Piedmont's most obscure and most distinctive.",
+    "story": "Castello di Verduno is best known for Barolo, but this is the estate's signature wine. The grape is Pelaverga piccolo, and the estate helped save it from dying out in the 1970s. It has had its own appellation, Verduno, since 1995.",
     "trivia": [
-      "Pelaverga Piccolo, the specific clone grown in Verduno, is genetically distinct from the Pelaverga grown elsewhere in Piedmont and is considered the finer of the two varieties.",
-      "Verduno is the smallest of the Barolo communes, producing wines that are consistently lighter and more perfumed than those from La Morra, Serralunga, or Castiglione Falletto.",
-      "The characteristic white pepper aroma of Verduno Pelaverga comes from a compound called rotundone: the same molecule responsible for the peppery character in Syrah and some Grüner Veltliner."
+      "The castle once belonged to King Carlo Alberto of Savoy.",
+      "The Burlotto family has owned the estate since 1909.",
+      "Castello di Verduno also makes Barolo from Monvigliero, on our list."
     ]
   },
   {
@@ -14843,21 +14849,22 @@
       "Tar",
       "Black pepper"
     ],
-    "tableside": "Aglianico is southern Italy's great red grape, high in both acid and tannin, often called the Barolo of the south. Bottle age has softened it. Serious wine at a fair price for a guest who wants something structured.",
+    "tableside": "Aglianico is a late-ripening southern Italian grape that makes firm, tannic reds. This is a 2015, so it has had time to soften. Dark fruit, spice and leather. For a guest who wants a structured red.",
     "pairings": [
       "Lamb",
       "Braised meats",
       "Aged pecorino",
       "Game meats"
     ],
-    "story": "Capolino Perlingieri farms in the Sannio hills of Campania, inland from Naples on volcanic and clay soils. Aglianico here ripens late, often not picked until November, which is what builds the tannin and acidity that let these wines age for decades.",
+    "story": "Alexia Capolino Perlingieri left a career as an investment banker in Milan in 2003 to revive her family's vineyards at Solopaca, in the Sannio hills of Campania. She farms about twelve hectares organically. Talento is all Aglianico and is her top wine, made only in the best years.",
     "trivia": [
-      "Aglianico is one of Italy's oldest cultivated varieties, likely brought to the south by Greek settlers.",
-      "It is among the last grapes harvested anywhere in Italy, frequently into November.",
-      "Campania's volcanic soils meant phylloxera never fully took hold, so some vines there still grow on their own roots."
+      "Alexia is the third generation of her family to make wine.",
+      "She says Talento should not be opened until five or six years after the harvest.",
+      "Her mother made the family's last vintage before her in 1987."
     ],
     "file": "reds",
-    "coravin": false
+    "coravin": false,
+    "_verify": "Card has no Organic badge. The estate describes its farming as organic. Check the label."
   },
   {
     "id": "O 1",
