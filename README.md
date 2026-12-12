@@ -29,9 +29,9 @@ This file covers structure, conventions and decisions: things that don't change 
 | Tasting menu | `tasting.html` |
 | Allergy briefing | `allergies.html` (reads `food.json` and `tasting.json`, linked from `food.html`) |
 | Shared styles | `site.css` (linked by all 16 pages) |
-| Shared code | `shared.js` (loaded by the nine section pages and the home page) |
+| Shared code | `shared.js` (loaded by the nine section pages, the home page and `bar.html`) |
 | Data check | `validate.html` (manager-facing, not linked from the hubs) |
-| Data | `wines.json`, `bar.json`, `food.json`, `tasting.json` |
+| Data | `wines.json`, `bar.json`, `food.json`, `tasting.json`, `sections.json` |
 
 ### Not in the repo
 
@@ -42,7 +42,7 @@ This file covers structure, conventions and decisions: things that don't change 
 ### How pages work
 
 - Every page fetches its JSON on load and renders from it. A content change is a JSON edit only.
-- Each JSON file is a flat array of records, except `tasting.json`, which is one object with a `courses` array.
+- Each JSON file is a flat array of records, except `tasting.json`, which is one object with a `courses` array, and `sections.json`, which holds the paragraph under each section heading, keyed by page and then by category (a page with one intro uses the key `_page`). The section pages fetch it alongside their data through `loadWithSections()` in `shared.js`.
 - A record's `file` field decides which page renders it. A record with an unknown `file` value renders nowhere.
 - Card deep links use `?open=ID` on sparkling, whites, reds, cocktails, beer, dinner, dessert and tasting. Whisky and afters use a `#card-ID` hash.
 
@@ -56,7 +56,8 @@ Current checks:
 
 - Pairing links resolve
 - Tasting menu pairings resolve
-- Pre-baked prices match source
+- Pairings hold only an ID and a note
+- Glass pairings have a glass price
 - Coravin pours filed as glass pours
 - BTG bottle prices consistent
 - Coravin flags and prices paired
@@ -69,6 +70,8 @@ Current checks:
 - Allergen keys and values (all ten keys present, each with a word that key accepts)
 - Pairing count within cap
 - Required fields present
+- Field types (every field is the kind of value the pages expect, and no record carries a field no page reads)
+- Section intros match the sections (every section has an intro in `sections.json`, none is orphaned)
 
 **Adding a check:** push an object onto the `CHECKS` array with `{ name, why, severity, run }`. `run(D)` receives the parsed files and returns `{where, what, fix}` objects. An empty array means pass. Write a real `why`: whoever reads a failure needs to know why the rule exists before acting on it.
 
@@ -112,6 +115,7 @@ Current checks:
 
 - `file` must be `sparkling`, `whites` or `reds`.
 - Optional fields: `btg`, `bottle_price`, `coravin`, `coravin_price`, `lf` (large format), `_verify`.
+- `abv` is a number (`13`, `12.5`), or `null` when the strength is not known. The pages add the percent sign. `price` is a number with no dollar sign.
 - `type` is unreliable. Many records lack it and the rest mix capitalised and lower-case values. Don't build on it until it is cleaned up.
 
 ### By the glass
@@ -153,7 +157,10 @@ Current checks:
 
 ### bar.json fields
 
-Every record: `id`, `cat`, `type`, `producer`, `name`, `detail`, `abv`, `price`, `allocated`, `icons`, `notes`, `tableside`, `pairings`, `story`, `trivia`, `file`.
+Every record: `id`, `cat`, `type`, `producer`, `name`, `abv`, `price`, `allocated`, `icons`, `notes`, `tableside`, `pairings`, `story`, `trivia`, `file`.
+
+- Whisky, afters and beer records carry `origin` (a string, may be empty) and `style` (a list, may be empty). The line under the name is built from them by `barDetail()` in `shared.js`: origin, then ABV, then each style entry. Change the ABV and the line follows.
+- Cocktail records carry a hand-written `detail` string instead, because their line is not made of those parts.
 
 - Whisky records add `mash_bill` and `why`.
 - Cocktail records add `na`, `star`, `glass` and `ingredients`.
@@ -205,10 +212,12 @@ Every record: `id`, `menu` (`dinner` or `dessert`), `cat`, `name`, `price`, `des
 
 Pairing fields:
 
-- `wine_pairings_btg`: `{id, name, note, price, file}`, plus `"coravin": true` for Coravin pours. The glass price is copied in.
-- `wine_pairings_bottle`: `{id, name, note, price, file}`. The bottle price is copied in.
-- `wine_pairings_whisky`: `{name, note, price, whisky_id}`. The price is copied from `bar.json`.
-- `afters_pairings` (desserts): `{name, why, price, afters_id, afters_page}`, where `afters_page` is `afters.html`, `whisky.html` or `cocktails.html`.
+- `wine_pairings_btg`: `{id, note}`, plus `"coravin": true` for Coravin pours. `id` is a `wines.json` ID.
+- `wine_pairings_bottle`: `{id, note}`. `id` is a `wines.json` ID.
+- `wine_pairings_whisky`: `{id, note}`. `id` is a `bar.json` ID.
+- `afters_pairings` (desserts): `{id, note}`. `id` is a `bar.json` ID, and the record's `file` decides whether the link goes to afters, whisky or cocktails.
+
+A pairing holds nothing else. The name, price and link are looked up from `wines.json` or `bar.json` when the card opens (`winePairing()` and `barPairing()` in `shared.js`), so a price or name change is made once, at the source.
 
 Dinner sections: Appetizers · Bread Service · Spit Roasted · Daily Offerings · Sea · Land · Pasta & Rice · To Accompany.
 
@@ -247,21 +256,15 @@ Soft cap of four pairings per dinner dish across glass, bottle and whisky (`PAIR
 
 ### Price maintenance
 
-Prices are copied into `food.json` so pages don't cross-reference at render time. Every source price change needs the copies updated too.
+A price lives in one place: `wines.json` or `bar.json`. Pairing cards on the dinner and dessert pages read it from there, so there are no copies in `food.json` to keep in step.
 
-- BTG glass price: update `price` and `bottle_price` in `wines.json`, then the matching `wine_pairings_btg` entries.
-- Coravin price: update `coravin_price` in `wines.json`, then the matching `wine_pairings_btg` entries.
-- Bottle price: update the matching `wine_pairings_bottle` entries.
-- Whisky or afters price in `bar.json`: update the matching `wine_pairings_whisky` and `afters_pairings` entries.
+- BTG glass price: update `price` and `bottle_price` in `wines.json`.
+- Coravin price: update `coravin_price` in `wines.json`.
+- Everything else: update `price` on the record.
 
-Then run `validate.html`. Catching a stale copy is what it does most often.
+Then run `validate.html`.
 
-### Tonight's rotisserie
-
-`dinner.html` shows tonight's rotisserie dish. `shared.js` holds which dish ID runs on which night (`ROTISSERIE_DAYS`, keyed on `getDay()`), and the name and description are read from that dish's record in `food.json`:
-
-| Day | ID |
-| --- | --- |
+--- | --- |
 | Tuesday | `d18` |
 | Wednesday | `d19` |
 | Thursday | `d20` |
@@ -327,11 +330,11 @@ A monthly change is a `tasting.json` edit only. The rail and flight render from 
 
 ## Shared code
 
-`shared.js` holds the code that is identical across the nine section pages: the filter panel handler, `scrollToEl()`, `applyScrollMargins()`, `esc()`, `foldText()`, `abvText()`, `binText()`, `styleLine()`, the allergen badges and list, and the rotisserie rotation. Each section page and the home page loads it with `<script src="shared.js?v=4"></script>` before its own inline script.
+`shared.js` holds the code that is identical across the nine section pages: the filter panel handler, `scrollToEl()`, `applyScrollMargins()`, `esc()`, `foldText()`, `abvText()`, `binText()`, `styleLine()`, the allergen badges and list, the rotisserie rotation, the pairing lookups (`loadPairingSources()`, `winePairing()`, `barPairing()`), `barDetail()` and `loadWithSections()`. Each section page, the home page and `bar.html` loads it with `<script src="shared.js?v=7"></script>` before its own inline script.
 
 - Only identical code belongs there. `render`, `buildFilters`, `clearAll`, `normalize` and `toggleCard` differ per page and stay inline. If a change needs an `if (page === 'reds')` branch, the function does not belong in `shared.js`.
-- After editing `shared.js`, bump the `?v=` number on all ten script tags, or browsers serve the cached copy.
-- Every JSON value written into an `innerHTML` template goes through `esc()`, so a stray `<`, `&` or quote in the data shows as text. Do not use it for `textContent`, search or lookups. The three hubs, `allergies.html`, `tasting.html` and `validate.html` do not load `shared.js` and do not escape yet.
+- After editing `shared.js`, bump the `?v=` number on all eleven script tags, or browsers serve the cached copy.
+- Every JSON value written into an `innerHTML` template goes through `esc()`, so a stray `<`, `&` or quote in the data shows as text. Do not use it for `textContent`, search or lookups. `wines.html`, `food.html`, `allergies.html`, `tasting.html` and `validate.html` do not load `shared.js` and do not escape yet. `bar.html` loads it for `barDetail()` and escapes that line only.
 - If `shared.js` fails to load, the section pages do not render, because their templates call `esc()`.
 
 ### Shared styles
@@ -452,12 +455,11 @@ Shortcut cards on a hub should be deep links that pre-apply a filter or jump to 
 Found in the December 2026 review. Remove each line when it is fixed.
 
 - **Wine facts still to check against the bottle.** The December fact check (https://claude.ai/artifact/GGHQ95MC45pugVEy5pKjRE) has been applied to `wines.json`. Where it could not be settled without the bottle or label, the entry carried a `_verify` flag. All have since been answered from the cellar except BTG-018, whose vintage and blend are still open. See `validate.html`.
-- **Stated ages.** The fact check removed stated ages ("now six years old") from the entries it listed. Other entries still state one.
 - **Allergen statuses waiting on the kitchen.** Every `safe` or `yes` whose note said "expected" or "confirm" is now `check`. Each one needs a kitchen answer before it can go back to `safe`. Shrimp and Grits (d12, pine nuts in the chili crisp) and Whole Roasted Fish (d17, species) also carry `_verify` flags.
 - **Price slider label.** On the red and sparkling pages the label reads "All" from $600 up while the filter still excludes more expensive bottles.
 - **Public and indexable.** The site has no `noindex` tag and no login, so search engines and guests can find staff notes and prices.
 - **Open `_verify` flags** on a few by-the-glass wines, George Dickel 12 (bar 107), two dishes and the fact-check wines above. See `validate.html`.
-- **Em dashes in `wines.json`.** `bar.json` and `food.json` have none. `wines.json` still has well over a thousand.
+- **Em dashes in page text.** The data files have none. A few fixed labels in the HTML (the allergen filter guide on `dinner.html` and `dessert.html`, page titles) still do.
 - **Leftover check.** `validate.html` still has a "Flight pours link to real wines" check, though the flight feature was removed.
 - **Hub cards not redesigned.** `wines.html`, `bar.html` and `food.html` have the new header and colours, but their browse cards still use the old layout and quotations.
 - **Wine names repeat the region and vintage,** which now also show on the line below the name.
@@ -479,6 +481,7 @@ Found in the December 2026 review. Remove each line when it is fixed.
 ## Changelog
 
 **December 2026**
+- Phase 4 of the restructure, the data: pairings in `food.json` hold only an ID and a note, with names and prices looked up at the source. The whisky, afters and beer detail line is built from `origin`, `abv` and `style`. Wine ABV is a number. `validate.html` checks field types and section intros. Section intros moved out of the HTML into `sections.json` and were corrected against the current menu. `wines.json` got a style pass: no em dashes, banned words or stated ages.
 - Home page reworked as a homage to the original: the masthead, card names, quotations and gradient lines are back, around the search box, section buttons and Allergen check from the redesign. The Tonight panel was removed. Quotations were checked: Stevenson's is quoted as written in *The Silverado Squatters* (1883), Homer Simpson's as spoken in "Homer vs. the Eighteenth Amendment" (1997), and the M.F.K. Fisher line is marked "attributed" because no source for it could be confirmed.
 - Colours went back to the single gold accent after the per-section palette proved too loud in use. The new layout stayed.
 - Search results on the home page and hubs reset when the Back button restores the page.
