@@ -116,6 +116,7 @@ Current checks:
 - `file` must be `sparkling`, `whites` or `reds`.
 - Optional fields: `btg`, `bottle_price`, `coravin`, `coravin_price`, `lf` (large format), `_verify`.
 - `abv` is a number (`13`, `12.5`), or `null` when the strength is not known. The pages add the percent sign. `price` is a number with no dollar sign.
+- `name` does not include the vintage; that lives in `vintage` and the pages add it. `name` may include the region, on purpose. For some wines the place is the whole name (a wine listed simply as "Napa Valley") or part of the wine's real name (Brunello di Montalcino, Chablis), so it is not stripped. If the repeat on the card ever needs fixing, hide the region line in the page code when the name already contains it; do not edit the names.
 - `type` is unreliable. Many records lack it and the rest mix capitalised and lower-case values. Don't build on it until it is cleaned up.
 
 ### By the glass
@@ -460,7 +461,6 @@ Found in the December 2026 review. Remove each line when it is fixed.
 - **Wine facts still to check against the bottle.** Every wine card has had a fact pass (sparkling, whites and reds, December 2026). Where a fact could not be settled without the bottle or label, the entry carries a `_verify` flag. These are open until someone checks the bottle in the cellar. `validate.html` lists every open flag; do not quote a count from here. The in-person checklist is at https://claude.ai/artifact/XQgKNVf2N8zBc6gJ5V7x1E.
 - **Allergen statuses waiting on the kitchen.** Every `safe` or `yes` whose note said "expected" or "confirm" is now `check`. Each one needs a kitchen answer before it can go back to `safe`. Shrimp and Grits (d12, pine nuts in the chili crisp) and Whole Roasted Fish (d17, species) also carry `_verify` flags.
 - **Open `_verify` flags** on a few by-the-glass wines, George Dickel 12 (bar 107), two dishes and the fact-check wines above. See `validate.html`.
-- **Wine names repeat the region,** which also shows on the line below the name.
 
 ## Waiting on someone
 
