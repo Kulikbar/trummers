@@ -3,191 +3,292 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Trummer's on Main — Staff Reference</title>
+<title>Trummer's on Main: Staff Reference</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=1">
+<link rel="stylesheet" href="site.css?v=2">
 <style>
-  
-  :root {
-    --muted: #7a6e5e; }
-  
-  body { background: var(--bg); font-family: 'Outfit', sans-serif; font-weight: 300; min-height: 100vh; -webkit-font-smoothing: antialiased; color: var(--cream); }
-  .wrap { max-width: 420px; margin: 0 auto; min-height: 100vh; display: flex; flex-direction: column; padding-bottom: 4rem; }
+  /* Home page only. Colours and type sizes come from site.css. */
+  .home { max-width: 560px; margin: 0 auto; padding: 24px 20px 40px; display: flex; flex-direction: column; gap: 20px; }
+  .home-eyebrow { font-size: var(--fs-label); letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); }
+  .home-title { font-family: 'Cormorant Garamond', serif; font-size: 36px; font-weight: 600; line-height: 1.1; color: var(--cream); }
 
-  /* ── HEADER ── */
-  .header { padding: 3.5rem 1.5rem 2.5rem; text-align: center; position: relative; overflow: hidden; }
-  .header::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 0%, rgba(201,169,110,0.09), transparent 60%); pointer-events: none; }
-  .logo-mark { font-family: 'Cormorant Garamond', serif; font-size: 15px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold-dim); margin-bottom: 1.25rem; display: block; }
-  .title { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.8rem, 9vw, 3rem); font-weight: 300; color: var(--cream); line-height: 1.1; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
-  .title em { font-style: italic; color: var(--gold); }
-  .subtitle { font-family: 'Cormorant Garamond', serif; font-size: 1rem; color: var(--gold-dim); font-style: italic; margin-bottom: 1.5rem; }
-  .divider-ornament { display: flex; align-items: center; gap: 12px; justify-content: center; margin-bottom: 1.5rem; }
-  .divider-ornament::before, .divider-ornament::after { content: ''; flex: 1; max-width: 60px; height: 1px; background: var(--border2); }
-  .divider-ornament-dot { width: 4px; height: 4px; border-radius: 50%; background: var(--gold-dim); }
+  .home-search { position: relative; }
+  .home-search .search-icon { position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: var(--muted); font-size: var(--fs-body); pointer-events: none; }
+  #home-search { width: 100%; height: 52px; background: var(--card); border: 1px solid var(--border2); border-radius: 12px; padding: 0 16px 0 42px; color: var(--cream); font-family: 'Outfit', sans-serif; font-size: var(--fs-body); font-weight: 400; outline: none; -webkit-appearance: none; }
+  #home-search::placeholder { color: var(--muted); }
+  #home-search:focus { border-color: var(--accent); }
+  .home-meta { font-size: var(--fs-small); color: var(--muted); }
+  .home-meta:empty { display: none; }
 
-  /* ── MAIN CARDS ── */
+  .home-label { font-size: var(--fs-label); letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); margin-bottom: 10px; }
+  .home-panel { background: var(--card); border-radius: 12px; display: flex; flex-direction: column; }
+  .home-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 16px; text-decoration: none; color: inherit; }
+  .home-row + .home-row { border-top: 1px solid var(--border); }
+  .home-row-label { font-size: var(--fs-small); color: var(--accent); }
+  .home-row-name { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 600; line-height: 1.15; color: var(--cream); }
+  .home-row-detail { font-size: var(--fs-small); color: var(--muted); line-height: 1.4; margin-top: 2px; }
+  .home-row-price { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 600; color: var(--cream); flex-shrink: 0; }
+  .home-row.quiet .home-row-name { color: var(--muted); }
 
-  .main-cards { padding: 0 1rem; display: flex; flex-direction: column; gap: 10px; }
+  .home-sections { display: flex; flex-direction: column; gap: 12px; }
+  .home-card { background: var(--card); border-top: 3px solid var(--accent); border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 12px; }
+  .home-card-head { display: flex; justify-content: space-between; align-items: baseline; text-decoration: none; }
+  .home-card-name { font-family: 'Cormorant Garamond', serif; font-size: var(--fs-page); font-weight: 600; line-height: 1; color: var(--accent); }
+  .home-card-count { font-size: var(--fs-small); color: var(--muted); }
+  .home-chips { display: grid; gap: 8px; }
+  .home-chips.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .home-chips.four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .home-chip { min-height: 48px; padding: 6px 2px; background: rgba(240,232,216,0.08); border-radius: 10px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-decoration: none; color: var(--cream); font-size: var(--fs-small); }
+  .home-chip span { font-size: var(--fs-label); color: var(--muted); }
+  .home-chip span:empty { display: none; }
+  .home-link { font-size: var(--fs-small); color: var(--muted); text-decoration: underline; text-underline-offset: 2px; align-self: flex-start; min-height: 32px; display: inline-flex; align-items: center; }
 
-  .main-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; text-decoration: none; display: block; color: inherit; transition: border-color 0.2s; overflow: hidden; }
-  .main-card:hover { border-color: var(--border2); }
-  .main-card-inner { padding: 1.25rem 1.5rem; }
-  .main-card-eyebrow { font-size: 15px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold-dim); margin-bottom: 0.4rem; }
-  .main-card-top { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 0.6rem; }
-  .main-card-title { font-family: 'Cormorant Garamond', serif; font-size: 1.8rem; font-weight: 300; color: var(--cream); line-height: 1; }
-  .main-card-arrow { color: var(--gold-dim); font-size: 24px; margin-top: 4px; flex-shrink: 0; }
-  .main-card-quote { font-family: 'Cormorant Garamond', serif; font-size: 15px; font-style: italic; color: var(--muted); line-height: 1.65; margin-bottom: 0.85rem; }
-  .main-card-quote-attr { font-style: normal; font-size: 15px; color: var(--gold-dim); letter-spacing: 0.04em; }
-  .main-card-pills { display: flex; flex-wrap: wrap; gap: 5px; }
-  
-  .pill-hl { background: rgba(201,169,110,0.08); border-color: var(--border2); color: var(--gold); }
+  .home-allergy { min-height: 52px; border-radius: 12px; background: var(--accent); color: var(--on-accent); font-size: var(--fs-body); font-weight: 500; display: flex; align-items: center; justify-content: center; text-decoration: none; }
 
-  /* Color accent bars */
-  .main-card-bar { height: 2px; }
-  .bar-wine { background: linear-gradient(90deg, #8a3a3a, #c96e6e, #8a4a2a); }
-  .bar-bar  { background: linear-gradient(90deg, #8a6e42, #c9a96e, #6e5a32); }
-  .bar-food { background: linear-gradient(90deg, #3a6a4a, #6a9a6a, #4a7a3a); }
-
-  /* ── QUICK ACCESS ── */
-  
-  .quick-card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 0.85rem 1rem; text-decoration: none; color: inherit; display: block; transition: border-color 0.2s; }
-  
-  .quick-label { font-size: 15px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold-dim); margin-bottom: 0.25rem; }
-  .quick-title { font-family: 'Cormorant Garamond', serif; font-size: 1rem; color: var(--cream); line-height: 1.3; }
-
-  /* ── FOOTER ── */
-  .footer { padding: 2.5rem 1.5rem 1rem; text-align: center; margin-top: auto; border-top: 1px solid var(--border); }
-  .footer-name { font-family: 'Cormorant Garamond', serif; font-size: 1.1rem; color: var(--gold-dim); margin-bottom: 0.3rem; letter-spacing: 0.05em; }
-  .footer-text { font-size: 15px; color: var(--muted); line-height: 1.8; font-style: italic; font-family: 'Cormorant Garamond', serif; }
+  .home-results { display: flex; flex-direction: column; gap: 8px; }
+  .home-results:empty { display: none; }
+  .home-result { background: var(--card); border-radius: 12px; padding: 14px 16px; display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; text-decoration: none; color: inherit; }
+  .home-result-main { min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+  .home-result-where { font-size: var(--fs-label); letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); }
+  .home-result-name { font-family: 'Cormorant Garamond', serif; font-size: var(--fs-title); font-weight: 600; line-height: 1.15; color: var(--cream); }
+  .home-result-detail { font-size: var(--fs-small); color: var(--muted); line-height: 1.4; }
+  .home-result-price { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 600; color: var(--cream); flex-shrink: 0; }
+  .home-browse { display: flex; flex-direction: column; gap: 20px; }
+  .home-browse.hidden { display: none; }
 </style>
 </head>
 <body>
-<div class="wrap">
+<main class="home">
 
-  <div class="header">
-    <span class="logo-mark">Trummer's on Main · Clifton, VA</span>
-    <div class="title">Staff<br><em>Reference</em></div>
-    <div class="subtitle">The complete guide to wine, bar &amp; kitchen</div>
-    <div class="divider-ornament">
-      <div class="divider-ornament-dot"></div>
-      <div class="divider-ornament-dot"></div>
-      <div class="divider-ornament-dot"></div>
+  <header>
+    <div class="home-eyebrow">Trummer's on Main</div>
+    <h1 class="home-title">Staff reference</h1>
+  </header>
+
+  <div class="home-search">
+    <span class="search-icon">⌕</span>
+    <input id="home-search" type="search" placeholder="Search wine, bar and kitchen" aria-label="Search wine, bar and kitchen" autocomplete="off" oninput="handleSearch()">
+  </div>
+  <div class="home-meta" id="search-meta"></div>
+  <div class="home-results" id="results"></div>
+
+  <div id="browse" class="home-browse">
+
+    <section data-section="kitchen">
+      <div class="home-label" id="tonight-label">Tonight</div>
+      <div class="home-panel" id="tonight"></div>
+    </section>
+
+    <div class="home-sections">
+
+      <div class="home-card" data-section="wine">
+        <a class="home-card-head" href="wines.html">
+          <span class="home-card-name">Wine</span>
+          <span class="home-card-count" id="wine-count"></span>
+        </a>
+        <div class="home-chips three">
+          <a class="home-chip" href="sparkling.html">Sparkling<span id="count-sparkling"></span></a>
+          <a class="home-chip" href="whites.html">Whites<span id="count-whites"></span></a>
+          <a class="home-chip" href="reds.html">Reds<span id="count-reds"></span></a>
+        </div>
+      </div>
+
+      <div class="home-card" data-section="bar">
+        <a class="home-card-head" href="bar.html">
+          <span class="home-card-name">Bar</span>
+          <span class="home-card-count" id="bar-count"></span>
+        </a>
+        <div class="home-chips four">
+          <a class="home-chip" href="whisky.html">Whisky<span id="count-spirits"></span></a>
+          <a class="home-chip" href="cocktails.html">Cocktails<span id="count-cocktails"></span></a>
+          <a class="home-chip" href="beer.html">Beer<span id="count-beer"></span></a>
+          <a class="home-chip" href="afters.html">Afters<span id="count-bar"></span></a>
+        </div>
+        <a class="home-link" href="whisky.html?allocated=true">Allocated whisky</a>
+      </div>
+
+      <div class="home-card" data-section="kitchen">
+        <a class="home-card-head" href="food.html">
+          <span class="home-card-name">Kitchen</span>
+          <span class="home-card-count" id="food-count"></span>
+        </a>
+        <div class="home-chips three">
+          <a class="home-chip" href="dinner.html">Dinner<span id="count-dinner"></span></a>
+          <a class="home-chip" href="dessert.html">Dessert<span id="count-dessert"></span></a>
+          <a class="home-chip" href="tasting.html">Tasting<span id="count-tasting"></span></a>
+        </div>
+      </div>
+
     </div>
-  </div>
 
-  <div class="divider"></div>
-  <div class="main-cards">
-
-    <a class="main-card" href="wines.html">
-      <div class="main-card-bar bar-wine"></div>
-      <div class="main-card-inner">
-        <div class="main-card-top">
-          <div class="main-card-title">The Wine List</div>
-          <div class="main-card-arrow">›</div>
-        </div>
-        <div class="main-card-quote">
-          "Wine is bottled poetry."
-          <div class="main-card-quote-attr">— Robert Louis Stevenson</div>
-        </div>
-        <div class="main-card-pills">
-          <span class="pill">Sparkling &amp; Rosé</span>
-          <span class="pill">White Wines</span>
-          <span class="pill">Red Wines</span>
-          <span class="pill pill-hl" id="wine-count">…</span>
-        </div>
-      </div>
-    </a>
-
-    <a class="main-card" href="bar.html">
-      <div class="main-card-bar bar-bar"></div>
-      <div class="main-card-inner">
-        <div class="main-card-top">
-          <div class="main-card-title">The Bar</div>
-          <div class="main-card-arrow">›</div>
-        </div>
-        <div class="main-card-quote">
-          "Here's to alcohol, the cause of, and solution to, all of life's problems."
-          <div class="main-card-quote-attr">— Homer Simpson</div>
-        </div>
-        <div class="main-card-pills">
-          <span class="pill">Whisky</span>
-          <span class="pill">Cocktails</span>
-          <span class="pill">Beer &amp; Cider</span>
-          <span class="pill">Afters</span>
-          <span class="pill pill-hl" id="bar-count">…</span>
-        </div>
-      </div>
-    </a>
-
-    <a class="main-card" href="food.html">
-      <div class="main-card-bar bar-food"></div>
-      <div class="main-card-inner">
-        <div class="main-card-top">
-          <div class="main-card-title">The Kitchen</div>
-          <div class="main-card-arrow">›</div>
-        </div>
-        <div class="main-card-quote">
-          "First we eat, then we do everything else."
-          <div class="main-card-quote-attr">— M.F.K. Fisher</div>
-        </div>
-        <div class="main-card-pills">
-          <span class="pill">Dinner</span>
-          <span class="pill">Dessert</span>
-          <span class="pill pill-hl" id="food-count">…</span>
-        </div>
-      </div>
-    </a>
+    <a class="home-allergy" data-section="kitchen" href="allergies.html">Allergen check</a>
 
   </div>
+</main>
 
-  <div class="divider"></div>
-    <div class="section-label">Quick Access</div>
-  <div class="quick-cards">
-    <a class="quick-card" href="whisky.html?allocated=true">
-      <div class="quick-label">Rare &amp; Sought-After</div>
-      <div class="quick-title">Allocated Whisky</div>
-    </a>
-    <a class="quick-card" href="dinner.html">
-      <div class="quick-label">Full Menu</div>
-      <div class="quick-title">Dinner</div>
-    </a>
-    <a class="quick-card" href="tasting.html">
-      <div class="quick-label">Changes Monthly</div>
-      <div class="quick-title">Tasting Menu</div>
-    </a>
-    <a class="quick-card" href="cocktails.html">
-      <div class="quick-label">House &amp; Seasonal</div>
-      <div class="quick-title">Cocktails</div>
-    </a>
-  </div>
-
-    <div class="footer">
-    <div class="footer-name">Trummer's on Main</div>
-    <div class="footer-text">
-      7134 Main Street · Clifton, Virginia<br>
-      Est. 2009 · An American Bistro
-    </div>
-  </div>
-
-</div>
-
+<script src="shared.js?v=3"></script>
 <script>
-// Totals come from the data files, never from numbers typed into this page.
-function fillCount(id, file, label) {
-  fetch(file)
-    .then(r => r.json())
-    .then(data => {
-      const el = document.getElementById(id);
-      if (el) el.textContent = data.length + ' ' + label;
-    })
-    .catch(() => {
-      const el = document.getElementById(id);
-      if (el) el.style.display = 'none';
-    });
+// Everything on this page is read from the four data files. No names, prices
+// or totals are typed into the markup.
+let WINES = [], BAR = [], FOOD = [], TASTING = null;
+
+const DAY_NAMES = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+const WINE_PAGES = { sparkling: 'Sparkling', whites: 'White wine', reds: 'Red wine' };
+// Keys are the `file` values in bar.json. Whisky and afters open a card from
+// the hash, cocktails and beer from ?open=.
+const BAR_PAGES = {
+  spirits:   { label: 'Whisky',    url: id => 'whisky.html#card-' + encodeURIComponent(id) },
+  bar:       { label: 'Afters',    url: id => 'afters.html#card-' + encodeURIComponent(id) },
+  cocktails: { label: 'Cocktails', url: id => 'cocktails.html?open=' + encodeURIComponent(id) },
+  beer:      { label: 'Beer',      url: id => 'beer.html?open=' + encodeURIComponent(id) }
+};
+const MENU_LABELS = { dinner: 'Dinner', dessert: 'Dessert' };
+
+function setText(id, text) {
+  const el = document.getElementById(id);
+  if (el) el.textContent = text;
 }
-fillCount('wine-count', 'wines.json', 'bottles');
-fillCount('bar-count', 'bar.json', 'selections');
-fillCount('food-count', 'food.json', 'dishes');
+
+function loadJson(file) {
+  return fetch(file).then(r => r.json()).catch(() => null);
+}
+
+function fillCounts() {
+  if (WINES.length) {
+    setText('wine-count', WINES.length + ' bottles');
+    Object.keys(WINE_PAGES).forEach(f => setText('count-' + f, WINES.filter(w => w.file === f).length));
+  }
+  if (BAR.length) {
+    setText('bar-count', BAR.length + ' selections');
+    Object.keys(BAR_PAGES).forEach(f => setText('count-' + f, BAR.filter(b => b.file === f).length));
+  }
+  if (FOOD.length) {
+    setText('food-count', FOOD.length + ' dishes');
+    Object.keys(MENU_LABELS).forEach(m => setText('count-' + m, FOOD.filter(d => d.menu === m).length));
+  }
+  if (TASTING) setText('count-tasting', TASTING.courses.length + ' courses');
+}
+
+function buildTonight() {
+  setText('tonight-label', 'Tonight, ' + DAY_NAMES[new Date().getDay()]);
+  let html = '';
+  if (FOOD.length) {
+    const dish = rotisserieTonight(FOOD);
+    html += dish
+      ? `<a class="home-row" href="dinner.html?open=${encodeURIComponent(dish.id)}">
+           <div>
+             <div class="home-row-label">From the rotisserie</div>
+             <div class="home-row-name">${esc(dish.name)}</div>
+             <div class="home-row-detail">${esc(dish.description)}</div>
+           </div>
+         </a>`
+      : `<a class="home-row quiet" href="dinner.html">
+           <div>
+             <div class="home-row-label">From the rotisserie</div>
+             <div class="home-row-name">No feature tonight</div>
+             <div class="home-row-detail">Regular menu only</div>
+           </div>
+         </a>`;
+  }
+  if (TASTING) {
+    html += `<a class="home-row" href="tasting.html">
+        <div>
+          <div class="home-row-label">Tasting menu, ${esc(TASTING.courses.length)} courses</div>
+          <div class="home-row-name">${esc(TASTING.theme)}</div>
+        </div>
+        <div class="home-row-price">$${esc(TASTING.price)}</div>
+      </a>`;
+  }
+  document.getElementById('tonight').innerHTML = html;
+}
+
+// One flat list of everything searchable, built once after the data loads.
+let INDEX = [];
+function buildIndex() {
+  INDEX = [];
+  WINES.forEach(w => INDEX.push({
+    section: 'wine',
+    where: (WINE_PAGES[w.file] || 'Wine') + ' · Bin ' + w.id,
+    name: [w.producer, w.name].filter(Boolean).join(', '),
+    detail: [w.region, w.vintage].filter(Boolean).join(' · '),
+    price: w.price,
+    url: w.file + '.html?open=' + encodeURIComponent(w.id),
+    text: foldText([w.id, w.producer, w.name, w.cat, w.region, w.vintage].join(' '))
+  }));
+  BAR.forEach(b => {
+    const page = BAR_PAGES[b.file];
+    if (!page) return;
+    INDEX.push({
+      section: 'bar',
+      where: page.label + (b.cat ? ' · ' + b.cat : ''),
+      name: [b.producer, b.name].filter(Boolean).join(' '),
+      detail: b.detail || (b.ingredients || []).join(', '),
+      price: b.price,
+      url: page.url(b.id),
+      text: foldText([b.producer, b.name, b.cat, b.type, b.detail, (b.ingredients || []).join(' ')].join(' '))
+    });
+  });
+  FOOD.forEach(d => INDEX.push({
+    section: 'kitchen',
+    where: (MENU_LABELS[d.menu] || 'Kitchen') + (d.cat ? ' · ' + d.cat : ''),
+    name: d.name,
+    detail: d.description,
+    price: d.price,
+    url: d.menu + '.html?open=' + encodeURIComponent(d.id),
+    text: foldText([d.name, d.description, d.cat, (d.ingredients || []).join(' ')].join(' '))
+  }));
+  if (TASTING) TASTING.courses.forEach(c => INDEX.push({
+    section: 'kitchen',
+    where: 'Tasting menu · ' + c.section,
+    name: c.name,
+    detail: c.description,
+    price: 0,
+    url: 'tasting.html?open=' + encodeURIComponent(c.id),
+    text: foldText([c.name, c.description, c.section, (c.ingredients || []).join(' ')].join(' '))
+  }));
+}
+
+const MAX_RESULTS = 40;
+function handleSearch() {
+  const q = document.getElementById('home-search').value.trim();
+  const browse = document.getElementById('browse');
+  const results = document.getElementById('results');
+  const meta = document.getElementById('search-meta');
+  if (q.length < 2) {
+    browse.classList.remove('hidden');
+    results.innerHTML = '';
+    meta.textContent = '';
+    return;
+  }
+  browse.classList.add('hidden');
+  const terms = foldText(q).split(/\s+/).filter(Boolean);
+  const matches = INDEX.filter(item => terms.every(t => item.text.includes(t)));
+  if (!matches.length) {
+    results.innerHTML = '';
+    meta.textContent = INDEX.length ? 'Nothing found for "' + q + '"' : 'Still loading. Try again in a moment.';
+    return;
+  }
+  meta.textContent = matches.length + (matches.length === 1 ? ' result' : ' results')
+    + (matches.length > MAX_RESULTS ? ', showing the first ' + MAX_RESULTS : '');
+  results.innerHTML = matches.slice(0, MAX_RESULTS).map(m => `
+    <a class="home-result" data-section="${esc(m.section)}" href="${esc(m.url)}">
+      <div class="home-result-main">
+        <div class="home-result-where">${esc(m.where)}</div>
+        <div class="home-result-name">${esc(m.name)}</div>
+        ${m.detail ? `<div class="home-result-detail">${esc(m.detail)}</div>` : ''}
+      </div>
+      ${m.price ? `<div class="home-result-price">$${esc(m.price)}</div>` : ''}
+    </a>`).join('');
+}
+
+Promise.all([loadJson('wines.json'), loadJson('bar.json'), loadJson('food.json'), loadJson('tasting.json')])
+  .then(([wines, bar, food, tasting]) => {
+    WINES = wines || []; BAR = bar || []; FOOD = food || []; TASTING = tasting;
+    fillCounts();
+    buildTonight();
+    buildIndex();
+    handleSearch();
+  });
 </script>
 </body>
 </html>
