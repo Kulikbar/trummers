@@ -479,6 +479,7 @@ Found in the December 2026 review. Remove each line when it is fixed.
 ## Changelog
 
 **December 2026**
+- Sparkling page fact pass: every producer claim on the 47 sparkling-page wines was checked by web search or removed. 39 records changed. Wrong facts corrected (Delamotte and Salon ownership, Tarlant in Œuilly since 1780 not 1687, Barone Pizzini organic from 1998 not 1995, Gran Moraine's history and blend, Ferghettina's size, Heiligenstein's geology, Moët's production, Krug edition details), unconfirmed rankings and numbers softened or cut, and three wines flagged `_verify` for the label (Szigeti grape, Rappahannock and Walsh method). Not looked up, left as written: Krug's oak casks and Jacquesson, Cleto Chiarli 1860, Argyle 1987, Billecart-Salmon 1818. Whites and reds have not had this pass.
 - Cards on all nine section pages are now built from one shared card kit in `shared.js`. Nothing changed on screen: every card, closed and open, was compared before and after and produced the same HTML and the same pixels.
 - Hub pages redesigned to match the home page: one card per section page with live counts and a chip for every section, each linking straight to it. The Quick Access cards and footers are gone. Five hub quotations were replaced or re-attributed after checking sources.
 - Escaping finished: the wine and kitchen hubs, the allergy briefing, the tasting menu and `validate.html` now show every data value as text, like the section pages.

@@ -30,11 +30,11 @@
       "Brie",
       "Light canapés"
     ],
-    "story": "Beau Joie was created with presentation in mind. The hammered copper bottle is designed to stand out on an ice bucket or a table, and it works. But the wine isn't just packaging: it's a Pinot Noir-dominant blend from Grand Cru and Premier Cru vineyards with real richness and a satisfying creamy finish. For guests who want something that makes a visual statement without sacrificing quality, this is the answer.",
+    "story": "Beau Joie was created with presentation in mind. The hammered copper bottle is designed to stand out on an ice bucket or a table, and it works. But the wine isn't just packaging: it's a blend of about 60% Pinot Noir and 40% Chardonnay with real richness and a satisfying creamy finish. For guests who want something that makes a visual statement without sacrificing quality, this is the answer.",
     "trivia": [
-      "The copper bottle acts as an insulator, keeping the wine cooler for longer once out of the ice bucket, a genuine functional benefit, not just aesthetics.",
-      "Beau Joie sources fruit exclusively from Grand Cru and Premier Cru villages, which represents the top tier of Champagne's village classification system.",
-      "The name translates loosely to 'beautiful joy'. It was conceived explicitly as a celebration wine."
+      "The producer says the copper casing, made from recycled copper, helps keep the bottle cold for longer once it is out of the ice bucket.",
+      "The Brut is made with no added dosage, so it drinks drier than most Champagne labelled Brut.",
+      "The name translates loosely to 'beautiful joy'."
     ],
     "file": "sparkling"
   },
@@ -102,7 +102,7 @@
       "Toasted brioche",
       "Lingering mineral finish"
     ],
-    "tableside": "A vintage Champagne from a family-owned house. Every grape from a single exceptional year, 2013, rather than a blend of multiple harvests. Time in the cellar has done extraordinary things to it. This is a special occasion bottle.",
+    "tableside": "A vintage Champagne from a family-owned house. Every grape from a single year, 2013, rather than a blend of multiple harvests. Time in the cellar has done extraordinary things to it. This is a special occasion bottle.",
     "pairings": [
       "Lobster",
       "Pan-seared scallops",
@@ -111,9 +111,9 @@
     ],
     "story": "Billecart-Salmon is a family-owned house in Mareuil-sur-Aÿ that has operated continuously since 1818: through wars, phylloxera, the Great Depression, and every other catastrophe the 20th century threw at Champagne. Their house style is precision: lower dosage than most houses, longer aging on the lees, and a commitment to freshness over opulence. The 2013 vintage was challenging (a cold, late season) but produced wines of remarkable tension that have aged well.",
     "trivia": [
-      "Founded in 1818, Billecart-Salmon is one of the few Champagne houses still family owned: extraordinarily rare in a region where most houses are now owned by luxury conglomerates.",
-      "Vintage Champagne must be aged on the lees for a minimum of 3 years before release; prestige cuvées are often aged 8-10 years or more. This one has had over a decade.",
-      "The 2013 harvest in Champagne was one of the latest on record. Grapes were not picked until mid-October in many villages, producing wines with exceptional natural acidity."
+      "Founded in 1818, Billecart-Salmon is one of the few well-known Champagne houses still family owned.",
+      "Vintage Champagne must age for at least three years before release, and prestige cuvées often get eight to ten years or more.",
+      "2013 was a cool, late year in Champagne with an October harvest, which gave wines with high natural acidity."
     ],
     "file": "sparkling"
   },
@@ -152,7 +152,7 @@
     "story": "Les Rendez-Vous N°2 is 100% Pinot Noir from the villages of Ambonnay and Verzenay. It's made in the same precision-first philosophy as everything Billecart produces. The extra brut designation means dosage is kept very low. This is a wine that asks something of the drinker rather than meeting them halfway.",
     "trivia": [
       "N°2 is a blanc de noirs: a white Champagne made entirely from Pinot Noir, here from Ambonnay and Verzenay.",
-      "The 'N°2' name is an internal house designation that positions it clearly in the Billecart lineup without needing to explain the classification system to guests.",
+      "N°2 is the second release in Les Rendez-Vous, a limited series Billecart-Salmon began in 2020. The first was 100% Meunier.",
       "Extra Brut allows 0–6 grams of sugar per liter; Brut allows up to 12. The difference is noticeable side by side."
     ],
     "file": "sparkling"
@@ -181,7 +181,7 @@
       "Brioche",
       "Soft spice"
     ],
-    "tableside": "A Pinot Noir-dominant blanc de noirs: red grapes pressed gently to keep the juice clear, which gives it a red cherry and rose character you don't find in Chardonnay-based Champagne. Elegant, perfumed, and a bridge between white and red wine drinkers at the same table.",
+    "tableside": "A blanc de noirs made entirely from Pinot Noir: red grapes pressed gently to keep the juice clear, which gives it a red cherry and rose character you don't find in Chardonnay-based Champagne. Elegant, perfumed, and a bridge between white and red wine drinkers at the same table.",
     "pairings": [
       "Salmon",
       "Duck breast",
@@ -191,7 +191,7 @@
     "story": "Blanc de noirs, 'white wine from black grapes', is one of Champagne's most interesting styles. The juice of Pinot Noir and Pinot Meunier is naturally colorless; the color in red wine comes from extended skin contact. By pressing quickly and gently, you get a white wine with all of the aromatic complexity of a red grape variety. The result is something rounder and more fragrant than a Chardonnay-based Champagne, with a fruit-forward character.",
     "trivia": [
       "Blanc de noirs is one of the rarer styles in Champagne. Most houses blend Chardonnay and Pinot Noir together rather than making them separately.",
-      "The 'Rendez-Vous' series from Billecart is designed to highlight individual grape variety expression rather than house blending philosophy.",
+      "The fifth Rendez-Vous is 100% Pinot Noir from Verzenay, Ambonnay, Aÿ, Mareuil-sur-Aÿ and Verzy.",
       "Pinot Noir grown in Champagne is the same grape as red Burgundy, but the climate, winemaking, and sparkling process transform it into something completely unrecognizable."
     ],
     "file": "sparkling"
@@ -228,10 +228,10 @@
       "Grilled sole",
       "Goat cheese"
     ],
-    "story": "The companion piece to the CINQ, same series, same extra brut dosage, different grape. Where the Pinot Noir version is round and fragrant, this is all tension and precision. Blanc de blancs Champagne made from Côte des Blancs Chardonnay is about as pure an expression of that grape as exists anywhere in the world. No oak, no malolactic softening, just the fruit and the chalk it grew in.",
+    "story": "The companion piece to the CINQ, same series, same extra brut dosage, different grape. Where the Pinot Noir version is round and fragrant, this is all tension and precision. The Chardonnay comes from Le Mesnil-sur-Oger, a Grand Cru village on the Côte des Blancs, all of it from the 2015 harvest.",
     "trivia": [
       "The Côte des Blancs, the 'slope of whites', is a ridge south of Épernay planted almost exclusively with Chardonnay. It's considered the spiritual home of blanc de blancs Champagne.",
-      "Champagne is the world's northernmost major wine region. The marginal climate means grapes rarely over-ripen, which is why the acidity is so pronounced.",
+      "Champagne is one of the most northerly major wine regions. The marginal climate means grapes rarely over-ripen, which is why the acidity is so pronounced.",
       "Blanc de blancs ages exceptionally well. Bottles from great years can evolve for 20–30 years, developing complexity while retaining freshness."
     ],
     "file": "sparkling"
@@ -261,17 +261,17 @@
       "Toasted almond",
       "Chalky mineral finish"
     ],
-    "tableside": "Delamotte is the sister house to Salon (the most coveted blanc de blancs in all of Champagne) and they share the same vineyards in Le Mesnil-sur-Oger. In years when Salon isn't declared, that fruit goes into Delamotte. This is extraordinary Champagne at a fraction of what Salon costs.",
+    "tableside": "Delamotte is the sister house to Salon (the most coveted blanc de blancs in all of Champagne) and the two share a team, a cellar and a home village, Le Mesnil-sur-Oger. In years when Salon isn't declared, much of that fruit goes to Delamotte. This is extraordinary Champagne at a fraction of what Salon costs.",
     "pairings": [
       "Fine oysters",
       "Sea urchin",
       "Turbot",
       "Lobster with light butter sauce"
     ],
-    "story": "Le Mesnil-sur-Oger is a Grand Cru village on the Côte des Blancs that many consider the single greatest source of Chardonnay in Champagne. The chalk here is unusually deep and pure, giving wines a minerality and tension that's almost startling. Salon, Delamotte's famous sibling, is only produced in the best vintages: the rest of the time, that fruit becomes this. For guests who know their Champagne, mention the Salon connection. It lands every time.",
+    "story": "Le Mesnil-sur-Oger is a Grand Cru village on the Côte des Blancs that many consider the single greatest source of Chardonnay in Champagne. The chalk here is unusually deep and pure, giving wines a minerality and tension that's almost startling. Salon, Delamotte's famous sibling, is only produced in the best vintages: the rest of the time, much of that fruit goes to Delamotte. For guests who know their Champagne, mention the Salon connection. It lands every time.",
     "trivia": [
-      "Salon is the only Champagne house that produces a single wine, from a single vineyard, in a single vintage. It's declared fewer than once every two years on average.",
-      "Delamotte and Salon have been under the same ownership since 1988 when Laurent-Perrier acquired both houses together.",
+      "Salon makes a single wine, from one village and one vintage, and declares it roughly four times a decade.",
+      "Delamotte and Salon have been sister houses in the Laurent-Perrier group since 1988, when Bernard de Nonancourt brought his family's Delamotte into the group and bought neighbouring Salon.",
       "Le Mesnil-sur-Oger's chalk soils are estimated to be over 70 million years old: remnants of an ancient seabed. The fossilized marine shells in the chalk are part of what gives the wine its distinctive mineral character."
     ],
     "file": "sparkling"
@@ -310,7 +310,7 @@
     "trivia": [
       "Rosé Champagne is the only wine in France where blending red and white wine together is legally permitted under AOC rules.",
       "The precise amount of red wine added to make rosé Champagne is a closely guarded secret at most houses. It typically ranges from 5–20% of the final blend.",
-      "Delamotte rosé is made primarily from Le Mesnil Chardonnay with Pinot Noir sourced from Ambonnay, one of the Montagne de Reims' most celebrated red fruit villages."
+      "The house's current sheet gives the blend as 88% Chardonnay from Le Mesnil-sur-Oger, Avize and Oger, with about 12% Pinot Noir made as red wine from Ambonnay, Bouzy and Tours-sur-Marne."
     ],
     "file": "sparkling"
   },
@@ -339,7 +339,7 @@
       "Dark cherry",
       "Extraordinary length"
     ],
-    "tableside": "Dom Pérignon needs no introduction, but the 2015 vintage deserves one. It was one of the warmest and most celebrated harvests of the decade, producing wine with unusual richness and depth. This is as good as it gets for a table-opening bottle.",
+    "tableside": "Dom Pérignon needs no introduction, but the 2015 vintage deserves one. It was a hot, dry year, and the wine is unusually rich and giving for a young Dom Pérignon. This is as good as it gets for a table-opening bottle.",
     "pairings": [
       "Foie gras",
       "Lobster bisque",
@@ -347,10 +347,10 @@
       "Aged Parmesan",
       "Beluga caviar"
     ],
-    "story": "Dom Pérignon is the prestige cuvée of Moët & Chandon, produced only in declared vintages: years the chef de cave considers exceptional enough to warrant the label. The monk Dom Pérignon himself didn't invent Champagne (that's a myth), but he did advance the craft of blending significantly in the late 17th century at the Abbey of Hautvillers. The 2015 vintage was the hottest growing season Champagne had seen in years, producing wines of uncommon richness and immediacy. A bottle like this is its own event.",
+    "story": "Dom Pérignon is the prestige cuvée of Moët & Chandon, produced only in declared vintages: years the chef de cave considers exceptional enough to warrant the label. The monk Dom Pérignon himself didn't invent Champagne (that's a myth), but he did advance the craft of blending significantly in the late 17th century at the Abbey of Hautvillers. 2015 was a hot, dry growing season, and the wine has uncommon richness and immediacy. A bottle like this is its own event.",
     "trivia": [
-      "Dom Pérignon is only made in declared vintages, roughly 6–8 out of every 10 years. In years where it isn't declared, the fruit goes into Moët's non-vintage blend.",
-      "The wine is typically released about 8 years after harvest. By the time it's on your list, it's already had nearly a decade of development.",
+      "Dom Pérignon is always a vintage wine, made only in years the cellar master declares.",
+      "The wine is typically released eight to nine years after harvest, so it arrives with real development already.",
       "Dom Pérignon releases wines in three 'plénitudes': P1 (initial release), P2 (second release, ~15 years), and P3 (~25 years). Each is considered a distinct wine with its own character."
     ],
     "file": "sparkling"
@@ -380,14 +380,14 @@
       "Light brioche",
       "Taut finish"
     ],
-    "tableside": "A grower Champagne, meaning the person who grew the grapes also made the wine, rather than selling the fruit to a large house. Etienne Calsac farms his own vineyards in Avize, one of Champagne's great Chardonnay villages. More terroir-specific and individual than anything a large house makes.",
+    "tableside": "A grower Champagne, meaning the person who grew the grapes also made the wine, rather than selling the fruit to a large house. Etienne Calsac is based in Avize on the Côte des Blancs and farms vineyards his grandparents used to rent out to the big houses. More individual than anything a large house makes.",
     "pairings": [
       "Oysters",
       "Clams",
       "Grilled fish",
       "Lightly dressed salads"
     ],
-    "story": "Grower Champagne has become one of the most exciting categories in the wine world over the past two decades. For most of Champagne's history, small farmers sold their grapes to the big houses (Moët, Veuve Clicquot, Krug) who then blended them into house-style wines. The récoltant-manipulant (RM) designation means the farmer made the wine themselves, which tends to produce something more specific, more personal, and often more interesting. Calsac works tiny plots in Avize on the Côte des Blancs. His wines taste like exactly where they came from.",
+    "story": "Grower Champagne has become one of the most exciting categories in the wine world over the past two decades. For most of Champagne's history, small farmers sold their grapes to the big houses (Moët, Veuve Clicquot, Krug) who then blended them into house-style wines. The récoltant-manipulant (RM) designation means the farmer made the wine themselves, which tends to produce something more specific, more personal, and often more interesting. Calsac took over about three hectares of his grandparents' vines in 2010, at 26. L'Échappée Belle, 'the great escape', is his flagship: Chardonnay from Grauves, the Sézannais and the Marne Valley as well as the Côte des Blancs.",
     "trivia": [
       "The large Champagne houses (négociant-manipulants, or NM) buy grapes from thousands of small growers. Many of those growers now bottle some of their own production under the RM designation.",
       "Avize is a Grand Cru village rated 100% in the Champagne échelle des crus system: the maximum possible classification.",
@@ -420,7 +420,7 @@
       "Honeysuckle",
       "Extraordinary persistence"
     ],
-    "tableside": "Grande Cuvée is Krug's signature wine, and they've been perfecting it since 1843. The Grand Cuvée is a blend of up to 120 different wines from as many as 10 different vintages, assembled to express the house's idea of what Champagne should taste like. The 172nd Edition means it's the 172nd time they've made it. Nothing else tastes like this.",
+    "tableside": "Grande Cuvée is Krug's signature wine, and they've been perfecting it since 1843. Grande Cuvée is always a blend of more than 120 wines from more than ten different years, assembled to express the house's idea of what Champagne should taste like. The 172nd Edition means it's the 172nd time they've made it. Nothing else tastes like this.",
     "pairings": [
       "Lobster",
       "Foie gras",
@@ -428,10 +428,10 @@
       "Roasted chicken",
       "Aged hard cheese"
     ],
-    "story": "Krug's philosophy is fundamentally different from every other Champagne house. Where most producers treat non-vintage Champagne as their standard offering and vintage wine as the prestige tier, Krug inverts this. The Grand Cuvée is the statement. It's aged for a minimum of six years before release (most NV Champagne ages 15 months), blended from a library of reserve wines going back decades, and made exclusively in small oak barrels for the first fermentation. The result is something so complex and layered it almost doesn't feel like the same category of wine as other Champagnes.",
+    "story": "Krug's philosophy is fundamentally different from every other Champagne house. Where most producers treat non-vintage Champagne as their standard offering and vintage wine as the prestige tier, Krug inverts this. Grande Cuvée is the statement. It spends around seven years in Krug's cellars before release (the legal minimum for NV Champagne is 15 months), blended from a library of reserve wines going back decades, and made exclusively in small oak barrels for the first fermentation. The result is something so complex and layered it almost doesn't feel like the same category of wine as other Champagnes.",
     "trivia": [
-      "Krug ages all their wines, including the Grand Cuvée, in small 205-liter oak barrels for the first fermentation. This alone sets the flavor profile apart.",
-      "The 'Edition' number on each Grand Cuvée release identifies the year of assembly and allows collectors to compare different iterations. The 172nd Edition has a different character than the 169th.",
+      "Krug ages all their wines, including Grande Cuvée, in small 205-liter oak barrels for the first fermentation. This alone sets the flavor profile apart.",
+      "The Édition number counts how many times Krug has re-created Grande Cuvée since 1843. The 172nd is built around the 2016 harvest: 146 wines from 11 years, the oldest from 1998.",
       "Joseph Krug founded the house in 1843 after working at Jacquesson, with a founding philosophy that non-vintage Champagne should be as serious and expressive as vintage, a radical idea at the time."
     ],
     "file": "sparkling"
@@ -510,8 +510,8 @@
     ],
     "story": "Laurent-Perrier created Grand Siècle in 1959 with a specific philosophy: the best Champagne comes not from a single year but from combining the best qualities of multiple exceptional vintages. Each edition blends three years that complement each other, with the proportions adjusted each time based on what the chef de cave is trying to achieve. It's technically non-vintage, but it's made with the same care and intention as the finest prestige cuvées.",
     "trivia": [
-      "Grand Siècle is sometimes called 'the ideal Champagne'. A phrase Laurent-Perrier has used in their marketing for decades, and one that's hard to argue with once you've tasted it.",
-      "Laurent-Perrier is also the producer behind the iconic Cuvée Rosé, one of the world's best-selling luxury rosé Champagnes, made by the rarer saignée (skin maceration) method.",
+      "The first Grand Siècle, released in 1959, blended the 1952, 1953 and 1955 vintages.",
+      "Laurent-Perrier also makes Cuvée Rosé, a rosé Champagne made by skin maceration, the less common method.",
       "The house is based in Tours-sur-Marne."
     ],
     "file": "sparkling"
@@ -546,7 +546,7 @@
       "Light fish",
       "Soft cheeses"
     ],
-    "story": "Moët & Chandon owns more vineyard land in Champagne than any other house (over 1,000 hectares) and produces roughly 30 million bottles of Brut Impérial every year. That scale makes true single-vineyard expression impossible, but it also means extraordinary resources for sourcing. The house style is deliberately accessible: Pinot Noir-dominant for body, balanced dosage for approachability, and consistent year to year regardless of harvest conditions. It's not the most complex Champagne on the list, but it's the one most guests already know and love.",
+    "story": "Moët & Chandon owns more vineyard land in Champagne than any other house (over 1,000 hectares) and produces roughly 28 million bottles a year across its range. That scale makes true single-vineyard expression impossible, but it also means extraordinary resources for sourcing. The house style is deliberately accessible: Pinot Noir-dominant for body, balanced dosage for approachability, and consistent year to year regardless of harvest conditions. It's not the most complex Champagne on the list, but it's the one most guests already know and love.",
     "trivia": [
       "Moët & Chandon was founded in 1743, making it one of the oldest Champagne houses still in operation. It has supplied Champagne to some of history's most notable figures, including Napoleon Bonaparte.",
       "The house is now part of LVMH (Louis Vuitton Moët Hennessy), the world's largest luxury goods conglomerate, which also owns Krug, Veuve Clicquot, and Dom Pérignon.",
@@ -578,14 +578,14 @@
       "Fine bubbles",
       "Long mineral finish"
     ],
-    "tableside": "A grower Champagne from Le Mesnil-sur-Oger, one of the most coveted addresses in all of Champagne for Chardonnay. Pierre Moncuit has farmed the same Grand Cru plots for generations. Precise, mineral, and distinctly site-specific.",
+    "tableside": "A grower Champagne from Le Mesnil-sur-Oger, one of the most coveted addresses in all of Champagne for Chardonnay. The Moncuit family has been in Le Mesnil since 1889. Precise, mineral, and distinctly site-specific.",
     "pairings": [
       "Oysters",
       "Raw shellfish",
       "Grilled fish",
       "Light starters"
     ],
-    "story": "The Moncuit family has been growing Chardonnay in Le Mesnil-sur-Oger for generations and making Champagne from their own fruit since the 1960s. Le Mesnil is one of only a handful of villages in Champagne rated Grand Cru for Chardonnay, and the chalk here is some of the deepest and most mineral-rich in the region. This is about as direct an expression of a single Grand Cru village as you'll find on any list.",
+    "story": "The Moncuit family has been growing Chardonnay in Le Mesnil-sur-Oger since 1889, and Nicole Moncuit has made the wines since 1977. Le Mesnil is one of only a handful of villages in Champagne rated Grand Cru for Chardonnay, and the chalk here is some of the deepest and most mineral-rich in the region. This is about as direct an expression of a single Grand Cru village as you'll find on any list.",
     "trivia": [
       "Le Mesnil-sur-Oger is home to Salon, arguably the most sought-after Champagne in the world. Pierre Moncuit and Salon sit on essentially the same chalk. The price difference reflects brand, not terroir.",
       "Grower Champagnes from Le Mesnil are some of the best-kept secrets in the category. The village's reputation is made by Salon and Delamotte, which means small producers like Moncuit fly under the radar.",
@@ -617,7 +617,7 @@
       "Lemon pith",
       "Austere dry finish"
     ],
-    "tableside": "Zero dosage from one of Champagne's oldest grower families, farming in Oeuilly since 1687. No sugar added, no softening, no compromise, just fruit and chalk in their purest form. Not easy drinking, but if a guest wants to understand what Champagne actually is underneath all the house style and dosage, this is the wine.",
+    "tableside": "Zero dosage from one of Champagne's oldest grower families, winegrowers since 1687. No sugar added, no softening, no compromise, just fruit and chalk in their purest form. Not easy drinking, but if a guest wants to understand what Champagne actually is underneath all the house style and dosage, this is the wine.",
     "pairings": [
       "Raw oysters",
       "Sea urchin",
@@ -625,11 +625,11 @@
       "Sashimi",
       "Minimal preparations"
     ],
-    "story": "The Tarlant family has been growing grapes in Œuilly since 1687, one of the oldest continuous winegrowing families in all of Champagne. They were among the early adopters of the grower-Champagne movement and have become a reference point for terroir-driven, minimal-intervention sparkling wine. The Brut Zero is their clearest statement of philosophy: no dosage, no compromise, no house style obscuring what the vineyard actually tastes like.",
+    "story": "The Tarlant family has been growing grapes in Champagne since 1687 and in Œuilly since 1780, one of the oldest continuous winegrowing families in all of Champagne. They were among the early adopters of the grower-Champagne movement and have become a reference point for terroir-driven, minimal-intervention sparkling wine. The Brut Zero is their clearest statement of philosophy: no dosage, no compromise, no house style obscuring what the vineyard actually tastes like.",
     "trivia": [
       "The Tarlant family traces their winegrowing history back to 1687, making them one of the longest-established family estates in Champagne. The current 12th generation, Benoît and Mélanie Tarlant, farm 14 hectares across dozens of individual plots in the Marne Valley.",
       "Zero-dosage Champagne has seen a surge in popularity among sommeliers and wine professionals, who appreciate its transparency and aging potential.",
-      "Tarlant was one of Champagne's earliest independent grower-producers. Great-grandfather Louis Tarlant played a key role in establishing the AOC Champagne appellation in 1927, refusing to sell a single grape to the large houses afterward."
+      "Louis Tarlant, who ran the estate in the early 1900s, campaigned for the Champagne appellation and stopped selling grapes to the big houses. The family's first bottles under its own name followed in the 1920s."
     ],
     "file": "sparkling"
   },
@@ -666,9 +666,9 @@
     ],
     "story": "Vilmart & Cie has been farming Premier Cru vineyards in Rilly-la-Montagne on the Montagne de Reims since 1890. What sets them apart is their commitment to oak: while virtually every major house and most growers use stainless steel for fermentation, Vilmart uses large old oak foudres for the first fermentation. The result is Champagne with a richness and texture that tastes almost like still Burgundy with bubbles, in the best possible way.",
     "trivia": [
-      "Vilmart uses large foudres, barrels of 600–2000 liters, rather than the small 225-liter barriques used in Burgundy. The large format means very little direct oak flavor, but the slow oxygen exchange through the wood does something important: it rounds out the acidity, builds a creamy, almost bread-like texture, and adds the toasty warmth you taste in the glass. Think of it as the difference between a wine that was made in a tank versus one that was gently breathed into shape over months.",
-      "The Grand Cellier is Vilmart's flagship non-vintage, aged on the lees for a minimum of 3 years before release: double the legal minimum.",
-      "Laurent Champs, the fifth generation, runs the estate and is widely credited with elevating Vilmart to international recognition by doubling down on the oak-aging approach rather than modernizing."
+      "Grand Cellier is fermented and aged in large oak foudres holding several thousand liters, rather than the small 225-liter barriques used in Burgundy. The large format means very little direct oak flavor, but the slow oxygen exchange through the wood does something important: it rounds out the acidity, builds a creamy, almost bread-like texture, and adds the toasty warmth you taste in the glass. Think of it as the difference between a wine that was made in a tank versus one that was gently breathed into shape over months.",
+      "Grand Cellier is 70% Chardonnay and 30% Pinot Noir, and spends about ten months in oak before bottling.",
+      "Laurent Champs, the fifth generation, runs the estate. All of his wines are fermented and aged in oak."
     ],
     "file": "sparkling"
   },
@@ -694,14 +694,14 @@
       "Lemon cream",
       "Dried flowers"
     ],
-    "tableside": "A vintage Champagne from a cooperative house that punches well above its weight. The 2014 harvest was one of the cleaner and more precise of the decade: cool, late, and mineral. This has had a decade to develop and it shows.",
+    "tableside": "A vintage Champagne from a cooperative house that punches well above its weight. It spends about ten years on its lees before release, and it shows.",
     "pairings": [
       "Roasted fish",
       "Veal",
       "Mushroom dishes",
       "Soft-ripened cheeses"
     ],
-    "story": "Devaux is the brand of the Union Auboise, a cooperative of over 800 growers farming more than 1,400 hectares in the Aube: the southern and often-overlooked half of the Champagne appellation. The Aube grows predominantly Pinot Noir and produces wines with a darker, earthier character than the classic Marne Valley style. The D Millésime is their flagship vintage expression, made in exceptional years only.",
+    "story": "Devaux is the brand of the Union Auboise, a cooperative of over 800 growers farming more than 1,400 hectares in the Aube: the southern and often-overlooked half of the Champagne appellation. The Aube grows predominantly Pinot Noir and produces wines with a darker, earthier character than the classic Marne Valley style. The D Millésimé is their vintage wine, roughly half Chardonnay and half Pinot Noir.",
     "trivia": [
       "The Aube is sometimes called the 'other Champagne'. It sits closer to Chablis geographically than to Épernay, and the soils are Kimmeridgian limestone rather than pure chalk.",
       "Cooperative Champagne often gets dismissed by wine enthusiasts, but the best cooperatives control extraordinary vineyard resources that no single estate could match.",
@@ -741,11 +741,10 @@
       "Sashimi",
       "Light salads"
     ],
-    "story": "Less common in the Devaux lineup than their Pinot-driven blends, this blanc de blancs shows the house working outside its Aube comfort zone. The Chardonnay here comes from higher-acid plots, producing something leaner and more mineral than the Cuvée D. For guests who've had enough buttery Champagne and want something more electric.",
+    "story": "Less common in the Devaux lineup than their Pinot-driven blends, this blanc de blancs shows the house working outside its Aube comfort zone. It is leaner and more mineral than the Cuvée D. For guests who've had enough buttery Champagne and want something more electric.",
     "trivia": [
       "Blanc de blancs represents a small fraction of total Champagne production. Most of the appellation's wine contains both Chardonnay and Pinot Noir or Meunier.",
-      "The Aube produces very little Chardonnay relative to the Marne Valley. Sourcing 100% Chardonnay for a blanc de blancs requires either blending across regions or finding specific cooler plots within the Aube.",
-      "All-Chardonnay Champagne is typically lower in alcohol than Pinot-dominant blends due to the grape's naturally lower sugar at harvest in this climate."
+      "Pinot Noir leads most Devaux blends. The house's Chardonnay comes from Montgueux and the Côte des Blancs."
     ],
     "file": "sparkling"
   },
@@ -811,7 +810,7 @@
       "Light citrus",
       "Creamy finish"
     ],
-    "tableside": "Austrian sparkling wine made by traditional méthode champenoise, same method as Champagne, completely different grape and place. From Burgenland in the east of Austria, near the Hungarian border. Richer and more textured than most Austrian Sekt.",
+    "tableside": "Austrian sparkling wine made by traditional méthode champenoise, same method as Champagne and the same two grapes, Chardonnay and Pinot Noir, in a completely different place. From Burgenland in the east of Austria, near the Hungarian border. Richer and more textured than most Austrian Sekt.",
     "pairings": [
       "Grilled fish",
       "Roast chicken",
@@ -821,7 +820,7 @@
     "story": "Leo Hillinger is one of Austria's most internationally recognized wine producers, known for building a stunning hillside winery in Jois overlooking Lake Neusiedl. The Hill Sekt is made by the traditional method (secondary fermentation in bottle, extended lees aging) which gives it the biscuity, textured quality usually associated with Champagne. Burgenland's slightly warmer climate produces a riper, more generous style than the cool-climate Austrian Sekt from further north.",
     "trivia": [
       "Burgenland is home to Lake Neusiedl, a vast shallow lake that creates a unique microclimate: warm summers for ripeness, foggy autumns for botrytis-affected sweet wines. The same conditions that make it ideal for Eiswein also produce unusually ripe sparkling grapes.",
-      "Hillinger's winery was built into a hillside and is partially underground, using geothermal cooling rather than mechanical refrigeration.",
+      "Hillinger's winery, finished in 2004, is dug into the hillside and covered with earth and vines, making use of the steady underground climate.",
       "Austria has a long history of sparkling wine production, the category is called Sekt, but international recognition has only grown significantly in the last 20 years."
     ],
     "file": "sparkling"
@@ -896,7 +895,7 @@
     ],
     "story": "The rosé is a blend of Pinot Noir, Zweigelt and St. Laurent. Zweigelt is Austria's most widely planted red grape, a crossing of Blaufränkisch and St. Laurent developed in the early 20th century. In sparkling form the blend shows a charming side: floral, red-fruited, and light on its feet. Gobelsburg brings their trademark restraint to it.",
     "trivia": [
-      "Zweigelt was developed in 1922 by Dr. Fritz Zweigelt at the Klosterneuburg wine research institute. He crossed Blaufränkisch and St. Laurent to create a grape suited to Austria's northern growing conditions.",
+      "Zweigelt was developed in the early 1920s by Dr. Fritz Zweigelt at the Klosterneuburg wine research institute. He crossed Blaufränkisch and St. Laurent to create a grape suited to Austria's northern growing conditions.",
       "The blend is Pinot Noir, Zweigelt and St. Laurent, not Zweigelt alone.",
       "Gobelsburg's rosé undergoes the same traditional method secondary fermentation as their still white Sekt, with extended lees aging for texture."
     ],
@@ -925,7 +924,7 @@
       "Fine bubbles",
       "Clean dry finish"
     ],
-    "tableside": "A vintage Austrian rosé Sekt from Zweigelt. Our most affordable sparkling option and one of the most interesting. Serve it to guests who think they know what sparkling wine is. They don't know this.",
+    "tableside": "A vintage Austrian rosé Sekt from Zweigelt. One of the most interesting sparkling wines on the list. Serve it to guests who think they know what sparkling wine is. They don't know this.",
     "pairings": [
       "Aperitivo",
       "Charcuterie",
@@ -935,8 +934,7 @@
     "story": "Steininger is a family estate in Langenlois in Kamptal: the same appellation as several of our top Grüner Veltliners. They've built a reputation for distinctive Sekt, particularly from native Austrian grape varieties. The Zweigelt Sekt is their calling card: a sparkling wine with no real international reference point, made from a grape most guests have never heard of, in a region not associated with sparkling wine. The conversation it generates is worth the pour.",
     "trivia": [
       "Steininger produces several varietal Sekt bottlings (Grüner Veltliner, Riesling, Sauvignon Blanc, Zweigelt) each a completely different expression of the same méthode champenoise process.",
-      "Langenlois is Kamptal's main wine town and has been a wine-producing center since at least the 12th century, with documented sales records going back to 1137.",
-      "At $58, this is one of the best value traditional-method sparkling wines on the list: comparable in quality to Champagnes costing three times as much."
+      "Steininger has made traditional-method Sekt since 1989, after a family trip to Champagne."
     ],
     "file": "sparkling"
   },
@@ -971,11 +969,11 @@
       "River fish",
       "Delicate shellfish"
     ],
-    "story": "Heiligenstein is a volcanic ridge in Kamptal that produces some of Austria's most distinctive Rieslings: mineral, precise, with a beeswax and dried-wildflower complexity that develops over time. Steininger is one of very few producers who makes a single-vineyard sparkling Riesling from this site. The result is something rare: a bottle where you can taste exactly where it came from, even through the secondary fermentation.",
+    "story": "Heiligenstein is a hill of Permian desert sandstone in Kamptal that produces some of Austria's most distinctive Rieslings: mineral, precise, with a beeswax and dried-wildflower complexity that develops over time. Steininger is one of very few producers who makes a single-vineyard sparkling Riesling from this site. The result is something rare: a bottle where you can taste exactly where it came from, even through the secondary fermentation.",
     "trivia": [
       "The petrol note in aged Riesling, and this shows it even young, comes from a compound called TDN (trimethyl dihydronaphthalene), which develops naturally as the wine ages and is specific to Riesling.",
-      "Heiligenstein's volcanic soils are geologically unlike most of the surrounding Kamptal, giving its wines an unusual mineral intensity that's identifiable even to beginning wine drinkers.",
-      "Single-vineyard sparkling wines are extraordinarily rare worldwide. The blending required for most sparkling wine production makes site specificity almost impossible."
+      "Heiligenstein's soils, desert sandstone about 270 million years old with volcanic material mixed in, are geologically unlike most of the surrounding Kamptal, giving its wines an unusual mineral intensity that's identifiable even to beginning wine drinkers.",
+      "Single-vineyard sparkling wines are uncommon. Most sparkling wine is blended across sites."
     ],
     "file": "sparkling"
   },
@@ -1012,7 +1010,7 @@
     "story": "Sauvignon Blanc as a sparkling wine is a curiosity that Austria has largely to itself. In most wine regions, Sauvignon Blanc is made still and dry. The aromatics are considered too intense and too specific for the sparkling format. Steininger disagrees, and makes this Reserve Sekt by the traditional method. It's not for everyone, but for guests who are curious about what sparkling wine can be, it's a fascinating conversation.",
     "trivia": [
       "Austria produces more variety in sparkling wine than almost any other country: Grüner Veltliner, Riesling, Sauvignon Blanc, Zweigelt, Pinot Blanc all appear as varietal Sekt from serious producers.",
-      "The traditional method (méthode champenoise) is used for all Steininger Sekt. Each bottle undergoes secondary fermentation and is riddled and disgorged by hand.",
+      "The traditional method (méthode champenoise) is used for all Steininger Sekt. Each bottle goes through its second fermentation in the bottle.",
       "Sauvignon Blanc's highly aromatic character means it retains varietal identity even through the process of secondary fermentation, something that more neutral grapes often lose."
     ],
     "file": "sparkling"
@@ -1050,7 +1048,7 @@
     ],
     "story": "Grüner Veltliner's defining characteristic, the white pepper note from the rotundone compound, is resilient enough to survive the secondary fermentation process and remain clearly identifiable in the finished wine. Steininger's sparkling Grüner is essentially a still GV with fine bubbles added, which means all the things that make still Grüner so food-friendly (the acidity, the savory herb quality, the mineral drive) are present and accounted for.",
     "trivia": [
-      "The Kamptal appellation is better known for still wines, but Steininger's Sekt program has done more to put the region on the international sparkling wine map than almost anything else.",
+      "The Kamptal appellation is better known for still wines, but Sekt now makes up about a third of what Steininger produces.",
       "Grüner Veltliner's high natural acidity makes it an excellent base for sparkling wine: the same quality that makes it so food-friendly in still form keeps the sparkling version refreshing rather than flabby."
     ],
     "file": "sparkling"
@@ -1085,10 +1083,9 @@
       "Charcuterie",
       "Strawberry desserts"
     ],
-    "story": "Cabernet Sauvignon in sparkling rosé form is unusual. Steininger is one of very few producers working with this combination. The grape's firm tannin structure softens in the sparkling process, leaving a wine that's floral and red-fruited with a slight savory edge. It's the newest addition to Steininger's Sekt portfolio and one of the most conversation-starting bottles in the cellar.",
+    "story": "Cabernet Sauvignon in sparkling rosé form is unusual. Steininger is one of very few producers working with this combination. The grape's firm tannin structure softens in the sparkling process, leaving a wine that's floral and red-fruited with a slight savory edge. It is one of the most conversation-starting bottles in the cellar.",
     "trivia": [
-      "The 2023 vintage in Niederösterreich was warm and ripe, producing Cabernet Sauvignon with more immediate fruit character than cooler years.",
-      "Steininger is now one of the world's most comprehensive producers of single-varietal traditional-method sparkling wines. They essentially offer a complete survey of Austrian white and red grapes in Sekt form."
+      "Steininger makes 17 different Sekts, most of them from a single grape variety."
     ],
     "file": "sparkling"
   },
@@ -1125,8 +1122,7 @@
     ],
     "story": "Mario Geisse, a Chilean, came to Brazil in December 1976 to run Chandon's Brazilian winery and recognized that the high-altitude vineyards of Serra Gaúcha, at around 700–800 meters elevation with cool nights, had the conditions needed for fine sparkling wine. He was right. Família Geisse is now considered the benchmark for Brazilian sparkling, and international critics regularly note it favorably against entry-level Champagne. The surprise factor when you tell guests it's Brazilian is genuine every time.",
     "trivia": [
-      "The Serra Gaúcha region in southern Brazil shares a latitude with northern Argentina but sits at elevations that create a much cooler, more continental climate than most people associate with Brazil.",
-      "Brazil is the 3rd largest sparkling wine producing country in the Americas after the United States and Argentina. Almost none of it is exported, which is why it's so unfamiliar internationally."
+      "The Serra Gaúcha region in southern Brazil shares a latitude with northern Argentina but sits at elevations that create a much cooler, more continental climate than most people associate with Brazil."
     ],
     "file": "sparkling"
   },
@@ -1153,14 +1149,14 @@
       "Earthy Pinot character",
       "Long dry finish"
     ],
-    "tableside": "Oregon Pinot Noir in sparkling form, and it shows. Gran Moraine is one of the Willamette Valley's most dedicated sparkling producers, and the rosé has all the earthiness and red fruit complexity that makes Oregon Pinot so compelling as a still wine.",
+    "tableside": "Oregon sparkling rosé from Chardonnay and Pinot Noir. Gran Moraine is a Yamhill-Carlton estate better known for still Pinot Noir and Chardonnay, and the rosé carries the same red fruit and earth.",
     "pairings": [
       "Salmon",
       "Duck breast",
       "Charcuterie",
       "Strawberry tart"
     ],
-    "story": "Gran Moraine was established specifically to make high-quality traditional-method sparkling wine from Willamette Valley Pinot Noir, a category that barely existed in Oregon a decade ago. The estate sits in the Yamhill-Carlton AVA, which has become one of the valley's most celebrated sub-appellations for Pinot Noir. Making sparkling wine from Pinot Noir in this climate requires harvesting earlier than for still wine, before full ripeness, to preserve the acidity that makes good sparkling wine.",
+    "story": "Gran Moraine makes still Pinot Noir and Chardonnay and, since 2014, traditional-method sparkling wine from its estate vineyard in the Yamhill-Carlton AVA. The Brut Rosé is a blend of several vintages, with a little more Chardonnay than Pinot Noir. Making sparkling wine in this climate requires harvesting earlier than for still wine, before full ripeness, to preserve the acidity that makes good sparkling wine.",
     "trivia": [
       "The Willamette Valley's cool, wet climate is frequently compared to Burgundy and Champagne, not California. Rain during harvest is a genuine concern, which has historically pushed some producers toward earlier picking: ideal for sparkling wine.",
       "Gran Moraine is a Jackson Family Wines estate in Yamhill-Carlton.",
@@ -1191,20 +1187,20 @@
       "Chalk-like mineral",
       "Clean Virginia finish"
     ],
-    "tableside": "Virginia sparkling wine, and the best on our local list. Rappahannock Cellars has been making traditional-method sparkling from estate Chardonnay for over a decade. A great way to open with something local and impressive.",
+    "tableside": "Virginia sparkling wine from Chardonnay. Rappahannock Cellars is a family winery in the Blue Ridge foothills. A great way to open with something local and impressive.",
     "pairings": [
       "Local oysters",
       "Crab cakes",
       "Light starters",
       "Virginia country ham"
     ],
-    "story": "Rappahannock Cellars sits in Huntly, about 65 miles west of Washington D.C., in the Blue Ridge foothills. They make their Prestige using the same traditional Champagne method: hand-harvested Chardonnay, whole-cluster pressed, secondary fermentation in bottle, aged on the lees before disgorgement. That process takes years and costs significantly more than tank-method sparkling. They do it because the wine earns it, and the result is a Virginia sparkling with genuine complexity and a toasty, lees-driven depth that most domestic bubbly never approaches. Worth championing to guests who assume Virginia wine means red Bordeaux blends.",
+    "story": "Rappahannock Cellars sits in Huntly, in Rappahannock County, in the Blue Ridge foothills. The Delmare family founded it in 1998 after moving their winery from California's Santa Cruz Mountains. Prestige is their Chardonnay sparkling wine. Worth championing to guests who assume Virginia wine means red Bordeaux blends.",
     "trivia": [
       "Virginia has been called 'the next great East Coast wine region' so many times it's become a cliché, but the sparkling category in particular has developed faster than anyone expected, driven by Chardonnay and Viognier grown at elevation in the Blue Ridge foothills.",
-      "Thomas Jefferson spent decades trying to grow European wine grapes at Monticello and largely failed. Modern Virginia winemakers have solved the disease and humidity problems he faced through better rootstocks, canopy management, and site selection.",
-      "Rappahannock Cellars sources fruit from their estate in Huntly, where the Blue Ridge Mountains create a significant rain shadow that reduces the humidity that plagues much of Virginia viticulture."
+      "Thomas Jefferson spent decades trying to grow European wine grapes at Monticello and largely failed. Modern Virginia winemakers have solved the disease and humidity problems he faced through better rootstocks, canopy management, and site selection."
     ],
-    "file": "sparkling"
+    "file": "sparkling",
+    "_verify": "How Prestige is made (bottle or tank fermentation) was not confirmed online. Check the label or ask the winery before describing the method."
   },
   {
     "id": "271",
@@ -1236,12 +1232,13 @@
       "Charcuterie",
       "Light summer dishes"
     ],
-    "story": "Walsh Family Wine has been one of Loudoun County's steadiest producers since launching in the 2010s. Their Plateau Rosé sparkling is a blending exercise in classic Bordeaux varieties grown in Virginia conditions: Merlot for roundness and red fruit, Cab Franc for the herbaceous edge and structure. The 2024 vintage was an excellent year in Virginia with warm, dry conditions through harvest.",
+    "story": "Nate and Sarah Walsh founded Walsh Family Wine in 2014 and opened their Purcellville winery in 2019. Plateau is their sparkling rosé from Bordeaux varieties grown in Loudoun County: Merlot for roundness and red fruit, Cab Franc for the herbaceous edge and structure.",
     "trivia": [
-      "Loudoun County, Virginia, has more licensed wineries than any county in the Eastern United States, over 40 at last count, making it one of the most concentrated wine regions outside of California.",
+      "Walsh Family Wine also runs a winemaker's studio, lending space and equipment to new Loudoun winemakers launching their own labels.",
       "Cabernet Franc performs unusually well in Virginia's climate, retaining the herbaceous, bell pepper character that is often cooked away in warmer regions. It's considered by many to be Virginia's red grape."
     ],
-    "file": "sparkling"
+    "file": "sparkling",
+    "_verify": "Plateau was described in 2019 as a pétillant naturel. Confirm how the 2024 is made before describing the method."
   },
   {
     "id": "254",
@@ -1267,18 +1264,18 @@
       "Fine persistent mousse",
       "Clean mineral finish"
     ],
-    "tableside": "Franciacorta is Italy's answer to Champagne, same grapes, same method, same extended lees aging, same strict production rules. Barone Pizzini is one of the region's top organic producers. Think of it as Italian Champagne made with Italian grapes and Italian discipline.",
+    "tableside": "Franciacorta is Italy's answer to Champagne, mostly the same grapes, the same method and long lees aging. Barone Pizzini made the first certified organic Franciacorta. Think of it as Italian Champagne made with Italian grapes and Italian discipline.",
     "pairings": [
       "Risotto",
       "White fish",
       "Soft Italian cheeses",
       "Seafood pasta"
     ],
-    "story": "Franciacorta sits in Lombardy, just south of Lake Iseo, where the lake's moderating influence creates surprisingly Champagne-like growing conditions. The DOCG requires traditional-method production, 18+ months lees aging for non-vintage, and disgorgement by hand. Barone Pizzini has farmed organically since 1995 (one of the first estates in the appellation to do so) and their wines carry the precision and mineral clarity that comes from healthy soils.",
+    "story": "Franciacorta sits in Lombardy, just south of Lake Iseo, where the lake's moderating influence creates surprisingly Champagne-like growing conditions. The DOCG requires traditional-method production and at least 18 months of lees aging for non-vintage. Barone Pizzini began converting to organic farming in 1998 and made the first organic Franciacorta from the 2002 harvest, and their wines carry the precision and mineral clarity that comes from healthy soils.",
     "trivia": [
       "Franciacorta received DOCG status in 1995, Italy's highest wine classification.",
-      "The name 'Animante' means 'giving life' or 'animating' in Italian, a reference to the secondary fermentation that creates the bubbles.",
-      "Barone Pizzini has been certified organic since 1995, among the earliest organic certifications in Franciacorta and one of the oldest in Italian wine production."
+      "Animante is 78% Chardonnay, 18% Pinot Nero and 4% Pinot Bianco.",
+      "Barone Pizzini, founded in 1870, was the first estate to produce certified organic Franciacorta."
     ],
     "file": "sparkling"
   },
@@ -1352,11 +1349,11 @@
       "Mushroom risotto",
       "Aged Italian cheese"
     ],
-    "story": "Roberto Gatti founded Ferghettina in 1991 after leaving his position as an agronomist to pursue his own wine project. The estate has grown to over 50 hectares and produces some of Franciacorta's most consistent wines. Their Brut is the entry point to the lineup and represents everything the appellation is supposed to be: traditional method, long lees contact, and the mineral character that comes from the glacial moraine soils of Lombardy.",
+    "story": "Roberto Gatti founded Ferghettina in 1991 after about twenty years at Bellavista, starting with four hectares in Erbusco. The estate now farms about 200 hectares organically and produces some of Franciacorta's most consistent wines. Their Brut is the entry point to the lineup and represents everything the appellation is supposed to be: traditional method, long lees contact, and the mineral character that comes from the glacial moraine soils of Lombardy.",
     "trivia": [
       "Franciacorta's name is thought to derive from 'Franzacurta', a medieval designation meaning 'exempt from taxes,' referring to the monastic holdings that once dominated the area.",
       "The glacial moraine soils of Franciacorta were deposited by glaciers retreating from the Alps during the last ice age. They are geologically similar in structure (if not in composition) to the chalky soils of Champagne.",
-      "Italy consumes roughly 75% of all Franciacorta produced. It has an intensely domestic market and relatively limited international distribution."
+      "Ferghettina released its first Franciacorta Brut in 1992, and it is still the heart of the range."
     ],
     "file": "sparkling"
   },
@@ -1434,8 +1431,8 @@
     "story": "Willi Bründlmayer makes some of the most respected sparkling wine in Austria: traditional method, from Kamptal fruit, aged on the lees for several years before release. In magnum, the aging process slows further, producing a wine of exceptional finesse and depth. The Practicing (PR) certification reflects the estate's commitment to minimal intervention in both vineyard and cellar.",
     "trivia": [
       "Magnums (1.5L) age more slowly than standard bottles because the ratio of wine to oxygen entering through the cork is lower, resulting in finer, more persistent bubbles and more complex development over time.",
-      "Bründlmayer is one of only a handful of Austrian producers making serious traditional-method sparkling wine. Most Austrian Sekt is tank-method. The commitment to traditional method reflects the same philosophy the estate applies to its still whites.",
-      "The Kamptal's cool climate and limestone soils produce base wines with the natural acidity and freshness that traditional-method sparkling requires: the same characteristics that make Champagne possible in northeastern France."
+      "Bründlmayer makes its Sekt by the traditional method, with the second fermentation in the bottle, the same care the estate gives its still whites.",
+      "The Kamptal's cool nights give base wines the natural acidity and freshness that traditional-method sparkling requires."
     ],
     "file": "sparkling"
   },
@@ -1467,17 +1464,17 @@
       "Fine bubbles",
       "Long creamy finish"
     ],
-    "tableside": "Veuve Devaux's Cuvée D in magnum: the same prestige cuvée from the Aube that's on the regular list, in a format that turns a great Champagne into an event. The Aube is Champagne's most distinctive sub-region: Pinot Noir country, with a different soil type from the Marne heartland that gives the wines their characteristic richness.",
+    "tableside": "Veuve Devaux's Cuvée D in magnum: the house's flagship blend from the Aube, in a format that turns a great Champagne into an event. The Aube is Champagne's most distinctive sub-region: Pinot Noir country, with a different soil type from the Marne heartland that gives the wines their characteristic richness.",
     "pairings": [
       "Roast chicken",
       "Lobster",
       "Soft-ripened cheeses",
       "Celebration dinners"
     ],
-    "story": "Devaux is a cooperative in the Aube: the southernmost sub-region of Champagne, often overlooked in favor of the Marne heartland around Épernay and Reims. The Cuvée D is their prestige expression: a blend that prioritizes Aube Pinot Noir for its richness and depth, aged for extended time on the lees. In magnum, that depth becomes even more pronounced.",
+    "story": "Devaux is a cooperative in the Aube: the southernmost sub-region of Champagne, often overlooked in favor of the Marne heartland around Épernay and Reims. Cuvée D is the flagship blend, with about 40% reserve wines and five years on the lees. In magnum, that depth becomes even more pronounced.",
     "trivia": [
-      "The Aube's soils are Kimmeridgian limestone: the same geological formation as Chablis, 80 kilometers to the south. This gives Aube Champagne a mineral, almost Burgundian quality that distinguishes it from the chalk-based Marne heartland.",
-      "Veuve Devaux is a cooperative, meaning it's owned collectively by the growers who supply fruit, rather than by a single family or corporation. Cooperatives produce about 10% of Champagne's total volume but often represent excellent value."
+      "The Aube's soils are Kimmeridgian limestone: the same geological formation as Chablis, not far to the southwest. This gives Aube Champagne a mineral, almost Burgundian quality that distinguishes it from the chalk-based Marne heartland.",
+      "Veuve Devaux is a cooperative, meaning it's owned collectively by the growers who supply fruit, rather than by a single family or corporation."
     ],
     "file": "sparkling"
   },
@@ -12222,7 +12219,7 @@
       "Seafood",
       "Aged comté"
     ],
-    "story": "Delamotte and Salon share the same cellar, the same winemaking team, and the same grand cru Chardonnay grapes from Le Mesnil-sur-Oger. In years when Salon is not produced, the finest lots go into the Delamotte vintage. The 2014 is one of those bottles, a wine made to last.",
+    "story": "Delamotte and Salon share a cellar and a winemaking team in Le Mesnil-sur-Oger. In years when Salon is not produced, fruit that would have gone to Salon can go into the Delamotte vintage. The 2014 is one of those bottles, a wine made to last.",
     "trivia": [
       "Founded in 1760 by François Delamotte, the house is one of the five oldest in Champagne, predating most of the famous names by decades.",
       "The 2014 Champagne vintage was initially overlooked in favor of the flashier 2012 and 2015, but has proven itself as a wine of precision and longevity.",
@@ -12296,17 +12293,17 @@
       "Sea salt",
       "Extraordinary length"
     ],
-    "tableside": "One of the rarest bottles in Champagne. Salon produces a single wine from a single vineyard in a single vintage, only when conditions are perfect. White flowers, lemon oil, wet chalk, toasted hazelnut, and a finish that doesn't quit. Nothing else on this list tastes like it.",
+    "tableside": "One of the rarest bottles in Champagne. Salon produces a single wine from a single village in a single vintage, and only in the best years. White flowers, lemon oil, wet chalk, toasted hazelnut, and a finish that doesn't quit. Nothing else on this list tastes like it.",
     "pairings": [
       "Caviar",
       "Fine oysters",
       "Lobster"
     ],
-    "story": "Salon was founded in 1911 with a radical philosophy: one wine, one vineyard, one vintage, one grape variety. No blending across years, no Pinot Noir or Meunier, no compromise. In the hundred-plus years since, fewer than 50 vintages have been produced. The 2015 joins a list of bottles that define what Champagne can be at its absolute apex.",
+    "story": "Salon was founded in 1911 on a simple idea: one wine, one village, one vintage, one grape variety. The first vintage was 1905, made for friends, and the first sold was 1921. No blending across years, no Pinot Noir or Meunier, no compromise. In the hundred-plus years since, fewer than 50 vintages have been produced. The 2015 joins a list of bottles that define what Champagne can be at its absolute apex.",
     "trivia": [
-      "Salon has only produced approximately 45 vintages since its founding in 1911. In years that don't meet the standard, no wine is released at all.",
+      "The 2015 is the 45th vintage Salon has released since the first in 1905. In years that don't meet the standard, no wine is released at all.",
       "The Le Mesnil-sur-Oger grand cru chalk soils are among the deepest in Champagne: vines here access water from dozens of meters below the surface, maintaining freshness in warm years.",
-      "Salon and Delamotte share a cellar and ownership. When Salon is not produced, the finest Le Mesnil lots go into the Delamotte vintage Blanc de Blancs instead."
+      "Salon and Delamotte share a cellar and ownership. When Salon is not produced, fruit that would have gone to Salon can go to Delamotte instead."
     ]
   },
   {
@@ -13128,7 +13125,7 @@
       "Summer salads",
       "Soft cheeses"
     ],
-    "story": "Mittelbach farms in the Wachau and Kremstal area of Niederösterreich, working mainly with Grüner Veltliner and Riesling. The Zweigelt rosé is a summer bottling made by direct press rather than by bleeding off a red fermentation.",
+    "story": "The Mittelbach family runs Tegernseerhof in the Wachau, working mainly with Grüner Veltliner and Riesling. The Zweigelt rosé is a summer bottling made by direct press rather than by bleeding off a red fermentation.",
     "trivia": [
       "Direct press rosé means the grapes are pressed immediately like a white wine, which gives paler colour than the saignée method.",
       "Zweigelt is Austria's most planted red variety and produces rosé with more red fruit than Provençal Grenache blends.",
@@ -13571,7 +13568,7 @@
     "story": "Steininger is a Kamptal estate with one of Austria's most respected Sekt programs alongside its still wines. Sparkling Grüner Veltliner is an Austrian specialty with no real equivalent elsewhere, keeping the variety's pepper and citrus through the second fermentation.",
     "trivia": [
       "A magnum holds 1.5 litres, equal to two standard bottles, and sparkling wine ages more slowly in it because of the lower oxygen ratio per volume.",
-      "Sekt Austria is a three-tier quality pyramid introduced in 2015, with Grosse Reserve at the top requiring 30 months on the lees.",
+      "Sekt Austria is a three-tier quality pyramid introduced in 2015, with Grosse Reserve at the top. It first required 30 months on the lees and now requires 36.",
       "Steininger's still Grüner Veltliner is also our by the glass pour, so a guest can compare the two forms side by side."
     ],
     "file": "sparkling"
@@ -13641,21 +13638,22 @@
       "Almond",
       "Crisp finish"
     ],
-    "tableside": "An Austrian Blanc de Blancs made by traditional method. Think of it as Austria's answer to Champagne, with the same fine bubbles but the bright, clean character of Burgenland Welschriesling.",
+    "tableside": "An Austrian Blanc de Blancs made by traditional method. Think of it as Austria's answer to Champagne, with the same fine bubbles and a bright, clean character.",
     "pairings": [
       "Oysters",
       "Shellfish",
       "Light appetizers",
       "Charcuterie"
     ],
-    "story": "The Szigeti brothers founded their sparkling wine house in Gols, Burgenland in 1991, abandoning still wine entirely to focus on méthode traditionelle sparkling. They source from the best vineyard sites around Lake Neusiedl, producing some of Austria's most acclaimed Sekt.",
+    "story": "Brothers Peter and Norbert Szigeti took over the family business in Gols, Burgenland in 1991 and built it around traditional-method Sekt, made from grapes grown around Lake Neusiedl.",
     "trivia": [
-      "The Szigeti Blanc de Blancs is made using the same traditional method as Champagne: secondary fermentation in the bottle, extended lees aging, and hand disgorgement. The result is a wine that rivals Champagne in quality at a fraction of the price.",
-      "Welschriesling, despite the name, has no genetic relation to German Riesling. It's an entirely separate variety that thrives in Austria and produces wines of bright acidity and clean citrus character, ideal for sparkling wine production.",
-      "Burgenland's proximity to Lake Neusiedl, Europe's largest steppe lake, moderates temperatures and creates ideal conditions for slow, even ripening of grapes destined for sparkling wine."
+      "The Szigeti Blanc de Blancs is made using the same traditional method as Champagne: secondary fermentation in the bottle, extended lees aging, and hand disgorgement.",
+      "Szigeti is known for Sekt made from a single grape variety, including Welschriesling and Grüner Veltliner.",
+      "Burgenland's proximity to Lake Neusiedl, a large, shallow steppe lake, moderates temperatures and creates ideal conditions for slow, even ripening of grapes destined for sparkling wine."
     ],
     "file": "sparkling",
-    "bottle_price": 64
+    "bottle_price": 64,
+    "_verify": "Grape not confirmed. The Szigeti Blanc de Blancs found online is 100% Chardonnay. Check the back label."
   },
   {
     "id": "BTG-002",
@@ -13689,11 +13687,11 @@
       "Light appetizers",
       "Solo celebration"
     ],
-    "story": "Laurent-Perrier is one of Champagne's great family-owned houses, headquartered in Tours-sur-Marne. Known for their elegant, Chardonnay-dominant house style, they are also the house behind Grand Siècle and the famous Laurent-Perrier Rosé, one of Champagne's most recognized bottles.",
+    "story": "Laurent-Perrier is a family-controlled Champagne house, headquartered in Tours-sur-Marne. Known for their elegant, Chardonnay-dominant house style, they are also the house behind Grand Siècle and the famous Laurent-Perrier Rosé, one of Champagne's most recognized bottles.",
     "trivia": [
       "We pour this by the glass with a sparkling Coravin, which keeps an open bottle under pressure so it does not go flat.",
-      "Laurent-Perrier is one of the few remaining large Champagne houses still entirely family-owned. The Nonancourt family has controlled the estate since 1939.",
-      "The house's Brut NV is among the most Chardonnay-dominant of the major Champagne house blends, typically around 50-60% Chardonnay, giving it the freshness and precision the style is known for."
+      "The de Nonancourt family has run Laurent-Perrier since 1939. The house has been listed on the Paris stock exchange since 1999, with the family holding a majority.",
+      "The house's Brut NV is among the most Chardonnay-led of the major Champagne house blends, which gives it the freshness and precision the style is known for."
     ],
     "file": "sparkling"
   },
@@ -14014,7 +14012,7 @@
       "Summer salads",
       "Soft cheeses"
     ],
-    "story": "Mittelbach farms in the Wachau and Kremstal area of Niederösterreich, working mainly with Grüner Veltliner and Riesling. The Zweigelt rosé is a summer bottling made by direct press rather than by bleeding off a red fermentation.",
+    "story": "The Mittelbach family runs Tegernseerhof in the Wachau, working mainly with Grüner Veltliner and Riesling. The Zweigelt rosé is a summer bottling made by direct press rather than by bleeding off a red fermentation.",
     "trivia": [
       "Direct press rosé means the grapes are pressed immediately like a white wine, which gives paler colour than the saignée method.",
       "Zweigelt is Austria's most planted red variety and produces rosé with more red fruit than Provençal Grenache blends.",
