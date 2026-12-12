@@ -9,7 +9,7 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#0e0c0a">
 <meta name="apple-mobile-web-app-title" content="Trummer's">
-<title>White Wines — Wine Guide</title>
+<title>White Wines · Wine Guide</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css?v=6">
 <style>
@@ -113,7 +113,7 @@ function onMaxSlider(val) {
   priceMax = v >= 600 ? PRICE_MAX : v;
   activePreset = null;
   document.querySelectorAll('.preset-btn').forEach(b => b.classList.remove('active'));
-  document.getElementById('price-max-label').textContent = v >= 600 ? 'All' : 'Under $' + v;
+  document.getElementById('price-max-label').textContent = v >= PRICE_MAX ? 'All' : 'Under $' + v;
   buildSummary(); render();
 }
 function updateSliderUI() {

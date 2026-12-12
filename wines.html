@@ -223,7 +223,7 @@ fetch('wines.json')
   })
   .catch(err => {
     const meta = document.getElementById('search-meta');
-    if(meta) meta.textContent = 'Could not load wine data — check your connection.';
+    if(meta) meta.textContent = 'Could not load wine data. Check your connection.';
   });
 
 const FILE_LABELS = {sparkling:'Sparkling & Rosé', whites:'White Wines', reds:'Red Wines'};

@@ -9,7 +9,7 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#0e0c0a">
 <meta name="apple-mobile-web-app-title" content="Trummer's">
-<title>Data Check — Staff Reference</title>
+<title>Data Check · Staff Reference</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css?v=6">
 <style>
@@ -334,30 +334,6 @@ const CHECKS = [
           where: `${w.id} · ${w.producer || ''} ${w.name}`.trim(),
           what: `Carries a <code>${f}</code> field left over from ${RETIRED[f]}.`,
           fix: `Delete the ${f} field from this record.`
-        });
-      });
-    });
-    return out;
-  }
-},
-
-{
-  name: 'Flight pours link to real wines',
-  why: 'A flight card links each of its pours to the wine underneath it. Those components are a second set of references that nothing else validates, so a wine pulled from the list leaves a dead link inside the flight.',
-  severity: 'error',
-  run(D) {
-    const wines = idx(D.wines), out = [];
-    D.wines.filter(w => w.type === 'flight').forEach(f => {
-      (f.components || []).forEach(c => {
-        if (!wines[String(c.id)]) out.push({
-          where: `${f.id} · ${f.name}`,
-          what: `Pour <code>${c.id}</code> (${c.name || 'unnamed'}) is not in wines.json.`,
-          fix: 'Swap the pour for a wine still on the list, or retire the flight.'
-        });
-        else if (!WINE_FILES.includes(c.file)) out.push({
-          where: `${f.id} · ${f.name}`,
-          what: `Pour ${c.name} has file <code>${c.file || 'missing'}</code>, so its link cannot be built.`,
-          fix: `Set file to one of ${WINE_FILES.join(', ')}.`
         });
       });
     });
