@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Allergy Briefing — Staff Reference</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=2">
+<link rel="stylesheet" href="site.css?v=3">
 <style>
   
   
@@ -99,6 +99,7 @@ const ALLERGENS = [
   ['peanuts',    'Peanuts'],
   ['eggs',       'Eggs'],
   ['soy',        'Soy'],
+  ['sesame',     'Sesame'],
   ['vegetarian', 'Vegetarian'],
   ['vegan',      'Vegan']
 ];
@@ -147,7 +148,7 @@ function reasonText(reasons) {
   if (selected.length === 1) return trim(reasons[0].note, 72);
   // Several allergens in play, so lead with which one.
   return reasons.map(r => {
-    const name = LABEL[r.key].replace(/^\S+\s/, '').toLowerCase();
+    const name = LABEL[r.key].toLowerCase();
     const note = trim(r.note, 44);
     return note ? `<b>${name}</b> ${note}` : `<b>${name}</b>`;
   }).join(' · ');
@@ -194,7 +195,7 @@ function render() {
   }
 
   const d = bucket(DINNER), s = bucket(DESSERT), t = bucket(COURSES);
-  const names = selected.map(k => LABEL[k].replace(/^\S+\s/, ''));
+  const names = selected.map(k => LABEL[k]);
   const heading = selected.length === 1
     ? (DIETARY.includes(selected[0]) ? names[0] : names[0] + ' free')
     : names.join(' + ');

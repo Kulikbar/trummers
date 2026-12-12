@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Tasting Menu — Staff Reference</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=2">
+<link rel="stylesheet" href="site.css?v=3">
 <style>
   
   
@@ -118,17 +118,6 @@
 
   /* Allergen grid */
   
-  .allergen-item { padding: 7px 10px; border-radius: 8px; font-size: 13px; }
-  .allergen-item.safe { background: var(--green-dim); border: 1px solid rgba(90,154,106,0.2); }
-  .allergen-item.contains { background: var(--red-dim); border: 1px solid rgba(201,74,74,0.2); }
-  .allergen-item.modifiable { background: var(--yellow-dim); border: 1px solid rgba(201,160,32,0.2); }
-  .allergen-item.check { background: var(--yellow-dim); border: 1px solid rgba(201,160,32,0.2); }
-  .allergen-name { font-weight: 500; margin-bottom: 1px; }
-  .allergen-item.safe .allergen-name { color: var(--green); }
-  .allergen-item.contains .allergen-name { color: var(--red); }
-  .allergen-item.modifiable .allergen-name, .allergen-item.check .allergen-name { color: var(--yellow); }
-  .allergen-note { font-size: 12px; color: var(--muted); line-height: 1.3; }
-
   /* Expand sections */
 
   .key-term { margin-bottom: 10px; }
@@ -238,10 +227,10 @@ let scrollAfterExpand = 0;
 const ALLERGEN_LABELS = {
   shellfish: 'Shellfish', dairy: 'Dairy', nuts: 'Nuts',
   peanuts: 'Peanuts', gluten: 'Gluten', eggs: 'Eggs',
-  soy: 'Soy', vegetarian: 'Vegetarian', vegan: 'Vegan'
+  soy: 'Soy', sesame: 'Sesame', vegetarian: 'Vegetarian', vegan: 'Vegan'
 };
 
-const ALLERGEN_KEYS = ['shellfish','dairy','nuts','gluten','eggs','soy','peanuts','vegetarian','vegan'];
+const ALLERGEN_KEYS = ['shellfish','dairy','nuts','gluten','eggs','soy','peanuts','sesame','vegetarian','vegan'];
 
 // Dietary keys read as a positive claim ("this menu is vegetarian"), the rest
 // read as an absence ("this menu is nut free"). Same data, different sentence.
@@ -250,7 +239,7 @@ const DIETARY_KEYS = ['vegetarian','vegan'];
 // "Nut free", not "nuts free". The free-form wants the singular.
 const FREE_LABELS = {
   shellfish: 'Shellfish', dairy: 'Dairy', nuts: 'Nut', peanuts: 'Peanut',
-  gluten: 'Gluten', eggs: 'Egg', soy: 'Soy'
+  gluten: 'Gluten', eggs: 'Egg', soy: 'Soy', sesame: 'Sesame'
 };
 
 function statusClass(status) {
@@ -376,7 +365,7 @@ function verdictLine(key, v) {
 }
 
 function verdictHeadline(key, v) {
-  const plain = ALLERGEN_LABELS[key].replace(/^\S+\s/, '');
+  const plain = ALLERGEN_LABELS[key];
   const free = FREE_LABELS[key] || plain;
   const dietary = DIETARY_KEYS.includes(key);
   if (v.level === 'clear') return dietary ? `${plain} throughout` : `${free} free throughout`;
@@ -579,28 +568,27 @@ function render() {
 }
 
 function buildAllergenGrid(course) {
-  const items = [
-    { key: 'shellfish', label: 'Shellfish' },
-    { key: 'dairy',     label: 'Dairy' },
-    { key: 'nuts',      label: 'Nuts' },
-    { key: 'gluten',    label: 'Gluten' },
-    { key: 'eggs',      label: 'Eggs' },
-    { key: 'soy',       label: 'Soy' },
-    { key: 'peanuts',   label: 'Peanuts' },
-    { key: 'vegetarian',label: 'Vegetarian' },
-    { key: 'vegan',     label: 'Vegan' },
-  ];
-  return items.map(({ key, label }) => {
-    const a = course.allergens?.[key];
-    if (!a) return '';
-    const statusMap = { safe: 'safe', yes: 'safe', modifiable: 'modifiable', check: 'check', contains: 'contains', no: 'contains' };
-    const cls = statusMap[a.status] || 'contains';
-    const display = (a.status === 'safe' || a.status === 'yes') ? label + '-free' : label;
-    return `<div class="allergen-item ${cls}">
-      <div class="allergen-name">${display}</div>
-      <div class="allergen-note">${a.note}</div>
-    </div>`;
-  }).join('');
+  // Same four tiers and the same markup as the dinner and dessert cards, which
+  // build theirs in shared.js. This page does not load shared.js, so the small
+  // template is repeated here. Worst first, then the two diet rows.
+  const TIER = { safe: 'safe', yes: 'safe', modifiable: 'adapt', check: 'ask', contains: 'contains', no: 'contains' };
+  const ORDER = ['contains', 'ask', 'adapt', 'safe'];
+  const TEXT = { contains: 'Contains', ask: 'Ask kitchen', adapt: 'Can adapt', safe: 'Safe' };
+  const DIET_TEXT = { contains: 'No', ask: 'Ask kitchen', adapt: 'Can adapt', safe: 'Yes' };
+  const esc = v => String(v).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
+  const rows = (keys, text, diet) => keys
+    .map(key => {
+      const a = course.allergens?.[key] || {};
+      return { key, tier: TIER[a.status] || 'ask', note: a.note || '' };
+    })
+    .sort((x, y) => ORDER.indexOf(x.tier) - ORDER.indexOf(y.tier))
+    .map(r => `<div class="alg-row">
+      <span class="alg-badge ${r.tier}${diet ? ' diet' : ''}">${text[r.tier]}</span>
+      <div><div class="alg-name">${esc(r.key === 'nuts' ? 'Tree nuts' : ALLERGEN_LABELS[r.key])}</div>${r.note ? `<div class="alg-note">${esc(r.note)}</div>` : ''}</div>
+    </div>`).join('');
+  const allergyKeys = ALLERGEN_KEYS.filter(k => !DIETARY_KEYS.includes(k));
+  return `<div class="alg-list">${rows(allergyKeys, TEXT, false)}</div>
+    <div class="alg-list diet">${rows(DIETARY_KEYS, DIET_TEXT, true)}</div>`;
 }
 
 function buildPairingCard(pairing) {
@@ -685,7 +673,7 @@ function buildExpand(course) {
     <div class="ingredient-tags">${ingredients}</div>
 
     <div class="detail-label">Allergens</div>
-    <div class="allergen-grid">${allergenGrid}</div>
+    ${allergenGrid}
 
     ${keyTermsHtml ? `
     <div class="expand-section">

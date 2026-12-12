@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Dinner · Staff Reference</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=2">
+<link rel="stylesheet" href="site.css?v=3">
 <style>
   
   
@@ -111,7 +111,7 @@
   </div>
 </div>
 
-<script src="shared.js?v=3"></script>
+<script src="shared.js?v=4"></script>
 <script>
 let DISHES = [];
 let activeCat = 'All';
@@ -126,6 +126,7 @@ const ALLERGENS = [
   { key: 'eggs',      label: 'Egg-free' },
   { key: 'soy',       label: 'Soy-free' },
   { key: 'peanuts',   label: 'Peanut-free' },
+  { key: 'sesame',    label: 'Sesame-free' },
   { key: 'vegetarian',label: 'Vegetarian' },
   { key: 'vegan',     label: 'Vegan' },
 ];
@@ -149,7 +150,6 @@ const SECTION_INTROS = {
 };
 
 
-const ALLERGEN_LABELS = { shellfish:'Shellfish', dairy:'Dairy', nuts:'Nuts', gluten:'Gluten', eggs:'Eggs', soy:'Soy', peanuts:'Peanuts', vegetarian:'Vegetarian', vegan:'Vegan' };
 
 // ── TONIGHT BANNER ──────────────────────────────────────────────────────────
 function buildBanner() {
@@ -244,7 +244,7 @@ function updateActiveSummary() {
 function passesAllergenFilter(dish) {
   for (const [key, state] of Object.entries(allergenStates)) {
     if (state === 'off') continue;
-    const val = dish.allergens?.[key]?.status || 'safe';
+    const val = allergyStatus(dish.allergens, key);
     if (state === 'strict') {
       if (!['safe','yes'].includes(val)) return false;
     } else if (state === 'modifiable') {
@@ -260,7 +260,7 @@ function normalize(str) {
 }
 
 function getAllergenStatus(dish, key) {
-  return dish.allergens?.[key]?.status || 'safe';
+  return allergyStatus(dish.allergens, key);
 }
 
 function getAllergenNote(dish, key) {
@@ -320,14 +320,7 @@ function render() {
       const vegan = getAllergenStatus(d,'vegan');
 
       // Allergen dot display: show the key ones on closed card
-      const keyAllergens = ['shellfish','dairy','nuts','gluten'];
-      const dotHtml = keyAllergens.map(key => {
-        const status = getAllergenStatus(d, key);
-        const emoji = ALLERGEN_LABELS[key];
-        if (status === 'contains') return `<span class="a-dot contains">${emoji} · Contains</span>`;
-        if (status === 'modifiable' || status === 'check') return `<span class="a-dot modifiable">${emoji} · Check</span>`;
-        return `<span class="a-dot safe">${emoji} · Safe</span>`;
-      }).join('');
+      const dotHtml = allergyDots(d.allergens, ['shellfish','dairy','nuts','gluten']);
 
       const priceDisplay = d.price ? `$${d.price}` : 'MKT';
       const priceNote = d.day ? d.day : (d.name === 'Joyce Farm Chicken' ? 'half · $58 whole' : '');
@@ -365,23 +358,6 @@ function render() {
 }
 
 function buildExpand(d) {
-  const allKeys = ['shellfish','dairy','nuts','gluten','eggs','soy','peanuts','vegetarian','vegan'];
-  const allergenLabels = {
-    shellfish:'Shellfish', dairy:'Dairy', nuts:'Nuts',
-    gluten:'Gluten', eggs:'Eggs', soy:'Soy', peanuts:'Peanuts',
-    vegetarian:'Vegetarian', vegan:'Vegan'
-  };
-
-  const allergenItems = allKeys.map(key => {
-    const status = d.allergens?.[key]?.status || 'safe';
-    const note = d.allergens?.[key]?.note || '';
-    const cls = ['contains','no'].includes(status) ? 'contains'
-      : ['modifiable','check'].includes(status) ? 'modifiable' : 'safe';
-    return `<div class="allergen-item ${cls}">
-      <div class="allergen-item-name">${allergenLabels[key]}</div>
-      <div class="allergen-item-note">${esc(note)}</div>
-    </div>`;
-  }).join('');
 
   const termsHtml = (d.key_terms||[]).map(t =>
     `<div class="term-item"><div class="term-name">${esc(t.term)}</div><div class="term-def">${esc(t.definition)}</div></div>`
@@ -475,7 +451,7 @@ function buildExpand(d) {
 
     <div class="expand-section">
       <div class="expand-section-title" onclick="toggleSec(event,'${esc(d.id)}-allergy')">Dietary &amp; Allergens <span id="arr-${esc(d.id)}-allergy">▾</span></div>
-      <div id="sec-${esc(d.id)}-allergy"><div class="allergen-grid">${allergenItems}</div></div>
+      <div id="sec-${esc(d.id)}-allergy">${allergenList(d.allergens)}</div>
     </div>
 
     ${termsHtml ? `<div class="expand-section">

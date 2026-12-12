@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Data Check — Staff Reference</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=2">
+<link rel="stylesheet" href="site.css?v=3">
 <style>
   
   
@@ -420,21 +420,36 @@ const CHECKS = [
 },
 
 {
-  name: 'Allergen values recognised',
-  why: 'The three-state filter matches on exact strings. A typo does not throw an error, it silently drops the dish out of a filter a guest with an allergy is relying on.',
+  name: 'Allergen keys and values',
+  why: 'Every dish and course carries the same ten keys, and each key takes one of four words. A missing key or a typo does not throw an error. The card shows it as "Ask kitchen", which hides the real answer from a guest with an allergy.',
   severity: 'error',
   run(D) {
-    const valid = ['safe','yes','modifiable','check','contains','no'];
+    // Keep these in step with ALLERGY_KEYS and DIET_KEYS in shared.js.
+    const ALLERGY = ['shellfish','dairy','nuts','peanuts','gluten','eggs','soy','sesame'];
+    const DIET = ['vegetarian','vegan'];
+    const WORDS = { allergy: ['safe','modifiable','check','contains'], diet: ['yes','modifiable','check','no'] };
     const out = [];
     const scan = (label, id, name, allergens) => {
-      Object.entries(allergens || {}).forEach(([key, val]) => {
-        const status = val && val.status;
-        if (!valid.includes(status)) out.push({
+      const a = allergens || {};
+      ALLERGY.concat(DIET).forEach(key => {
+        const words = DIET.includes(key) ? WORDS.diet : WORDS.allergy;
+        const status = a[key] && a[key].status;
+        if (!a[key]) out.push({
+          where: `${label} ${id} · ${name}`,
+          what: `<code>${key}</code> is missing.`,
+          fix: `Add ${key} with a status and a note. Use check until the kitchen confirms.`
+        });
+        else if (!words.includes(status)) out.push({
           where: `${label} ${id} · ${name}`,
           what: `${key} has status <code>${status === undefined ? 'missing' : status}</code>.`,
-          fix: `Use one of ${valid.join(', ')}.`
+          fix: `Use one of ${words.join(', ')}.`
         });
       });
+      Object.keys(a).filter(key => !ALLERGY.includes(key) && !DIET.includes(key)).forEach(key => out.push({
+        where: `${label} ${id} · ${name}`,
+        what: `<code>${key}</code> is not one of the ten allergen keys, so no page shows it.`,
+        fix: 'Rename it to a known key or remove it.'
+      }));
     };
     D.food.forEach(d => scan('', d.id, d.name, d.allergens));
     if (D.tasting) (D.tasting.courses || []).forEach(c => scan('Tasting', c.id, c.name, c.allergens));

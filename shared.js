@@ -181,3 +181,72 @@ function rotisserieTonight(dishes) {
   const id = ROTISSERIE_DAYS[new Date().getDay()];
   return id ? (dishes.find(d => d.id === id) || null) : null;
 }
+
+// ── ALLERGENS ────────────────────────────────────────────────
+// Every dish in food.json and every course in tasting.json carries these ten
+// keys. Allergens use safe / modifiable / check / contains. The two diet keys
+// use yes / modifiable / check / no. Both map onto the same four tiers, and a
+// status this code does not recognise is treated as "ask", never as safe.
+const ALLERGY_KEYS = ['shellfish', 'dairy', 'nuts', 'peanuts', 'gluten', 'eggs', 'soy', 'sesame'];
+const DIET_KEYS = ['vegetarian', 'vegan'];
+const ALLERGY_NAMES = {
+  shellfish: 'Shellfish', dairy: 'Dairy', nuts: 'Tree nuts', peanuts: 'Peanuts', gluten: 'Gluten',
+  eggs: 'Eggs', soy: 'Soy', sesame: 'Sesame', vegetarian: 'Vegetarian', vegan: 'Vegan'
+};
+// Worst first, which is the order they are listed in on an open card.
+const ALLERGY_TIERS = ['contains', 'ask', 'adapt', 'safe'];
+const ALLERGY_TIER_LABELS = { contains: 'Contains', ask: 'Ask kitchen', adapt: 'Can adapt', safe: 'Safe' };
+const DIET_TIER_LABELS = { contains: 'No', ask: 'Ask kitchen', adapt: 'Can adapt', safe: 'Yes' };
+
+function allergyTier(status) {
+  if (status === 'safe' || status === 'yes') return 'safe';
+  if (status === 'modifiable') return 'adapt';
+  if (status === 'contains' || status === 'no') return 'contains';
+  return 'ask';
+}
+
+function allergyStatus(allergens, key) {
+  return (allergens && allergens[key] && allergens[key].status) || 'check';
+}
+
+// The short badges on a closed card, for the keys the page asks for.
+function allergyDots(allergens, keys) {
+  return keys.map(key => {
+    const tier = allergyTier(allergyStatus(allergens, key));
+    return `<span class="a-dot ${tier}">${esc(ALLERGY_NAMES[key])} · ${ALLERGY_TIER_LABELS[tier]}</span>`;
+  }).join('');
+}
+
+// The full list on an open card: one row per allergen, worst first, then the
+// two diet rows. Rows that are safe and have nothing to add ("No peanuts.")
+// are folded into a single line so the ones that matter stand out.
+function allergenList(allergens) {
+  const plain = note => !note || /^No [^.]*\.$/.test(note.trim());
+  const rows = (keys, labels, diet) => {
+    const items = keys.map(key => {
+      const a = (allergens && allergens[key]) || {};
+      return { name: ALLERGY_NAMES[key], tier: allergyTier(a.status || 'check'), note: a.note || '' };
+    });
+    let html = '';
+    ALLERGY_TIERS.forEach(tier => {
+      const group = items.filter(i => i.tier === tier);
+      const quiet = tier === 'safe' || (diet && tier === 'contains');
+      const merged = quiet ? group.filter(i => plain(i.note)) : [];
+      group.filter(i => !merged.includes(i)).forEach(i => {
+        html += `<div class="alg-row">
+          <span class="alg-badge ${tier}${diet ? ' diet' : ''}">${labels[tier]}</span>
+          <div><div class="alg-name">${esc(i.name)}</div>${i.note ? `<div class="alg-note">${esc(i.note)}</div>` : ''}</div>
+        </div>`;
+      });
+      if (merged.length) {
+        html += `<div class="alg-row">
+          <span class="alg-badge ${tier}${diet ? ' diet' : ''}">${labels[tier]}</span>
+          <div><div class="alg-name">${esc(merged.map(i => i.name).join(', '))}</div></div>
+        </div>`;
+      }
+    });
+    return html;
+  };
+  return `<div class="alg-list">${rows(ALLERGY_KEYS, ALLERGY_TIER_LABELS, false)}</div>
+    <div class="alg-list diet">${rows(DIET_KEYS, DIET_TIER_LABELS, true)}</div>`;
+}

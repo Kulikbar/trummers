@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Dessert — Staff Reference</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=2">
+<link rel="stylesheet" href="site.css?v=3">
 <style>
   
   
@@ -103,7 +103,7 @@
   </div>
 </div>
 
-<script src="shared.js?v=3"></script>
+<script src="shared.js?v=4"></script>
 <script>
 let DISHES = [];
 let allergenStates = {};
@@ -116,15 +116,11 @@ const ALLERGENS = [
   { key: 'eggs',      label: 'Egg-free' },
   { key: 'soy',       label: 'Soy-free' },
   { key: 'peanuts',   label: 'Peanut-free' },
+  { key: 'sesame',    label: 'Sesame-free' },
   { key: 'vegetarian',label: 'Vegetarian' },
   { key: 'vegan',     label: 'Vegan' },
 ];
 
-const ALLERGEN_LABELS = {
-  dairy:'Dairy', nuts:'Nuts',
-  gluten:'Gluten', eggs:'Eggs', soy:'Soy',
-  peanuts:'Peanuts', vegetarian:'Vegetarian', vegan:'Vegan'
-};
 
 const KEY_ALLERGENS = ['dairy','nuts','gluten'];
 
@@ -180,7 +176,7 @@ function updateActiveSummary() {
 function passesAllergenFilter(dish) {
   for (const [key, state] of Object.entries(allergenStates)) {
     if (state === 'off') continue;
-    const val = dish.allergens?.[key]?.status || 'safe';
+    const val = allergyStatus(dish.allergens, key);
     if (state === 'strict' && !['safe','yes'].includes(val)) return false;
     if (state === 'modifiable' && ['contains','no'].includes(val)) return false;
   }
@@ -232,13 +228,7 @@ function render() {
     const veg = d.allergens?.vegetarian?.status || '';
     const vegan = d.allergens?.vegan?.status || '';
 
-    const dotHtml = KEY_ALLERGENS.map(key => {
-      const status = d.allergens?.[key]?.status || 'safe';
-      const emoji = { dairy:'Dairy', nuts:'Nuts', gluten:'Gluten' }[key];
-      if (['contains','no'].includes(status)) return `<span class="a-dot contains">${emoji} · Contains</span>`;
-      if (['modifiable','check'].includes(status)) return `<span class="a-dot modifiable">${emoji} · Check</span>`;
-      return `<span class="a-dot safe">${emoji} · Safe</span>`;
-    }).join('');
+    const dotHtml = allergyDots(d.allergens, KEY_ALLERGENS);
 
     html += `<div class="dish-card${isOpen?' open':''}" id="card-${esc(d.id)}" onclick="toggleCard('${esc(d.id)}')">
       <div class="dish-card-top">
@@ -269,18 +259,6 @@ function render() {
 }
 
 function buildExpand(d) {
-  const allKeys = ['dairy','nuts','gluten','eggs','soy','peanuts','vegetarian','vegan'];
-
-  const allergenItems = allKeys.map(key => {
-    const status = d.allergens?.[key]?.status || 'safe';
-    const note = d.allergens?.[key]?.note || '';
-    const cls = ['contains','no'].includes(status) ? 'contains'
-      : ['modifiable','check'].includes(status) ? 'modifiable' : 'safe';
-    return `<div class="allergen-item ${cls}">
-      <div class="allergen-item-name">${ALLERGEN_LABELS[key]}</div>
-      <div class="allergen-item-note">${esc(note)}</div>
-    </div>`;
-  }).join('');
 
   const termsHtml = (d.key_terms||[]).map(t =>
     `<div class="term-item"><div class="term-name">${esc(t.term)}</div><div class="term-def">${esc(t.definition)}</div></div>`
@@ -325,7 +303,7 @@ function buildExpand(d) {
 
     <div class="expand-section">
       <div class="expand-section-title" onclick="toggleSec(event,'${esc(d.id)}-allergy')">Dietary &amp; Allergens <span id="arr-${esc(d.id)}-allergy">▾</span></div>
-      <div id="sec-${esc(d.id)}-allergy"><div class="allergen-grid">${allergenItems}</div></div>
+      <div id="sec-${esc(d.id)}-allergy">${allergenList(d.allergens)}</div>
     </div>
 
     ${termsHtml ? `<div class="expand-section">

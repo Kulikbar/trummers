@@ -101,24 +101,9 @@ body{background:var(--bg);color:var(--cream);font-family:'Outfit',sans-serif;fon
 .wine-list{padding:0 1rem 5rem}
 .dish-list{padding:0 1rem 5rem}
 
-.allergen-dots{display:flex;gap:4px;flex-wrap:wrap;margin-top:7px}
-.a-dot{font-size:13px;padding:2px 7px;border-radius:10px;white-space:nowrap}
-.a-dot.safe{background:var(--green-dim);color:var(--green);border:1px solid rgba(90,154,106,0.25)}
-.a-dot.contains{background:var(--red-dim);color:var(--red);border:1px solid rgba(201,74,74,0.25)}
-.a-dot.modifiable{background:var(--yellow-dim);color:var(--yellow);border:1px solid rgba(201,160,32,0.25)}
 
 @keyframes fadeIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
 
-.allergen-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:4px}
-.allergen-item{padding:8px 10px;border-radius:8px}
-.allergen-item.safe{background:var(--green-dim);border:1px solid rgba(90,154,106,0.2)}
-.allergen-item.contains{background:var(--red-dim);border:1px solid rgba(201,74,74,0.2)}
-.allergen-item.modifiable{background:var(--yellow-dim);border:1px solid rgba(201,160,32,0.2)}
-.allergen-item-name{font-size:13px;font-weight:500;margin-bottom:2px}
-.allergen-item.safe .allergen-item-name{color:var(--green)}
-.allergen-item.contains .allergen-item-name{color:var(--red)}
-.allergen-item.modifiable .allergen-item-name{color:var(--yellow)}
-.allergen-item-note{font-size:13px;color:var(--muted);line-height:1.4}
 
 .term-item{margin-bottom:10px}
 .term-name{font-size:15px;color:var(--cream);font-weight:500;margin-bottom:2px}
@@ -242,3 +227,26 @@ body{background:var(--bg);color:var(--cream);font-family:'Outfit',sans-serif;fon
 .tonight-link{font-size:var(--fs-small);color:var(--muted);text-decoration:underline;text-underline-offset:2px;margin-top:4px;display:inline-block}
 .controls .allergen-legend{margin:0}
 .allergen-legend .legend-title{font-size:var(--fs-label);letter-spacing:0.12em}
+
+/* ── ALLERGENS ──
+   Four tiers, told apart by fill and wording as well as colour:
+   contains (filled red), ask (filled amber), adapt (blue outline),
+   safe (green outline). These are the only strong colours on a dish card. */
+:root{--alg-contains:#f08a7a;--alg-ask:#f0b952;--alg-adapt:#8fb8e8;--alg-safe:#9ccfa8}
+.allergen-dots{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.a-dot{font-size:var(--fs-label);padding:3px 9px;border-radius:10px;white-space:nowrap;border:1px solid transparent}
+.a-dot.contains{background:var(--alg-contains);color:var(--on-accent);font-weight:500}
+.a-dot.ask{background:var(--alg-ask);color:var(--on-accent);font-weight:500}
+.a-dot.adapt{border-color:var(--alg-adapt);color:var(--alg-adapt)}
+.a-dot.safe{border-color:rgba(156,207,168,0.45);color:var(--alg-safe)}
+.alg-list{background:var(--bg);border-radius:12px;display:flex;flex-direction:column;margin-bottom:8px}
+.alg-row{display:flex;gap:12px;padding:12px 14px;align-items:flex-start}
+.alg-row + .alg-row{border-top:1px solid var(--border)}
+.alg-badge{flex-shrink:0;width:98px;min-height:28px;padding:2px 4px;border-radius:6px;border:1.5px solid transparent;font-size:13px;font-weight:500;display:flex;align-items:center;justify-content:center;text-align:center}
+.alg-badge.contains{background:var(--alg-contains);color:var(--on-accent)}
+.alg-badge.ask{background:var(--alg-ask);color:var(--on-accent)}
+.alg-badge.adapt{border-color:var(--alg-adapt);color:var(--alg-adapt)}
+.alg-badge.safe{border-color:var(--alg-safe);color:var(--alg-safe)}
+.alg-badge.diet.contains{background:transparent;border-color:var(--border2);color:var(--muted)}
+.alg-name{font-size:var(--fs-body);font-weight:500;color:var(--cream);line-height:1.3;padding-top:3px}
+.alg-note{font-size:var(--fs-small);color:var(--muted);line-height:1.4;margin-top:2px}
