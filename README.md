@@ -32,6 +32,7 @@ This file covers structure, conventions and decisions: things that don't change 
 | Shared code | `shared.js` (loaded by the nine section pages, the home page and `bar.html`) |
 | Data check | `validate.html` (manager-facing, not linked from the hubs) |
 | Data | `wines.json`, `bar.json`, `food.json`, `tasting.json`, `sections.json` |
+| Home-screen icon | `icon-32.png` (browser tab), `icon-180.png` (iPhone), `icon-192.png` and `icon-512.png` (Android), `site.webmanifest` (name, colours, opens full screen) |
 
 ### Not in the repo
 
@@ -481,6 +482,7 @@ Found in the December 2026 review. Remove each line when it is fixed.
 ## Changelog
 
 **December 2026**
+- Home-screen icon added: a gold T in a double ring on the site's near-black. Every page links the icon files and `site.webmanifest`, so the site saves to a phone with a proper icon and opens without the browser bars. A new page needs the same five header lines as the others.
 - Phase 4 of the restructure, the data: pairings in `food.json` hold only an ID and a note, with names and prices looked up at the source. The whisky, afters and beer detail line is built from `origin`, `abv` and `style`. Wine ABV is a number. `validate.html` checks field types and section intros. Section intros moved out of the HTML into `sections.json` and were corrected against the current menu. `wines.json` got a style pass: no em dashes, banned words or stated ages.
 - Home page reworked as a homage to the original: the masthead, card names, quotations and gradient lines are back, around the search box, section buttons and Allergen check from the redesign. The Tonight panel was removed. Quotations were checked: Stevenson's is quoted as written in *The Silverado Squatters* (1883), Homer Simpson's as spoken in "Homer vs. the Eighteenth Amendment" (1997), and the M.F.K. Fisher line is marked "attributed" because no source for it could be confirmed.
 - Colours went back to the single gold accent after the per-section palette proved too loud in use. The new layout stayed.
