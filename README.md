@@ -147,7 +147,7 @@ Current checks:
 - The Prosecco chip skips pink and red bubbles, except Secco, which is made the way Prosecco is.
 - Under the Rosé chip each pick's style line starts with Still or Sparkling, because that chip mixes the two.
 - By-the-glass records are offered as bottles at `bottle_price` and as pours at `price`. Coravin pours use `coravin_price`.
-- The rules are a judgment call and have not been reviewed by a sommelier. On 2026-12-18 every wine each chip can show was read against its tasting notes and the weights were tuned. A chip can only be as right as the icons on the records: it cannot tell a dry Riesling from an off-dry one, because nothing in the data says. To tune a chip, edit its weights in `ASKS`. To add a chip, add an entry. Nothing else changes.
+- The rules are a judgment call and have not been reviewed by a sommelier. On 2026-12-18 every wine each chip can show was read against its tasting notes and the weights were tuned. A chip can only be as right as the icons on the records. Nothing in the data records sweetness, which is fine for now: every Riesling on the list is dry (confirmed December 2026). If an off-dry or sweet wine is ever added, the Riesling chip will offer it like any other until a rule says otherwise. To tune a chip, edit its weights in `ASKS`. To add a chip, add an entry. Nothing else changes.
 - The page keeps the current picks in `sessionStorage`, so opening a full card and going back lands on the same wines.
 - It carries its own short style words (`STYLE_WORDS`), separate from the `ICON_LABELS` filter labels on the three section pages. A new icon needs adding in both places.
 
