@@ -27,9 +27,10 @@ This file covers structure, conventions and decisions: things that don't change 
 | Bar sections | `whisky.html`, `cocktails.html`, `beer.html`, `afters.html` |
 | Kitchen sections | `dinner.html`, `dessert.html` |
 | Tasting menu | `tasting.html` |
+| Wine recommender | `recommend.html` (reads `wines.json`, linked from `wines.html`) |
 | Allergy briefing | `allergies.html` (reads `food.json` and `tasting.json`, linked from `food.html`) |
-| Shared styles | `site.css` (linked by all 16 pages) |
-| Shared code | `shared.js` (loaded by the nine section pages, the four hubs and `allergies.html`) |
+| Shared styles | `site.css` (linked by all 17 pages) |
+| Shared code | `shared.js` (loaded by the nine section pages, the four hubs, `allergies.html` and `recommend.html`) |
 | Data check | `validate.html` (manager-facing, not linked from the hubs) |
 | Data | `wines.json`, `bar.json`, `food.json`, `tasting.json`, `sections.json` |
 | Home-screen icon | `icon-32.png` (browser tab), `icon-180.png` (iPhone), `icon-192.png` and `icon-512.png` (Android), `site.webmanifest` (name, colours, opens full screen) |
@@ -85,6 +86,7 @@ Current checks:
 
 - `wines.html`: hub with search across all three sections. Results link to `?open=ID` on the right section page.
 - `sparkling.html`, `whites.html`, `reds.html`: section pages with category pills, icon filters and price filters.
+- `recommend.html`: two taps to three bottles. See "Recommend page" below.
 
 ### wines.json fields
 
@@ -131,6 +133,20 @@ Current checks:
 - The Coravin filter exists on `whites.html` and `reds.html`, and `?coravin=true` switches it on.
 - Coravin prices display in purple (`#b894e0`).
 - **A Coravin pour is a glass, not a bottle.** In `food.json` it goes in `wine_pairings_btg` with `"coravin": true`, never in `wine_pairings_bottle`.
+
+### Recommend page
+
+`recommend.html` turns what a guest says into picks. The server taps a wine type, then either what the guest wants ("Big and bold") or what they usually drink ("Cabernet"). The page shows three bottles, labelled Easy yes, Step up and Splurge, and a glass pour when one fits. Each pick has its tableside line, its style words with the matching ones brighter, a link to the full card and a "Show another" button. A price cap sits above the picks.
+
+- **No data of its own.** Each chip is a scoring rule in the page's `ASKS` object over fields every wine already has: points per style icon, points per section (`cat`) and points for a name match. A new wine joins the picks as soon as it is in `wines.json` with its icons. So the icons on a record now decide what gets recommended, not only how it filters.
+- **Picking.** Wines scoring at least 60% of the best score for the chip form the pool. A weaker fit is never used to fill a slot, so a chip can show fewer than three bottles. The pool is cut into three price bands and each band shows its best fit. The Easy yes leads with the cheapest of the near-best fits in the lowest band. A glass pour (by the glass or Coravin) needs half the best score.
+- **Unusual wines stay out of everyday chips.** `isUnusual()` catches orange and natural wines (the 🍊 icon or a Natural & Orange section) and retsina by name. They appear only under "Something unusual". This exists because the retsina is tagged herbal and mineral, which made it the cheapest match for "Mineral and savory". If another wine needs the same treatment, add it to `isUnusual()`.
+- **Still rosé** (the Rosé section on the sparkling page) appears only under the Rosé chip.
+- Large format bottles are never picked.
+- By-the-glass records are offered as bottles at `bottle_price` and as pours at `price`. Coravin pours use `coravin_price`.
+- The rules are a judgment call and have not been reviewed by a sommelier. To tune a chip, edit its weights in `ASKS`. To add a chip, add an entry. Nothing else changes.
+- The page keeps the current picks in `sessionStorage`, so opening a full card and going back lands on the same wines.
+- It carries its own short style words (`STYLE_WORDS`), separate from the `ICON_LABELS` filter labels on the three section pages. A new icon needs adding in both places.
 
 ### Cert tags
 
@@ -335,7 +351,7 @@ A monthly change is a `tasting.json` edit only. The rail and flight render from 
 
 - **Card kit.** Every card on the nine section pages is built from shared pieces: `sectionHead()`, `cardShell()`, `priceRight()`, `tablesideLine()`, `pills()`, `detailBlock()`, `fold()`, `triviaItems()` and `toggleSec()`. On top of those sit three complete cards: `wineCard()` (with `wineListHtml()` for the whole list), `barCard()` for whisky, afters and beer, and `dishCard()` for dinner and dessert. `cocktails.html` assembles its two card types from the pieces. A change to how a card looks is made in `shared.js` once. A page still owns its filters, its search and which records it shows.
 - Only identical code belongs there. `buildFilters`, `clearAll`, `normalize`, `toggleCard` and the filtering half of `render` differ per page and stay inline. If a change needs an `if (page === 'reds')` branch, the function does not belong in `shared.js`.
-- After editing `shared.js`, bump the `?v=` number on all fourteen script tags, or browsers serve the cached copy.
+- After editing `shared.js`, bump the `?v=` number on all fifteen script tags, or browsers serve the cached copy.
 - Every JSON value written into an `innerHTML` template goes through `esc()`, so a stray `<`, `&` or quote in the data shows as text. Do not use it for `textContent`, search or lookups. The hubs and `allergies.html` load `shared.js` for it. `tasting.html` and `validate.html` do not load `shared.js` and carry their own copy of `esc()`. Messages in `validate.html` go through `msg()`, which escapes everything and then allows `<code>` back in.
 - If `shared.js` fails to load, the section pages do not render, because their templates call `esc()`.
 
@@ -344,7 +360,7 @@ A monthly change is a `tasting.json` edit only. The rail and flight render from 
 `site.css` holds every CSS rule that is identical across the pages that use it, plus the `:root` variables that have one value site-wide. Each page links it with `<link rel="stylesheet" href="site.css?v=7">` before its own inline `<style>`.
 
 - A rule stays inline in a page only when it is unique to that page or differs from the shared version. An inline rule with the same selector as one in `site.css` is a deliberate override, so check it before deleting it.
-- Change a shared style in `site.css`, not in a page. After editing it, bump the `?v=` number on all 16 link tags.
+- Change a shared style in `site.css`, not in a page. After editing it, bump the `?v=` number on all 17 link tags.
 
 ### Filter panel
 
@@ -467,18 +483,19 @@ Found in the December 2026 review. Remove each line when it is fixed.
 - Management: NA wine service policy for guests under 21.
 - Kitchen: Green Hill pork sourcing details.
 - Kitchen or sommelier: review of the dinner wine pairings.
+- Sommelier: review of the picks on `recommend.html`, chip by chip.
 
 ## Ideas not started
 
 - Service notes page fed from a Google Sheet.
 - Staff quiz mode.
-- A "recommend something" decision flow for servers.
 
 ---
 
 ## Changelog
 
 **December 2026**
+- Added `recommend.html`, a wine recommender linked from the wine hub: wine type, then what the guest likes or usually drinks, then three bottles at three prices and a glass pour. It scores wines from their existing style icons, section and name, so no data changed. Orange, natural and retsina wines only appear under "Something unusual". The matching rules still need a sommelier's review.
 - Virginia Whites and Natural & Orange fact pass (whites phase 5 of 5): all 22 wines changed, 13 producers looked up. This finishes the white page. Corrected among others: Occhipinti's SP68 white spends about two weeks on its skins and is not 'zero intervention', and she founded the estate at 22; Hanna Glatzer is certified organic and not biodynamic, and her Traminer has a little sulfur; Strohmeier's Cat-Silver is a blend of all his grapes, red and white, not a field blend from one vineyard, and is named for the stones in his soils; Wenzel's Lockvogel is a decoy for cautious drinkers, not a hunting reference, and the Rust trivia on that card is fixed as on the Schröck card; Muster's Sgaminegg is a stony, flinty site, not clay and limestone; Tement is no longer called conventional on the Muster Sauvignon card; Petit Manseng reached Virginia in 1987, not the 1990s; Gray Ghost planted in 1986 and opened in 1994 and is named for a relative who rode with Mosby; Rappahannock's Chardonnay sees malolactic and ten months on lees; Paradise Springs' concrete wine is no longer described as an egg; Dogwood & Thistle and Walsh Family now have their own stories in place of regional generalities. Four wines flagged `_verify`: the certification badge on Schröck Amphore Amore and both Wenzel wines, and the ABV on Linden Hardscrabble (card 13.5%, winery 12.5%). Not rechecked: the Viognier trivia on Château O'Brien BTG-017 and the Muster winemaking details set by the earlier bottle check. Separately, Berthet-Rayne (737) got the Organic/Bio badge with a `_verify` flag for the 2020 label. Sources were web searches on 2026-12-12 and are not stored in the repo. Still to do: the red page.
 - Austrian Reds, Natural & Orange Reds and Large Format fact pass (reds phase 1 of 6): all 24 cards checked against sources. Unsourced vintage, soil and score claims removed; Glatzer no longer described as biodynamic; Sattler Reserve no longer called entry-level. New flags on 7001 (ABV), 7003 (what the Clemens bottling is) and 7033 (organic badge). Phases 2 to 6 still to do.
 - Pinot Noir fact pass (reds phase 2 of 6): all 42 cards checked against sources. Main corrections: Our Lady of Guadalupe is Dave Phinney's own vineyard; Memorious is named for the estate's Pinot seedlings; Brick House is on Ribbon Ridge; Jadot's vineyard holdings; Maison de la Villette is Vin de France from the south, not Loire. Unsourced vintage reports, scores and prices removed. 11 new flags (955, 995, 951, 923, 1005, 1001, 1009, 1537, 1519, 1035, BTG-007). Phases 3 to 6 follow.
