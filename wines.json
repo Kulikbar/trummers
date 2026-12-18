@@ -13573,6 +13573,7 @@
     "price": 125,
     "cert": "",
     "btg": false,
+    "lf": true,
     "icons": [
       "⚖️",
       "🍋",
